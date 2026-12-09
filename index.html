@@ -354,6 +354,12 @@
 .livewith{display:inline-flex;align-items:baseline;}
 .livewith .demofl{margin-left:9px;}
 .demofl{white-space:nowrap;}
+
+/* plate head: keep FIG. 0N and its title on one line */
+.spec__fig{white-space:nowrap;}
+.spec--widehead .spec__head .mono{letter-spacing:.03em;}
+/* work figure: pinned beside its rows on small screens */
+@media (max-width:860px){#work .figrow{display:flex;flex-direction:column;gap:24px;}#work .figrow__fig{position:sticky;top:56px;z-index:3;}}
 </style>
 </head>
 <body>
@@ -1018,7 +1024,7 @@
             <div class="card__stack"><span>Spoken turn</span><span class="lead-dots"></span><b>8.2 s to hear · 121 s to answer · 4.8 s to speak</b></div>
             <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/egyptian-dialect-agent" target="_blank" rel="noopener">GitHub <span>↗</span></a><a class="link" href="https://github.com/elsayedelmandoh/egyptian-dialect-agent/tree/main/samples" target="_blank" rel="noopener">Six recorded turns <span>↗</span></a></div>
           </div>
-        <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
+        <div class="projrow__fig"><figure class="spec spec--plate spec--widehead" data-reveal>
             <div class="spec__head">
               <span class="mono spec__fig">Fig. 02</span>
               <span class="mono">dialect-agent — one spoken turn</span>
