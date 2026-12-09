@@ -1,0 +1,1118 @@
+{
+ "built_from": "https://elsayedelmandoh.github.io/",
+ "identity": {
+  "name": "Elsayed Elmandoh",
+  "nameAr": "السيد المندوه",
+  "email": "elsayedelmandoh7@gmail.com",
+  "phone": "+20 106 789 3405",
+  "location": "10th of Ramadan City, Egypt",
+  "site": "https://elsayedelmandoh.github.io/",
+  "cv": "https://elsayedelmandoh.github.io/Files/Elsayed_Elmandoh_AI_Engineer_CV.pdf",
+  "linkedin": "https://www.linkedin.com/in/elsayed-elmandoh-b5849a1b8/",
+  "github": "https://github.com/elsayedelmandoh"
+ },
+ "chunks": [
+  {
+   "plate": "Plate 01: Biography",
+   "anchor": "biography",
+   "title": "How I got here.",
+   "text": "This section of the site, How I got here.",
+   "kind": "section"
+  },
+  {
+   "plate": "Plate 01: Biography",
+   "anchor": "biography",
+   "title": "How I got here.",
+   "text": "I build end-to-end bilingual NLP — hybrid retrieval, reranking, agents and models that answer with the sources they used, or say that the answer is not in the documents. I studied artificial intelligence at the Egyptian Russian University in Cairo and graduated in 2024 with honours. My graduation project, LinkedUp, was an academic networking platform for the Egyptian education sector: students, teachers and universities, matched by recommendation models.",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 01: Biography",
+   "anchor": "biography",
+   "title": "How I got here.",
+   "text": "After graduating I spent two years at Electro PI shipping production ML systems — harmful-prompt detection, a customer-service chatbot, a code-quality evaluator, medical imaging and a zero-code AutoML platform. In January 2026 I started an MSc in Artificial Intelligence and Data Science at Queen's University in Canada, through the Digilians program of the Egyptian Military Academy and MCIT, selected from 40K+ applicants, and finished it in December 2026 with a CGPA of 4.03 / 4.30. My thesis, MinimalLM, is about making a language model answer in fewer tokens without retraining it: a decoding controller cut output tokens 25–35% on Mistral-7B, Llama-3.1-8B and Qwen2.5-3B, but my own audit showed the gain was learned early stopping, so I rebuilt it as entailment-licensed sentence elision, which then beat matched-length truncation. Deloitte sponsored the work.",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 01: Biography",
+   "anchor": "biography",
+   "title": "How I got here.",
+   "text": "In October 2026 I joined the AI and Data Science internship at the Administrative Capital for Urban Development, where the team built SpaceEye GeoAI: inspection priority for 12 coded compounds from free satellite data, with a dashboard and a hybrid RAG chatbot. Since then: hybrid RAG for Arabic and English, an offline RAG tutor that keeps university material inside its own network, and inspection-priority screening for a new city. I care about the unglamorous half — the abstain threshold, the evaluation set, the row an answer can be traced back to, and checking what the models actually do.",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 01: Biography",
+   "anchor": "biography",
+   "title": "How I got here.",
+   "text": "Off the keyboard: chess, the gym, a streak on LeetCode, and information warfare (fifth and sixth generation warfare). GitHub ↗ LinkedIn ↗ Hugging Face ↗ Kaggle ↗ LeetCode ↗ HackerRank ↗ Credly ↗",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 02: Work",
+   "anchor": "work",
+   "title": "Where the systems were shipped.",
+   "text": "This section of the site, Where the systems were shipped. Ten roles across six employers, newest first.",
+   "kind": "section"
+  },
+  {
+   "plate": "Plate 02: Work",
+   "anchor": "work",
+   "title": "Artificial Intelligence Engineer, Digilians (Sep 2025 — Dec 2026)",
+   "text": "Intensive workshops and events with industry leaders. Deloitte: pre-training versus fine-tuning trade-offs, RAG architectures, the move from passive chatbots to active AI agents, ETL/ELT pipelines for GenAI, and the MLOps lifecycle for production reliability. IBM: resume building, strategic networking, and interview storytelling with the STAR method. DotPy: startup fundamentals, freelancing economics, Upwork proposal writing, and client communication. Cairo ICT (Cyshield): real-world AI agents and the path to autonomy. EDEX: AI integration in drones, air defence and defence systems. LinkedIn post - Day 1 of the track ↗ LinkedIn post - TV interviews ↗ TV interview - ON, كلمة أخيرة ↗ · 4:25 · 2:20 “It's all about discipline, and you will succeed in life.” Lieutenant General Ashraf Salem Zaher · Director of the Egyptian Military Academy By discipline, I mean building a structured life system: organizing my sleep, focus, Quran, nutrition, gym training, studying, reading books, and learning new languages such as Russian and Spanish.",
+   "kind": "role"
+  },
+  {
+   "plate": "Plate 02: Work",
+   "anchor": "work",
+   "title": "Data Science Trainee, Administrative Capital for Urban Development (ACUD) (Oct 2026 — Nov 2026)",
+   "text": "Smart-city data: cleaned and integrated IoT and GIS feeds in Python and SQL/DuckDB, built documented quality checks with PII masking under Law 151/2020, and a KPI pipeline with variance and root-cause analysis. SpaceEye GeoAI, what: a screening tool that tells an inspection committee which of the 12 coded R7 compounds to visit first, up to four per cycle, each with a reason. The committee decides. Why: ACUD's chairman has publicly cited 500+ developers and 600+ projects with a review every three months, so the visits have to be ordered. How: free public satellite data (Dynamic World, Open Buildings, Esri Wayback) and published developer statements feed three clocks (K2, K3, K6); the worst signal sets the priority level with no weights. Delivered as a Streamlit dashboard plus a hybrid RAG chatbot (DuckDB, ChromaDB, Gemini) answering in Arabic with sources. My role: team lead. Built the AI component (inspection-file agent with a verification log, complaints classifier), the dashboard search, filters and map click, and the chatbot integration. Results: the frozen-clock backtest flagged 1 of 6 public late cases against a target of 5. The Track B model is trained on generated data. The estimated value of 0.007 to 0.102 million EGP per year holds under stated assumptions and is not a measured saving. LinkedIn post ↗ SpaceEye GeoAI ↗",
+   "kind": "role"
+  },
+  {
+   "plate": "Plate 02: Work",
+   "anchor": "work",
+   "title": "LLM Engineer, Deloitte (Aug 2026 — Sep 2026)",
+   "text": "Deloitte-sponsored research at Queen's University on LLM efficiency. Designed MinimalLM, a training-free LogitsProcessor that reduces output tokens while preserving quality, measured with ROUGE, BERTScore and SQuAD. The thesis work behind it cut output tokens 25–35% on Mistral-7B, Llama-3.1-8B and Qwen2.5-3B. My own audit showed the gain was learned early stopping, so I rebuilt it as entailment-licensed sentence elision, which beat matched-length truncation. Worked with Deloitte mentors on bridging academic NLP with enterprise AI deployment. Private repository",
+   "kind": "role"
+  },
+  {
+   "plate": "Plate 02: Work",
+   "anchor": "work",
+   "title": "Electro PI, Internship (Aug 2023 — Aug 2025)",
+   "text": "Apr 2025 — Aug 2025 · 5 mos · Hybrid Machine Learning Engineer Each month, we focused on a new core topic and applied it by building an end-to-end project. Nov 2023 — Mar 2025 · 1 yr 5 mos · Hybrid Machine Learning Engineer After a three-month internship, I started working on real-world AI projects, including: Built a semantic search pipeline using TF-IDF, LSI and LaBSE embeddings; 87% MAP on movie plot retrieval. Designed a sentiment analysis system with TF-IDF and Naive Bayes at 93% accuracy, plus an LSTM at 92%. Developed a skin cancer detection model with VGG16, 78% validation accuracy on medical imaging data. Created a device price prediction system with feature selection and a Random Forest, about 93% accuracy. Built a Streamlit app for AI-generated blogs with Hugging Face models for both text and image generation. Engineered a code evaluator that scores logic, modularity and AI-generated code detection. Designed a data analytics dashboard for Electro PI to monitor user activity, course stats and engagement metrics. Semantic search detail: SpaCy preprocessing, Gensim corpora with TF-IDF and LSI, 87% MAP, with LaBSE as the pretrained comparison. Sentiment analysis detail: NLTK preprocessing and a TF-IDF plus Naive Bayes model tuned with RandomizedSearchCV, 93% validation and 91% test accuracy; the LSTM reached 92%. Aug 2023 — Aug 2024 · 1 yr 1 mo · Remote Machine Learning Intern After one year of internship, I completed 11 specialized courses and delivered 12 applied projects in Python, machine learning, deep learning, NLP, computer vision, transformers and LangChain, at 4842 XP/min on the company's learning platform, including: Evaluated LLMs like Claude 3 and Gemini 1.5 for harmful prompt detection, up to 62% accuracy, using LangChain and prompt engineering. Built a Transformer-based customer service chatbot using GPT-2 and the Ubuntu Dialogue Corpus with a fine-tuned conversational flow. Developed medical image classifiers with VGG16, ResNet and CNN for X-ray diagnostics, at 77% test accuracy. Created an LSTM-based social media sentiment analyzer at 89% test accuracy using TF-IDF and NLTK. Designed an OCR-powered ID recognition app with Streamlit and Tesseract to extract university ID card data. Built a pipeline for disaster tweet classification with Naive Bayes and LSTM models, each at 85% accuracy. Applied dense neural networks for market segmentation, minimizing MAE for targeted marketing strategies. Developed a K-means clustering model with PCA for e-commerce customer segmentation and personalization. Engineered a zero-code AutoML platform for end-to-end model building and deployment for classification tasks. Performed Airbnb EDA revealing pricing trends and availability patterns across Amsterdam from 2014 to 2023. Built a no-code AutoEDA app for fast, user-friendly data analysis, including preprocessing and visualization. Developed a Tic Tac Toe game in Python, showcasing logical structuring and interactive gameplay. No system screenshot exists yet",
+   "kind": "role"
+  },
+  {
+   "plate": "Plate 02: Work",
+   "anchor": "work",
+   "title": "International Modern School Sayed Galal, 9 mos (Oct 2024 — Jun 2025)",
+   "text": "Dec 2024 — Jun 2025 · 7 mos · Full-time Head of Artificial Intelligence After just 5 weeks, I led the AI curriculum development and integration strategy for the school's technology program. Taught Python and AI to primary, middle, and high school students (Years 5–8 and Grades 7–10) across both American and British curricula. For Primary & Middle School Students Alongside the core curriculum, I trained 25 students, divided into 5 teams, to participate in the Code Club competition by the British Council. Each team built an interactive Scratch project inspired by this year's theme: \"Water Conservation Heroes.\" For High School Students After completing the curriculum, students applied their learning by building interactive games using Python. I also organized internal class competitions to prepare them for the upcoming Code Challenge Championship across three tracks: Scratch, Python, and AI. For My Team I took on full academic leadership responsibilities, overseeing curriculum planning, mentoring team members, and ensuring consistent and high-quality AI instruction across grade levels. Taught approximately 200 students across 8 classes: Years 5–8 and Grades 7–10, American and British curricula, at roughly 25 students per class. Artificial Intelligence (AI) and Leadership Student projects ↗ Oct 2024 — Nov 2024 · 2 mos · Full-time Artificial Intelligence Teacher Taught foundational concepts in Python and computer science to primary and middle school students (Years 6–8 and Grades 7–9) across both curricula.",
+   "kind": "role"
+  },
+  {
+   "plate": "Plate 02: Work",
+   "anchor": "work",
+   "title": "Huawei ICT Academy-Egypt, 5 mos (Oct 2022 — Feb 2023)",
+   "text": "Dec 2022 — Feb 2023 · 3 mos · Part-time Artificial Intelligence Instructor Trained more than 30 university students from engineering and AI faculties in Python and machine learning on the HCIA syllabus. Wrote the session plans, assignments and hands-on labs. Training material ↗ Oct 2022 — Nov 2022 · 2 mos · Internship Artificial Intelligence Intern Completed Huawei's HCIA course, gaining foundational knowledge in AI, machine learning and deep learning. Explored Huawei's AI services and tools to understand their practical applications. Course · 22 to 28 October 2022 HCIA-AI Course Completed Successfully completed and received a passing grade in the HCIA-AI Course. The course ran 22 to 28 October 2022. Skills: Unsupervised Learning · Supervised Learning · Artificial Intelligence (AI) · Deep Learning · Machine Learning Certificate of appreciation, Huawei HCIA-AI Learning Course, 22 to 28 October 2022. Signed by Ms. Manal Gamal, Undersecretary of the Ministry of Youth and Sports, and Eng. Amr Zayed, Executive Director of the Huawei ICT Academy. Huawei Talent Online course certificate, HCIA-AI Course, issued 6 November 2022. Certificate code EBG2022CCHW1100067M0DC202211674801. LinkedIn posts Course completion ↗ AI course, Jan 2023 ↗ Nov 2023 — Mar 2025 · 1 yr 5 mos · Hybrid Machine Learning Engineer After a three-month internship, I started working on real-world AI projects, including: Built a semantic search pipeline using TF-IDF, LSI and LaBSE embeddings; 87% MAP on movie plot retrieval. Designed a sentiment analysis system with TF-IDF and Naive Bayes at 93% accuracy, plus an LSTM at 92%. Developed a skin cancer detection model with VGG16, 78% validation accuracy on medical imaging data. Created a device price prediction system with feature selection and a Random Forest, about 93% accuracy. Built a Streamlit app for AI-generated blogs with Hugging Face models for both text and image generation. Engineered a code evaluator that scores logic, modularity and AI-generated code detection. Designed a data analytics dashboard for Electro PI to monitor user activity, course stats and engagement metrics. Semantic search detail: SpaCy preprocessing, Gensim corpora with TF-IDF and LSI, 87% MAP, with LaBSE as the pretrained comparison. Sentiment analysis detail: NLTK preprocessing and a TF-IDF plus Naive Bayes model tuned with RandomizedSearchCV, 93% validation and 91% test accuracy; the LSTM reached 92%. Aug 2023 — Aug 2024 · 1 yr 1 mo · Remote Machine Learning Intern After one year of internship, I completed 11 specialized courses and delivered 12 applied projects in Python, machine learning, deep learning, NLP, computer vision, transformers and LangChain, at 4842 XP/min on the company's learning platform, including: Evaluated LLMs like Claude 3 and Gemini 1.5 for harmful prompt detection, up to 62% accuracy, using LangChain and prompt engineering. Built a Transformer-based customer service chatbot using GPT-2 and the Ubuntu Dialogue Corpus with a fine-tuned conversational flow. Developed medical image classifiers with VGG16, ResNet and CNN for X-ray diagnostics, at 77% test accuracy. Created an LSTM-based social media sentiment analyzer at 89% test accuracy using TF-IDF and NLTK. Designed an OCR-powered ID recognition app with Streamlit and Tesseract to extract university ID card data. Built a pipeline for disaster tweet classification with Naive Bayes and LSTM models, each at 85% accuracy. Applied dense neural networks for market segmentation, minimizing MAE for targeted marketing strategies. Developed a K-means clustering model with PCA for e-commerce customer segmentation and personalization. Engineered a zero-code AutoML platform for end-to-end model building and deployment for classification tasks. Performed Airbnb EDA revealing pricing trends and availability patterns across Amsterdam from 2014 to 2023. Built a no-code AutoEDA app for fast, user-friendly data analysis, including preprocessing and visualization. Developed a Tic Tac Toe game in Python, showcasing logical structuring and interactive gameplay.",
+   "kind": "role"
+  },
+  {
+   "plate": "Plate 03: Projects",
+   "anchor": "projects",
+   "title": "Twenty-one featured; fifty-four projects, fifteen live demos.",
+   "text": "This section of the site, Twenty-one featured; fifty-four projects, fifteen live demos. Retrieval, speech and voice, geospatial screening, reinforcement learning and applied ML. Each sheet carries its stack and its result, and where a project runs live the link to open it. Company work from ACUD at 03.4.",
+   "kind": "section"
+  },
+  {
+   "plate": "Plate 03: Projects",
+   "anchor": "projects",
+   "title": "arabic-hybrid-rag (03.1)",
+   "text": "Question answering over your own documents — Arabic or English BM25 and bge-m3 fused with RRF, a bge reranker, an abstain threshold, then ALLaM-7B in 4-bit answering with numbered citations, over 32 documents (415 chunks). A Colab notebook runs the whole stack on a free T4. The abstain threshold is the point | Retrieval | Generation | Result",
+   "kind": "project"
+  },
+  {
+   "plate": "Plate 03: Projects",
+   "anchor": "projects",
+   "title": "egyptian-dialect-agent (03.2)",
+   "text": "A fully local voice agent for Egyptian Arabic faster-whisper hears the question, a Jais-3-7B agent loop with three local tools answers, and tiny-voca speaks it back, all on a CPU with no API key and no network at inference time. Twenty Egyptian prompts, from proverb and Arabizi to a sum that needs a calculator, are scored by a deterministic string rubric rather than a judge model. Jais-3-7B scores 59.2% on two CPU cores | Evaluation | Tools | Spoken turn",
+   "kind": "project"
+  },
+  {
+   "plate": "Plate 03: Projects",
+   "anchor": "projects",
+   "title": "egyptian-tts-tiny-voca (03.3)",
+   "text": "Arabic text to speech on the CPU, with English words inside the sentence A 4.54M-parameter Arabic voice, male and female at 24 kHz, run through ONNX Runtime with no PyTorch import and about 18 MB of weights, offline after the first download. Text goes through the model's own front end one sentence at a time, so the first audio of a four-sentence paragraph arrives in 0.27 s. Measured on one virtual core: 5.5x to 15x real time for a new sentence | Speed | Voices",
+   "kind": "project"
+  },
+  {
+   "plate": "Plate 03: Projects",
+   "anchor": "projects",
+   "title": "SpaceEye GeoAI (03.4)",
+   "text": "Who the inspection committee visits first, out of 600+ projects Built in the ACUD AI and Data internship with DigiLians. ACUD's chairman, Eng. Khaled Abbas, said in a public TV interview that the capital has more than 500 developers and more than 600 projects, a field review every 3 months, and no more than 7-8% of developers late. A committee cannot visit everything. So the system screens the 12 coded compounds of district R7 using free public satellite data (Dynamic World, Open Buildings, Esri Wayback) and published developer statements. Three clocks (K2, K3, K6) are read each quarter, the worst signal sets the priority level, with no weights | Output",
+   "kind": "project"
+  },
+  {
+   "plate": "Plate 03: Projects",
+   "anchor": "projects",
+   "title": "RUSS (03.5)",
+   "text": "An offline RAG tutor for course material Queen's course PDFs indexed into Chroma with Hugging Face embeddings; answers come back with citations, and a local model keeps everything inside the university's data-privacy boundary. Private by requirement, not by preference.",
+   "kind": "project"
+  },
+  {
+   "plate": "Plate 03: Projects",
+   "anchor": "projects",
+   "title": "Atari RL benchmarking (03.6)",
+   "text": "DQN, PPO and a custom DiscreteSAC, from pixels Three algorithms on Pong, Breakout and Space Invaders with a reproducible pipeline, CSV tracking, TensorBoard logs and MP4 playback of every run — built so a result can be re-run rather than remembered",
+   "kind": "project"
+  },
+  {
+   "plate": "Plate 03: Projects",
+   "anchor": "projects",
+   "title": "Sentiment Sleuth (03.7)",
+   "text": "How far classic ML goes on a production task SGD with TF-IDF reaching 0.8903 accuracy and 0.8902 F1",
+   "kind": "project"
+  },
+  {
+   "plate": "Plate 03: Projects",
+   "anchor": "projects",
+   "title": "Horus (03.8)",
+   "text": "A red team that simulates attacks, a blue team that detects them An AI threat-detection system built as two opposing halves. The blue team reads Arabic and English text, profiles accounts, runs graph-theory detection over the account network and covers DFIR forensics. The red team runs attack modules, a C2 orchestrator, containment, and a feedback loop that carries each round into the next. | Blue team | Red team",
+   "kind": "project"
+  },
+  {
+   "plate": "Plate 03: Projects",
+   "anchor": "projects",
+   "title": "Gemini 3 Web Search (03.9)",
+   "text": "Gemini answering, with Google Search behind it A Gradio chat app that combines Google Search with Gemini to produce grounded, contextual answers. Web search is a checkbox you can turn off, and the model is a dropdown: gemini-2.5-flash, gemini-2.5-pro, and the two Gemini 3 previews. | Models",
+   "kind": "project"
+  },
+  {
+   "plate": "Plate 03: Projects",
+   "anchor": "projects",
+   "title": "Multimodal Chatbot (03.10)",
+   "text": "Text and images in the same conversation A Gradio chat app that accepts text and image input together. An uploaded picture is read for composition, objects and context, and the answer is written against what the image shows. Same model dropdown as the search app: gemini-2.5-flash, gemini-2.5-pro and the Gemini 3 previews. | Inputs",
+   "kind": "project"
+  },
+  {
+   "plate": "Plate 03: Projects",
+   "anchor": "projects",
+   "title": "Instructor for Agentic AI (03.11)",
+   "text": "A Groq-hosted chat app built as an instructor A Gradio chat app on the Groq API, framed as an instructor for agentic AI. Model, temperature and max tokens are exposed as controls, so a session can be tuned while you talk to it. | Controls",
+   "kind": "project"
+  },
+  {
+   "plate": "Plate 03: Projects",
+   "anchor": "projects",
+   "title": "Automated EDA (03.12)",
+   "text": "Upload a dataset, get the whole exploratory pass A Streamlit app that runs the whole exploratory-analysis lifecycle on an uploaded dataset.",
+   "kind": "project"
+  },
+  {
+   "plate": "Plate 03: Projects",
+   "anchor": "projects",
+   "title": "Automated ML (03.13)",
+   "text": "The ML lifecycle end to end, without writing code A Streamlit app that optimises the ML lifecycle end to end, from data ingest to model export, for non-technical users.",
+   "kind": "project"
+  },
+  {
+   "plate": "Plate 03: Projects",
+   "anchor": "projects",
+   "title": "Code Evaluator (03.14)",
+   "text": "A solution graded against the task it answers A Streamlit app that grades a code solution against a task description.",
+   "kind": "project"
+  },
+  {
+   "plate": "Plate 03: Projects",
+   "anchor": "projects",
+   "title": "AI Blog Generator (03.15)",
+   "text": "A prompt in, a blog post out A Streamlit app that writes a blog post from a prompt using open models on Hugging Face.",
+   "kind": "project"
+  },
+  {
+   "plate": "Plate 03: Projects",
+   "anchor": "projects",
+   "title": "Arabic Meeting Interpreter (03.16)",
+   "text": "An Arabic meeting interpreted in the page A browser tool that interprets an Arabic meeting in the page, with no install.",
+   "kind": "project"
+  },
+  {
+   "plate": "Plate 03: Projects",
+   "anchor": "projects",
+   "title": "National ID Recognition (03.17)",
+   "text": "An Egyptian ID card read from a photo A Streamlit app that reads an Egyptian national ID card from a photo and extracts its fields.",
+   "kind": "project"
+  },
+  {
+   "plate": "Plate 03: Projects",
+   "anchor": "projects",
+   "title": "ElectroPi Dashboard (03.18)",
+   "text": "An organisation's data, visualised and interrogated A Streamlit dashboard for visualising and analysing an organisation's data.",
+   "kind": "project"
+  },
+  {
+   "plate": "Plate 03: Projects",
+   "anchor": "projects",
+   "title": "Portfolio Site (03.19)",
+   "text": "The page you are reading, drawn from scratch One hand-written HTML page of fourteen plates, a stylesheet and a script, no framework or build step, served from GitHub Pages.",
+   "kind": "project"
+  },
+  {
+   "plate": "Plate 03: Projects",
+   "anchor": "projects",
+   "title": "Toronto bike availability risk (03.20)",
+   "text": "One hour ahead: will the station you are walking to be usable? Three classes, available, at risk and empty, on Toronto Bike Share trip records joined with Environment Canada hourly weather for July to September 2024. Trips under 60 seconds are dropped, times floored to the hour, and the net flow per station-hour shifted an hour to become the lag feature. A group proposal (group 27): the ensemble models are the intended experiments, and the notebook prepares the data and encodes the target. Nothing is trained yet, so there is no metric to quote. | Data | Status",
+   "kind": "project"
+  },
+  {
+   "plate": "Plate 03: Projects",
+   "anchor": "projects",
+   "title": "Cloud-based conversational chatbot (03.21)",
+   "text": "A self-hosted coding assistant, fine-tuned and served on AWS TinyLlama 1.1B fine-tuned with 4-bit QLoRA on Python, JavaScript and Go from The Stack, preprocessed with Spark on EMR, then served by Ollama behind Open WebUI on EC2 inside a VPC. The bill was the constraint | Model | Cost",
+   "kind": "project"
+  },
+  {
+   "plate": "Plate 04: Services",
+   "anchor": "services",
+   "title": "What I can build for you.",
+   "text": "This section of the site, What I can build for you.",
+   "kind": "section"
+  },
+  {
+   "plate": "Plate 04: Services",
+   "anchor": "services",
+   "title": "Built, shipped and analysed: retrieval, multimodal, platforms, small tools, KPIs and pipelines.",
+   "text": "Freelance gig SaaS coaching platform for fitness trainers A subscription coaching platform for fitness trainers. It has owner, coach and client roles, with workout plans, nutrition programs, a video library, subscription management and a bilingual Arabic and English interface. Freelance gig Beauty E-Commerce RAG Chatbot A bilingual RAG chatbot for a beauty e-commerce store. It answers product, price and order questions using the store catalog. Freelance gig Real Estate Multimodal Chatbot A multimodal AI chatbot for real estate agencies. Clients send text questions and property photos, and the assistant answers based on what the images show.",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 04: Services",
+   "anchor": "services",
+   "title": "Built, shipped and analysed: retrieval, multimodal, platforms, small tools, KPIs and pipelines.",
+   "text": "Freelance gig Home-visit booking bot for a home-visit nurse business Delivered for Rahab: one engine that replies, books and reminds. It takes the request, checks coverage and price rules, and escalates emergencies. Built on Cloudflare Workers with D1, it answers only from the business's own data and hands off to a human when it should. Private repository 04.2 Training, writing & career",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 04: Services",
+   "anchor": "services",
+   "title": "Work done with people: teaching, writing and career.",
+   "text": "Freelance gig Python Crash Course - 1:1 Tutoring Paid one-to-one Python tutoring over 16 sessions in July-August 2025: 10 sessions on Python basics, then 6 on a game and a final project. Session material and exercises are in the repo. Repository ↗ Freelance gig Professional CV for a client relocating to the UAE Sample page from a CV written and reviewed for an Egyptian special education graduate moving to the UAE for teaching work: experience reworked around inclusive classroom support and individual education plans, summary rewritten for the target role, formatted to pass ATS screening. The client's details are removed.",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 04: Services",
+   "anchor": "services",
+   "title": "Work done with people: teaching, writing and career.",
+   "text": "Freelance gig Chinese to Arabic business document translation Sample page from a Chinese-to-Arabic business document translation, parties anonymised. Chinese commercial paperwork translated into Arabic for an Egyptian businessman closing a deal with Chinese partners. 04.1 AI, software & analytics Built, shipped and analysed: retrieval, multimodal, platforms, small tools, KPIs and pipelines. 4 delivered 04.2 Training, writing & career Work done with people: teaching, writing and career. 3 delivered",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 05: Skills",
+   "anchor": "skills",
+   "title": "The instruments on the bench.",
+   "text": "This section of the site, The instruments on the bench. What I reach for, grouped by where it sits in the pipeline.",
+   "kind": "section"
+  },
+  {
+   "plate": "Plate 05: Skills",
+   "anchor": "skills",
+   "title": "The instruments on the bench.",
+   "text": "What I reach for, grouped by where it sits in the pipeline. 05.1 Retrieval, LLM systems & NLP Where most of the research and production work lives. The language the open models are weakest in. LLMs Generative AI Information Retrieval hybrid retrieval reranking LangChain LangGraph agents LoRA · QLoRA custom decoding Hugging Face bilingual RAG Arabic NLP ALLaM-7B bge-m3 BM25 tokenization classification sentiment Text-to-Speech evaluation sets LLM-as-judge 05.2 Modelling From classical baselines to reinforcement learning. PyTorch TensorFlow scikit-learn",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 05: Skills",
+   "anchor": "skills",
+   "title": "The instruments on the bench.",
+   "text": "Machine Learning Deep Learning CNNs computer vision DQN · PPO · SAC Optuna problem solvingLeetCode ↗GitHub ↗ 05.3 Data & delivery Getting a model out of the notebook and into use. Python Data Science DuckDB Pandas FastAPI Streamlit Docker AWS EC2 AWS EMR AWS S3 ChromaDB FAISS MySQL Linux 05.4 Languages",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 05: Skills",
+   "anchor": "skills",
+   "title": "languages in use",
+   "text": "NativeArabic ProfessionalEnglish BasicsRussian Russian 1 and 2 at the Egyptian Russian University, A+ in both Instruments per group 05.1 Retrieval, LLM systems & NLP20 05.2 Modelling8 05.3 Data & delivery15 05.4 Languages3 4 groups · 43 instruments · 3 languages",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 06: Education",
+   "anchor": "education",
+   "title": "Two degrees, one direction.",
+   "text": "This section of the site, Two degrees, one direction.",
+   "kind": "section"
+  },
+  {
+   "plate": "Plate 06: Education",
+   "anchor": "education",
+   "title": "Two degrees, one direction.",
+   "text": "2026 MSc Artificial Intelligence & Data Science Excellent with Honors · CGPA 4.03 / 4.30 Queen's University · Kingston, Canada Thesis: MinimalLM, verbosity-aware decoding for LLMs. Supervisor Dr. Rahatara Ferdousi, sponsored by Deloitte, and built with a Deloitte mentor to fit enterprise AI deployment. A training-free LogitsProcessor cut output tokens 25–35% on Mistral-7B, Llama-3.1-8B and Qwen2.5-3B inside pre-registered BERTScore margins. The audit showed it was learned early stopping, so the work moved to an entailment-licensed sentence-elision method that beats matched-length truncation.",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 06: Education",
+   "anchor": "education",
+   "title": "Two degrees, one direction.",
+   "text": "DigiLians scholarship (Egyptian Military Academy · MCIT), selected from 40K+ applicants. Workshops from Deloitte, IBM, DotPy, Cairo ICT and EDEX. Winter 2026 Semester GPA 4.30/4.30 CISC-839 Topics in Information Systems (cisc839-assignment-1 ↗, cisc839-assignment-2 ↗, cisc839-assignment-3 ↗) CISC-886 Cloud Computing (lab8-cicd ↗) CSAI-801 Artificial Intelligence and Machine Learning CSAI-810 Topics in Artificial Intelligence Summer 2026 Semester GPA 3.50/4.30 CISC-856 Reinforcement Learning (cisc-856-assignment-1 ↗, cisc-856-assignment-2 ↗, cisc-856-assignment-3 ↗)",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 06: Education",
+   "anchor": "education",
+   "title": "Two degrees, one direction.",
+   "text": "CISC-867 Deep Learning (Speech emotion recognition ↗) Fall 2026 Semester GPA 4.30/4.30 CISC-898 Master's Project MSc thesis 2026 MinimalLM Excellent (A) Token-efficient language model inference A training-free method that makes an unchanged model generate fewer tokens and still finish its answer: a decoding controller, then an entailment-licensed sentence-elision step. Fewer generated tokens are only a saving when the answer is still complete, so the evaluation is the other half of the work. Papers ORCID ↗ arXiv:2611.04107 · arXiv preprint, cs.CL · November 2026",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 06: Education",
+   "anchor": "education",
+   "title": "Two degrees, one direction.",
+   "text": "Say Less, Mean Better: Training-Free Verbosity Control for Language Models Mahmoud Alyosify, Eman R. Ahmed, Elsayed Elmandoua, Mirna Imbabi, Rahatara Ferdousi arXiv page ↗PDF ↗ arXiv:2611.08975 · arXiv preprint, cs.CL · v2, November 2026 Beyond Truncation: When Can LLMs Safely Omit Generated Text? Mahmoud Alyosify, Eman R. Ahmed, Elsayed Elmandoua, Mirna Imbabi, Rahatara Ferdousi arXiv page ↗PDF ↗ StackPyTorch · Hugging Face · custom decoding Result25–35% fewer output tokens on 3 open models SupportDeloitte-sponsored Thesis · Queen's UniversityPrivate repository",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 06: Education",
+   "anchor": "education",
+   "title": "Two degrees, one direction.",
+   "text": "Apr — Aug 2024 Aspire Leaders Program Programme Harvard University · Aspire Institute I was accepted into cohort 2 of the Aspire Leaders Program at Aspire Institute by Harvard University. This leadership development initiative focuses on self-confidence, critical thinking, communication skills, intercultural competency, global community building, and positive social impact. The program runs through interactive modules and peer collaboration. Skills: Leadership · Data Science LinkedIn posts Module 1 ↗ Module 2 ↗ 2020 — 2024 BSc Artificial Intelligence",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 06: Education",
+   "anchor": "education",
+   "title": "Two degrees, one direction.",
+   "text": "Very Good with Honors · CGPA 3.17 / 4.00 Egyptian Russian University Fall 2020 Semester GPA 2.57 CS101 Introduction to Computer Science HM001 English language 1 IS101 Fundamentals of Information Systems MTH1004 Discrete Mathematics MTH101 Mathematics-1 PH101 Physics Spring 2021 Semester GPA 2.98 CS102 Structured programming ELC101 Electronics HM002 English language 2 IS202 System analysis and design (Pharmacy system analysis diagrams ↗) MTH102 Linear Algebra MTH104 Probability and statistics 1 Fall 2021 Semester GPA 3.41 CS201 Object oriented Programming (Car agency system in Java ↗)",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 06: Education",
+   "anchor": "education",
+   "title": "Two degrees, one direction.",
+   "text": "ELC201 Logic Design HM003 Human rights & anticorruption HM004 Russian language 1 IS201 Database Systems (Library database design ↗, Hospital management system ↗) IST206 System Analyses and Design 2 MTH202 Probability and Statistics – 2 Spring 2022 Semester GPA 3.37 CS203 Data Structures CS204 Operating Systems CS205 Algorithms CS301 Operations Research HM005 Russian language 2 HM006 Scientific thinking IT305 Signals and Systems Fall 2022 Semester GPA 3.06 AI201 Introduction to Artificial Intelligence CS302 Computer Architecture and Organization (Traffic lights ↗)",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 06: Education",
+   "anchor": "education",
+   "title": "Two degrees, one direction.",
+   "text": "CS303 Image Processing (Attendance management system ↗, Dandy-Walker image processing report ↗, Face-recognition attendance notebook ↗) CS309 Embedded Systems (Arduino menu ↗, Wi-Fi controlled car on NodeMCU ESP8266 ↗) MTH103 Mathematics 2 SW201 Software Engineering (Course registration system ↗) SW303 User Interface Design Spring 2023 Semester GPA 3.31 AI301 Machine Learning AI302 Natural Language Processing (Chatbot build notes ↗, Rio game ↗) AI304 Computer vision AI306 Computational Perception CS103 Discrete Structure CS202 Signal and System",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 06: Education",
+   "anchor": "education",
+   "title": "Two degrees, one direction.",
+   "text": "DS307 Cloud Computing Summer 2023 Semester GPA 4.00 AI305 Pattern Recognition Fall 2023 Semester GPA 3.43 AI303 Speech Recognition AI401 Intelligent Algorithms AI402 Computational Cognitive Systems AI403 Deep Learning AI404 Graduation Project 1 SW305 Software Development for Mobile Devices Spring 2024 Semester GPA 2.95 AI310 Handwriting Recognition AI311 Expert Systems AI405 Multi Agent Systems AI406 AI Applications AI407 Graduation Project 2 AI415 Selected Topic in AI (1) Graduation project 2023 — 2024 Academic LinkUp — Revolutionizing Education in Egypt",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 06: Education",
+   "anchor": "education",
+   "title": "Two degrees, one direction.",
+   "text": "Excellent (A) An academic networking platform for the Egyptian education sector Connects students, teachers and universities with relevant job opportunities through smart recommendations, built on a recommendation system that uses cosine similarity. StackPython · Django · REST APIs · ML recommendation systems (cosine similarity) TeamFive: Elsayed Elmandoh · Ahmed Khattab · Ali Ayman · Ahmed Mostafa · Mohamed Hesham SupervisorDr. Mohamed Ali · teaching assistants Walid Shaban and Mohamed Abdeldayem WhereFaculty of Artificial Intelligence, Egyptian Russian University",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 07: Certificates",
+   "anchor": "certificates",
+   "title": "Certificates, with the dates.",
+   "text": "This section of the site, Certificates, with the dates. Badges also live on Credly: Credly profile ↗",
+   "kind": "section"
+  },
+  {
+   "plate": "Plate 07: Certificates",
+   "anchor": "certificates",
+   "title": "Certificates, with the dates.",
+   "text": "Badges also live on Credly: Credly profile ↗ Sep 2026 Certified AWS Certified Cloud Practitioner Amazon Web Services Core AWS services, the Well-Architected Framework and the shared responsibility model. Valid to Sep 2029. Credential ID e562c833c5674fc29f7ba976f74e9eb9 Certificate verification ↗ Oct 2026 Specialization Machine Learning Specialization Stanford Online · DeepLearning.AI Three courses: regression and regularisation from scratch in NumPy, neural networks and tree ensembles in TensorFlow, then unsupervised learning, recommenders and deep reinforcement learning.",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 07: Certificates",
+   "anchor": "certificates",
+   "title": "Certificates, with the dates.",
+   "text": "Certificate verification ↗ Oct 2026 Course 3 Unsupervised Learning, Recommenders, Reinforcement Learning DeepLearning.AI Clustering and anomaly detection, collaborative filtering and content-based recommenders, and a deep RL model. Certificate verification ↗ Sep 2026 Course 2 Advanced Learning Algorithms DeepLearning.AI Neural networks in TensorFlow for multi-class classification, bias and variance, and tree ensembles. Certificate verification ↗ Jul 2026 Google Tools of the Trade: Linux and SQL Google The Bash shell and the file system, authentication and authorisation, and SQL filters and joins.",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 07: Certificates",
+   "anchor": "certificates",
+   "title": "Certificates, with the dates.",
+   "text": "Certificate verification ↗ Jul 2026 Introduction to Data Engineering The data engineering lifecycle, repositories from RDBMS to lakehouses, ETL and ELT, and governance. Certificate verification ↗ Jan 2026 Python for Data Science, AI & Development Python fundamentals, data structures, object-oriented programming, NumPy and Pandas, REST APIs and web scraping. Certificate verification ↗ Jan 2026 Queen's University Queen's Cybersecurity Annual Training Queen's University Mandatory annual training on cyber threats and protecting institutional and personal data.",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 07: Certificates",
+   "anchor": "certificates",
+   "title": "Certificates, with the dates.",
+   "text": "Nov 2025 AWS Academy AWS Academy Machine Learning Foundations Amazon Web Services Selecting and applying AWS machine learning services to business problems. Certificate verification ↗ Nov 2025 AWS Academy AWS Academy Cloud Foundations Amazon Web Services AWS core services, security and architecture, pricing and support models. Certificate verification ↗ May 2024 AI Career Essentials ALX Africa An 8-week programme in AI Augmented Professional Development Skills in the Digital Age: essential AI tools for your career, hands-on with ChatGPT and Grammarly, and how to update your CV, portfolio and personal website. Completed 11 May 2024, certificate issued 17 May 2024. Signed by Fred Swaniker, Founder & CEO of AL Group, and Jaco Jansen van Rensburg, VP of Learning at ALX.",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 07: Certificates",
+   "anchor": "certificates",
+   "title": "Certificates, with the dates.",
+   "text": "Skills: Artificial Intelligence (AI) · Leadership · AI Agents · Generative AI LinkedIn post ↗Certificate verification ↗",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 08: Volunteering",
+   "anchor": "volunteering",
+   "title": "Volunteering, with the dates.",
+   "text": "This section of the site, Volunteering, with the dates.",
+   "kind": "section"
+  },
+  {
+   "plate": "Plate 08: Volunteering",
+   "anchor": "volunteering",
+   "title": "Volunteering, with the dates.",
+   "text": "Aug — Sep 2024 AI Instructor Student Activities Family · Volunteering AI Sessions for Adults, leading practical AI sessions on advanced machine learning, NLP, and deep learning, refining teaching skills, and empowering participants with AI knowledge. 2 months Apr — May 2024 AI Instructor Skills Area · Education Conducted age-appropriate AI sessions for children aged 10 to 15 on machine learning, computer vision, NLP, deep learning, and speech recognition, and fostered early AI learning. LinkedIn post AI sessions for children ↗",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 09: Awards",
+   "anchor": "awards",
+   "title": "Competitions, and what came out of them.",
+   "text": "This section of the site, Competitions, and what came out of them.",
+   "kind": "section"
+  },
+  {
+   "plate": "Plate 09: Awards",
+   "anchor": "awards",
+   "title": "Competitions, and what came out of them.",
+   "text": "Dec 2026 Agent HackerRank Orchestrate HackerRank · Online · 24-hour agent hackathon, 12–13 December The agent built for the December 2026 Orchestrate hackathon: an agent loop, the tools it can call, a fixed seed so a run repeats, and the output file and logs the submission asks for. Repository ↗ Nov 2026 SPHEREx NASA Space Apps Challenge Zewail City University · Giza A public SPHEREx blink tool: any patch of sky blinks across survey epochs so a moving or variable object shows up in seconds instead of hours. Live demo ↗Repository ↗",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 09: Awards",
+   "anchor": "awards",
+   "title": "Competitions, and what came out of them.",
+   "text": "Jul 2026 Submission 38 LUHME 2026 · EMNLP 2026 Workshop Mahmoud Alyosify, Eman R. Ahmed, Elsayed Elmandoua, Mirna Imbabi, Rahatara Ferdousi 3rd Workshop on Language Understanding in the Human-Machine Era · EMNLP 2026 · Budapest, 28 October 2026 Submitted a paper to the workshop’s July 2026 round, submission 38: “Say Fewer, Mean Better: Decoding-Time Verbosity Control for Human–AI Communicative Alignment.” The method is training-free decoding: length-aware end-of-sequence encouragement, plus lexical and semantic redundancy penalties modulated by model uncertainty, with no retraining. On the primary model it cut lexical repetition 11% while holding semantic content (BERTScore-F1 0.982).",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 09: Awards",
+   "anchor": "awards",
+   "title": "Competitions, and what came out of them.",
+   "text": "Paper on OpenReview ↗Paper — PDF ↗EMNLP 2026 ↗ Jul 2024 Top participants Egyptian Startup Olympics Egyptian Russian University · sessions with Dr. Amr Ghannam Multi-stage entrepreneurship competition: business model, market and competitor analysis, marketing, operations and financials. Ranked among the top participants. Day one. Entrepreneur versus businessman and the skills that separate them, communication and win-win situations, teamwork in breakout rooms, and the Eisenhower matrix for sorting tasks. Day two. Presentation skills: why people fear speaking in public and what makes a good presenter, then personal branding and why it matters in a social-media market.",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 09: Awards",
+   "anchor": "awards",
+   "title": "Competitions, and what came out of them.",
+   "text": "Day three. Time management: setting goals, planning the week, and protecting deep-work hours. Day four. Negotiation and persuasion: preparing a position, handling objections, and closing an agreement. Day five. Leadership and teamwork: delegation, giving feedback, and running a short effective meeting. Day six. Pitching and interviews: turning an idea into a two-minute pitch, and the questions interviewers actually ask. MindMate. Entrepreneurship project at ERU: a mental-health chatbot app, with its logo, interface design and pitch decks.",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 09: Awards",
+   "anchor": "awards",
+   "title": "Competitions, and what came out of them.",
+   "text": "Day 1 ↗Day 2 ↗Repository ↗ Apr 2024 LinkedUp SU Real Life Competition The American University in Cairo Competed with LinkedUp, the academic recruitment platform: architecture, the AI matching engine and the user flow. Private repository Certificate of participation, SU Real Life Competition 2024. Signed by Mariam Taha, Dr. Salah El Haggar and Ahmed Yasser. Aug 2023 Healthcare AI Medgenius — 16th UGRF Competition Nile University An AI-powered healthcare platform for faster diagnosis, remote consultation and wider patient capacity.",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 09: Awards",
+   "anchor": "awards",
+   "title": "Competitions, and what came out of them.",
+   "text": "Live demo ↗pausedRepository ↗ Aug 2023 E-health · AI bot Sela — Innovating AI Solutions Hackathon lablab MENA · Online A 48-hour hackathon: 1,245 participants, 111 teams, 32 apps submitted. With team Technical care we built Sela, a smart e-health patient-relations site — an AI bot that sorts patient complaints and inquiries and routes them to the right department. Repository ↗ Jul 2023 Three entries The International Telecommunication Conference (ITC-EGYPT 2023) Air Defense College · Alexandria, Egypt · 18–20 Jul 2023 One conference, three entries. ITC-EGYPT 2023 ran 18 to 20 July 2023 at the Air Defense College in Alexandria; the certificates are issued by the College and associated with The Egyptian Russian University.",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 09: Awards",
+   "anchor": "awards",
+   "title": "Competitions, and what came out of them.",
+   "text": "Detect Terrorists. YOLOv8x with Ultralytics for civilian-versus-military classification and weapon detection. AutoDistill handled annotation and autolabeling, and a training ontology fixed the class set. Scored 0.738 mAP50 and 0.637 mAP50-95. LinkedIn post ↗ Repository ↗ Smart Farming. A precision-farming idea against pesticide overuse: raise crop quality and stop the hard-currency loss on Egyptian fruit exports rejected for high pesticide levels, with free electricity generated from agricultural waste. Repository ↗ Sentiment analysis. Sentiment analysis of public opinion on military operations and politics: a TF-IDF and Naive Bayes text classifier, entered with a proposal, poster, presentation and video. Repository ↗",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 09: Awards",
+   "anchor": "awards",
+   "title": "Competitions, and what came out of them.",
+   "text": "Certificate, Detect Terrorists, ITC-EGYPT 2023. Signed by Dr. Samah Zaki, Elsayed Mohamed Elsayed, Abdelrhman Anwer Hussien and Norhan Tarek Abdelaziz. Certificate, Smart Farming, ITC-EGYPT 2023. Signed by Dr. Tamer Saleh, Norhan Farid Elshaby, Abdelrhman Anzer Hussien, Elsayed Mohamed Elsayed, MennaAllah Werdany Ahmed and Kareem Ashref Muhammad. Jun 2023 mT5 · ROUGE Artificial Intelligence Competition (AIC) Military Technical College Arabic abstractive summarization with a fine-tuned mT5, evaluated with ROUGE: R-1 0.10, R-2 0.02, R-L 0.08.",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 09: Awards",
+   "anchor": "awards",
+   "title": "Competitions, and what came out of them.",
+   "text": "Repository ↗ Mar 2023 Design entry R07 AI-Laser Weapon Change Makers 2023 (CM2023) · Innovators Support Fund · Egyptian Russian University A design entry for the second edition of Change Makers: a small mobile robot with two Raspberry Pi boards, a camera, a laser on a stepper motor, drive motors and wheels, and a 3D printed body. Object detection, face recognition and a CNN read the camera feed, find a soldier and the eye area, and the design points the laser there; the stated aim is to blind enemy soldiers in war. Eight students, advised by Dr. Tamer Saleh. A design and a first model, not a working build.",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 09: Awards",
+   "anchor": "awards",
+   "title": "Competitions, and what came out of them.",
+   "text": "Private repository Feb 2021 Participation The Integrative Festival General Union of Youth Centers of Egypt · Ministry of Youth & Sports Certificate of appreciation for active participation in the Union’s Integrative Festival, held under the slogan Youth of Egypt … on the land of achievements. Certificate of appreciation, the Integrative Festival of the General Union of Youth Centers of Egypt, February 2021. Signed by Prof. Dr. Maged El-Azzazi, Chairman of the Board of the General Union of Youth Centers of Egypt.",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 10: Hobbies",
+   "anchor": "hobbies",
+   "title": "The rest of the week.",
+   "text": "This section of the site, The rest of the week.",
+   "kind": "section"
+  },
+  {
+   "plate": "Plate 10: Hobbies",
+   "anchor": "hobbies",
+   "title": "The rest of the week.",
+   "text": "Al Ahly 2009 Karate 2010 Real Madrid 2013 Chess 2014 Magnus Carlsen Manchester United 2015 Gym 2017 Reading 2020 Rich Dad Poor Dad — Robert T. Kiyosaki Atomic Habits — James Clear العقرب عمر سليمان مدير المخابرات العامة — محمد الباز 48 Laws of Power — Robert Greene Hands-On Machine Learning with Scikit-Learn and PyTorch — Aurélien Géron Grokking Machine Learning — Luis G. Serrano Grokking Deep Learning — Andrew W. Trask Python Crash Course — Eric Matthes Think Python — Allen B. Downey The 7 Habits of Highly Effective People — Stephen R. Covey",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 10: Hobbies",
+   "anchor": "hobbies",
+   "title": "The rest of the week.",
+   "text": "The First 20 Hours — Josh Kaufman The Psychology of Money — Morgan Housel The 5 AM Club — Robin Sharma Effortless — Greg McKeown How to Change — Katy Milkman Love Your Life, Not Theirs — Rachel Cruze The Mind Managers — Herbert I. Schiller The Talent Code — Daniel Coyle The Miracle Morning — Hal Elrod The Subtle Art of Not Giving a F*ck — Mark Manson CrossFit 2022 Music Perfect (Acoustic) · Ed Sheeran Movies Mission: Impossible Terminator Black Widow (2021) Ghosted (2023) TV shows Avatar: The Last Airbender Special Ops: Lioness The Queen's Gambit",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 11: Recommendations",
+   "anchor": "recommendations",
+   "title": "What the people I worked with say.",
+   "text": "This section of the site, What the people I worked with say. Recommendations left on LinkedIn, quoted as written.",
+   "kind": "section"
+  },
+  {
+   "plate": "Plate 11: Recommendations",
+   "anchor": "recommendations",
+   "title": "What the people I worked with say.",
+   "text": "ما يقوله الناس Recommendations left on LinkedIn, quoted as written. Menna Hamed Freelance Data Analyst | Data Analytics & Visualization Expert | Tech Instructor & Mentor @ Udacity | Freelancing Coach @ EYouth | Empowering Learners with Digital & Analytical Skills December 28, 2025 · Menna was Elsayed’s teacher He is a proactive and interactive student with a strong willingness to learn. He consistently engaged in discussions, showed initiative, and demonstrated genuine curiosity. I highly recommend him.",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 12: Contact",
+   "anchor": "contact",
+   "title": "Send the brief; I will send the build.",
+   "text": "This section of the site, Send the brief; I will send the build. Hiring, research collaboration, or a question about a project — it reaches me directly.",
+   "kind": "section"
+  },
+  {
+   "plate": "Plate 12: Contact",
+   "anchor": "contact",
+   "title": "Send the brief; I will send the build.",
+   "text": "Hiring, research collaboration, or a question about a project — it reaches me directly. Business card · front and back, drawn in the ink of this page · print-ready PDF at 85 × 55 mm Elsayed Elmandoh AI Engineer | M.Sc. in AI @ Queen's SCAN TO EXPLORE +20 106 789 3405 elsayedelmandoh7@gmail.com elsayed.elmandoua@queensu.ca linkedin.com/in/elsayed-elmandoh github.com/elsayedelmandoh x.com/aangparker elsayedelmandoh.github.io Business card — print PDF↓ CV — PDF↗ Reach me Available immediately · remote or relocation elsayedelmandoh7@gmail.com",
+   "kind": "text"
+  },
+  {
+   "plate": "Plate 12: Contact",
+   "anchor": "contact",
+   "title": "Send the brief; I will send the build.",
+   "text": "Write to me→ CV — PDF↗ CV with photo — PDF↗ Arabic CV — PDF↗ Elsewhere GitHub ↗ LinkedIn ↗ ORCID ↗ Hugging Face ↗ Kaggle ↗ LeetCode ↗ HackerRank ↗ YouTube ↗ Upwork ↗ Mostaql ↗ Khamsat ↗ Fiverr ↗ Freelancer ↗ Instagram ↗ Facebook ↗ Telegram ↗ Snapchat ↗ Spotify ↗ Elsayed Elmandoh NLP & LLM engineer 10th of Ramadan City, Egypt © 2026 Close ✕",
+   "kind": "text"
+  }
+ ],
+ "answers": [
+  {
+   "id": "who",
+   "phrases": [
+    "who is elsayed",
+    "who is he",
+    "who are you",
+    "who's elsayed",
+    "about elsayed",
+    "about him",
+    "biography",
+    "background",
+    "introduce yourself",
+    "introduce him",
+    "introduction",
+    "summary of",
+    "overview of",
+    "من هو",
+    "مين السيد",
+    "مين هو",
+    "نبذة",
+    "عرّفني",
+    "من أنت",
+    "تعريف",
+    "السيد المندوه"
+   ],
+   "plates": [
+    "Plate 01: Biography"
+   ],
+   "en": "Elsayed Elmandoh is an AI engineer in Egypt. He builds end-to-end bilingual NLP: hybrid retrieval, reranking, agents and models that answer with the sources they used, or say the answer is not in the documents. He studied AI at the Egyptian Russian University, graduating in 2024 with honours, spent two years at Electro PI shipping production ML, and finished an MSc in Artificial Intelligence and Data Science at Queen's University in December 2026. He is based in 10th of Ramadan City, Egypt, and open to remote work or relocation.",
+   "ar": "السيد المندوه مهندس ذكاء اصطناعي في مصر. بيبني أنظمة NLP كاملة بالعربي والإنجليزي: استرجاع هجين، إعادة ترتيب، ووكلاء وموديلات بترد ومعاها مصادرها، أو بتقول إن الإجابة مش موجودة في المستندات. درس الذكاء الاصطناعي في الجامعة المصرية الروسية وتخرّج 2024 بمرتبة الشرف، اشتغل سنتين في Electro PI على أنظمة ML في الإنتاج، وخلّص ماجستير الذكاء الاصطناعي وعلوم البيانات في جامعة كوينز في ديسمبر 2026. مقيم في العاشر من رمضان، ومتاح للشغل عن بُعد أو الانتقال."
+  },
+  {
+   "id": "experience",
+   "phrases": [
+    "experience",
+    "work history",
+    "career",
+    "employers",
+    "where has he worked",
+    "worked at",
+    "roles",
+    "job history",
+    "خبرة",
+    "خبرته",
+    "الخبرة",
+    "شغل",
+    "اشتغل",
+    "وظايف",
+    "شركات",
+    "مسيرته"
+   ],
+   "plates": [
+    "Plate 02: Work"
+   ],
+   "en": "Ten roles across six employers, newest first: Artificial Intelligence Engineer at Digilians (Sep 2025 – Dec 2026), Data Science Trainee at the Administrative Capital for Urban Development (Oct – Nov 2026), LLM Engineer at Deloitte (Aug – Sep 2026), Machine Learning Engineer at Electro PI (Aug 2023 – Aug 2025), Head of Artificial Intelligence at International Modern School Sayed Galal (Oct 2024 – Jun 2025), and Artificial Intelligence Instructor at Huawei ICT Academy-Egypt (Oct 2022 – Feb 2023).",
+   "ar": "عشرة أدوار في ست شركات، الأحدث أولاً: مهندس ذكاء اصطناعي في Digilians (سبتمبر 2025 – ديسمبر 2026)، متدرب علوم بيانات في العاصمة الإدارية للتنمية العمرانية (أكتوبر – نوفمبر 2026)، مهندس LLM في Deloitte (أغسطس – سبتمبر 2026)، مهندس تعلّم آلي في Electro PI (أغسطس 2023 – أغسطس 2025)، رئيس قسم الذكاء الاصطناعي في مدرسة سيد جلال (أكتوبر 2024 – يونيو 2025)، ومدرّب ذكاء اصطناعي في أكاديمية هواوي (أكتوبر 2022 – فبراير 2023)."
+  },
+  {
+   "id": "electropi",
+   "phrases": [
+    "electro pi",
+    "electropi",
+    "production systems",
+    "production ml",
+    "إلكترو",
+    "الشركة الأولى"
+   ],
+   "plates": [
+    "Plate 02: Work",
+    "Plate 01: Biography"
+   ],
+   "en": "At Electro PI (Aug 2023 – Aug 2025) he shipped production ML systems: harmful-prompt detection, a customer-service chatbot, a code-quality evaluator, medical imaging and a zero-code AutoML platform. Earlier there he built a semantic search pipeline with TF-IDF, LSI and LaBSE embeddings that reached 87% MAP on movie-plot retrieval.",
+   "ar": "في Electro PI (أغسطس 2023 – أغسطس 2025) سلّم أنظمة تعلّم آلي في الإنتاج: كشف البرومبتات الضارة، شات بوت لخدمة العملاء، مقيّم لجودة الكود، تصوير طبي، ومنصة AutoML من غير كود. وقبلها بنى خط بحث دلالي بـ TF-IDF وLSI وLaBSE ووصل لـ 87% MAP في استرجاع ملخصات الأفلام."
+  },
+  {
+   "id": "deloitte",
+   "phrases": [
+    "deloitte",
+    "minimallm",
+    "minimal lm",
+    "thesis",
+    "ديلويت",
+    "الرسالة",
+    "رسالة الماجستير"
+   ],
+   "plates": [
+    "Plate 02: Work",
+    "Plate 06: Education"
+   ],
+   "en": "As an LLM Engineer at Deloitte (Aug – Sep 2026) he did Deloitte-sponsored research at Queen's University on LLM efficiency. MinimalLM, his thesis, is a training-free LogitsProcessor that cuts output tokens while keeping quality, measured with ROUGE, BERTScore and SQuAD: 25–35% fewer output tokens on Mistral-7B, Llama-3.1-8B and Qwen2.5-3B. His own audit showed the gain was learned early stopping, so he rebuilt it as entailment-licensed sentence elision. The thesis was supervised by Dr. Rahatara Ferdousi and sponsored by Deloitte.",
+   "ar": "كمهندس LLM في Deloitte (أغسطس – سبتمبر 2026) عمل بحث برعاية Deloitte في جامعة كوينز عن كفاءة الموديلات. MinimalLM، رسالة الماجستير، هو LogitsProcessor من غير تدريب بيقلّل التوكنز الناتجة مع الحفاظ على الجودة (ROUGE وBERTScore وSQuAD): أقل بـ 25–35% توكنز على Mistral-7B وLlama-3.1-8B وQwen2.5-3B. المراجعة بتاعته بيّنت إن المكسب كان توقف مبكر متعلّم، فأعاد بناءه كحذف جمل مرخّص بالاستلزام. الرسالة بإشراف د. رهاتارا فردوسي ورعاية Deloitte."
+  },
+  {
+   "id": "msc",
+   "phrases": [
+    "msc",
+    "master",
+    "masters",
+    "master's",
+    "queens university",
+    "queen's university",
+    "queens",
+    "digilians",
+    "postgraduate",
+    "ماجستير",
+    "كوينز",
+    "الدراسات العليا"
+   ],
+   "plates": [
+    "Plate 06: Education"
+   ],
+   "en": "MSc in Artificial Intelligence and Data Science at Queen's University, Kingston, Canada, finished in December 2026 with Excellent with Honors and a CGPA of 4.03 / 4.30. He came in through the DigiLians scholarship of the Egyptian Military Academy and MCIT, selected from 40K+ applicants, with workshops from Deloitte, IBM, DotPy, Cairo ICT and EDEX. The thesis is MinimalLM, verbosity-aware decoding for LLMs, supervised by Dr. Rahatara Ferdousi and sponsored by Deloitte.",
+   "ar": "ماجستير الذكاء الاصطناعي وعلوم البيانات في جامعة كوينز بكندا، خلّصه ديسمبر 2026 بامتياز مع مرتبة الشرف وCGPA 4.03 / 4.30. دخل من خلال منحة DigiLians من الأكاديمية العسكرية المصرية ووزارة الاتصالات، متختار من أكثر من 40 ألف متقدم، مع ورش من Deloitte وIBM وDotPy وCairo ICT وEDEX. الرسالة MinimalLM عن تقليل الإطالة في توليد الموديلات، بإشراف د. رهاتارا فردوسي ورعاية Deloitte."
+  },
+  {
+   "id": "bsc",
+   "phrases": [
+    "bsc",
+    "bachelor",
+    "bachelors",
+    "undergraduate",
+    "egyptian russian university",
+    "eru",
+    "graduation project",
+    "linkedup",
+    "بكالوريوس",
+    "الجامعة المصرية الروسية",
+    "مشروع التخرج"
+   ],
+   "plates": [
+    "Plate 06: Education"
+   ],
+   "en": "BSc in Artificial Intelligence at the Egyptian Russian University, 2020–2024, Very Good with Honors, CGPA 3.17 / 4.00. His graduation project LinkedUp was an academic networking platform for the Egyptian education sector, connecting students, teachers and universities with relevant opportunities through a cosine-similarity recommendation system, built with Python, Django and REST APIs in a team of five. It was graded Excellent.",
+   "ar": "بكالوريوس ذكاء اصطناعي في الجامعة المصرية الروسية، 2020–2024، جيد جداً مع مرتبة الشرف، CGPA 3.17 / 4.00. مشروع التخرج LinkedUp منصة تواصل أكاديمي لقطاع التعليم في مصر، بتربط الطلبة والمدرسين والجامعات بفرص مناسبة عن طريق نظام توصية بالتشابه الجيبي، مبني بـ Python وDjango وREST APIs في فريق من خمسة. اتقيّم بامتياز."
+  },
+  {
+   "id": "skills",
+   "phrases": [
+    "skills",
+    "stack",
+    "technologies",
+    "tech stack",
+    "what can he do",
+    "expertise",
+    "tools does he use",
+    "مهارات",
+    "مهارته",
+    "المهارات",
+    "تكنولوجي",
+    "أدوات"
+   ],
+   "plates": [
+    "Plate 05: Skills"
+   ],
+   "en": "Forty-three instruments in four groups. Retrieval, LLM systems and NLP: hybrid retrieval, reranking, LangChain and LangGraph agents, LoRA and QLoRA, custom decoding, Hugging Face, bilingual RAG, Arabic NLP, ALLaM-7B, bge-m3, BM25. Modelling: deep learning, CNNs, computer vision, DQN, PPO and SAC, Optuna. Data and delivery: Python, DuckDB, Pandas, FastAPI, Streamlit, Docker, AWS EC2, EMR and S3, ChromaDB, FAISS, MySQL, Linux. Languages: Arabic native, English professional, Russian basics.",
+   "ar": "43 أداة في أربع مجموعات. الاسترجاع وأنظمة LLM ومعالجة اللغة: استرجاع هجين، إعادة ترتيب، وكلاء LangChain وLangGraph، LoRA وQLoRA، فك تشفير مخصص، Hugging Face، RAG ثنائي اللغة، معالجة عربية، ALLaM-7B، bge-m3، BM25. النمذجة: تعلّم عميق، CNNs، رؤية حاسوبية، DQN وPPO وSAC، Optuna. البيانات والتسليم: Python وDuckDB وPandas وFastAPI وStreamlit وDocker وAWS EC2 وEMR وS3 وChromaDB وFAISS وMySQL وLinux. اللغات: العربية أم، الإنجليزية احترافي، الروسية أساسيات."
+  },
+  {
+   "id": "education",
+   "phrases": [
+    "education",
+    "university",
+    "universities",
+    "studied",
+    "study at",
+    "which university",
+    "degree",
+    "degrees",
+    "where did he study",
+    "تعليم",
+    "جامعة",
+    "درست",
+    "درس فين",
+    "شهادته"
+   ],
+   "plates": [
+    "Plate 06: Education"
+   ],
+   "en": "Two degrees, one direction. BSc in Artificial Intelligence at the Egyptian Russian University, 2020–2024, Very Good with Honors, CGPA 3.17 / 4.00, graduation project LinkedUp graded Excellent. Then an MSc in Artificial Intelligence and Data Science at Queen's University, Kingston, Canada, finished in December 2026 with Excellent with Honors and a CGPA of 4.03 / 4.30, thesis MinimalLM, supervised by Dr. Rahatara Ferdousi and sponsored by Deloitte.",
+   "ar": "شهادتين في اتجاه واحد. بكالوريوس ذكاء اصطناعي في الجامعة المصرية الروسية 2020–2024، جيد جداً مع مرتبة الشرف، CGPA 3.17 / 4.00، ومشروع التخرج LinkedUp بتقييم امتياز. وبعدها ماجستير الذكاء الاصطناعي وعلوم البيانات في جامعة كوينز بكندا، خلّصه ديسمبر 2026 بامتياز مع مرتبة الشرف وCGPA 4.03 / 4.30، والرسالة MinimalLM بإشراف د. رهاتارا فردوسي ورعاية Deloitte."
+  },
+  {
+   "id": "projects",
+   "phrases": [
+    "projects",
+    "portfolio",
+    "what has he built",
+    "demos",
+    "repos",
+    "github work",
+    "built",
+    "مشاريع",
+    "المشاريع",
+    "بنى إيه",
+    "بنى ايه"
+   ],
+   "plates": [
+    "Plate 03: Projects"
+   ],
+   "en": "Twenty-one featured projects, fifty-four in all, fifteen live demos. Among them: arabic-hybrid-rag (bilingual QA over your own documents with citations and an abstain gate), egyptian-dialect-agent (a fully local Egyptian Arabic voice agent on a CPU), egyptian-tts-tiny-voca (a 4.54M-parameter Arabic voice), SpaceEye GeoAI (inspection priority for 600+ projects from free satellite data), RUSS (an offline RAG tutor for course material), Atari RL benchmarking (DQN, PPO and a custom DiscreteSAC), Sentiment Sleuth, Horus (AI threat detection as red team against blue team) and the page you are reading.",
+   "ar": "21 مشروع مميز، 54 في الإجمالي، و15 عرض حي. منهم: arabic-hybrid-rag (أسئلة وأجوبة على مستنداتك بالعربي والإنجليزي مع مصادر وبوابة امتناع)، egyptian-dialect-agent (وكيل صوتي باللهجة المصرية شغال محلياً على CPU)، egyptian-tts-tiny-voca (صوت عربي بـ 4.54 مليون بارامتر)، SpaceEye GeoAI (أولوية تفتيش لأكثر من 600 مشروع من بيانات أقمار مجانية)، RUSS (مدرّس RAG أوفلاين لمادة دراسية)، Atari RL (DQN وPPO وDiscreteSAC)، Sentiment Sleuth، Horus (كشف تهديدات بالذكاء الاصطناعي)، والصفحة اللي بتقراها دي."
+  },
+  {
+   "id": "rag",
+   "phrases": [
+    "rag",
+    "hybrid rag",
+    "retrieval augmented",
+    "arabic-hybrid-rag",
+    "retrieval augmented generation",
+    "استرجاع"
+   ],
+   "plates": [
+    "Plate 03: Projects"
+   ],
+   "en": "arabic-hybrid-rag answers questions over your own documents in Arabic or English: BM25 and bge-m3 fused with RRF, a bge reranker, an abstain threshold, then ALLaM-7B in 4-bit answering with numbered citations, over 32 documents (415 chunks). It runs end-to-end on a free T4. Recall@5 and MRR are both 0.875, and abstention is 1.000. The abstain threshold is the point: a QA system that invents an answer when the corpus is silent is worse than one that says nothing.",
+   "ar": "arabic-hybrid-rag بيجاوب على أسئلة من مستنداتك بالعربي أو الإنجليزي: BM25 وbge-m3 مدموجين بـ RRF، ثم إعادة ترتيب بـ bge، ثم عتبة امتناع، ثم ALLaM-7B بـ 4-bit بيجاوب مع مصادر مرقّمة، على 32 مستند (415 قطعة). بيشتغل من الأول للآخر على T4 مجاني. Recall@5 وMRR الاتنين 0.875، والامتناع 1.000. عتبة الامتناع هي الفكرة: نظام بيخترع إجابة لما المستندات ساكتة أسوأ من نظام بيقول مش عارف."
+  },
+  {
+   "id": "spaceeye",
+   "phrases": [
+    "spaceeye",
+    "acud",
+    "satellite",
+    "administrative capital",
+    "smart city",
+    "العاصمة الإدارية",
+    "أقمار"
+   ],
+   "plates": [
+    "Plate 02: Work",
+    "Plate 03: Projects"
+   ],
+   "en": "At the Administrative Capital for Urban Development (Oct – Nov 2026), with DigiLians, the team built SpaceEye GeoAI: a screening tool that tells the inspection committee which of the 12 coded R7 compounds to visit first, up to four per cycle, each with a reason, from free satellite data, with a dashboard and a hybrid RAG chatbot. The committee decides; the tool only orders the queue. He also cleaned and integrated IoT and GIS feeds in Python and SQL/DuckDB, with quality checks, PII masking under Law 151/2020, and a KPI pipeline with variance and root-cause analysis.",
+   "ar": "في العاصمة الإدارية للتنمية العمرانية (أكتوبر – نوفمبر 2026) مع DigiLians، الفريق بنى SpaceEye GeoAI: أداة فرز بتقول لجنة التفتيش تزور أنهي مجمع من 12 مجمع R7 الأول، بحد أقصى أربعة في الدورة، وكل واحد بسبب، من بيانات أقمار مجانية، مع داشبورد وشات بوت RAG هجين. اللجنة هي اللي بتقرر؛ الأداة بترتّب الطابور بس. وكذلك نظّف ودمج بيانات IoT وGIS بـ Python وSQL/DuckDB، مع فحوصات جودة وإخفاء بيانات شخصية وفق القانون 151/2020، وخط مؤشرات بتحليل تباين وأسباب جذرية."
+  },
+  {
+   "id": "teaching",
+   "phrases": [
+    "teaching",
+    "students",
+    "taught",
+    "instructor",
+    "teacher",
+    "تدريس",
+    "طلبة",
+    "درّس",
+    "درّسته"
+   ],
+   "plates": [
+    "Plate 02: Work",
+    "Plate 08: Volunteering"
+   ],
+   "en": "He has taught AI to 230+ students. At International Modern School Sayed Galal (Oct 2024 – Jun 2025) he led the AI curriculum and taught Python and AI to Years 5–8 and Grades 7–10 across the American and British curricula, coaching 25 students in teams. At Huawei ICT Academy-Egypt (Oct 2022 – Feb 2023) he trained more than 30 university students in Python and machine learning on the HCIA syllabus and wrote the session plans, assignments and labs. He has also volunteered AI sessions for adults and for children aged 10 to 15.",
+   "ar": "درّس الذكاء الاصطناعي لأكثر من 230 طالب. في مدرسة سيد جلال (أكتوبر 2024 – يونيو 2025) قاد منهج الذكاء الاصطناعي ودرّس Python والذكاء الاصطناعي للصفوف من الخامس للثامن وللصفوف 7–10 في المنهجين الأمريكي والبريطاني، ودرّب 25 طالب في فرق. وفي أكاديمية هواوي (أكتوبر 2022 – فبراير 2023) درّب أكثر من 30 طالب جامعي في Python وتعلّم الآلة على منهج HCIA وكتب خطط الجلسات والواجبات والتمارين. وكذلك تطوّع بجلسات للكبار وللأطفال من 10 لـ 15 سنة."
+  },
+  {
+   "id": "awards",
+   "phrases": [
+    "awards",
+    "competitions",
+    "achievements",
+    "hackathon",
+    "prizes",
+    "جوائز",
+    "مسابقات",
+    "هاكاثون",
+    "إنجازات"
+   ],
+   "plates": [
+    "Plate 09: Awards"
+   ],
+   "en": "Competitions and what came out of them: the HackerRank Orchestrate 24-hour agent hackathon (Dec 2026), the NASA Space Apps Challenge with a public SPHEREx blink tool at Zewail City (Nov 2026), a LUHME 2026 paper submission at the EMNLP 2026 workshop in Budapest (Jul 2026), top participants at the Egyptian Startup Olympics (Jul 2024), LinkedUp at the SU Real Life Competition at AUC (Apr 2024), Medgenius at the 16th UGRF healthcare AI competition (Aug 2023), Sela at the lablab MENA e-health hackathon (Aug 2023), and three entries at ITC-EGYPT 2023, including Detect Terrorists at 0.738 mAP50.",
+   "ar": "مسابقات ونتايجها: هاكاثون HackerRank Orchestrate لمدة 24 ساعة (ديسمبر 2026)، تحدّي NASA Space Apps بأداة SPHEREx عامة في مدينة زويل (نوفمبر 2026)، ورقة LUHME 2026 في ورشة EMNLP 2026 في بودابست (يوليو 2026)، من أفضل المشاركين في أولمبياد الشركات الناشئة المصري (يوليو 2024)، LinkedUp في مسابقة SU Real Life بالجامعة الأمريكية (أبريل 2024)، Medgenius في مسابقة UGRF للذكاء الاصطناعي الصحي (أغسطس 2023)، Sela في هاكاثون الصحة الإلكترونية lablab MENA (أغسطس 2023)، وثلاث مشاركات في ITC-EGYPT 2023 منها Detect Terrorists بـ 0.738 mAP50."
+  },
+  {
+   "id": "luhme",
+   "phrases": [
+    "luhme",
+    "emnlp",
+    "paper",
+    "publication",
+    "arxiv",
+    "research paper",
+    "ورقة",
+    "بحث",
+    "نشر"
+   ],
+   "plates": [
+    "Plate 09: Awards",
+    "Plate 06: Education"
+   ],
+   "en": "Two arXiv preprints and one workshop submission, all with the same team: Mahmoud Alyosify, Eman R. Ahmed, Elsayed Elmandoua, Mirna Imbabi and Rahatara Ferdousi. \"Say Less, Mean Better: Training-Free Verbosity Control for Language Models\" and \"Beyond Truncation: When Can LLMs Safely Omit Generated Text?\" are on arXiv. For LUHME 2026, the 3rd Workshop on Language Understanding in the Human-Machine Era at EMNLP 2026 in Budapest (28 October 2026), they submitted submission 38, \"Say Fewer, Mean Better: Decoding-Time Verbosity Control for Human–AI Communicative Alignment\". The method is a decoding controller plus an entailment-licensed sentence-elision step, and the result was 25–35% fewer output tokens on three open models.",
+   "ar": "نسختين على arXiv ومشاركة واحدة في ورشة، كلها بنفس الفريق: محمود اليوسفي، إيمان ر. أحمد، السيد المندوه، ميرنا إمبابي، ورهاتارا فردوسي. \"Say Less, Mean Better: Training-Free Verbosity Control for Language Models\" و\"Beyond Truncation: When Can LLMs Safely Omit Generated Text?\" على arXiv. وفي LUHME 2026، الورشة الثالثة لفهم اللغة في عصر الإنسان والآلة ضمن EMNLP 2026 في بودابست (28 أكتوبر 2026)، قدّموا المشاركة رقم 38 \"Say Fewer, Mean Better: Decoding-Time Verbosity Control for Human–AI Communicative Alignment\". الطريقة: متحكّم في فك التشفير مع خطوة حذف جمل مرخّص بالاستلزام، والنتيجة أقل بـ 25–35% توكنز على ثلاثة موديلات مفتوحة."
+  },
+  {
+   "id": "certificates",
+   "phrases": [
+    "certificates",
+    "certifications",
+    "certified",
+    "credly",
+    "شهادات",
+    "كورسات",
+    "معتمدة"
+   ],
+   "plates": [
+    "Plate 07: Certificates"
+   ],
+   "en": "Fifty-plus certificates, with badges also on Credly. Among them: AWS Certified Cloud Practitioner (Sep 2026, valid to Sep 2029), the Machine Learning Specialization from Stanford Online and DeepLearning.AI (Oct 2026), Introduction to Data Engineering (Jul 2026), Python for Data Science, AI & Development (Jan 2026), AWS Academy Machine Learning Foundations (Nov 2025), AWS Academy Cloud Foundations (Nov 2025) and AI Career Essentials from ALX Africa (May 2024).",
+   "ar": "أكثر من 50 شهادة، والشارات كذلك على Credly. منها: AWS Certified Cloud Practitioner (سبتمبر 2026، سارية لسبتمبر 2029)، تخصص تعلّم الآلة من Stanford Online وDeepLearning.AI (أكتوبر 2026)، مقدمة في هندسة البيانات (يوليو 2026)، Python لعلوم البيانات والذكاء الاصطناعي (يناير 2026)، AWS Academy Machine Learning Foundations (نوفمبر 2025)، AWS Academy Cloud Foundations (نوفمبر 2025)، وAI Career Essentials من ALX Africa (مايو 2024)."
+  },
+  {
+   "id": "contact",
+   "phrases": [
+    "contact",
+    "email",
+    "reach him",
+    "get in touch",
+    "phone",
+    "linkedin",
+    "cv",
+    "resume",
+    "hire him",
+    "hiring",
+    "تواصل",
+    "إيميل",
+    "ايميل",
+    "تليفون",
+    "سي في",
+    "السيرة الذاتية",
+    "أوظفه",
+    "رقمه"
+   ],
+   "plates": [
+    "Plate 12: Contact"
+   ],
+   "en": "Email elsayedelmandoh7@gmail.com, or call +20 106 789 3405. His LinkedIn is linkedin.com/in/elsayed-elmandoh-b5849a1b8 and his GitHub is github.com/elsayedelmandoh. The CV is a PDF on this site, in three versions: standard, with photo, and Arabic. The contact section also has his business card and a form-free email link.",
+   "ar": "الإيميل: elsayedelmandoh7@gmail.com، والتليفون: +20 106 789 3405. لينكدإن: linkedin.com/in/elsayed-elmandoh-b5849a1b8 وجيت هاب: github.com/elsayedelmandoh. السيرة الذاتية PDF على الموقع بثلاث نسخ: عادية، وبصورة، وبالعربي. قسم التواصل فيه كذلك الكارت الشخصي ولينك إيميل مباشر."
+  },
+  {
+   "id": "workabroad",
+   "phrases": [
+    "work in canada",
+    "work abroad",
+    "work in another country",
+    "visa",
+    "countries",
+    "relocate to",
+    "work outside egypt",
+    "العمل بالخارج",
+    "فيزا",
+    "بره مصر"
+   ],
+   "plates": [
+    "Plate 12: Contact"
+   ],
+   "en": "The site says he is open to remote work or relocation, and that he is available for AI and NLP engineering roles. It does not name countries or describe visa status, so I will not guess: ask him at elsayedelmandoh7@gmail.com.",
+   "ar": "الموقع بيقول إنه مستعد للشغل عن بُعد أو الانتقال، وإنه متاح لوظايف هندسة الذكاء الاصطناعي ومعالجة اللغة. لكنه مش بيذكر دول معينة ولا وضع التأشيرة، فمش هخمّن: اسأله على elsayedelmandoh7@gmail.com."
+  },
+  {
+   "id": "availability",
+   "phrases": [
+    "available",
+    "availability",
+    "open to work",
+    "looking for a role",
+    "relocate",
+    "relocation",
+    "remote work",
+    "notice period",
+    "start date",
+    "متاح",
+    "شغل جديد",
+    "انتقال",
+    "عن بعد",
+    "متاح للشغل"
+   ],
+   "plates": [
+    "Plate 12: Contact",
+    "Plate 01: Biography"
+   ],
+   "en": "The site says he is available for AI and NLP engineering roles, based in 10th of Ramadan City, Egypt, and open to remote work or relocation. He is open to hiring, research collaboration, or a question about a project. For notice period, salary or a start date, the site does not say; ask him directly at elsayedelmandoh7@gmail.com.",
+   "ar": "الموقع بيقول إنه متاح لوظايف هندسة الذكاء الاصطناعي ومعالجة اللغة، مقيم في العاشر من رمضان بمصر، ومستعد للشغل عن بُعد أو الانتقال. ومتاح للتوظيف أو التعاون البحثي أو أي سؤال عن مشروع. أما مدة الإشعار والراتب وتاريخ البدء فمش مذكورة على الموقع؛ اسأله مباشرة على elsayedelmandoh7@gmail.com."
+  },
+  {
+   "id": "languages",
+   "phrases": [
+    "languages",
+    "english level",
+    "speak english",
+    "speak arabic",
+    "speak russian",
+    "french",
+    "لغات",
+    "إنجليزي",
+    "انجليزي",
+    "روسي",
+    "فرنساوي",
+    "الفرنساوي",
+    "بيتكلم"
+   ],
+   "plates": [
+    "Plate 05: Skills"
+   ],
+   "en": "Three languages: Arabic native, English professional, Russian basics (Russian 1 and 2 at the Egyptian Russian University, A+ in both). The site does not list French.",
+   "ar": "ثلاث لغات: العربية لغة أم، الإنجليزية احترافي، الروسية أساسيات (روسي 1 و2 في الجامعة المصرية الروسية بدرجة A+ في الاتنين). الموقع مش بيذكر الفرنساوي."
+  },
+  {
+   "id": "hobbies",
+   "phrases": [
+    "hobbies",
+    "interests",
+    "free time",
+    "for fun",
+    "football",
+    "chess",
+    "gym",
+    "books",
+    "reading",
+    "music",
+    "movies",
+    "series",
+    "هوايات",
+    "وقت فراغ",
+    "شطرنج",
+    "جيم",
+    "قراءة",
+    "كورة",
+    "بيحب"
+   ],
+   "plates": [
+    "Plate 10: Hobbies"
+   ],
+   "en": "Chess since 2014 (Magnus Carlsen), the gym since 2017, CrossFit since 2022, karate since 2010, reading since 2020. Football: Al Ahly since 2009, Real Madrid since 2013, Manchester United since 2015. Music: \"Perfect (Acoustic)\" by Ed Sheeran. Films: Mission: Impossible, Terminator, Black Widow, Ghosted. Series: Avatar: The Last Airbender, Special Ops: Lioness, The Queen's Gambit. Books on the shelf include Atomic Habits, Hands-On Machine Learning with Scikit-Learn and PyTorch, and 48 Laws of Power.",
+   "ar": "شطرنج من 2014 (ماجنوس كارلسن)، جيم من 2017، كروس فيت من 2022، كاراتيه من 2010، وقراءة من 2020. الكورة: الأهلي من 2009، ريال مدريد من 2013، مانشستر يونايتد من 2015. الموسيقى: \"Perfect (Acoustic)\" لإد شيران. أفلام: Mission: Impossible وTerminator وBlack Widow وGhosted. مسلسلات: Avatar: The Last Airbender وSpecial Ops: Lioness وThe Queen's Gambit. من الكتب: Atomic Habits وHands-On Machine Learning with Scikit-Learn and PyTorch و48 Laws of Power."
+  },
+  {
+   "id": "recommendations",
+   "phrases": [
+    "recommendation",
+    "recommendations",
+    "references",
+    "what do people say",
+    "توصية",
+    "توصيات",
+    "بيقولوا عنه"
+   ],
+   "plates": [
+    "Plate 11: Recommendations"
+   ],
+   "en": "One recommendation on the site, left on LinkedIn and quoted as written. Menna Hamed, freelance data analyst, data analytics and visualization expert, tech instructor and mentor at Udacity and freelancing coach at EYouth, wrote on December 28, 2025, as his teacher: \"He is a proactive and interactive student with a strong willingness to learn. He consistently engaged in discussions, showed initiative, and demonstrated genuine curiosity. I highly recommend him.\"",
+   "ar": "توصية واحدة على الموقع، مكتوبة على لينكدإن ومنقولة زي ما هي. منة حامد، محللة بيانات مستقلة وخبيرة تحليل وبيان مرئي ومدرّبة في Udacity ومدربة في EYouth، كتبت في 28 ديسمبر 2025 بصفتها مدرّسته: \"He is a proactive and interactive student with a strong willingness to learn. He consistently engaged in discussions, showed initiative, and demonstrated genuine curiosity. I highly recommend him.\""
+  },
+  {
+   "id": "services",
+   "phrases": [
+    "services",
+    "freelance",
+    "clients",
+    "what does he offer",
+    "gigs",
+    "consulting",
+    "خدمات",
+    "فريلانس",
+    "شغل حر"
+   ],
+   "plates": [
+    "Plate 04: Services"
+   ],
+   "en": "Four delivered freelance gigs and a training and writing practice. The gigs: a subscription SaaS coaching platform for fitness trainers with owner, coach and client roles and a bilingual Arabic and English interface; a bilingual RAG chatbot for a beauty e-commerce store; a home-visit booking bot for a home-visit nurse business on Cloudflare Workers with D1 that answers only from the business's own data and hands off to a human; and paid one-to-one Python tutoring over 16 sessions. He also wrote a professional CV for a client relocating to the UAE and translated a Chinese business document into Arabic.",
+   "ar": "أربع أعمال فريلانس مسلّمة، بالإضافة لتدريب وكتابة. الأعمال: منصة SaaS بالاشتراك لمدربي اللياقة بأدوار مالك ومدرب وعميل وواجهة عربي وإنجليزي؛ شات بوت RAG ثنائي اللغة لمتجر تجميل إلكتروني؛ بوت حجز زيارات منزلية لبيزنس تمريض منزلي على Cloudflare Workers مع D1 بيجاوب من بيانات البيزنس بس وبيسلّم لإنسان؛ وتدريس Python فردي مدفوع على 16 جلسة. وكذلك كتب سيرة ذاتية احترافية لعميل منتقل للإمارات وترجم مستند أعمال صيني للعربي."
+  },
+  {
+   "id": "whyhire",
+   "phrases": [
+    "why hire",
+    "why should we hire",
+    "strengths",
+    "strong points",
+    "sell me",
+    "لماذا أوظفه",
+    "مميزاته",
+    "نقاط قوته"
+   ],
+   "plates": [
+    "Plate 01: Biography",
+    "Plate 02: Work",
+    "Plate 03: Projects"
+   ],
+   "en": "The site's own case: two years shipping production ML at Electro PI, an MSc in AI and Data Science from Queen's finished with a 4.03 / 4.30 CGPA, a Deloitte-sponsored thesis on LLM efficiency with two arXiv preprints behind it, bilingual retrieval work in Arabic and English, and 230+ students taught. The projects carry their numbers rather than adjectives: recall, MRR, abstention, mAP, tokens saved. If you want a specific claim checked, ask about that project and the answer will come from its plate.",
+   "ar": "حجة الموقع نفسه: سنتين تسليم أنظمة ML في الإنتاج في Electro PI، وماجستير ذكاء اصطناعي وعلوم بيانات من كوينز بـ CGPA 4.03 / 4.30، ورسالة برعاية Deloitte عن كفاءة الموديلات ومعاها نسختين على arXiv، وشغل استرجاع ثنائي اللغة عربي وإنجليزي، وأكثر من 230 طالب درّسهم. المشاريع معاها أرقام مش أوصاف: recall وMRR ونسبة امتناع وmAP وتوكنز موفّرة. لو عايز تتحقق من ادعاء معين، اسأل عن المشروع والجواب هيكون من صفحته."
+  },
+  {
+   "id": "bot",
+   "phrases": [
+    "how does this bot",
+    "are you ai",
+    "is this chatgpt",
+    "who built this bot",
+    "how do you know",
+    "إزاي البوت",
+    "أنت مين",
+    "البوت ده",
+    "بتشتغل إزاي"
+   ],
+   "plates": [],
+   "en": "This widget answers from the site's own text, the twelve plates above. It retrieves the passages that match your question and answers from them, and when the site does not cover something it says so instead of guessing. Nothing you type is stored, and the question never leaves the page except when the AI layer is available, which reads the same retrieved passages.",
+   "ar": "الويدجت دي بتجاوب من نص الموقع نفسه، الاثنعشر لوحة اللي فوق. بتسترجع المقاطع اللي تطابق سؤالك وبتجاوب منها، ولما الموقع ميكونش بيغطي حاجة بتقول كده بدل ما تخمّن. اللي بتكتبه مش بيتخزن، والسؤال مبيخرجش من الصفحة إلا لو طبقة الذكاء الاصطناعي متاحة، وهي بتقرأ نفس المقاطع المسترجعة."
+  },
+  {
+   "id": "cloud",
+   "phrases": [
+    "cloud",
+    "aws",
+    "docker",
+    "devops",
+    "deployment",
+    "deploy",
+    "cloudflare",
+    "infrastructure",
+    "mlops",
+    "سحابة",
+    "كلاود"
+   ],
+   "plates": [
+    "Plate 05: Skills",
+    "Plate 07: Certificates",
+    "Plate 04: Services"
+   ],
+   "en": "On the delivery side the site lists Python, DuckDB, Pandas, FastAPI, Streamlit, Docker, AWS EC2, EMR and S3, ChromaDB, FAISS, MySQL and Linux. His certificates include AWS Certified Cloud Practitioner (Sep 2026, valid to Sep 2029), AWS Academy Machine Learning Foundations and AWS Academy Cloud Foundations (both Nov 2025). He has also shipped on Cloudflare Workers with D1, for the home-visit booking bot, and took Deloitte's sessions on ETL/ELT pipelines for GenAI and the MLOps lifecycle.",
+   "ar": "في جانب التسليم الموقع بيذكر Python وDuckDB وPandas وFastAPI وStreamlit وDocker وAWS EC2 وEMR وS3 وChromaDB وFAISS وMySQL وLinux. ومن شهاداته AWS Certified Cloud Practitioner (سبتمبر 2026، سارية لسبتمبر 2029)، وAWS Academy Machine Learning Foundations وAWS Academy Cloud Foundations (الاتنين نوفمبر 2025). وكذلك سلّم شغل على Cloudflare Workers مع D1 في بوت حجز الزيارات المنزلية، وحضر جلسات Deloitte عن خطوط ETL/ELT للـ GenAI ودورة حياة MLOps."
+  }
+ ]
+}
