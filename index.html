@@ -353,6 +353,9 @@
 .figmark{padding:22px 0 18px}
 .figmark img{width:100%;max-width:320px;height:auto;display:block}
 .figmark--eru img{max-width:150px}
+.figrow--single{grid-template-columns:minmax(0,1fr)}
+.edu__mark{display:block;height:24px;width:auto;margin:0 0 10px}
+.edu__mark--eru{height:52px}
 
 .spec__shot{width:100%;height:auto;display:block;margin:0;}
 .livewith{display:inline-flex;align-items:baseline;}
@@ -1565,12 +1568,13 @@
         <h2 class="section__title display">Two degrees, one <span class="mark">direction</span>.</h2>
       </header>
 
-      <div class="figrow">
+      <div class="figrow figrow--single">
         <div class="figrow__text">
         <div class="edu">
           <article class="edu__row edu__row--joined" data-reveal style="--d: 0ms;">
             <p class="edu__year">2026</p>
             <div>
+                            <img class="edu__mark" src="q.svg" alt="Queen's University" width="309" height="78" loading="lazy" decoding="async">
               <div class="edu__head">
                 <h3 class="edu__name">MSc Artificial Intelligence &amp; Data Science</h3>
                 <p class="edu__grade">Excellent with Honors · CGPA 4.03 / 4.30</p>
@@ -1638,6 +1642,7 @@
                   <article class="edu__row edu__row--joined" data-reveal>
             <p class="edu__year">2020 — 2024</p>
             <div>
+                            <img class="edu__mark edu__mark--eru" src="img/eru-logo.png" alt="Egyptian Russian University" width="512" height="512" loading="lazy" decoding="async">
               <div class="edu__head">
                 <h3 class="edu__name">BSc Artificial Intelligence</h3>
                 <p class="edu__grade">Very Good with Honors · CGPA 3.17 / 4.00</p>
@@ -1796,13 +1801,6 @@
         </div>
     
         </div>
-        <aside class="figrow__fig">
-        <p class="figcap">Universities</p>
-        <div class="figmark"><img src="q.svg" alt="Queen's University"></div>
-        <p class="figfoot">Queen’s University, Kingston, Canada</p>
-        <div class="figmark figmark--eru"><img src="img/eru-logo.png" alt="Egyptian Russian University" width="512" height="512" loading="lazy" decoding="async"></div>
-        <p class="figfoot">Egyptian Russian University, Cairo</p>
-      </aside>
       </div>
     </div>
   </section>
