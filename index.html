@@ -289,6 +289,19 @@
     #certificates .edu--certs .edu__row > .edu__thumb{max-width:100% !important;}
   }
 
+  /* ---- below 1100px the date leaves its own column and sits above the entry ---- */
+  @media (max-width:1099px){
+    #work .tl-item,#education .edu__row,#projects .card.projrow,#certificates .edu--certs .edu__row{grid-template-columns:minmax(0,1fr) !important;column-gap:0 !important;row-gap:6px !important;}
+    #work .tl-item > .tl__date,#education .edu__row > .edu__year,#projects .card.projrow > .card__meta,#certificates .edu--certs .edu__row > .rows__meta{grid-column:1 !important;grid-row:1 !important;margin:0 !important;}
+    #work .tl-item > div,#education .edu__row > div,#projects .card.projrow > .card__body,#certificates .edu--certs .edu__row > div:not(.rows__meta){grid-column:1 !important;grid-row:2 !important;}
+  }
+  /* between 861 and 1099 the figure keeps its own right column, so the text stops short of it */
+  @media (min-width:861px) and (max-width:1099px){
+    #certificates .edu--certs .edu__row,#projects .card.projrow--fig{grid-template-columns:minmax(0,1fr) 340px !important;column-gap:30px !important;}
+    #certificates .edu--certs .edu__row > .edu__thumb,#certificates .edu--certs .edu__row > .edu__thumbs{grid-column:2 !important;grid-row:1 / span 2 !important;max-width:340px !important;}
+    #projects .card.projrow > .projrow__fig{grid-column:2 !important;grid-row:1 / span 2 !important;}
+  }
+
   #services .svc-split{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:clamp(24px,3.2vw,56px);align-items:start;margin-top:clamp(22px,3vw,40px)}
   #services .svc-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2.2vw,28px);align-items:start}
   #services .svc-rail{display:grid;align-content:start;position:sticky;top:84px}
