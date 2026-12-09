@@ -1308,6 +1308,13 @@ html.is-prologue body { background-image: none; }
 /* a video is a small page like a certificate; the player opens in the dialog */
 .film__thumb { display: flex; align-items: center; gap: var(--s4); margin: var(--s4) 0 0; }
 .film__thumb figcaption { margin: 0; }
+/* two interview videos side by side, caption under each */
+.film__row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 14px; margin: var(--s4) 0 0; }
+.film__row .film__thumb { display: grid; align-items: start; gap: 8px; margin: 0; }
+.film__row .film__thumb figcaption { margin: 0; }
+.film__row .edu__thumb { width: 100%; height: auto; }
+.film__row > * { min-width: 0; }
+.film__row .edu__thumb img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
 .video__thumb { position: relative; flex: none; cursor: pointer; }
 .video__thumb::after {
   content: ''; position: absolute; top: 50%; left: 50%;
