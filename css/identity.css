@@ -718,6 +718,8 @@ html.is-prologue body { background-image: none; }
   grid-column: 4 / -1;
   font-size: var(--fs-h2);
   max-width: 22em;
+  /* the sheet grid draws a 1px rule every 24px; masked here so it never crosses the display type */
+  background: var(--paper);
 }
 .section__sub {
   grid-column: 4 / span 8;
