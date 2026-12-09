@@ -395,19 +395,17 @@
   .bcard__qr{width:22cqw;height:22cqw}
 }
 
-.papers{display:grid;gap:18px;margin-top:6px}
-.paper{border:1px solid rgba(210,167,90,.26);border-radius:12px;padding:26px 26px 22px;background:rgba(255,255,255,.012)}
-.paper__no{font-family:var(--font-mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-ink)}
-.paper__title{font-family:var(--font-display);font-size:clamp(20px,2.05vw,26px);line-height:1.22;color:var(--ink);margin:10px 0 0;max-width:34ch}
-.paper__authors{font-size:14px;line-height:1.5;color:var(--ink-2);margin:14px 0 0}
-.paper__authors b{color:var(--ink);font-weight:600}
-.paper__note{font-size:12.5px;line-height:1.5;color:var(--ink-3);margin:7px 0 0;font-style:italic}
-.paper__meta{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-ink);margin:16px 0 0}
-.paper__abs{font-size:14.5px;line-height:1.66;color:var(--ink-2);margin:12px 0 0;max-width:76ch}
-.paper__links{display:flex;gap:22px;flex-wrap:wrap;margin-top:18px}
-.paper__link{font-family:var(--font-mono);font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--ink);text-decoration:none;border-bottom:1px solid rgba(210,167,90,.45);padding-bottom:3px}
-.paper__link:hover{color:var(--gold-ink);border-bottom-color:var(--gold)}
-@media (max-width:560px){.paper{padding:20px 18px}.paper__title{font-size:19px;max-width:none}.paper__abs{font-size:13.5px}.paper__links{gap:16px}}
+.card__papers{margin:16px 0 0;padding-top:14px;border-top:1px solid rgba(210,167,90,.18);display:grid;gap:15px}
+.card__papers-label{font-family:var(--font-mono);font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-ink);margin:0}
+.pp__meta{font-family:var(--font-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-ink);margin:0}
+.pp__title{font-family:var(--font-display);font-size:16.5px;line-height:1.3;color:var(--ink);margin:5px 0 0}
+.pp__authors{font-size:12.5px;line-height:1.5;color:var(--ink-2);margin:6px 0 0}
+.pp__authors b{color:var(--ink);font-weight:600}
+.pp__note{font-size:11.5px;line-height:1.45;color:var(--ink-3);font-style:italic;margin:4px 0 0}
+.pp__links{display:flex;gap:16px;flex-wrap:wrap;margin:9px 0 0}
+.pp__link{font-family:var(--font-mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);text-decoration:none;border-bottom:1px solid rgba(210,167,90,.45);padding-bottom:2px}
+.pp__link:hover{color:var(--gold-ink);border-bottom-color:var(--gold)}
+@media (max-width:560px){.pp__title{font-size:15px}.pp__authors{font-size:12px}}
 
 .tl__media{margin:18px 0 0}
 .tl__media .figtwo{max-width:520px}
@@ -464,8 +462,7 @@
           <a href="#awards" data-n="09">Awards</a>
           <a href="#hobbies" data-n="10">Hobbies</a>
           <a href="#card" data-n="11">Business card</a>
-          <a href="#papers" data-n="12">Papers</a>
-          <a href="#contact" data-n="13">Contact</a>
+          <a href="#contact" data-n="12">Contact</a>
         </div>
       </div>
     </nav>
@@ -1669,6 +1666,23 @@
             </div>
             <p class="card__sub">Token-efficient language model inference</p>
             <p class="card__desc">A training-free method that makes an unchanged model generate fewer tokens and still finish its answer: a decoding controller, then an entailment-licensed sentence-elision step. Fewer generated tokens are only a saving when the answer is still complete, so <strong>the evaluation is the other half of the work</strong>.</p>
+            <div class="card__papers">
+              <p class="card__papers-label">Papers</p>
+              <div class="pp">
+                <p class="pp__meta">arXiv:2611.04107 · arXiv preprint, cs.CL · November 2026</p>
+                <p class="pp__title">Say Less, Mean Better: Training-Free Verbosity Control for Language Models</p>
+                <p class="pp__authors"><b>Elsayed Elmandoh</b>, Mahmoud Alyosify, Mirna Imbabi, Eman Elkhamisi, Rahatara Ferdousi</p>
+                <p class="pp__note">The published arXiv byline is being corrected to add Elsayed as first author.</p>
+                <p class="pp__links"><a class="pp__link" href="https://arxiv.org/abs/2611.04107" target="_blank" rel="noopener">arXiv page ↗</a><a class="pp__link" href="https://arxiv.org/pdf/2611.04107" target="_blank" rel="noopener">PDF ↗</a></p>
+              </div>
+              <div class="pp">
+                <p class="pp__meta">arXiv:2611.08975 · arXiv preprint, cs.CL · v2, November 2026</p>
+                <p class="pp__title">Beyond Truncation: When Can LLMs Safely Omit Generated Text?</p>
+                <p class="pp__authors"><b>Elsayed Elmandoh</b>, Mahmoud Alyosify, Mirna Imbabi, Eman Elkhamisi, Rahatara Ferdousi</p>
+                <p class="pp__note">The published arXiv byline is being corrected to add Elsayed as first author.</p>
+                <p class="pp__links"><a class="pp__link" href="https://arxiv.org/abs/2611.08975" target="_blank" rel="noopener">arXiv page ↗</a><a class="pp__link" href="https://arxiv.org/pdf/2611.08975" target="_blank" rel="noopener">PDF ↗</a></p>
+              </div>
+            </div>
             <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>PyTorch · Hugging Face · custom decoding</b></div>
             <div class="card__stack"><span>Result</span><span class="lead-dots"></span><b>25–35% fewer output tokens on 3 open models</b></div>
             <div class="card__stack"><span>Support</span><span class="lead-dots"></span><b>Deloitte-sponsored</b></div>
@@ -2313,7 +2327,7 @@
 
   
 
-  <!-- ══ 13 CONTACT ═══════════════════════════════════════════════ -->
+  <!-- ══ 12 CONTACT ═══════════════════════════════════════════════ -->
 
   <!-- ══ PLATE 11 — BUSINESS CARD ═══════════════════════════ -->
   <section class="section" id="card">
@@ -2394,52 +2408,11 @@
     </div>
   </section>
 
-  <!-- ══ PLATE 12 — PAPERS ══════════════════════════════════ -->
-  <section class="section" id="papers">
-    <div class="sheet">
-      <header class="section__head" data-reveal style="--d: 0ms;">
-        <p class="section__index">
-          <span class="section__no">Plate 12: Papers</span>
-        </p>
-        <h2 class="section__title display">Two papers on <span class="u">saying less</span>.</h2>
-        <p class="section__sub">Both are arXiv preprints in computation and language, on stopping a model before it wastes the reader's time.</p>
-      </header>
-
-      <div class="papers">
-        <article class="paper" data-reveal style="--d: 70ms;">
-          <p class="paper__no">Paper 01 · arXiv:2611.04107</p>
-          <h3 class="paper__title">Say Less, Mean Better: Training-Free Verbosity Control for Language Models</h3>
-          <p class="paper__authors"><b>Elsayed Elmandoh</b>, Mahmoud Alyosify, Mirna Imbabi, Eman Elkhamisi, Rahatara Ferdousi</p>
-          <p class="paper__note">The published arXiv byline is being corrected to add Elsayed as first author.</p>
-          <p class="paper__meta">arXiv preprint · cs.CL · November 2026</p>
-          <p class="paper__abs">Large language models (LLMs) often generate responses longer than necessary, increasing inference latency and computational cost. While prompting can encourage conciseness, controlling output length without compromising response completeness remains challenging. We introduce MinimalLM, a training-free framework for reliable verbosity control that combines uncertainty-aware, length-dependent stop-token adjustment with structural completeness guardrails. MinimalLM reduces generated tokens by 47.6%, accelerates individual responses by 19–68%, and eliminates structurally truncated outputs in the primary evaluation, at an average quality score of 8.04/10 against 8.42/10 for unmodified models.</p>
-          <div class="paper__links">
-            <a class="paper__link" href="https://arxiv.org/abs/2611.04107" target="_blank" rel="noopener">arXiv page ↗</a>
-            <a class="paper__link" href="https://arxiv.org/pdf/2611.04107" target="_blank" rel="noopener">PDF ↗</a>
-          </div>
-        </article>
-
-        <article class="paper" data-reveal style="--d: 140ms;">
-          <p class="paper__no">Paper 02 · arXiv:2611.08975</p>
-          <h3 class="paper__title">Beyond Truncation: When Can LLMs Safely Omit Generated Text?</h3>
-          <p class="paper__authors"><b>Elsayed Elmandoh</b>, Mahmoud Alyosify, Mirna Imbabi, Eman Elkhamisi, Rahatara Ferdousi</p>
-          <p class="paper__note">The published arXiv byline is being corrected to add Elsayed as first author.</p>
-          <p class="paper__meta">arXiv preprint · cs.CL · v2, November 2026</p>
-          <p class="paper__abs">Instruction-tuned large language models (LLMs) answer at greater length than a request needs. We ask whether a training-free controller inside the decoding loop can remove that surplus while preserving content, judged against the simplest possible baseline: truncating the model’s own answer to the same length. We therefore introduce Entailment-Licensed In-Decoding Elision (ELIDE), which, at each sentence boundary, withholds a span from the reader only when a natural-language inference model judges it entailed by the text already shown, while leaving the model’s generation unchanged.</p>
-          <div class="paper__links">
-            <a class="paper__link" href="https://arxiv.org/abs/2611.08975" target="_blank" rel="noopener">arXiv page ↗</a>
-            <a class="paper__link" href="https://arxiv.org/pdf/2611.08975" target="_blank" rel="noopener">PDF ↗</a>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
   <section class="section" id="contact">
     <div class="sheet">
       <header class="section__head" data-reveal style="--d: 0ms;">
         <p class="section__index">
-          <span class="section__no">Plate 13: Contact</span>
+          <span class="section__no">Plate 12: Contact</span>
         </p>
         <h2 class="section__title display">Send the brief; I will send the <span class="u">build</span>.</h2>
         <p class="section__sub">Hiring, research collaboration, or a question about a project — it reaches me directly.</p>
