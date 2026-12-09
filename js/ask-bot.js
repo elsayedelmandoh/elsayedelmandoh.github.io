@@ -20,7 +20,7 @@
   'use strict';
 
   var CFG = {
-    endpoint: '',                 // e.g. 'https://ask-elsayed.<account>.workers.dev'
+    endpoint: 'https://ask-elsayed.elsayedelmandoh.workers.dev', // fluent layer (Cloudflare Worker, key stays server-side)
     profileUrl: 'data/elsayed-profile.json',
     email: 'elsayedelmandoh7@gmail.com',
     topK: 3,
