@@ -128,16 +128,14 @@
 
   /* ── The career spine fills as you read ────────────────── */
   const tl = $('#tl');
-  const tlFill = $('#tl-fill');
   const items = $$('.tl-item');
   const onTl = () => {
-    if (!tl || !tlFill) return;
+    if (!tl) return;
     const r = tl.getBoundingClientRect();
     const start = innerHeight * 0.62;
     const end = innerHeight * 0.8;
     const total = r.height - (start - end);
     const p = total > 0 ? clamp((start - r.top) / total) : 0;
-    tlFill.style.height = (p * 100) + '%';
     items.forEach((it) => {
       const b = it.getBoundingClientRect();
       it.classList.toggle('is-on', b.top < innerHeight * 0.72);

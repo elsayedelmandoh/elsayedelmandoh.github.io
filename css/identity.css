@@ -724,21 +724,6 @@ html.is-prologue body { background-image: none; }
 
 /* ── WORK: the ledger ─────────────────────────────────────── */
 .tl { position: relative; padding-left: 26px; }
-.tl::before {
-  content: '';
-  position: absolute;
-  left: 3px; top: 6px; bottom: 6px;
-  width: 1px;
-  background: var(--rule-2);
-}
-.tl__fill {
-  position: absolute;
-  left: 3px; top: 6px;
-  width: 1px;
-  height: 0;
-  background: var(--gold);
-  transition: height 0.12s linear;
-}
 .tl-item {
   position: relative;
   display: grid;
