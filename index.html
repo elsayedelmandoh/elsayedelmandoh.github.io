@@ -357,12 +357,12 @@
 .bc-corner--tr{top:2.8cqw;right:2.8cqw;transform:scaleX(-1)}
 .bc-corner--bl{bottom:2.8cqw;left:2.8cqw;transform:scaleY(-1)}
 .bc-corner--br{bottom:2.8cqw;right:2.8cqw;transform:scale(-1,-1)}
-.bc-front__main{position:absolute;left:6.4cqw;top:16.25cqw;width:60cqw}
+.bc-front__main{position:absolute;left:6.4cqw;top:50%;transform:translateY(-50%);width:60cqw}
 .bc-sig{width:100%;height:auto;color:var(--gold);display:block}
 .bc-name{font-family:var(--font-mono);font-size:2.1cqw;letter-spacing:.3em;text-transform:uppercase;color:var(--ink-3);margin:1.2cqw 0 0}
 .bc-role{font-size:3cqw;line-height:1.3;color:var(--ink);margin:.9cqw 0 0}
 .bc-quote{font-family:var(--font-display);font-style:italic;font-size:2.8cqw;line-height:1.4;color:var(--ink-2);margin:1.9cqw 0 0;max-width:44cqw}
-.bc-seal{position:absolute;right:6cqw;top:15.25cqw;width:24cqw;height:auto;color:var(--gold)}
+.bc-seal{position:absolute;right:6cqw;top:50%;transform:translateY(-50%);width:24cqw;height:auto;color:var(--gold)}
 .bc-tag{position:absolute;right:11.5cqw;bottom:5.4cqw;font-family:var(--font-mono);font-size:2.1cqw;letter-spacing:.28em;color:var(--gold-ink);margin:0}
 .bc-tag--top{top:5.6cqw;bottom:auto;right:12cqw}
 .bc-wm{position:absolute;left:-15cqw;top:23cqw;width:125cqw;height:auto;color:var(--gold);opacity:.055;transform:rotate(-7deg)}
@@ -390,9 +390,9 @@
 @media (max-width:560px){
   .bcard__face{aspect-ratio:auto;min-height:0;padding:0}
   .bcard__face--back{min-height:470px}
-  .bc-front__main{position:static;width:auto;padding:26px 22px 0}
+  .bc-front__main{position:static;transform:none;width:auto;padding:26px 22px 0}
   .bc-quote{max-width:none}
-  .bc-seal{position:static;width:118px;margin:22px auto 0}
+  .bc-seal{position:static;transform:none;width:118px;margin:22px auto 0}
   .bc-tag{position:static;margin:20px 22px 26px}
   .bc-name{font-size:10px}.bc-role{font-size:13.5px}.bc-quote{font-size:13px}.bc-tag{font-size:10px}
   .bc-back{position:static;grid-template-columns:1fr;gap:18px;padding:24px 22px 30px}
@@ -2381,7 +2381,6 @@
           <svg class="bc-sig" viewBox="0 0 6300 1250" role="img" aria-label="Elsayed Elmandoh, signature"><use href="#sig"/></svg>
           <p class="bc-name">Elsayed Elmandoh</p>
           <p class="bc-role">AI Engineer | M.Sc. in AI @ Queen's</p>
-          <p class="bc-quote">Building a one-billion-dollar company.</p>
         </div>
         <svg class="bc-seal" viewBox="0 0 120 116" role="img" aria-label="Gold eagle emblem holding a shield with his initial"><use href="#seal"/></svg>
       </figure>
