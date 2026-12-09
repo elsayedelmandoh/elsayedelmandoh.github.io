@@ -889,28 +889,53 @@ html.is-prologue body { background-image: none; }
 .card__film--portrait .video__frame { aspect-ratio: 480 / 848; }
 .card__film--portrait .video__circle { width: 56px; height: 56px; }
 
-/* ── SKILLS: instruments ──────────────────────────────────── */
+/* ── SKILLS: one card per group ───────────────────────────── */
 .instruments {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1px;
-  background: var(--rule);
-  border: 1px solid var(--rule);
+  gap: clamp(14px, 1.5vw, 20px);
 }
 .inst {
-  background: var(--paper);
-  padding: clamp(20px, 2.6vw, 32px);
+  position: relative;
+  overflow: hidden;
   display: grid;
-  gap: 12px;
+  gap: 10px;
   align-content: start;
+  padding: clamp(22px, 2.4vw, 30px) clamp(20px, 2.2vw, 28px) clamp(20px, 2.2vw, 26px);
+  background:
+    linear-gradient(180deg, rgba(210, 167, 90, 0.055), rgba(210, 167, 90, 0) 46%),
+    var(--paper-2);
+  border: 1px solid var(--rule-2);
+  transition: border-color var(--t-mid), background-color var(--t-mid);
 }
-.inst__n { font-family: var(--font-mono); font-size: var(--fs-micro); letter-spacing: 0.2em; color: var(--gold); }
-.inst__name { font-family: var(--font-display); font-size: 1.3rem; letter-spacing: -0.01em; }
-.inst__note { font-size: var(--fs-xs); color: var(--ink-3); }
+.inst::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--gold), rgba(210, 167, 90, 0) 82%);
+}
+.inst:hover { border-color: var(--gold-soft); }
+.inst + .inst { margin-top: clamp(14px, 1.5vw, 20px); }
+.inst__n {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  color: var(--gold);
+}
+.inst__n::after { content: ''; flex: 0 0 30px; height: 1px; background: currentColor; opacity: 0.4; }
+.inst__name { font-family: var(--font-display); font-size: clamp(1.18rem, 1.6vw, 1.36rem); letter-spacing: -0.01em; line-height: 1.15; }
+.inst__note { font-size: var(--fs-xs); color: var(--ink-3); max-width: 42ch; }
 .inst__list {
   display: flex;
   flex-wrap: wrap;
   gap: 6px 0;
+  margin-top: 2px;
+  padding-top: 14px;
+  border-top: 1px solid var(--rule);
   font-family: var(--font-mono);
   font-size: var(--fs-micro);
   letter-spacing: 0.04em;
