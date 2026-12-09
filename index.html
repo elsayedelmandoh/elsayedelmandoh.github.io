@@ -310,6 +310,7 @@
   #services .grp__offers{display:grid}
   #services .grp .svc__item{border:0;background:none;padding:18px 0;border-bottom:1px solid var(--rule);display:grid;gap:8px;align-content:start}
   #services .grp .svc__item:last-child{border-bottom:0;padding-bottom:0}
+  #services .grp__offers > .svc__item + .svc__gig{margin-top:18px;padding-top:0;border-top:0}
   #services .offer__head{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
   #services .offer__count{font-family:var(--font-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3)}
   #services .offer__count b{color:var(--gold);font-weight:500;font-size:12px}
@@ -1454,7 +1455,11 @@
         <h2 class="section__title display">What I can <span class="mark">build</span> for you.</h2>
       </header>
 
-      <div class="svc-split"><div class="svc-pair"><article class="grp"><div class="grp__head"><p class="grp__n">04.1</p><h3 class="grp__name">AI, software &amp; analytics</h3><p class="grp__note">Built, shipped and analysed: retrieval, multimodal, platforms, small tools, KPIs and pipelines.</p></div><div class="grp__offers"><article class="svc__item" id="svc-01"><div class="offer__head"><p class="svc__no">01</p><p class="offer__count"><b>2</b> delivered</p></div><h3 class="svc__name">AI assistants</h3><p class="svc__desc">Hybrid retrieval, reranking, citations and an abstain gate; agents in LangChain and LangGraph; fine-tuning with LoRA and QLoRA; image and text in one conversation. Delivered as a bilingual RAG chatbot for a beauty e-commerce store and a multimodal chatbot for real-estate agencies.</p><div class="svc__gig">
+      <div class="svc-split"><div class="svc-pair"><article class="grp"><div class="grp__head"><p class="grp__n">04.1</p><h3 class="grp__name">AI, software &amp; analytics</h3><p class="grp__note">Built, shipped and analysed: retrieval, multimodal, platforms, small tools, KPIs and pipelines.</p></div><div class="grp__offers"><article class="svc__item" id="svc-03"><div class="offer__head"><p class="svc__no">03</p><p class="offer__count"><b>2</b> delivered</p></div><h3 class="svc__name">Custom software &amp; platforms</h3><p class="svc__desc">Multi-role platforms with subscription management, built on n8n and Python — owner, coach and client roles, plans, a video library, in Arabic and English. Python, FastAPI and Streamlit for dashboards, internal tools and small products, built end to end.</p><div class="svc__gig">
+            <p class="svc__gig-label">Freelance gig</p>
+            <p class="svc__gig-title">SaaS coaching platform for fitness trainers</p>
+            <p class="svc__gig-desc">A subscription coaching platform for fitness trainers. It has owner, coach and client roles, with workout plans, nutrition programs, a video library, subscription management and a bilingual Arabic and English interface.</p>
+          </div><div class="svc__gig"><p class="svc__gig-label">Freelance gig</p><p class="svc__gig-title">SpaceEye — geospatial screening for ACUD</p><p class="svc__gig-desc">A Streamlit dashboard and a hybrid RAG chatbot that rank which of 600+ capital projects an inspection committee visits first, built during the ACUD AI and Data internship with DigiLians.</p></div></article><div class="svc__gig">
             <p class="svc__gig-label">Freelance gig</p>
             <p class="svc__gig-title">Beauty E-Commerce RAG Chatbot</p>
             <p class="svc__gig-desc">A bilingual RAG chatbot for a beauty e-commerce store. It answers product, price and order questions using the store catalog.</p>
@@ -1462,19 +1467,10 @@
             <p class="svc__gig-label">Freelance gig</p>
             <p class="svc__gig-title">Real Estate Multimodal Chatbot</p>
             <p class="svc__gig-desc">A multimodal AI chatbot for real estate agencies. Clients send text questions and property photos, and the assistant answers based on what the images show.</p>
-          </div></article><article class="svc__item" id="svc-02" style="--d: 0ms;">
-          <div class="offer__head"><p class="svc__no">02</p><p class="offer__count"><b class="none">—</b></p></div>
-          <h3 class="svc__name">Chatbots for small business</h3>
-          <p class="svc__desc">Arabic WhatsApp bots for small businesses: one engine that replies, books and reminds, with a specialised face per niche, so a clinic, a CrossFit gym, a tutor and a home-visit nurse each get their own bot. Each answers only from the business's own data, books into real capacity, and hands off to a human when it should. WhatsApp Cloud API with n8n and Google Sheets, or Cloudflare Workers with D1 on the first client build, a home-visit booking bot that takes the request, checks coverage and price rules, and escalates emergencies.</p><p class="edu__links"><a class="link" href="https://github.com/elsayedelmandoh/whatsapp-bot-templates" target="_blank" rel="noopener">Bot templates <span>↗</span></a></p>
-        </article><article class="svc__item" id="svc-03"><div class="offer__head"><p class="svc__no">03</p><p class="offer__count"><b>2</b> delivered</p></div><h3 class="svc__name">Custom software &amp; platforms</h3><p class="svc__desc">Multi-role platforms with subscription management, built on n8n and Python — owner, coach and client roles, plans, a video library, in Arabic and English. Python, FastAPI and Streamlit for dashboards, internal tools and small products, built end to end.</p><div class="svc__gig">
+          </div><div class="svc__gig">
             <p class="svc__gig-label">Freelance gig</p>
-            <p class="svc__gig-title">SaaS coaching platform for fitness trainers</p>
-            <p class="svc__gig-desc">A subscription coaching platform for fitness trainers. It has owner, coach and client roles, with workout plans, nutrition programs, a video library, subscription management and a bilingual Arabic and English interface.</p>
-          </div><div class="svc__gig"><p class="svc__gig-label">Delivered system</p><p class="svc__gig-title">SpaceEye — geospatial screening for ACUD</p><p class="svc__gig-desc">A Streamlit dashboard and a hybrid RAG chatbot that rank which of 600+ capital projects an inspection committee visits first, built during the ACUD AI and Data internship with DigiLians.</p></div></article><article class="svc__item" id="svc-04" style="--d: 0ms;">
-          <div class="offer__head"><p class="svc__no">04</p><p class="offer__count"><b>1</b> delivered</p></div>
-          <h3 class="svc__name">Business analytics</h3>
-          <p class="svc__desc">KPI pipelines, dashboards and root-cause analysis on SQL, DuckDB and Streamlit.</p>
-        </article></div></article><article class="grp"><div class="grp__head"><p class="grp__n">04.2</p><h3 class="grp__name">Training, writing &amp; career</h3><p class="grp__note">Work done with people: teaching, writing and career.</p></div><div class="grp__offers"><article class="svc__item" id="svc-05" style="--d: 140ms;">
+            <p class="edu__links"><a class="link" href="https://github.com/elsayedelmandoh/whatsapp-bot-templates" target="_blank" rel="noopener">Bot templates <span>↗</span></a></p>
+          </div></div></article><article class="grp"><div class="grp__head"><p class="grp__n">04.2</p><h3 class="grp__name">Training, writing &amp; career</h3><p class="grp__note">Work done with people: teaching, writing and career.</p></div><div class="grp__offers"><article class="svc__item" id="svc-05" style="--d: 140ms;">
           <div class="offer__head"><p class="svc__no">05</p><p class="offer__count"><b>5</b> delivered</p></div>
           <h3 class="svc__name">Training &amp; tutoring</h3>
           <p class="svc__desc">Python, machine learning and AI for schools, universities and teams — curriculum, session plans and hands-on labs, and one-to-one tutoring from the basics to a final project.</p>
@@ -1511,7 +1507,7 @@
               <p class="inst__n">04.1</p>
               <h3 class="inst__name">AI, software &amp; analytics</h3>
               <p class="inst__note">Built, shipped and analysed: retrieval, multimodal, platforms, small tools, KPIs and pipelines.</p>
-              <p class="inst__note svcgrp__meta">4 offers · 5 delivered</p>
+              <p class="inst__note svcgrp__meta">1 offer · 4 delivered</p>
             </article>
             <article class="inst">
               <p class="inst__n">04.2</p>
