@@ -68,25 +68,6 @@
     addEventListener('keydown', (e) => { if (e.key === 'Escape') setOpen(false); });
   }
 
-  /* The secondary plates sit behind "More" on the wide bar */
-  const more = $('.nav__more');
-  const moreBtn = $('#nav-more-btn');
-  if (more && moreBtn) {
-    const setMore = (open) => {
-      more.classList.toggle('is-open', open);
-      moreBtn.setAttribute('aria-expanded', String(open));
-    };
-    moreBtn.addEventListener('click', (e) => {
-      e.stopPropagation();
-      setMore(!more.classList.contains('is-open'));
-    });
-    document.addEventListener('click', (e) => {
-      if (!more.contains(e.target)) setMore(false);
-    });
-    $$('a', more).forEach((a) => a.addEventListener('click', () => setMore(false)));
-    addEventListener('keydown', (e) => { if (e.key === 'Escape') setMore(false); });
-  }
-
   /* Which plate you are reading */
   const navLinks = $$('#nav-links a');
   const sections = navLinks
@@ -97,7 +78,6 @@
       entries.forEach((en) => {
         if (!en.isIntersecting) return;
         navLinks.forEach((a) => a.classList.toggle('is-active', a.getAttribute('href') === '#' + en.target.id));
-        if (moreBtn) moreBtn.classList.toggle('is-active', !!$('.nav__more-panel a.is-active'));
       });
     }, { rootMargin: '-40% 0px -55% 0px' });
     sections.forEach((s) => io.observe(s));

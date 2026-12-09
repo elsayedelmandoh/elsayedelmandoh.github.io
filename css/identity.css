@@ -314,7 +314,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .nav__inner {
   display: flex;
   align-items: center;
-  gap: var(--s5);
+  gap: clamp(10px, 1.2vw, 20px);
   height: 66px;
 }
 .nav__id {
@@ -342,57 +342,25 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   font-size: 0.72rem;
   color: var(--ink-3);
 }
+/* twelve plates, one bar: the whole map stays visible, no dropdown */
 .nav__links {
   display: flex;
   align-items: center;
-  gap: clamp(10px, 1.15vw, 20px);
+  gap: clamp(6px, 0.6vw, 12px);
+  flex-wrap: nowrap;
 }
 .nav__links a {
   position: relative;
   font-family: var(--font-mono);
-  font-size: var(--fs-micro);
-  letter-spacing: 0.1em;
+  font-size: 0.6rem;
+  letter-spacing: 0.045em;
   text-transform: uppercase;
   color: var(--ink-3);
   padding-block: 6px;
+  white-space: nowrap;
   transition: color var(--t-fast);
-}
-.nav__links a::before {
-  content: attr(data-n);
-  margin-inline-end: 6px;
-  color: var(--gold);
-  opacity: 0;
-  transition: opacity var(--t-fast);
 }
 .nav__links a:hover, .nav__links a.is-active { color: var(--ink); }
-.nav__links a:hover::before, .nav__links a.is-active::before { opacity: 1; }
-/* the four plates that do not fit the bar live here */
-.nav__more { position: relative; }
-.nav__more-btn {
-  display: inline-flex; align-items: center; gap: 7px;
-  font-family: var(--font-mono); font-size: var(--fs-micro);
-  letter-spacing: 0.1em; text-transform: uppercase;
-  color: var(--ink-3); padding-block: 6px;
-  transition: color var(--t-fast);
-}
-.nav__more-btn:hover, .nav__more.is-open .nav__more-btn { color: var(--ink); }
-.nav__chev {
-  width: 5px; height: 5px; margin-top: -3px;
-  border-right: 1px solid currentColor; border-bottom: 1px solid currentColor;
-  transform: rotate(45deg);
-  transition: transform var(--t-fast), margin-top var(--t-fast);
-}
-.nav__more.is-open .nav__chev { transform: rotate(-135deg); margin-top: 2px; }
-.nav__more-panel {
-  position: absolute; top: calc(100% + 12px); right: -10px; min-width: 196px;
-  display: none; padding: 8px;
-  background: var(--paper-2); border: 1px solid var(--rule-2);
-  box-shadow: var(--shadow); z-index: 40;
-}
-.nav__more.is-open .nav__more-panel { display: grid; }
-.nav__more-panel a { padding: 9px 10px; }
-.nav__more-panel a::before { opacity: 1; }
-
 .nav__actions { display: flex; align-items: center; gap: 10px; }
 .nav__toggle {
   display: grid;
@@ -1187,11 +1155,12 @@ html.is-prologue body { background-image: none; }
     border-bottom: 1px solid var(--rule);
     font-size: 0.78rem;
   }
-  .nav__links.is-open a::before { opacity: 1; }
-  .nav__more { display: contents; }
-  .nav__more-btn { display: none; }
-  .nav__more-panel { display: contents; position: static; min-width: 0; padding: 0; border: 0; background: none; box-shadow: none; }
-  .nav__links.is-open .nav__more-panel a { padding-inline: 0; }
+  .nav__links.is-open a::before {
+    content: attr(data-n);
+    margin-inline-end: 6px;
+    color: var(--gold);
+    opacity: 1;
+  }
   .nav__burger { display: grid; }
   .nav__actions .btn--ink { display: none; }
 }
@@ -1214,26 +1183,14 @@ html.is-prologue body { background-image: none; }
     border-bottom: 1px solid var(--rule);
     font-size: 0.78rem;
   }
-  .nav__links.is-open a::before { opacity: 1; }
+  .nav__links.is-open a::before {
+    content: attr(data-n);
+    margin-inline-end: 6px;
+    color: var(--gold);
+    opacity: 1;
+  }
   .nav__burger { display: grid; }
   .nav__actions .btn--ink { display: none; }
-  .nav__more { display: contents; }
-  .nav__more-btn { display: none; }
-  .nav__more-panel { display: contents; position: static; min-width: 0; padding: 0; border: 0; background: none; box-shadow: none; }
-  .nav__links.is-open .nav__more-panel a { padding-inline: 0; }
-  .nav__links.is-open a[href="#biography"] { order: 1; }
-  .nav__links.is-open a[href="#work"] { order: 2; }
-  .nav__links.is-open a[href="#projects"] { order: 3; }
-  .nav__links.is-open a[href="#services"] { order: 4; }
-  .nav__links.is-open a[href="#skills"] { order: 5; }
-  .nav__links.is-open a[href="#education"] { order: 6; }
-  .nav__links.is-open a[href="#certificates"] { order: 7; }
-  .nav__links.is-open a[href="#volunteering"] { order: 8; }
-  .nav__links.is-open a[href="#awards"] { order: 9; }
-  .nav__links.is-open a[href="#languages"] { order: 10; }
-  .nav__links.is-open a[href="#hobbies"] { order: 11; }
-  .nav__links.is-open a[href="#venture"] { order: 12; }
-  .nav__links.is-open a[href="#contact"] { order: 13; }
   .langs { grid-template-columns: 1fr; }
   .hero__title { font-size: clamp(2.3rem, 10.5vw, 3.4rem); }
   .ledger { grid-template-columns: repeat(2, minmax(0, 1fr)); }
