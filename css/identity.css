@@ -1519,7 +1519,7 @@ html.is-prologue body { background-image: none; }
 .figstat__rows li{display:flex;justify-content:space-between;align-items:baseline;gap:14px;border-top:1px solid var(--rule);padding:10px 0;font-family:var(--font-mono);font-size:var(--fs-micro);letter-spacing:.08em}
 .figstat__rows span{color:var(--ink-3);text-transform:uppercase;letter-spacing:.13em}
 .figstat__rows b{font-weight:400;color:var(--ink);letter-spacing:.04em}
-@media (min-width:861px){.figrow__fig{position:sticky;top:84px}}
+@media (min-width:861px){.figrow__fig{position:static}}
 @media (max-width:1100px){.figrow{grid-template-columns:minmax(0,1fr) 340px}}
 @media (max-width:860px){.figrow{grid-template-columns:minmax(0,1fr)}.figrow__fig{order:-1}.figtwo{grid-template-columns:1fr}.figtwo .wide{grid-column:auto}}
 
