@@ -2544,19 +2544,21 @@
     if (!fig) return;
     var lit = fig.querySelector('.hcolumn__lit');
     if (!lit) return;
-    var queued = false;
+    var doc = document.documentElement;
+    var span = 1;
     function paint() {
-      queued = false;
-      var doc = document.documentElement;
-      var max = (doc.scrollHeight || 0) - window.innerHeight;
       var y = window.scrollY || doc.scrollTop || 0;
-      var p = max > 0 ? y / max : 1;
-      lit.style.setProperty('--rail', Math.max(0, Math.min(1, p)).toFixed(4));
+      var p = span > 0 ? y / span : 1;
+      lit.style.setProperty('--rail', (p < 0 ? 0 : p > 1 ? 1 : p).toFixed(4));
     }
-    function queue() { if (!queued) { queued = true; requestAnimationFrame(paint); } }
-    window.addEventListener('scroll', queue, { passive: true });
-    window.addEventListener('resize', queue, { passive: true });
-    paint();
+    function measure() {
+      span = (doc.scrollHeight || 0) - window.innerHeight;
+      paint();
+    }
+    window.addEventListener('scroll', paint, { passive: true });
+    window.addEventListener('resize', measure, { passive: true });
+    window.addEventListener('load', measure);
+    measure();
   })();
 </script>
 
