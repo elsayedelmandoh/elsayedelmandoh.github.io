@@ -1,0 +1,573 @@
+/* ============================================================
+   Ask Elsayed AI — the site's own assistant
+   A floating button that opens a chat panel. Every answer is
+   built from this site's published text: data/elsayed-profile.json
+   is generated from index.html, so the bot cannot know more than
+   the page says. When the site does not cover a question it says
+   so and points at his email.
+
+   Two layers:
+   1. local  — BM25 over the profile, curated answers, no network
+               beyond loading the profile file itself. Always works.
+   2. fluent — optional. If CFG.endpoint is set, the question and
+               the retrieved passages go to a small proxy that holds
+               the model key server-side; on any failure the local
+               answer is used instead. The key is never in this file.
+
+   No key, no storage, no cookies. Nothing the visitor types is kept.
+   ============================================================ */
+(function () {
+  'use strict';
+
+  var CFG = {
+    endpoint: '',                 // e.g. 'https://ask-elsayed.<account>.workers.dev'
+    profileUrl: 'data/elsayed-profile.json',
+    email: 'elsayedelmandoh7@gmail.com',
+    topK: 3,
+    minScore: 2.6,                // below this, the site has nothing to say
+    fluentTimeout: 14000
+  };
+
+  var T = {
+    en: {
+      fab: 'Ask Elsayed AI',
+      title: 'Ask Elsayed AI',
+      sub: 'Answers from this site only',
+      placeholder: 'Ask about his work, projects, skills…',
+      send: 'Send',
+      close: 'Close',
+      greeting: 'Hello. I answer from the twelve plates of this site: his work, projects, skills, education, awards and how to reach him. What would you like to know?',
+      chips: ['What has he built?', 'His experience', 'Skills and stack', 'Is he available?'],
+      from: 'From',
+      site: 'the site',
+      unknown: 'The site does not cover that, and I would rather say so than guess. Ask him directly: ',
+      emailBtn: 'Write to Elsayed',
+      cite: 'Plate',
+      note: 'Answers are read from this site. Nothing you type is stored.',
+      thinking: 'Reading the site…',
+      fallback: 'Read from the site\'s text.'
+    },
+    ar: {
+      fab: 'اسأل السيد',
+      title: 'اسأل السيد',
+      sub: 'إجابات من الموقع ده بس',
+      placeholder: 'اسأل عن شغله، مشاريعه، مهاراته…',
+      send: 'إرسال',
+      close: 'إغلاق',
+      greeting: 'أهلاً. بجاوب من لوحات الموقع الاتناشر: شغله، مشاريعه، مهاراته، تعليمه، جوائزه، وإزاي توصله. تحب تعرف إيه؟',
+      chips: ['بنى إيه؟', 'خبرته', 'المهارات', 'متاح للشغل؟'],
+      from: 'من',
+      site: 'الموقع',
+      unknown: 'الموقع مش بيغطي الحاجة دي، وأفضل أقول كده بدل ما أخمّن. اسأله مباشرة: ',
+      emailBtn: 'اكتب للسيد',
+      cite: 'لوحة',
+      note: 'الإجابات مقروءة من الموقع. اللي بتكتبه مش بيتخزن.',
+      thinking: 'بقرأ الموقع…',
+      fallback: 'مقروء من نص الموقع.'
+    }
+  };
+
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var el = function (tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text != null) n.textContent = text;
+    return n;
+  };
+
+  /* ── text handling ─────────────────────────────────────── */
+
+  function norm(s) {
+    return String(s || '')
+      .toLowerCase()
+      .replace(/[\u064B-\u0652\u0670\u0640]/g, '')   // Arabic tashkeel + tatweel
+      .replace(/[أإآ]/g, 'ا')
+      .replace(/ى/g, 'ي')
+      .replace(/ة/g, 'ه')
+      .replace(/[’'`´]/g, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+
+  function isArabic(s) { return /[\u0600-\u06ff]/.test(s || ''); }
+
+  var STOP = ('a an the and or of to in on for with is are was were be been being do does did what which who whom how why ' +
+    'when where can could would should i you he she it they me him his her them their this that these those there here ' +
+    'about tell give show please your my more most any all some from as at by not no yes just also very much many ' +
+    'في من علي على عن الي إلى ان أن انه إنه هو هي هم كان كانت يكون مع ايه إيه دا ده دي كده ازاي إزاي ليه لماذا هل ممكن ' +
+    'اكون أكون عند عندك عنده فيه فيها اللي التي الذي ما ماذا يا لو كمان برضو برضه').split(/\s+/);
+
+  function tokens(s) {
+    var out = [], seen = {};
+    var parts = norm(s).split(/[^\p{L}\p{N}+#._-]+/u);
+    for (var i = 0; i < parts.length; i++) {
+      var t = parts[i].replace(/^[._-]+|[._-]+$/g, '');
+      if (!t || t.length < 2) continue;
+      if (STOP.indexOf(t) !== -1) continue;
+      if (seen[t]) continue;
+      seen[t] = 1;
+      out.push(t);
+    }
+    return out;
+  }
+
+  var SYN = {
+    llm: ['language model', 'llms', 'gpt', 'generative'], nlp: ['natural language processing', 'text'],
+    rag: ['retrieval', 'hybrid', 'retrieval augmented'], cv: ['resume', 'curriculum vitae', 'السيرة'],
+    resume: ['cv', 'السيرة'], job: ['role', 'hiring', 'position', 'opportunity', 'available'],
+    hire: ['hiring', 'job', 'role', 'available', 'recruit'], study: ['education', 'degree', 'university', 'msc', 'bsc'],
+    uni: ['university', 'queens', 'eru'], masters: ['msc', 'master', 'thesis', 'queens'],
+    thesis: ['minimallm', 'msc', 'research'], paper: ['arxiv', 'luhme', 'publication', 'research'],
+    email: ['contact', 'reach', 'mail'], contact: ['email', 'reach', 'linkedin', 'phone'],
+    experience: ['work', 'job', 'career', 'employer', 'role'], work: ['experience', 'job', 'employer'],
+    skill: ['skills', 'stack', 'tools', 'expertise'], project: ['projects', 'built', 'build'],
+    award: ['awards', 'competition', 'hackathon', 'prize'], cert: ['certificate', 'certification', 'credly'],
+    teach: ['teaching', 'instructor', 'students', 'taught'], who: ['about', 'biography', 'background'],
+    salary: ['pay', 'compensation', 'راتب'], agent: ['agents', 'langgraph', 'langchain'],
+    'خبره': ['experience', 'work', 'شغل'], 'مشاريع': ['projects'], 'مهارات': ['skills'], 'تعليم': ['education'],
+    'شغل': ['experience', 'work'], 'تواصل': ['contact', 'email'], 'ماجستير': ['msc', 'queens']
+  };
+
+  /* ── state ─────────────────────────────────────────────── */
+
+  var data = null, loading = null;
+  var lang = 'en';
+  var fluentFailures = 0;
+  var open = false, busy = false, lastFocus = null;
+  var ui = {};
+
+  function L() { return T[lang]; }
+
+  /* ── load + index ──────────────────────────────────────── */
+
+  function load() {
+    if (data) return Promise.resolve(data);
+    if (loading) return loading;
+    loading = fetch(CFG.profileUrl, { cache: 'force-cache' })
+      .then(function (r) {
+        if (!r.ok) throw new Error('profile ' + r.status);
+        return r.json();
+      })
+      .then(function (p) {
+        p.chunks.forEach(function (c, i) {
+          c.id = i;
+          c.tokens = tokens(c.title + ' ' + c.text);
+          c.len = c.tokens.length;
+          var tf = {};
+          c.tokens.forEach(function (t) { tf[t] = (tf[t] || 0) + 1; });
+          c.tf = tf;
+        });
+        var df = {}, total = 0;
+        p.chunks.forEach(function (c) {
+          total += c.len;
+          Object.keys(c.tf).forEach(function (t) { df[t] = (df[t] || 0) + 1; });
+        });
+        p.df = df;
+        p.avgdl = total / Math.max(1, p.chunks.length);
+        data = p;
+        return p;
+      });
+    return loading;
+  }
+
+  var K1 = 1.4, B = 0.72;
+
+  function idf(t) {
+    var n = data.chunks.length, d = data.df[t] || 0;
+    return Math.log(1 + (n - d + 0.5) / (d + 0.5));
+  }
+
+  function expand(q) {
+    var base = tokens(q), out = base.slice();
+    base.forEach(function (t) {
+      var syn = SYN[t];
+      if (syn) syn.forEach(function (s) {
+        tokens(s).forEach(function (x) { if (out.indexOf(x) === -1) out.push(x); });
+      });
+    });
+    return out;
+  }
+
+  function rank(q) {
+    var base = tokens(q), qt = expand(q);
+    if (!qt.length) return [];
+    // a chunk has to match most of what was asked, not one common word
+    var need = base.length <= 2 ? 1 : Math.ceil(base.length * 0.6);
+    var out = [];
+    data.chunks.forEach(function (c) {
+      var matchedBase = 0;
+      base.forEach(function (t) { if (c.tf[t]) matchedBase++; });
+      if (matchedBase < need) return;
+      var s = 0;
+      qt.forEach(function (t) {
+        var f = c.tf[t];
+        if (!f) return;
+        // a synonym counts, but the words actually asked count more
+        var w = base.indexOf(t) !== -1 ? 1 : 0.3;
+        s += w * idf(t) * (f * (K1 + 1)) / (f + K1 * (1 - B + B * c.len / data.avgdl));
+      });
+      // a hit in the title is worth more than a hit in a long paragraph
+      base.forEach(function (t) { if (c.tf[t] && tokens(c.title).indexOf(t) !== -1) s += 0.4 * idf(t); });
+      // a section's one-line intro is orientation, not an answer
+      if (c.kind === 'section') s *= 0.45;
+      out.push({ chunk: c, score: s });
+    });
+    return out.sort(function (a, b) { return b.score - a.score; });
+  }
+
+  function hasPhrase(nq, np) {
+    if (!np) return false;
+    if (/[\u0600-\u06ff]/.test(np)) return nq.indexOf(np) !== -1;
+    var esc = np.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    return new RegExp('(^|[^\\p{L}\\p{N}])' + esc + '($|[^\\p{L}\\p{N}])', 'u').test(nq);
+  }
+
+  function curated(q) {
+    var nq = norm(q), best = null, bestScore = 0;
+    (data.answers || []).forEach(function (a) {
+      var s = 0;
+      (a.phrases || []).forEach(function (p) {
+        var np = norm(p);
+        if (!hasPhrase(nq, np)) return;
+        s = Math.max(s, np.split(' ').length * 6 + np.length / 4);
+      });
+      if (s > bestScore) { bestScore = s; best = a; }
+    });
+    return bestScore >= 6 ? best : null;
+  }
+
+  function clip(text, n) {
+    if (text.length <= n) return text;
+    var cut = text.slice(0, n);
+    var stop = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('؟ '), cut.lastIndexOf('! '));
+    return (stop > n * 0.5 ? cut.slice(0, stop + 1) : cut.replace(/[,;: ]+\S*$/, '') + '…');
+  }
+
+  /* ── the local answer ──────────────────────────────────── */
+
+  function answerLocal(q) {
+    var arabic = isArabic(q);
+    var t = T[arabic ? 'ar' : 'en'];
+    var hit = curated(q);
+    if (hit) {
+      return { text: hit[arabic ? 'ar' : 'en'], plates: hit.plates || [], kind: 'curated' };
+    }
+    // a question built on words this site never uses has no answer here
+    var base = tokens(q);
+    var known = base.filter(function (t) { return (data.df[t] || 0) > 0; });
+    if (!base.length || known.length / base.length < 0.7) {
+      return { text: null, plates: [], kind: 'unknown' };
+    }
+    var ranked = rank(q);
+    if (!ranked.length || ranked[0].score < CFG.minScore) {
+      return { text: null, plates: [], kind: 'unknown' };
+    }
+    var picked = [], seenText = {};
+    for (var i = 0; i < ranked.length && picked.length < CFG.topK; i++) {
+      var c = ranked[i].chunk;
+      if (ranked[i].score < CFG.minScore * 0.62) break;
+      var key = c.text.slice(0, 80);
+      if (seenText[key]) continue;
+      // a named project or role answers as one block, not a mixed plate
+      if (picked.length && (picked[0].kind === 'project' || picked[0].kind === 'role') &&
+          (c.kind !== picked[0].kind || c.title !== picked[0].title)) continue;
+      seenText[key] = 1;
+      picked.push(c);
+    }
+    if (!picked.length) return { text: null, plates: [], kind: 'unknown' };
+    var lead = arabic ? 'الموقع بيقول:' : 'The site says:';
+    var body = picked.map(function (c) {
+      var t = c.text.replace(/^This section of the site, /, '');
+      if (c.kind === 'project' || c.kind === 'role') t = c.title + ' — ' + t;
+      return clip(t, 620);
+    }).join('\n\n');
+    return {
+      text: lead + '\n\n' + body,
+      plates: picked.map(function (c) { return c.plate; }).filter(function (v, i, a) { return a.indexOf(v) === i; }),
+      kind: 'extract'
+    };
+  }
+
+  /* ── the fluent layer (optional) ───────────────────────── */
+
+  function askWorker(q, ctx) {
+    if (!CFG.endpoint || fluentFailures >= 2) return Promise.resolve(null);
+    var ctrl = new AbortController();
+    var timer = setTimeout(function () { ctrl.abort(); }, CFG.fluentTimeout);
+    return fetch(CFG.endpoint, {
+      method: 'POST',
+      headers: { 'Content-Type': 'text/plain;charset=UTF-8' },
+      body: JSON.stringify({ q: q, lang: isArabic(q) ? 'ar' : 'en', context: ctx }),
+      signal: ctrl.signal
+    }).then(function (r) {
+      clearTimeout(timer);
+      if (!r.ok) throw new Error('worker ' + r.status);
+      return r.json();
+    }).then(function (j) {
+      if (!j || !j.answer || typeof j.answer !== 'string') throw new Error('shape');
+      return j.answer;
+    }).catch(function () {
+      clearTimeout(timer);
+      fluentFailures++;
+      return null;
+    });
+  }
+
+  /* ── rendering ─────────────────────────────────────────── */
+
+  function scrollLog() { ui.log.scrollTop = ui.log.scrollHeight; }
+
+  function bubble(who, text) {
+    var row = el('div', 'ask-msg ask-msg--' + who);
+    var b = el('div', 'ask-bubble');
+    String(text || '').split('\n\n').forEach(function (para, i) {
+      if (i) b.appendChild(el('br'));
+      if (i) b.appendChild(el('br'));
+      b.appendChild(document.createTextNode(para));
+    });
+    row.appendChild(b);
+    ui.log.appendChild(row);
+    scrollLog();
+    return row;
+  }
+
+  function cites(plates) {
+    if (!plates || !plates.length) return null;
+    var wrap = el('div', 'ask-cites');
+    plates.slice(0, 3).forEach(function (p) {
+      var m = /^Plate (\d+):\s*(.+)$/.exec(p);
+      if (!m) return;
+      var a = el('a', 'ask-cite');
+      a.href = '#' + m[2].toLowerCase().replace(/[^a-z]+/g, '-').replace(/^-|-$/g, '');
+      a.appendChild(el('span', 'ask-cite__no', L().cite + ' ' + m[1]));
+      a.appendChild(el('span', 'ask-cite__name', m[2]));
+      a.appendChild(el('span', 'ask-cite__arrow', '↗'));
+      a.addEventListener('click', function () { closePanel(); });
+      wrap.appendChild(a);
+    });
+    return wrap.children.length ? wrap : null;
+  }
+
+  function unknownAnswer(t) {
+    var row = el('div', 'ask-msg ask-msg--bot');
+    var b = el('div', 'ask-bubble');
+    b.appendChild(document.createTextNode(t.unknown));
+    var a = el('a', 'ask-mail', CFG.email);
+    a.href = 'mailto:' + CFG.email;
+    b.appendChild(a);
+    row.appendChild(b);
+    var btn = el('a', 'ask-cta', t.emailBtn + ' ↗');
+    btn.href = 'mailto:' + CFG.email + '?subject=Question%20from%20your%20site';
+    row.appendChild(btn);
+    ui.log.appendChild(row);
+    scrollLog();
+  }
+
+  function typing() {
+    var row = el('div', 'ask-msg ask-msg--bot ask-msg--typing');
+    var b = el('div', 'ask-bubble');
+    b.innerHTML = '<span class="ask-dot"></span><span class="ask-dot"></span><span class="ask-dot"></span>';
+    row.appendChild(b);
+    row.setAttribute('aria-label', L().thinking);
+    ui.log.appendChild(row);
+    scrollLog();
+    return row;
+  }
+
+  function setBusy(v) {
+    busy = v;
+    ui.send.disabled = v;
+    ui.input.disabled = v;
+    ui.form.classList.toggle('is-busy', !!v);
+  }
+
+  function ask(q) {
+    q = String(q || '').trim();
+    if (!q || busy) return;
+    lang = isArabic(q) ? 'ar' : 'en';
+    document.documentElement.setAttribute('data-ask-lang', lang);
+    ui.suggest.hidden = true;
+    bubble('user', q);
+    ui.input.value = '';
+    autosize();
+    setBusy(true);
+    var dots = typing();
+
+    load().then(function () {
+      var local = answerLocal(q);
+      if (local.kind === 'unknown') {
+        dots.remove();
+        unknownAnswer(L());
+        setBusy(false);
+        ui.input.focus();
+        return;
+      }
+      var ctx = rank(q).slice(0, 3).map(function (r) {
+        return { plate: r.chunk.plate, title: r.chunk.title, text: clip(r.chunk.text, 900) };
+      });
+      return askWorker(q, ctx).then(function (fluent) {
+        dots.remove();
+        var text = fluent || local.text;
+        var row = bubble('bot', text);
+        var c = cites(local.plates);
+        if (c) row.appendChild(c);
+        if (!fluent) {
+          row.appendChild(el('p', 'ask-note', L().fallback));
+        }
+        scrollLog();
+        setBusy(false);
+        ui.input.focus();
+      });
+    }).catch(function () {
+      dots.remove();
+      unknownAnswer(L());
+      setBusy(false);
+    });
+  }
+
+  function autosize() {
+    ui.input.style.height = 'auto';
+    ui.input.style.height = Math.min(ui.input.scrollHeight, 96) + 'px';
+  }
+
+  /* ── panel ─────────────────────────────────────────────── */
+
+  function build() {
+    if (ui.panel) return;
+
+    var fab = el('button', 'ask-fab');
+    fab.type = 'button';
+    fab.id = 'ask-fab';
+    fab.setAttribute('aria-label', T.en.fab);
+    fab.setAttribute('aria-expanded', 'false');
+    var ring = el('span', 'ask-fab__ring');
+    var img = el('img', 'ask-fab__img');
+    img.src = 'img/portrait-elmandoh-2026.jpg';
+    img.alt = '';
+    img.width = 720; img.height = 964;
+    img.loading = 'lazy'; img.decoding = 'async';
+    ring.appendChild(img);
+    fab.appendChild(ring);
+    fab.appendChild(el('span', 'ask-fab__label', T.en.fab));
+    fab.addEventListener('click', toggle);
+    document.body.appendChild(fab);
+    ui.fab = fab;
+
+    var panel = el('section', 'ask-panel');
+    panel.id = 'ask-panel';
+    panel.hidden = true;
+    panel.setAttribute('role', 'dialog');
+    panel.setAttribute('aria-modal', 'false');
+    panel.setAttribute('aria-label', T.en.title);
+
+    var head = el('header', 'ask-head');
+    var who = el('div', 'ask-who');
+    var mark = el('span', 'ask-who__mark');
+    var mimg = el('img', 'ask-who__img');
+    mimg.src = 'img/portrait-elmandoh-2026.jpg';
+    mimg.alt = '';
+    mark.appendChild(mimg);
+    who.appendChild(mark);
+    var names = el('div', 'ask-who__names');
+    names.appendChild(el('p', 'ask-who__title', T.en.title));
+    names.appendChild(el('p', 'ask-who__sub', T.en.sub));
+    who.appendChild(names);
+    head.appendChild(who);
+    var closeBtn = el('button', 'ask-close', '✕');
+    closeBtn.type = 'button';
+    closeBtn.setAttribute('aria-label', T.en.close);
+    closeBtn.addEventListener('click', closePanel);
+    head.appendChild(closeBtn);
+    panel.appendChild(head);
+
+    var log = el('div', 'ask-log');
+    log.setAttribute('role', 'log');
+    log.setAttribute('aria-live', 'polite');
+    panel.appendChild(log);
+
+    var suggest = el('div', 'ask-suggest');
+    T.en.chips.forEach(function (c) {
+      var b = el('button', 'ask-chip', c);
+      b.type = 'button';
+      b.addEventListener('click', function () { ask(c); });
+      suggest.appendChild(b);
+    });
+    panel.appendChild(suggest);
+
+    var form = el('form', 'ask-form');
+    var input = el('textarea', 'ask-input');
+    input.rows = 1;
+    input.placeholder = T.en.placeholder;
+    input.setAttribute('aria-label', T.en.placeholder);
+    input.addEventListener('input', autosize);
+    input.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); ask(input.value); }
+    });
+    var send = el('button', 'ask-send', '→');
+    send.type = 'submit';
+    send.setAttribute('aria-label', T.en.send);
+    form.appendChild(input);
+    form.appendChild(send);
+    form.addEventListener('submit', function (e) { e.preventDefault(); ask(input.value); });
+    panel.appendChild(form);
+
+    var note = el('p', 'ask-foot', T.en.note);
+    panel.appendChild(note);
+
+    document.body.appendChild(panel);
+
+    ui.panel = panel; ui.log = log; ui.suggest = suggest; ui.form = form;
+    ui.input = input; ui.send = send; ui.note = note;
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && open) closePanel();
+    });
+  }
+
+  function greet() {
+    if (ui.log.children.length) return;
+    bubble('bot', L().greeting);
+  }
+
+  function openPanel() {
+    build();
+    if (open) return;
+    open = true;
+    lastFocus = document.activeElement;
+    ui.panel.hidden = false;
+    ui.panel.classList.add('is-open');
+    ui.fab.classList.add('is-hidden');
+    ui.fab.setAttribute('aria-expanded', 'true');
+    greet();
+    load().catch(function () {});
+    setTimeout(function () { ui.input.focus(); }, 60);
+  }
+
+  function closePanel() {
+    if (!open) return;
+    open = false;
+    ui.panel.classList.remove('is-open');
+    ui.fab.classList.remove('is-hidden');
+    ui.fab.setAttribute('aria-expanded', 'false');
+    setTimeout(function () { if (!open) ui.panel.hidden = true; }, 220);
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+
+  function toggle() { open ? closePanel() : openPanel(); }
+
+  /* ── start ─────────────────────────────────────────────── */
+
+  function start() {
+    if (document.body) build();
+    else document.addEventListener('DOMContentLoaded', build);
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+  else start();
+
+  window.AskElsayed = {
+    open: openPanel, close: closePanel, ask: ask,
+    _local: function (q) { return load().then(function () { return answerLocal(q); }); },
+    _rank: function (q) { return load().then(function () { return rank(q).slice(0, 5).map(function (r) { return [r.score.toFixed(2), r.chunk.plate, r.chunk.title]; }); }); }
+  };
+})();
