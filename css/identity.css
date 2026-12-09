@@ -1309,12 +1309,13 @@ html.is-prologue body { background-image: none; }
 .film__thumb { display: flex; align-items: center; gap: var(--s4); margin: var(--s4) 0 0; }
 .film__thumb figcaption { margin: 0; }
 /* two interview videos side by side, caption under each */
-.film__row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 14px; margin: var(--s4) 0 0; }
+.film__row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px 12px; margin: var(--s4) 0 0; }
 .film__row .film__thumb { display: grid; align-items: start; gap: 8px; margin: 0; }
 .film__row .film__thumb figcaption { margin: 0; }
 .film__row .edu__thumb { width: 100%; height: auto; }
 .film__row > * { min-width: 0; }
 .film__row .edu__thumb img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.film__row .film__thumb > img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; display: block; border: 1px solid var(--rule); }
 .video__thumb { position: relative; flex: none; cursor: pointer; }
 .video__thumb::after {
   content: ''; position: absolute; top: 50%; left: 50%;
@@ -1510,6 +1511,7 @@ html.is-prologue body { background-image: none; }
 .figstat__rows b{font-weight:400;color:var(--ink);letter-spacing:.04em}
 @media (min-width:861px){.figrow__fig{position:static}}
 @media (max-width:1100px){.figrow{grid-template-columns:minmax(0,1fr) 340px}}
+@media (max-width:560px){.film__row{gap:10px 8px}.film__row .video__cap{font-size:9px;letter-spacing:.02em;line-height:1.25}}
 @media (max-width:860px){.figrow{grid-template-columns:minmax(0,1fr)}.figrow__fig{order:-1}.figtwo{grid-template-columns:1fr}.figtwo .wide{grid-column:auto}}
 
 /* ---- skills: instrument names beside the per-group count card ---- */
