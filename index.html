@@ -349,6 +349,11 @@
   }
 .figmark{padding:22px 0 18px}
 .figmark img{width:100%;max-width:320px;height:auto;display:block}
+
+.spec__shot{width:100%;height:auto;display:block;margin:0;}
+.livewith{display:inline-flex;align-items:baseline;}
+.livewith .demofl{margin-left:9px;}
+.demofl{white-space:nowrap;}
 </style>
 </head>
 <body>
@@ -919,7 +924,7 @@
         <p class="section__index">
           <span class="section__no">Plate 03: Projects</span>
         </p>
-        <h2 class="section__title display">Twenty-one featured; fifty-eight projects, <span class="mark">the live ones linked</span>.</h2>
+        <h2 class="section__title display">Twenty-one featured; fifty-eight projects, <span class="mark">fifteen live demos</span>.</h2>
         <p class="section__sub">Retrieval, speech and voice, geospatial screening, reinforcement learning and applied ML. Each sheet carries its stack and its result, and where a project runs live the link to open it. Company work from ACUD at 03.4.</p>
       </header>
 
@@ -1227,7 +1232,7 @@
             <p class="card__desc">A Gradio chat app that combines Google Search with Gemini to produce grounded, contextual answers. Web search is a checkbox you can turn off, and the model is a dropdown: gemini-2.5-flash, gemini-2.5-pro, and the two Gemini 3 previews.</p>
             <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python · Gradio · Gemini API · Google Search</b></div>
             <div class="card__stack"><span>Models</span><span class="lead-dots"></span><b>gemini-2.5-flash · gemini-2.5-pro · gemini-3 previews</b></div>
-            <div class="card__foot"><a class="link" href="https://elsayedelmandoh-gemini-3-web-search.hf.space" target="_blank" rel="noopener">Live demo <span>↗</span></a><a class="link" href="https://github.com/elsayedelmandoh/web-search" target="_blank" rel="noopener">GitHub <span>↗</span></a></div>
+            <div class="card__foot"><span class="livewith"><a class="link" href="https://elsayedelmandoh-gemini-3-web-search.hf.space" target="_blank" rel="noopener">Live demo <span>↗</span></a><span class="card__kind demofl">over quota</span></span><a class="link" href="https://github.com/elsayedelmandoh/web-search" target="_blank" rel="noopener">GitHub <span>↗</span></a></div>
           </div>
         </article>
 
@@ -1280,7 +1285,7 @@
             <p class="card__sub">Upload a dataset, get the whole exploratory pass</p>
             <p class="card__desc">A Streamlit app that runs the whole exploratory-analysis lifecycle on an uploaded dataset.</p>
             <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python · Streamlit · Pandas · scikit-learn</b></div>
-            <div class="card__foot"><a class="link" href="https://elsayedelmandoh-automated-eda.hf.space" target="_blank" rel="noopener">Live demo <span>↗</span></a><a class="link" href="https://github.com/elsayedelmandoh/automated_eda" target="_blank" rel="noopener">GitHub <span>↗</span></a></div>
+            <div class="card__foot"><span class="livewith"><a class="link" href="https://elsayedelmandoh-automated-eda.hf.space" target="_blank" rel="noopener">Live demo <span>↗</span></a><span class="card__kind demofl">paused</span></span><a class="link" href="https://github.com/elsayedelmandoh/automated_eda" target="_blank" rel="noopener">GitHub <span>↗</span></a></div>
           </div>
         </article>
 
@@ -1295,7 +1300,7 @@
             <p class="card__sub">The ML lifecycle end to end, without writing code</p>
             <p class="card__desc">A Streamlit app that optimises the ML lifecycle end to end, from data ingest to model export, for non-technical users.</p>
             <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python · Streamlit · scikit-learn</b></div>
-            <div class="card__foot"><a class="link" href="https://elsayedelmandoh-automated-ml.hf.space" target="_blank" rel="noopener">Live demo <span>↗</span></a><a class="link" href="https://github.com/elsayedelmandoh/automated_ml" target="_blank" rel="noopener">GitHub <span>↗</span></a></div>
+            <div class="card__foot"><span class="livewith"><a class="link" href="https://elsayedelmandoh-automated-ml.hf.space" target="_blank" rel="noopener">Live demo <span>↗</span></a><span class="card__kind demofl">paused</span></span><a class="link" href="https://github.com/elsayedelmandoh/automated_ml" target="_blank" rel="noopener">GitHub <span>↗</span></a></div>
           </div>
         </article>
 
@@ -1310,7 +1315,7 @@
             <p class="card__sub">A solution graded against the task it answers</p>
             <p class="card__desc">A Streamlit app that grades a code solution against a task description.</p>
             <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python · Streamlit · LLMs</b></div>
-            <div class="card__foot"><a class="link" href="https://elsayedelmandoh-code-evaluator.hf.space" target="_blank" rel="noopener">Live demo <span>↗</span></a><a class="link" href="https://github.com/elsayedelmandoh/code-evaluator" target="_blank" rel="noopener">GitHub <span>↗</span></a></div>
+            <div class="card__foot"><span class="livewith"><a class="link" href="https://elsayedelmandoh-code-evaluator.hf.space" target="_blank" rel="noopener">Live demo <span>↗</span></a><span class="card__kind demofl">paused</span></span><a class="link" href="https://github.com/elsayedelmandoh/code-evaluator" target="_blank" rel="noopener">GitHub <span>↗</span></a></div>
           </div>
         </article>
 
@@ -1325,7 +1330,7 @@
             <p class="card__sub">A prompt in, a blog post out</p>
             <p class="card__desc">A Streamlit app that writes a blog post from a prompt using open models on Hugging Face.</p>
             <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python · Streamlit · Hugging Face</b></div>
-            <div class="card__foot"><a class="link" href="https://elsayedelmandoh-ai-generated-blog-generator.hf.space" target="_blank" rel="noopener">Live demo <span>↗</span></a><a class="link" href="https://github.com/elsayedelmandoh/AI-Generated-Blog-Generator" target="_blank" rel="noopener">GitHub <span>↗</span></a></div>
+            <div class="card__foot"><span class="livewith"><a class="link" href="https://elsayedelmandoh-ai-generated-blog-generator.hf.space" target="_blank" rel="noopener">Live demo <span>↗</span></a><span class="card__kind demofl">paused</span></span><a class="link" href="https://github.com/elsayedelmandoh/AI-Generated-Blog-Generator" target="_blank" rel="noopener">GitHub <span>↗</span></a></div>
           </div>
         </article>
 
@@ -1358,7 +1363,7 @@
             <p class="card__sub">An Egyptian ID card read from a photo</p>
             <p class="card__desc">A Streamlit app that reads an Egyptian national ID card from a photo and extracts its fields.</p>
             <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python · Streamlit · OCR</b></div>
-            <div class="card__foot"><a class="link" href="https://elsayedelmandoh-national-id-card-recognition.hf.space" target="_blank" rel="noopener">Live demo <span>↗</span></a><a class="link" href="https://github.com/elsayedelmandoh/recognition-id-eru" target="_blank" rel="noopener">GitHub <span>↗</span></a></div>
+            <div class="card__foot"><span class="livewith"><a class="link" href="https://elsayedelmandoh-national-id-card-recognition.hf.space" target="_blank" rel="noopener">Live demo <span>↗</span></a><span class="card__kind demofl">paused</span></span><a class="link" href="https://github.com/elsayedelmandoh/recognition-id-eru" target="_blank" rel="noopener">GitHub <span>↗</span></a></div>
           </div>
         </article>
 
@@ -1373,7 +1378,7 @@
             <p class="card__sub">An organisation's data, visualised and interrogated</p>
             <p class="card__desc">A Streamlit dashboard for visualising and analysing an organisation's data.</p>
             <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python · Streamlit · Pandas</b></div>
-            <div class="card__foot"><a class="link" href="https://elsayedelmandoh-dashboard-electropi.hf.space" target="_blank" rel="noopener">Live demo <span>↗</span></a><a class="link" href="https://github.com/elsayedelmandoh/dashboard_ElectroPI" target="_blank" rel="noopener">GitHub <span>↗</span></a></div>
+            <div class="card__foot"><span class="livewith"><a class="link" href="https://elsayedelmandoh-dashboard-electropi.hf.space" target="_blank" rel="noopener">Live demo <span>↗</span></a><span class="card__kind demofl">paused</span></span><a class="link" href="https://github.com/elsayedelmandoh/dashboard_ElectroPI" target="_blank" rel="noopener">GitHub <span>↗</span></a></div>
           </div>
         </article>
 
@@ -2082,7 +2087,7 @@
             <h3 class="edu__name">Medgenius — 16th UGRF Competition</h3>
             <p class="edu__where">Nile University</p>
             <p class="edu__note">An AI-powered healthcare platform for faster diagnosis, remote consultation and wider patient capacity.</p>
-            <p class="edu__links"><a class="link" href="https://elsayedelmandoh-medgenius.hf.space" target="_blank" rel="noopener">Live demo <span>↗</span></a><a class="link" href="https://github.com/elsayedelmandoh/Medgenius" target="_blank" rel="noopener">Repository <span>↗</span></a></p>
+            <p class="edu__links"><span class="livewith"><a class="link" href="https://elsayedelmandoh-medgenius.hf.space" target="_blank" rel="noopener">Live demo <span>↗</span></a><span class="card__kind demofl">paused</span></span><a class="link" href="https://github.com/elsayedelmandoh/Medgenius" target="_blank" rel="noopener">Repository <span>↗</span></a></p>
           </div>
           
         <aside class="edu__fig"></aside></article>
