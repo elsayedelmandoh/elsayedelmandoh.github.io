@@ -302,7 +302,21 @@
     #projects .card.projrow > .projrow__fig{grid-column:2 !important;grid-row:1 / span 2 !important;}
   }
 
-  #services .svc-split{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:clamp(24px,3.2vw,56px);align-items:start;margin-top:clamp(22px,3vw,40px)}
+  /* ---- skills: four cards in a two-by-two grid, each carrying its own count ---- */
+  #skills .figrow{grid-template-columns:minmax(0,1fr) !important;}
+  #skills .instruments{display:grid !important;grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:22px !important;align-items:start !important;background:none !important;border:0 !important;}
+  #skills .inst{display:block !important;border:1px solid var(--rule-2) !important;padding:20px 22px 18px !important;background:rgb(18,16,12) !important;}
+  #skills .inst > .inst__n,#skills .inst > .inst__name,#skills .inst > .inst__note,#skills .inst > .inst__list,#skills .inst > .inst__foot{grid-column:auto !important;grid-row:auto !important;}
+  #skills .inst > .inst__n{padding:0 !important;margin:0 0 10px !important;}
+  #skills .inst > .inst__name{margin:0 0 8px !important;}
+  #skills .inst > .inst__note{margin:0 0 12px !important;}
+  #skills .inst > .inst__list{margin:0 !important;}
+  .inst__count{margin-left:10px;font-family:var(--font-mono);font-size:var(--fs-micro);letter-spacing:.08em;color:var(--gold);text-transform:none}
+  @media (max-width:860px){
+    #skills .instruments{grid-template-columns:minmax(0,1fr) !important;}
+  }
+
+  #services .svc-split{display:grid;grid-template-columns:minmax(0,1fr);gap:0;align-items:start;margin-top:clamp(22px,3vw,40px)}
   #services .svc-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2.2vw,28px);align-items:start}
   #services .svc-rail{display:grid;align-content:start;position:sticky;top:84px}
   #services .svc-rail .instruments{grid-template-columns:minmax(0,1fr);background:none;border:0;gap:22px}
@@ -327,7 +341,7 @@
   #services .offer__count{font-family:var(--font-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3)}
   #services .offer__count b{color:var(--gold);font-weight:500;font-size:12px}
   #services .offer__count b.none{color:var(--ink-3)}
-  @media (max-width:1100px){#services .svc-split{grid-template-columns:minmax(0,1fr)}#services .svc-pair{grid-template-columns:minmax(0,1fr)}#services .svc-rail{position:static;order:-1}}
+  @media (max-width:860px){#services .svc-pair{grid-template-columns:minmax(0,1fr)}}
   
 
   #skills .inst--lang > .inst__foot{grid-column:2 !important;grid-row:4 !important;margin:0 !important;color:var(--ink-3) !important;font-size:.78rem !important;}
@@ -1580,7 +1594,7 @@
         <h2 class="section__title display">What I can <span class="mark">build</span> for you.</h2>
       </header>
 
-      <div class="svc-split"><div class="svc-pair"><article class="grp"><div class="grp__head"><p class="grp__n">04.1</p><h3 class="grp__name">AI, software &amp; analytics</h3><p class="grp__note">Built, shipped and analysed: retrieval, multimodal, platforms, small tools, KPIs and pipelines.</p></div><div class="grp__offers"><div class="svc__gig">
+      <div class="svc-split"><div class="svc-pair"><article class="grp"><div class="grp__head"><p class="grp__n">04.1</p><h3 class="grp__name">AI, software &amp; analytics</h3><p class="grp__note">Built, shipped and analysed: retrieval, multimodal, platforms, small tools, KPIs and pipelines.</p><p class="grp__note svcgrp__meta">4 delivered</p></div><div class="grp__offers"><div class="svc__gig">
             <p class="svc__gig-label">Freelance gig</p>
             <p class="svc__gig-title">SaaS coaching platform for fitness trainers</p>
             <p class="svc__gig-desc">A subscription coaching platform for fitness trainers. It has owner, coach and client roles, with workout plans, nutrition programs, a video library, subscription management and a bilingual Arabic and English interface.</p>
@@ -1597,7 +1611,7 @@
             <p class="svc__gig-title">Home-visit booking bot for a home-visit nurse business</p>
             <p class="svc__gig-desc">Delivered for Rahab: one engine that replies, books and reminds. It takes the request, checks coverage and price rules, and escalates emergencies. Built on Cloudflare Workers with D1, it answers only from the business's own data and hands off to a human when it should.</p>
             <p class="edu__links"><span class="card__badge">Private repository</span></p>
-          </div></div></article><article class="grp"><div class="grp__head"><p class="grp__n">04.2</p><h3 class="grp__name">Training, writing &amp; career</h3><p class="grp__note">Work done with people: teaching, writing and career.</p></div><div class="grp__offers"><div class="svc__gig">
+          </div></div></article><article class="grp"><div class="grp__head"><p class="grp__n">04.2</p><h3 class="grp__name">Training, writing &amp; career</h3><p class="grp__note">Work done with people: teaching, writing and career.</p><p class="grp__note svcgrp__meta">3 delivered</p></div><div class="grp__offers"><div class="svc__gig">
             <p class="svc__gig-label">Freelance gig</p>
             <p class="svc__gig-title">Python Crash Course - 1:1 Tutoring</p>
             <p class="svc__gig-desc">Paid one-to-one Python tutoring over 16 sessions in July-August 2025: 10 sessions on Python basics, then 6 on a game and a final project. Session material and exercises are in the repo.</p>
@@ -1611,20 +1625,7 @@
             <p class="svc__gig-title">Chinese to Arabic business document translation</p>
             <p class="svc__gig-desc">Sample page from a Chinese-to-Arabic business document translation, parties anonymised. Chinese commercial paperwork translated into Arabic for an Egyptian businessman closing a deal with Chinese partners.</p>
           </div></div></article></div>
-      <aside class="svc-rail"><div class="instruments figrow__inst" data-reveal style="--d: 70ms;">
-            <article class="inst">
-              <p class="inst__n">04.1</p>
-              <h3 class="inst__name">AI, software &amp; analytics</h3>
-              <p class="inst__note">Built, shipped and analysed: retrieval, multimodal, platforms, small tools, KPIs and pipelines.</p>
-              <p class="inst__note svcgrp__meta">4 delivered</p>
-            </article>
-            <article class="inst">
-              <p class="inst__n">04.2</p>
-              <h3 class="inst__name">Training, writing &amp; career</h3>
-              <p class="inst__note">Work done with people: teaching, writing and career.</p>
-              <p class="inst__note svcgrp__meta">3 delivered</p>
-            </article>
-          </div></aside></div>
+</div>
 
       
     </div>
@@ -1646,31 +1647,27 @@
         <div class="figrow__text">
           <div class="instruments figrow__inst" data-reveal style="--d: 70ms;">
                   <article class="inst">
-                    <p class="inst__n">05.1</p>
+                    <p class="inst__n">05.1 <span class="inst__count">20 instruments</span></p>
                     <h3 class="inst__name">Retrieval, LLM systems &amp; NLP</h3>
                     <p class="inst__note">Where most of the research and production work lives. The language the open models are weakest in.</p>
                     <ul class="inst__list"><li>LLMs</li><li>Generative AI</li><li>RAG</li><li>Information Retrieval</li><li>hybrid retrieval</li><li>reranking</li><li>LangChain</li><li>LangGraph</li><li>agents</li><li>LoRA · QLoRA</li><li>custom decoding</li><li>Hugging Face</li><li>bilingual RAG</li><li>Arabic NLP</li><li>ALLaM-7B</li><li>bge-m3</li><li>BM25</li><li>tokenization</li><li>classification</li><li>sentiment</li><li>Text-to-Speech</li><li>evaluation sets</li><li>LLM-as-judge</li></ul>
                   </article>
                   
                   <article class="inst">
-                    <p class="inst__n">05.2</p>
+                    <p class="inst__n">05.2 <span class="inst__count">8 instruments</span></p>
                     <h3 class="inst__name">Modelling</h3>
                     <p class="inst__note">From classical baselines to reinforcement learning.</p>
                     <ul class="inst__list"><li>PyTorch</li><li>TensorFlow</li><li>scikit-learn</li><li>Machine Learning</li><li>Deep Learning</li><li>CNNs</li><li>computer vision</li><li>DQN · PPO · SAC</li><li>Optuna</li><li>problem solving<a class="inst__lc" href="https://leetcode.com/u/elsayedelmandoh7/" target="_blank" rel="noopener">LeetCode <span>↗</span></a><a class="inst__lc" href="https://github.com/elsayedelmandoh/problem-solving-python" target="_blank" rel="noopener">GitHub <span>↗</span></a></li></ul>
                   </article>
                   <article class="inst">
-                    <p class="inst__n">05.3</p>
+                    <p class="inst__n">05.3 <span class="inst__count">15 instruments</span></p>
                     <h3 class="inst__name">Data &amp; delivery</h3>
                     <p class="inst__note">Getting a model out of the notebook and into use.</p>
                     <ul class="inst__list"><li>Python</li><li>SQL</li><li>Data Science</li><li>DuckDB</li><li>Pandas</li><li>FastAPI</li><li>Streamlit</li><li>Docker</li><li>AWS EC2</li><li>AWS EMR</li><li>AWS S3</li><li>ChromaDB</li><li>FAISS</li><li>MySQL</li><li>Git</li><li>Linux</li></ul>
                   </article>
-                <article class="inst inst--lang"><p class="inst__n">05.4</p><h3 class="inst__name">Languages</h3><p class="inst__note">languages in use</p><ul class="inst__list inst__langs"><li><span>Native</span><b>Arabic</b></li><li><span>Professional</span><b>English</b></li><li><span>Basics</span><b>Russian</b></li></ul><p class="inst__note inst__foot">Russian 1 and 2 at the Egyptian Russian University, A+ in both</p></article></div>
+                <article class="inst inst--lang"><p class="inst__n">05.4 <span class="inst__count">3 languages</span></p><h3 class="inst__name">Languages</h3><p class="inst__note">languages in use</p><ul class="inst__list inst__langs"><li><span>Native</span><b>Arabic</b></li><li><span>Professional</span><b>English</b></li><li><span>Basics</span><b>Russian</b></li></ul><p class="inst__note inst__foot">Russian 1 and 2 at the Egyptian Russian University, A+ in both</p></article></div>
         </div>
-        <aside class="figrow__fig">
-        <p class="figcap">Instruments per group</p>
-        <ul class="fchart"><li><span class="fchart__l">05.1 Retrieval, LLM systems &amp; NLP</span><span class="fchart__n">20</span><span class="fchart__bar"><i style="width:100%"></i></span></li><li><span class="fchart__l">05.2 Modelling</span><span class="fchart__n">8</span><span class="fchart__bar"><i style="width:40%"></i></span></li><li><span class="fchart__l">05.3 Data &amp; delivery</span><span class="fchart__n">15</span><span class="fchart__bar"><i style="width:75%"></i></span></li><li><span class="fchart__l">05.4 Languages</span><span class="fchart__n">3</span><span class="fchart__bar"><i style="width:15%"></i></span></li></ul>
-        <p class="figfoot">4 groups · 43 instruments · 3 languages</p>
-      </aside>
+
       </div>
     </div>
   </section>
