@@ -694,7 +694,6 @@
     "من أنت",
     "تعريف",
     "السيد المندوه",
-    "how did you get into ai",
     "how did you get started",
     "how did you start",
     "your path",
@@ -708,7 +707,8 @@
     "إزاي دخلت المجال",
     "ازاي دخلت مجال",
     "Who are you?",
-    "انت مين؟"
+    "انت مين؟",
+    "about yourself"
    ],
    "plates": [
     "Plate 01: Biography"
@@ -723,7 +723,16 @@
     "how did you get into ai",
     "how did you start in ai",
     "your background",
-    "دخلت مجال الذكاء الاصطناعي إزاي؟"
+    "دخلت مجال الذكاء الاصطناعي إزاي؟",
+    "get into ai",
+    "started in ai",
+    "your path",
+    "how did you get into ai",
+    "your path into ai",
+    "دخلت مجال الذكاء الاصطناعي ازاي",
+    "how did you get into ai",
+    "how did you get into ai",
+    "how did you get into ai"
    ],
    "plates": [
     "Plate 01: Biography"
@@ -755,7 +764,10 @@
     "شهاداتك",
     "تعليمك",
     "What did you study?",
-    "درست إيه؟"
+    "درست إيه؟",
+    "educational background",
+    "your studies",
+    "academic background"
    ],
    "plates": [
     "Plate 06: Education"
@@ -780,7 +792,11 @@
     "الدراسات العليا",
     "master's degree",
     "What was your master's thesis about?",
-    "رسالة الماجستير كانت عن إيه؟"
+    "رسالة الماجستير كانت عن إيه؟",
+    "your thesis",
+    "master thesis",
+    "msc thesis",
+    "الرسالة بتاعتك عن ايه"
    ],
    "plates": [
     "Plate 06: Education"
@@ -805,7 +821,9 @@
     "ورقة بحثية",
     "أبحاث",
     "What have you published?",
-    "نشرت إيه؟"
+    "نشرت إيه؟",
+    "published paper",
+    "what did you publish"
    ],
    "plates": [
     "Plate 06: Education"
@@ -859,7 +877,10 @@
     "what are you doing now",
     "current role",
     "where do you work now",
-    "بتشتغل في إيه دلوقتي؟"
+    "بتشتغل في إيه دلوقتي؟",
+    "doing now",
+    "current job",
+    "دلوقتي"
    ],
    "plates": [
     "Plate 02: Work"
@@ -875,7 +896,10 @@
     "where do you live",
     "your location",
     "where in egypt",
-    "ساكن فين؟"
+    "ساكن فين؟",
+    "which city",
+    "ساكن فين",
+    "what city are you in"
    ],
    "plates": [
     "Plate 12: Contact"
@@ -897,7 +921,11 @@
     "استرجاع هجين",
     "rag عربي",
     "What's the project you'd show first?",
-    "أول مشروع هتوريني إيه؟"
+    "أول مشروع هتوريني إيه؟",
+    "best project",
+    "show first",
+    "arabic hybrid rag",
+    "افضل مشروع"
    ],
    "plates": [
     "Plate 03: Projects"
@@ -913,7 +941,10 @@
     "egyptian dialect agent",
     "arabic speech",
     "tts",
-    "عملت حاجة بالصوت؟"
+    "عملت حاجة بالصوت؟",
+    "speech",
+    "بوت صوتي",
+    "have you built anything with voice"
    ],
    "plates": [
     "Plate 03: Projects"
@@ -934,7 +965,9 @@
     "new capital",
     "urban development",
     "What is SpaceEye GeoAI?",
-    "SpaceEye GeoAI إيه هو؟"
+    "SpaceEye GeoAI إيه هو؟",
+    "space eye",
+    "سبيس اي"
    ],
    "plates": [
     "Plate 03: Projects"
@@ -950,7 +983,10 @@
     "atari",
     "dqn",
     "ppo",
-    "شغل التعلم المعزز إيه؟"
+    "شغل التعلم المعزز إيه؟",
+    "rl work",
+    "rl projects",
+    "تعلم معزز"
    ],
    "plates": [
     "Plate 03: Projects"
@@ -965,7 +1001,8 @@
     "horus",
     "threat detection",
     "red team blue team",
-    "Horus إيه؟"
+    "Horus إيه؟",
+    "هورس"
    ],
    "plates": [
     "Plate 03: Projects"
@@ -980,7 +1017,9 @@
     "russ",
     "offline rag tutor",
     "course material rag",
-    "RUSS إيه؟"
+    "RUSS إيه؟",
+    "offline tutor",
+    "راس"
    ],
    "plates": [
     "Plate 03: Projects"
@@ -996,7 +1035,12 @@
     "cloud deployment",
     "aws deployment",
     "ec2",
-    "نشرت حاجة على الكلاود؟"
+    "نشرت حاجة على الكلاود؟",
+    "deployed to production",
+    "deployment experience",
+    "have you deployed anything to the cloud",
+    "did you deploy to aws",
+    "نشرت على السحابة"
    ],
    "plates": [
     "Plate 03: Projects"
@@ -1012,7 +1056,11 @@
     "github",
     "your repositories",
     "source code",
-    "أشوف كودك فين؟"
+    "أشوف كودك فين؟",
+    "github profile",
+    "your repos",
+    "code samples",
+    "الكود بتاعك فين"
    ],
    "plates": [
     "Plate 03: Projects"
@@ -1036,7 +1084,12 @@
     "تكنولوجي",
     "أدوات",
     "What's your stack?",
-    "الـ stack بتاعك إيه؟"
+    "الـ stack بتاعك إيه؟",
+    "your stack",
+    "tools you use",
+    "skills and tools",
+    "what tools do you use",
+    "بتشتغل بايه"
    ],
    "plates": [
     "Plate 05: Skills"
@@ -1052,7 +1105,11 @@
     "do you work with rag",
     "llm experience",
     "retrieval",
-    "بتشتغل على LLMs وRAG؟"
+    "بتشتغل على LLMs وRAG؟",
+    "llms and rag",
+    "llm work",
+    "rag systems",
+    "بتشتغل على LLMs وRAG"
    ],
    "plates": [
     "Plate 05: Skills"
@@ -1067,7 +1124,10 @@
     "computer vision",
     "do you do computer vision",
     "image models",
-    "بتشتغل رؤية حاسوبية وتعلم معزز؟"
+    "بتشتغل رؤية حاسوبية وتعلم معزز؟",
+    "vision models",
+    "cv projects",
+    "كمبيوتر فيجن"
    ],
    "plates": [
     "Plate 05: Skills"
@@ -1083,7 +1143,9 @@
     "spark",
     "duckdb",
     "pipelines",
-    "بتستخدم إيه في هندسة البيانات؟"
+    "بتستخدم إيه في هندسة البيانات؟",
+    "data pipelines",
+    "هندسة البيانات"
    ],
    "plates": [
     "Plate 05: Skills"
@@ -1108,7 +1170,11 @@
     "الفرنساوي",
     "بيتكلم",
     "What languages do you speak?",
-    "بتتكلم إيه من لغات؟"
+    "بتتكلم إيه من لغات؟",
+    "languages you speak",
+    "spoken languages",
+    "عربي وانجليزي",
+    "your language skills"
    ],
    "plates": [
     "Plate 05: Skills"
@@ -1123,7 +1189,9 @@
     "langchain",
     "langgraph",
     "orchestration",
-    "بتستخدم LangChain وLangGraph؟"
+    "بتستخدم LangChain وLangGraph؟",
+    "langgraph experience",
+    "لانج تشين"
    ],
    "plates": [
     "Plate 05: Skills"
@@ -1138,7 +1206,10 @@
     "aws certification",
     "cloud certification",
     "aws certified",
-    "عندك شهادات كلاود؟"
+    "عندك شهادات كلاود؟",
+    "any cloud certifications",
+    "aws certificate",
+    "شهادة aws"
    ],
    "plates": [
     "Plate 07: Certificates"
@@ -1160,7 +1231,12 @@
     "شغل حر",
     "عملاء",
     "What can you build for me?",
-    "تقدر تبنيلي إيه؟"
+    "تقدر تبنيلي إيه؟",
+    "what can you build",
+    "what do you offer",
+    "your services",
+    "خدماتك",
+    "what do you do"
    ],
    "plates": [
     "Plate 04: Services"
@@ -1175,7 +1251,12 @@
     "rag for a business",
     "rag chatbot for my store",
     "rag for ecommerce",
-    "عملت RAG لبيزنس حقيقي؟"
+    "عملت RAG لبيزنس حقيقي؟",
+    "rag for a company",
+    "rag in production",
+    "have you built rag for a real business",
+    "rag chatbot for a store",
+    "عملت rag لشركة"
    ],
    "plates": [
     "Plate 04: Services"
@@ -1190,7 +1271,9 @@
     "booking bot",
     "appointment bot",
     "automation for a small business",
-    "تقدر تبني بوت حجز لبيزنس صغير؟"
+    "تقدر تبني بوت حجز لبيزنس صغير؟",
+    "booking automation",
+    "بوت حجز"
    ],
    "plates": [
     "Plate 04: Services"
@@ -1205,7 +1288,11 @@
     "saas platform",
     "build a saas",
     "subscription platform",
-    "بتبني منصات SaaS؟"
+    "بتبني منصات SaaS؟",
+    "saas product",
+    "do you build saas platforms",
+    "saas experience",
+    "منصة ساس"
    ],
    "plates": [
     "Plate 04: Services"
@@ -1228,7 +1315,10 @@
     "teaching experience",
     "درّست",
     "Do you teach or tutor?",
-    "بتدرّس أو بتدّي دروس؟"
+    "بتدرّس أو بتدّي دروس؟",
+    "do you teach",
+    "tutoring",
+    "do you tutor"
    ],
    "plates": [
     "Plate 04: Services"
@@ -1244,7 +1334,9 @@
     "translate chinese",
     "cv writing",
     "write my cv",
-    "بتكتب وتترجم؟"
+    "بتكتب وتترجم؟",
+    "write and translate",
+    "بتترجم"
    ],
    "plates": [
     "Plate 04: Services"
@@ -1260,7 +1352,11 @@
     "dashboards",
     "reporting",
     "data analysis",
-    "بتعمل جانب البيانات والتقارير؟"
+    "بتعمل جانب البيانات والتقارير؟",
+    "data and reporting",
+    "kpis",
+    "reporting side",
+    "تقارير ولوحات"
    ],
    "plates": [
     "Plate 04: Services"
@@ -1275,7 +1371,12 @@
     "how do i start a project",
     "work with you",
     "hire you for a project",
-    "أبدأ مشروع معاك إزاي؟"
+    "أبدأ مشروع معاك إزاي؟",
+    "start a project",
+    "work together",
+    "hire you",
+    "ابدأ معاك",
+    "ابدأ مشروع معاك ازاي"
    ],
    "plates": [
     "Plate 12: Contact"
@@ -1291,7 +1392,11 @@
     "full time job",
     "open to a job",
     "employment",
-    "بتقبل شغل full-time؟"
+    "بتقبل شغل full-time؟",
+    "permanent role",
+    "are you open to full-time roles",
+    "full time position",
+    "وظيفة فُل تايم"
    ],
    "plates": [
     "Plate 12: Contact"
@@ -1314,12 +1419,15 @@
     "open to work",
     "looking for work",
     "متاح",
-    "متاح للشغل",
     "امتى تبدأ",
     "فاضي",
     "بتدور على شغل",
     "What's your notice period, or when could you start?",
-    "فترة الإخطار عندك كام، أو تبدأ امتى؟"
+    "فترة الإخطار عندك كام، أو تبدأ امتى؟",
+    "start working",
+    "when could you start",
+    "how soon can you start",
+    "امتى تقدر تبدأ"
    ],
    "ar": "مش بحدد مواعيد بدء هنا. ابعتلي على elsayedelmandoh7@gmail.com وهنتفق على التوقيت هناك.",
    "en": "I don't settle start dates here. Mail me at elsayedelmandoh7@gmail.com and we'll work out the timing there."
@@ -1352,7 +1460,13 @@
     "يومية",
     "أجر",
     "What do you charge?",
-    "بتاخد كام؟"
+    "بتاخد كام؟",
+    "your rate",
+    "rate card",
+    "salary expectation",
+    "سعرك كام",
+    "بتاخد كام",
+    "السعر كام"
    ],
    "ar": "مش بحدد أسعار على الموقع، ومبحبش أحط رقم من غير السياق. ابعتلي على elsayedelmandoh7@gmail.com واكتب فكرتك.",
    "en": "I don't quote rates or fees on the site, and I'd rather not put a number where it can't carry the context. Mail me at elsayedelmandoh7@gmail.com with what you have in mind."
@@ -1377,7 +1491,12 @@
     "تأشيرة",
     "شغل بره",
     "Would you relocate?",
-    "ممكن تنتقل؟"
+    "ممكن تنتقل؟",
+    "relocation",
+    "relocate abroad",
+    "move abroad",
+    "visa sponsorship",
+    "ممكن تنتقل"
    ],
    "plates": [
     "Plate 12: Contact"
@@ -1389,10 +1508,12 @@
    "id": "qa-call",
    "phrases": [
     "Can we book a call?",
-    "contract work",
-    "freelance availability",
-    "consulting engagement",
-    "نقدر نحدد مكالمة؟"
+    "نقدر نحدد مكالمة؟",
+    "book a call",
+    "schedule a call",
+    "meeting",
+    "set up a meeting",
+    "مكالمة"
    ],
    "plates": [
     "Plate 12: Contact"
@@ -1404,10 +1525,13 @@
    "id": "qa-contract",
    "phrases": [
     "Are you free for contract work?",
-    "book a call",
-    "schedule a call",
-    "meeting",
-    "متاح لشغل بعقد؟"
+    "متاح لشغل بعقد؟",
+    "contract work",
+    "freelance availability",
+    "consulting engagement",
+    "freelance contract",
+    "شغل بعقد",
+    "do you take contracts"
    ],
    "plates": [
     "Plate 12: Contact"
@@ -1422,7 +1546,11 @@
     "download your cv",
     "resume",
     "cv pdf",
-    "أنزّل الـ CV بتاعك؟"
+    "أنزّل الـ CV بتاعك؟",
+    "download cv",
+    "your resume",
+    "السي في",
+    "where is your cv"
    ],
    "plates": [
     "Plate 12: Contact"
@@ -1439,12 +1567,12 @@
     "الفرق بين الموديل والوكيل",
     "llm ولا agent",
     "difference between an llm and an agent",
-    "what is an agent",
     "agent vs llm",
     "difference between a model and an agent",
     "llm and an agent difference",
     "What's the difference between an LLM and an agent?",
-    "الفرق بين LLM والوكيل إيه؟"
+    "الفرق بين LLM والوكيل إيه؟",
+    "الفرق بين llm والوكيل"
    ],
    "plates": [],
    "general": true,
@@ -1469,7 +1597,9 @@
     "finetuning",
     "fine-tuning",
     "RAG or fine-tuning?",
-    "أعمل RAG ولا fine-tuning؟"
+    "أعمل RAG ولا fine-tuning؟",
+    "fine-tune or rag",
+    "should i fine-tune or use rag"
    ],
    "plates": [],
    "general": true,
@@ -1485,7 +1615,8 @@
     "ايه هي embeddings",
     "الـ embedding يعني ايه",
     "What are embeddings?",
-    "الـ embeddings إيه؟"
+    "الـ embeddings إيه؟",
+    "embeddings"
    ],
    "plates": [],
    "general": true,
@@ -1501,7 +1632,11 @@
     "ايه هو التكميم",
     "quantization يعني ايه",
     "What is quantization?",
-    "التكميم (quantization) إيه؟"
+    "التكميم (quantization) إيه؟",
+    "quantization",
+    "4-bit",
+    "quantized",
+    "التكميم ايه"
    ],
    "plates": [],
    "general": true,
@@ -1517,7 +1652,10 @@
     "ايه هو lora",
     "التدريب بـ lora",
     "What is LoRA?",
-    "الـ LoRA إيه؟"
+    "الـ LoRA إيه؟",
+    "lora",
+    "low-rank adaptation",
+    "لورا ايه"
    ],
    "plates": [],
    "general": true,
@@ -1533,7 +1671,8 @@
     "ليه الموديل بيهلوس",
     "الهلاوس",
     "Why do models hallucinate?",
-    "الموديلات بتخترع ليه؟"
+    "الموديلات بتخترع ليه؟",
+    "hallucinate"
    ],
    "plates": [],
    "general": true,
@@ -1549,7 +1688,10 @@
     "بتقييم rag ازاي",
     "مقاييس التقييم",
     "How do you evaluate a RAG system?",
-    "بتقيّم نظام RAG إزاي؟"
+    "بتقيّم نظام RAG إزاي؟",
+    "evaluate a rag",
+    "recall@k",
+    "ازاي تقيم rag"
    ],
    "plates": [],
    "general": true,
@@ -1567,7 +1709,10 @@
     "عندك كام سنة",
     "عمرك كام",
     "سنة ميلادك",
-    "امتى اتولدت"
+    "امتى اتولدت",
+    "how old",
+    "born",
+    "كام سنة عندك"
    ],
    "plates": [
     "Plate 01: Biography"
@@ -1583,7 +1728,8 @@
     "production systems",
     "production ml",
     "إلكترو",
-    "الشركة الأولى"
+    "الشركة الأولى",
+    "اشتغلت ايه في اليكترو باي"
    ],
    "plates": [
     "Plate 02: Work",
@@ -1623,7 +1769,10 @@
     "linkedup",
     "بكالوريوس",
     "الجامعة المصرية الروسية",
-    "مشروع التخرج"
+    "مشروع التخرج",
+    "bachelor degree",
+    "bachelors degree",
+    "undergraduate degree"
    ],
    "plates": [
     "Plate 06: Education"
@@ -1649,7 +1798,9 @@
     "what have you made",
     "بنت ايه",
     "عملت ايه",
-    "مشاريعك"
+    "مشاريعك",
+    "your work",
+    "featured projects"
    ],
    "plates": [
     "Plate 03: Projects"
@@ -1669,7 +1820,11 @@
     "مسابقات",
     "هاكاثون",
     "إنجازات",
-    "hackathons"
+    "hackathons",
+    "competitions won",
+    "hackathon wins",
+    "what have you won",
+    "عندك جايزة"
    ],
    "plates": [
     "Plate 09: Awards"
@@ -1686,7 +1841,10 @@
     "credly",
     "شهادات",
     "كورسات",
-    "معتمدة"
+    "معتمدة",
+    "certifications list",
+    "certified in",
+    "شهاداتك"
    ],
    "plates": [
     "Plate 07: Certificates"
@@ -1717,7 +1875,13 @@
     "رقمه",
     "github",
     "كيف اتواصل",
-    "سيرة ذاتية"
+    "سيرة ذاتية",
+    "reach you",
+    "contact details",
+    "your email address",
+    "phone number",
+    "ايميلك",
+    "ازاي اوصلك"
    ],
    "plates": [
     "Plate 12: Contact"
@@ -1733,7 +1897,6 @@
     "open to work",
     "looking for a role",
     "relocate",
-    "relocation",
     "remote work",
     "notice period",
     "start date",
@@ -1755,7 +1918,16 @@
     "هل انت متاح للشغل",
     "متاح للشغل اونسايت ولا ريموت",
     "متاح اونسايت في مصر او ريموت",
-    "هل متاح للعمل"
+    "هل متاح للعمل",
+    "open to remote",
+    "open for work",
+    "متاح للعمل",
+    "are you open to work",
+    "are you looking for a job",
+    "متاح للشغل",
+    "متاح للشغل",
+    "متاح للشغل",
+    "متاح للشغل"
    ],
    "plates": [
     "Plate 12: Contact",
@@ -1785,7 +1957,11 @@
     "جيم",
     "قراءة",
     "كورة",
-    "بيحب"
+    "بيحب",
+    "outside work",
+    "اهتماماتك",
+    "what do you do in your free time",
+    "بتعمل ايه في وقتك"
    ],
    "plates": [
     "Plate 10: Hobbies"
@@ -1802,7 +1978,9 @@
     "what do people say",
     "توصية",
     "توصيات",
-    "بيقولوا عنه"
+    "بيقولوا عنه",
+    "recommendation letter",
+    "what do others say about you"
    ],
    "plates": [
     "Plate 11: Recommendations"
@@ -1822,7 +2000,12 @@
     "مميزاته",
     "نقاط قوته",
     "لماذا اوظفك",
-    "ليه اوظفك"
+    "ليه اوظفك",
+    "why hire you",
+    "good hire",
+    "نوظفك ليه",
+    "why you",
+    "ليه نوظفك"
    ],
    "plates": [
     "Plate 01: Biography",
@@ -1848,7 +2031,10 @@
     "is this ai",
     "who am i talking to",
     "انت بوت",
-    "ده بوت"
+    "ده بوت",
+    "this assistant",
+    "this chat",
+    "الاسيستنت"
    ],
    "plates": [],
    "en": "This is the assistant on my site. It answers in my voice, from the twelve plates here, and from general AI knowledge when the question is about the field rather than about me. When it doesn't know something it says so instead of guessing, and nothing you type is stored.",
@@ -1868,7 +2054,13 @@
     "mlops",
     "سحابة",
     "كلاود",
-    "ديفOps"
+    "ديفOps",
+    "cloud platforms",
+    "aws experience",
+    "cloud delivery",
+    "what is your cloud experience",
+    "cloud skills",
+    "خبرتك في الكلاود"
    ],
    "plates": [
     "Plate 05: Skills",
@@ -1886,7 +2078,12 @@
     "define agent",
     "ايه هو الوكيل",
     "يعني ايه agent",
-    "الوكيل الذكي"
+    "الوكيل الذكي",
+    "ai agent",
+    "what is an agent",
+    "what is an agent",
+    "what is an agent",
+    "what is an agent"
    ],
    "plates": [],
    "general": true,
@@ -1901,7 +2098,8 @@
     "chromadb",
     "pgvector",
     "قاعدة بيانات متجهات",
-    "فهرس المتجهات"
+    "فهرس المتجهات",
+    "vector index"
    ],
    "plates": [],
    "general": true,
