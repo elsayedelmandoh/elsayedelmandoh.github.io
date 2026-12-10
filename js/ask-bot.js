@@ -266,8 +266,11 @@
   // that the site cannot answer. Nothing here claims anything about him that
   // the site does not already say.
 
+  // "Who are you" is not here on purpose: that is a question about him, and the
+  // biography entry answers it properly. Only questions about the bot itself,
+  // its name and how it works land in the short identity line.
   var META_EN = [
-    /\b(who|what) (are|r|is) (you|u)\b/,
+    /\bwhat (are|r|is) (you|u)\b/,
     /\bwho r u\b/,
     /\bare you (a |an |the )?(bot|robot|ai|human|real|person|assistant|chatbot|chatgpt|gemini|gpt)\b/,
     /\bwhat (can|do) you do\b/,
@@ -278,8 +281,7 @@
   ];
 
   var META_AR = [
-    /(انت|انتي) (مين|ايه)/,
-    /مين (انت|انتي)/,
+    /(انت|انتي) (ايه|إيه)(\s|$)/,
     /انت (بوت|روبوت|ذكاء|مساعد|برنامج|شات)/,
     /بتعمل (ايه)/,
     /مين (عملك|بناك|صنعك|طورك)/,
