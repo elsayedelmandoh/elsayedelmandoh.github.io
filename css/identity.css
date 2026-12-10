@@ -98,16 +98,9 @@ body {
   margin: 0;
   padding-left: var(--margin-w);
   background-color: var(--paper);
-  background-image:
-    linear-gradient(var(--grid) 1px, transparent 1px),
-    linear-gradient(90deg, var(--grid) 1px, transparent 1px),
-    linear-gradient(var(--grid-2) 1px, transparent 1px),
-    linear-gradient(90deg, var(--grid-2) 1px, transparent 1px);
-  background-size:
-    var(--s5) var(--s5),
-    var(--s5) var(--s5),
-    120px 120px,
-    120px 120px;
+  /* No page grid: the sheet is plain paper. Every rule on the page is a real
+     border or accent now, so nothing in the background can read as one. */
+  background-image: none;
   color: var(--ink);
   font-family: var(--font-body);
   font-size: var(--fs-body);
