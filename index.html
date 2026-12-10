@@ -34,7 +34,7 @@
 <!-- stylesheet version: the ?v= value is the first 10 hex characters of sha256(css/identity.css),
      so any CSS edit changes the URL. Recompute after editing the CSS with:
      sha256sum css/identity.css | cut -c1-10 -->
-<link rel="stylesheet" href="css/identity.css?v=854dc07c8e">
+<link rel="stylesheet" href="css/identity.css?v=86a18c57ef">
 <link rel="stylesheet" href="css/ask-bot.css?v=1">
 
 <script>
@@ -244,11 +244,13 @@
 
   /* ---- shared row template: the date/mark line sits above the entry at every width,
      and only the right-hand figure column keeps a column of its own ---- */
-  #projects .card.projrow{display:grid !important;grid-template-columns:minmax(0,1fr) !important;column-gap:0 !important;row-gap:6px !important;align-items:start !important;padding:20px 0 !important;border-bottom:1px solid var(--rule) !important;}
-  #projects .card.projrow--fig{grid-template-columns:minmax(0,1fr) 340px !important;column-gap:30px !important;}
+  #projects .card.projrow{display:grid !important;grid-template-columns:minmax(0,1fr) minmax(0,280px) !important;column-gap:clamp(20px,2.6vw,44px) !important;row-gap:6px !important;align-items:start !important;padding:20px 0 !important;border-bottom:1px solid var(--rule) !important;}
+  #projects .card.projrow--fig{grid-template-columns:minmax(0,1fr) minmax(0,280px) !important;}
   #projects .card.projrow > .card__meta{grid-column:1 !important;grid-row:1 !important;display:flex !important;flex-direction:row !important;flex-wrap:wrap !important;align-items:baseline !important;gap:10px !important;}
   #projects .card.projrow > .card__body{grid-column:1 !important;grid-row:2 !important;min-width:0 !important;}
-  #projects .card.projrow > .projrow__fig{grid-column:2 !important;grid-row:1 / span 2 !important;align-self:start !important;min-width:0 !important;}
+  #projects .card.projrow > .projrow__fig{grid-column:2 !important;grid-row:1 / span 2 !important;align-self:start !important;min-width:0 !important;display:grid !important;gap:12px !important;align-content:start !important;}
+  #projects .card.projrow > .projrow__slot{grid-column:2 !important;grid-row:1 / span 2 !important;align-self:start !important;width:100% !important;aspect-ratio:16/9 !important;}
+  #projects .projrow__fig .spec--plate{max-width:none !important;width:100% !important;}
   #projects .card.projrow > .projrow__fig figure{width:100% !important;margin:0 !important;}
   #projects .card.projrow > .projrow__fig img,#projects .card.projrow > .projrow__fig video{width:100% !important;height:auto !important;display:block !important;}
 /* ---- certificates ---- */
@@ -296,13 +298,14 @@
     #projects .card.projrow,#projects .card.projrow--fig,.demorow,
     #certificates .edu--certs .edu__row,#education .edu__row,#skills .inst,#work .tl-item{grid-template-columns:1fr !important;row-gap:10px !important;}
     #projects .card.projrow > .card__meta{flex-direction:row !important;flex-wrap:wrap !important;gap:10px !important;}
-    #projects .card.projrow > .card__body,#projects .card.projrow > .projrow__fig,
+    #projects .card.projrow > .card__body,#projects .card.projrow > .projrow__fig,#projects .card.projrow > .projrow__slot,
     .demorow__k,.demorow__body,.demorow__fig,
     #certificates .edu--certs .edu__row > .rows__meta,#certificates .edu--certs .edu__row > div:not(.rows__meta),#certificates .edu--certs .edu__row > .edu__thumb,
     #education .edu__row > div,#education .edu__row > .edu__year,
     #skills .inst > .inst__n,#skills .inst > .inst__name,#skills .inst > .inst__note,#skills .inst > .inst__list{grid-column:1 !important;grid-row:auto !important;}
     #certificates .edu--certs .edu__row > .rows__meta{flex-direction:row !important;flex-wrap:wrap !important;}
     #certificates .edu--certs .edu__row > .edu__thumb{max-width:100% !important;}
+    #projects .card.projrow > .projrow__slot{display:none !important;}
     #volunteering .edu__row,#awards .edu--certs .edu__row{grid-template-columns:1fr !important;row-gap:10px !important;}
     #volunteering .edu__row > .edu__grade,
     #awards .edu--certs .edu__row > .edu__meta,
@@ -1052,7 +1055,7 @@
               <span class="mono spec__fig">Fig. 01</span>
               <span class="mono">hybrid-rag — query path</span>
             </div>
-            <svg class="spec__svg" viewBox="0 0 340 302" role="img" aria-label="Diagram: a query goes to BM25 and dense retrieval, both are fused with RRF, reranked, checked by an abstain gate, then answered by ALLaM-7B in 4-bit with numbered citations; if the corpus is silent the gate returns no answer.">
+            <button class="spec__btn spec__btn--svg" type="button" data-svg-full data-svg-title="Fig. 01 &middot; arabic-hybrid-rag &middot; the query path" aria-label="Fig. 01, arabic-hybrid-rag, the query path, opens larger view"><svg class="spec__svg" viewBox="0 0 340 302" role="img" aria-label="Diagram: a query goes to BM25 and dense retrieval, both are fused with RRF, reranked, checked by an abstain gate, then answered by ALLaM-7B in 4-bit with numbered citations; if the corpus is silent the gate returns no answer.">
               <defs>
                 <marker id="ar" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="6" markerHeight="6" orient="auto">
                   <path d="M0 0 L8 4 L0 8 z" fill="currentColor"></path>
@@ -1094,7 +1097,7 @@
 
               <path class="flow" d="M170 262 V276" marker-end="url(#ar)"></path>
               <text x="170" y="294" text-anchor="middle">answer + numbered citations</text>
-            </svg>
+            </svg></button>
             <figcaption class="spec__cap">
               <span class="mono">4-bit · free T4 notebook</span>
               <span class="mono">abstains when the corpus is silent</span>
@@ -1120,7 +1123,7 @@
               <span class="mono spec__fig">Fig. 09</span>
               <span class="mono">offered load</span>
             </div>
-            <img class="spec__shot" src="img/2-rate-limiter-benchmark.png" alt="Measured chart: 300 requests per second offered against a 100 per second limit for ten seconds; policy A, the sliding window, bursts once a second and is refused in between, while policy B, the token bucket, admits a full bucket at the start and then holds flat at 100 per second" width="1600" height="900" loading="lazy" decoding="async">
+            <button class="spec__btn" type="button" data-cert-full="img/2-rate-limiter-benchmark.png" data-cert-title="Fig. 09 &middot; Rate Limiter &middot; offered load against the limit" aria-label="Fig. 09, Rate Limiter, offered load against the limit, opens larger view"><img class="spec__shot" src="img/2-rate-limiter-benchmark.png" alt="Measured chart: 300 requests per second offered against a 100 per second limit for ten seconds; policy A, the sliding window, bursts once a second and is refused in between, while policy B, the token bucket, admits a full bucket at the start and then holds flat at 100 per second" width="1600" height="900" loading="lazy" decoding="async"></button>
             <figcaption class="spec__cap">
               <span class="mono">measured, not drawn · 300/s offered, 100/s limit</span>
               <span class="mono">A bursts a second, B holds flat</span>
@@ -1149,7 +1152,7 @@
               <span class="mono spec__fig">Fig. 02</span>
               <span class="mono">dialect-agent — one spoken turn</span>
             </div>
-            <svg class="spec__svg" viewBox="0 0 340 296" role="img" aria-label="Diagram: a recorded Egyptian Arabic question goes to faster-whisper on the CPU, the text goes to a Jais-3-7B agent loop that may call one of three local tools, the answer goes to tiny-voca, and a spoken dialect answer comes out; a tool that finds nothing is reported instead of invented.">
+            <button class="spec__btn spec__btn--svg" type="button" data-svg-full data-svg-title="Fig. 02 &middot; egyptian-dialect-agent &middot; one spoken turn" aria-label="Fig. 02, egyptian-dialect-agent, one spoken turn, opens larger view"><svg class="spec__svg" viewBox="0 0 340 296" role="img" aria-label="Diagram: a recorded Egyptian Arabic question goes to faster-whisper on the CPU, the text goes to a Jais-3-7B agent loop that may call one of three local tools, the answer goes to tiny-voca, and a spoken dialect answer comes out; a tool that finds nothing is reported instead of invented.">
               <defs>
                 <marker id="ar2" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="6" markerHeight="6" orient="auto">
                   <path d="M0 0 L8 4 L0 8 z" fill="currentColor"></path>
@@ -1178,7 +1181,7 @@
 
               <path class="flow" d="M170 248 V270" marker-end="url(#ar2)"></path>
               <text x="170" y="286" text-anchor="middle">spoken answer, in dialect</text>
-            </svg>
+            </svg></button>
             <figcaption class="spec__cap">
               <span class="mono">2 vCPU · no GPU · no API key</span>
               <span class="mono">134 s for one spoken turn</span>
@@ -1206,7 +1209,7 @@
               <span class="mono spec__fig">Fig. 03</span>
               <span class="mono">tiny-voca — text to audio</span>
             </div>
-            <svg class="spec__svg" viewBox="0 0 340 296" role="img" aria-label="Diagram: Arabic text with English words inside it goes through the model's front end, CATT diacritization for Arabic and dizione for English, sentence by sentence into the ONNX graph, which returns 24 kHz audio with its timings.">
+            <button class="spec__btn spec__btn--svg" type="button" data-svg-full data-svg-title="Fig. 03 &middot; egyptian-tts-tiny-voca &middot; text to audio" aria-label="Fig. 03, egyptian-tts-tiny-voca, text to audio, opens larger view"><svg class="spec__svg" viewBox="0 0 340 296" role="img" aria-label="Diagram: Arabic text with English words inside it goes through the model's front end, CATT diacritization for Arabic and dizione for English, sentence by sentence into the ONNX graph, which returns 24 kHz audio with its timings.">
               <defs>
                 <marker id="ar3" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="6" markerHeight="6" orient="auto">
                   <path d="M0 0 L8 4 L0 8 z" fill="currentColor"></path>
@@ -1235,7 +1238,7 @@
 
               <text class="tiny" x="170" y="266" text-anchor="middle">first audio 0.27 s on a 4-sentence paragraph</text>
               <text x="170" y="286" text-anchor="middle">5.5x to 15x real time, one core</text>
-            </svg>
+            </svg></button>
             <figcaption class="spec__cap">
               <span class="mono">1 core · 18 MB of weights</span>
               <span class="mono">offline after the first run</span>
@@ -1243,7 +1246,7 @@
           </figure>
 <figure class="spec spec--plate" data-reveal>
 <div class="spec__head"><span class="mono spec__fig">Fig. 04</span><span class="mono">egyptian-tts-tiny-voca</span></div>
-<img class="spec__shot" src="img/demo-egyptian-tts.jpg" alt="Space preview: Egyptian Arabic and English text, the synthesised audio and its timings" width="480" height="300" loading="lazy" decoding="async">
+<button class="spec__btn" type="button" data-cert-full="img/demo-egyptian-tts.jpg" data-cert-title="Fig. 04 &middot; egyptian-tts-tiny-voca &middot; the Space, text in and audio out" aria-label="Fig. 04, egyptian-tts-tiny-voca, the Space, text in and audio out, opens larger view"><img class="spec__shot" src="img/demo-egyptian-tts.jpg" alt="Space preview: Egyptian Arabic and English text, the synthesised audio and its timings" width="480" height="300" loading="lazy" decoding="async"></button>
 </figure></div></article>
 
         <article class="card projrow projrow--fig" data-reveal style="--d: 0ms;">
@@ -1260,7 +1263,7 @@
             
             <div class="card__foot"><a class="link" href="https://www.linkedin.com/feed/update/urn:li:activity:7438317665930067968/" target="_blank" rel="noopener">LinkedIn post <span>↗</span></a><a class="link" href="https://github.com/elsayedelmandoh/russ-rag-based-tutor-for-specific-subjects-genai-queens" target="_blank" rel="noopener">GitHub <span>↗</span></a></div>
           </div>
-        <div class="projrow__fig"><figure class="film__thumb">
+        <div class="projrow__fig"><figure class="film__thumb tl__film">
     <button class="edu__thumb video__thumb" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/mqHl5ZlkXpo?autoplay=1&amp;rel=0" data-video-title="Recorded demo - RUSS" aria-label="Play: Recorded demo - RUSS">
       <img src="https://github.com/user-attachments/assets/33daa933-1499-48bd-b319-57756d3d611c" alt="The RUSS recorded demo" width="1280" height="618" loading="lazy" decoding="async">
     </button>
@@ -1280,6 +1283,7 @@
             <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>PyTorch · DQN · PPO · DiscreteSAC · Gymnasium</b></div>
             <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/atari-rl-benchmarking" target="_blank" rel="noopener">GitHub <span>↗</span></a></div>
           </div>
+                  <div class="projrow__slot" aria-hidden="true"></div>
         </article>
 
         <article class="card projrow projrow--fig" data-reveal style="--d: 0ms;">
@@ -1296,7 +1300,7 @@
             
             <div class="card__foot"><a class="link" href="https://www.linkedin.com/posts/elsayed-elmandoh-b5849a1b8_is-traditionalmachine-learning-still-alive-ugcPost-7437441767228112896-pndl/" target="_blank" rel="noopener">LinkedIn post <span>↗</span></a><a class="link" href="https://elsayedelmandoh-sentiment-sleuth.hf.space/" target="_blank" rel="noopener">Live demo <span>↗</span></a><a class="link" href="https://link.springer.com/chapter/10.1007/978-981-97-7571-2_35" target="_blank" rel="noopener">Reference paper <span>↗</span></a><a class="link" href="https://github.com/elsayedelmandoh/sentiment-sleuth" target="_blank" rel="noopener">GitHub <span>↗</span></a></div>
           </div>
-        <div class="projrow__fig"><figure class="film__thumb">
+        <div class="projrow__fig"><figure class="film__thumb tl__film">
     <button class="edu__thumb video__thumb" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/3sK3hZ6b6Qo?autoplay=1&amp;rel=0" data-video-title="Recorded walkthrough - Sentiment Sleuth" aria-label="Play: Recorded walkthrough - Sentiment Sleuth">
       <img src="https://github.com/user-attachments/assets/4737c5f6-65e0-42c2-a779-dde2d5911891" alt="The Sentiment Sleuth recorded walkthrough" width="1280" height="720" loading="lazy" decoding="async">
     </button>
@@ -1304,7 +1308,7 @@
   </figure>
 <figure class="spec spec--plate" data-reveal>
 <div class="spec__head"><span class="mono spec__fig">Fig. 05</span><span class="mono">Sentiment Sleuth</span></div>
-<img class="spec__shot" src="img/demo-sentiment-sleuth.jpg" alt="Space preview: an Amazon review in, the verdict and its confidence out" width="480" height="300" loading="lazy" decoding="async">
+<button class="spec__btn" type="button" data-cert-full="img/demo-sentiment-sleuth.jpg" data-cert-title="Fig. 05 &middot; Sentiment Sleuth &middot; a review in, the verdict out" aria-label="Fig. 05, Sentiment Sleuth, a review in, the verdict out, opens larger view"><img class="spec__shot" src="img/demo-sentiment-sleuth.jpg" alt="Space preview: an Amazon review in, the verdict and its confidence out" width="480" height="300" loading="lazy" decoding="async"></button>
 </figure></div></article>
 
         <article class="card projrow" data-reveal style="--d: 70ms;">
@@ -1322,6 +1326,7 @@
             <div class="card__stack"><span>Red team</span><span class="lead-dots"></span><b>Attack modules · C2 orchestrator · feedback loop</b></div>
             <div class="card__foot"><span class="card__badge">Private repository</span></div>
           </div>
+                  <div class="projrow__slot" aria-hidden="true"></div>
         </article>
 
         <article class="card projrow" data-reveal>
@@ -1338,6 +1343,7 @@
             <div class="card__stack"><span>Models</span><span class="lead-dots"></span><b>gemini-2.5-flash · gemini-2.5-pro · gemini-3 previews</b></div>
             <div class="card__foot"><span class="livewith"><a class="link" href="https://elsayedelmandoh-gemini-3-web-search.hf.space" target="_blank" rel="noopener">Live demo <span>↗</span></a><span class="card__kind demofl">paused</span></span><a class="link" href="https://github.com/elsayedelmandoh/web-search" target="_blank" rel="noopener">GitHub <span>↗</span></a></div>
           </div>
+                  <div class="projrow__slot" aria-hidden="true"></div>
         </article>
 
         <article class="card projrow projrow--fig" data-reveal>
@@ -1356,7 +1362,7 @@
           </div>
         <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
 <div class="spec__head"><span class="mono spec__fig">Fig. 06</span><span class="mono">Multimodal Chatbot</span></div>
-<img class="spec__shot" src="img/demo-multimodal-chatbot.jpg" alt="Space preview: an image and a question in the same conversation" width="480" height="300" loading="lazy" decoding="async">
+<button class="spec__btn" type="button" data-cert-full="img/demo-multimodal-chatbot.jpg" data-cert-title="Fig. 06 &middot; Multimodal Chatbot &middot; an image and a question" aria-label="Fig. 06, Multimodal Chatbot, an image and a question, opens larger view"><img class="spec__shot" src="img/demo-multimodal-chatbot.jpg" alt="Space preview: an image and a question in the same conversation" width="480" height="300" loading="lazy" decoding="async"></button>
 </figure></div></article>
 
         <article class="card projrow projrow--fig" data-reveal>
@@ -1375,7 +1381,7 @@
           </div>
         <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
 <div class="spec__head"><span class="mono spec__fig">Fig. 07</span><span class="mono">Instructor for Agentic AI</span></div>
-<img class="spec__shot" src="img/demo-instructor-agentic-ai.jpg" alt="Space preview: a lesson and its question in the Gradio chat" width="480" height="300" loading="lazy" decoding="async">
+<button class="spec__btn" type="button" data-cert-full="img/demo-instructor-agentic-ai.jpg" data-cert-title="Fig. 07 &middot; Instructor for Agentic AI &middot; a lesson and its question" aria-label="Fig. 07, Instructor for Agentic AI, a lesson and its question, opens larger view"><img class="spec__shot" src="img/demo-instructor-agentic-ai.jpg" alt="Space preview: a lesson and its question in the Gradio chat" width="480" height="300" loading="lazy" decoding="async"></button>
 </figure></div></article>
 
         <article class="card projrow" data-reveal>
@@ -1391,6 +1397,7 @@
             <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python · Streamlit · Pandas · scikit-learn</b></div>
             <div class="card__foot"><span class="livewith"><a class="link" href="https://elsayedelmandoh-automated-eda.hf.space" target="_blank" rel="noopener">Live demo <span>↗</span></a><span class="card__kind demofl">paused</span></span><a class="link" href="https://github.com/elsayedelmandoh/automated_eda" target="_blank" rel="noopener">GitHub <span>↗</span></a></div>
           </div>
+                  <div class="projrow__slot" aria-hidden="true"></div>
         </article>
 
         <article class="card projrow" data-reveal>
@@ -1406,6 +1413,7 @@
             <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python · Streamlit · scikit-learn</b></div>
             <div class="card__foot"><span class="livewith"><a class="link" href="https://elsayedelmandoh-automated-ml.hf.space" target="_blank" rel="noopener">Live demo <span>↗</span></a><span class="card__kind demofl">paused</span></span><a class="link" href="https://github.com/elsayedelmandoh/automated_ml" target="_blank" rel="noopener">GitHub <span>↗</span></a></div>
           </div>
+                  <div class="projrow__slot" aria-hidden="true"></div>
         </article>
 
         <article class="card projrow" data-reveal>
@@ -1421,6 +1429,7 @@
             <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python · Streamlit · LLMs</b></div>
             <div class="card__foot"><span class="livewith"><a class="link" href="https://elsayedelmandoh-code-evaluator.hf.space" target="_blank" rel="noopener">Live demo <span>↗</span></a><span class="card__kind demofl">paused</span></span><a class="link" href="https://github.com/elsayedelmandoh/code-evaluator" target="_blank" rel="noopener">GitHub <span>↗</span></a></div>
           </div>
+                  <div class="projrow__slot" aria-hidden="true"></div>
         </article>
 
         <article class="card projrow" data-reveal>
@@ -1436,6 +1445,7 @@
             <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python · Streamlit · Hugging Face</b></div>
             <div class="card__foot"><span class="livewith"><a class="link" href="https://elsayedelmandoh-ai-generated-blog-generator.hf.space" target="_blank" rel="noopener">Live demo <span>↗</span></a><span class="card__kind demofl">paused</span></span><a class="link" href="https://github.com/elsayedelmandoh/AI-Generated-Blog-Generator" target="_blank" rel="noopener">GitHub <span>↗</span></a></div>
           </div>
+                  <div class="projrow__slot" aria-hidden="true"></div>
         </article>
 
         <article class="card projrow projrow--fig" data-reveal>
@@ -1453,7 +1463,7 @@
           </div>
         <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
 <div class="spec__head"><span class="mono spec__fig">Fig. 08</span><span class="mono">Arabic Meeting Interpreter</span></div>
-<img class="spec__shot" src="img/demo-arabic-meeting-interpreter.jpg" alt="Space preview: the Arabic transcript and the English translation side by side" width="480" height="300" loading="lazy" decoding="async">
+<button class="spec__btn" type="button" data-cert-full="img/demo-arabic-meeting-interpreter.jpg" data-cert-title="Fig. 08 &middot; Arabic Meeting Interpreter &middot; transcript and translation" aria-label="Fig. 08, Arabic Meeting Interpreter, transcript and translation, opens larger view"><img class="spec__shot" src="img/demo-arabic-meeting-interpreter.jpg" alt="Space preview: the Arabic transcript and the English translation side by side" width="480" height="300" loading="lazy" decoding="async"></button>
 </figure></div></article>
 
         <article class="card projrow" data-reveal>
@@ -1469,6 +1479,7 @@
             <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python · Streamlit · OCR</b></div>
             <div class="card__foot"><span class="livewith"><a class="link" href="https://elsayedelmandoh-national-id-card-recognition.hf.space" target="_blank" rel="noopener">Live demo <span>↗</span></a><span class="card__kind demofl">paused</span></span><a class="link" href="https://github.com/elsayedelmandoh/recognition-id-eru" target="_blank" rel="noopener">GitHub <span>↗</span></a></div>
           </div>
+                  <div class="projrow__slot" aria-hidden="true"></div>
         </article>
 
         <article class="card projrow" data-reveal>
@@ -1484,6 +1495,7 @@
             <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python · Streamlit · Pandas</b></div>
             <div class="card__foot"><span class="livewith"><a class="link" href="https://elsayedelmandoh-dashboard-electropi.hf.space" target="_blank" rel="noopener">Live demo <span>↗</span></a><span class="card__kind demofl">paused</span></span><a class="link" href="https://github.com/elsayedelmandoh/dashboard_ElectroPI" target="_blank" rel="noopener">GitHub <span>↗</span></a></div>
           </div>
+                  <div class="projrow__slot" aria-hidden="true"></div>
         </article>
 
         <article class="card projrow" data-reveal>
@@ -1499,6 +1511,7 @@
             <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>HTML · CSS · JavaScript</b></div>
             <div class="card__foot"><a class="link" href="https://elsayedelmandoh.github.io/" target="_blank" rel="noopener">Live demo <span>↗</span></a><a class="link" href="https://github.com/elsayedelmandoh/elsayedelmandoh.github.io" target="_blank" rel="noopener">GitHub <span>↗</span></a></div>
           </div>
+                  <div class="projrow__slot" aria-hidden="true"></div>
         </article>
 
         <article class="card projrow" data-reveal>
@@ -1516,6 +1529,7 @@
             <div class="card__stack"><span>Status</span><span class="lead-dots"></span><b>Proposal and data preparation; models not trained</b></div>
             <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/Ensemble-Learning-for-Predicting-Bike-Availability-Risk-in-Toronto" target="_blank" rel="noopener">GitHub <span>↗</span></a></div>
           </div>
+                  <div class="projrow__slot" aria-hidden="true"></div>
         </article>
         <article class="card projrow" data-reveal>
           <div class="card__meta">
@@ -1532,6 +1546,7 @@
             <div class="card__stack"><span>Cost</span><span class="lead-dots"></span><b>$1.35 to $3.65 for the whole run</b></div>
             <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/cisc886-cloud-based-conversational-chatbot" target="_blank" rel="noopener">GitHub <span>↗</span></a></div>
           </div>
+                  <div class="projrow__slot" aria-hidden="true"></div>
         </article>
 
 
@@ -2500,7 +2515,7 @@
     var vid = document.getElementById('cert-view-video');
     var title = document.getElementById('cert-view-title');
     document.addEventListener('click', function (e) {
-      var btn = e.target.closest ? e.target.closest('[data-cert-full], [data-video-embed], [data-video-file]') : null;
+      var btn = e.target.closest ? e.target.closest('[data-cert-full], [data-video-embed], [data-video-file], [data-svg-full]') : null;
       if (btn) {
         var file = btn.getAttribute('data-video-file');
         if (file) {
@@ -2533,6 +2548,21 @@
           img.hidden = true;
           img.removeAttribute('src');
           title.textContent = btn.getAttribute('data-video-title') || '';
+          dlg.showModal();
+          return;
+        }
+        if (btn.hasAttribute('data-svg-full')) {
+          var src = btn.querySelector('svg');
+          if (!src) return;
+          var plate = document.createElement('div');
+          plate.className = 'spec spec--plate certview__plate';
+          plate.appendChild(src.cloneNode(true));
+          vid.innerHTML = '';
+          vid.appendChild(plate);
+          vid.hidden = false;
+          img.hidden = true;
+          img.removeAttribute('src');
+          title.textContent = btn.getAttribute('data-svg-title') || '';
           dlg.showModal();
           return;
         }
