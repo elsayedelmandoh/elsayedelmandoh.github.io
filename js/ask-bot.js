@@ -419,16 +419,12 @@
     activeReveal = finish;
     row.addEventListener('click', finish);
     // five sentences land in about four seconds whatever the word count
-    var per = Math.max(14, Math.min(52, 4000 / words.length));
+    var per = Math.max(12, Math.min(60, 4000 / words.length));
     var i = 0;
     (function step() {
       if (finished) return;
-      var t0 = (window.performance && performance.now) ? performance.now() : Date.now();
-      while (i < words.length) {
-        words[i].style.visibility = 'visible';
-        i++;
-        if (((window.performance && performance.now) ? performance.now() : Date.now()) - t0 > 10) break;
-      }
+      words[i].style.visibility = 'visible';
+      i++;
       if (i >= words.length) { finish(); return; }
       setTimeout(step, per);
     })();
