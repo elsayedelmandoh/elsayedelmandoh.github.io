@@ -1284,8 +1284,8 @@
    "plates": [
     "Plate 04: Services"
    ],
-   "en": "Yes: a bilingual RAG chatbot for a beauty e-commerce store, answering in Arabic and English from the store's own content. The same pattern is what arabic-hybrid-rag does in the open, with an abstain threshold so it says it doesn't know instead of inventing.",
-   "ar": "أيوه: شات بوت RAG بالعربي والإنجليزي لمتجر تجميل، بيجاوب من محتوى المتجر نفسه. ونفس النمط موجود مفتوح في arabic-hybrid-rag، وفيه عتبة امتناع تخليه يقول مش عارف بدل ما يخترع."
+   "en": "Yes: a RAG chatbot for a beauty e-commerce store, answering in Arabic from the store's own content. The same pattern is what arabic-hybrid-rag does in the open, with an abstain threshold so it says it doesn't know instead of inventing.",
+   "ar": "أيوه: شات بوت RAG لمتجر تجميل، بيجاوب بالعربي من محتوى المتجر نفسه. ونفس النمط موجود مفتوح في arabic-hybrid-rag، وفيه عتبة امتناع تخليه يقول مش عارف بدل ما يخترع."
   },
   {
    "id": "qa-booking",
