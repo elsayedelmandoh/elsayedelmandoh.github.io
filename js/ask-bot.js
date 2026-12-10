@@ -27,7 +27,7 @@
     // Egyptian Arabic when the visitor writes Arabic, and routes money and
     // availability to his email. Turn this off to answer from the corpus alone.
     fluent: true,
-    profileUrl: 'data/elsayed-profile.json?v=24', // bump with the corpus: Pages caches for ten minutes
+    profileUrl: 'data/elsayed-profile.json?v=25', // bump with the corpus: Pages caches for ten minutes
     email: 'elsayedelmandoh7@gmail.com',
     topK: 3,
     minScore: 2.6,                // below this, the site has nothing to say
@@ -231,9 +231,46 @@
     return out.sort(function (a, b) { return b.score - a.score; });
   }
 
+  // Arabic runs its letters together inside a word, so a plain substring test
+  // made the one-word phrase "أجر" fire inside "المتاجر" and "إلكترو" inside
+  // "الإلكترونية", which handed visitors a confident wrong answer. A phrase
+  // now has to match whole words, on both ends.
+  function arWords(s) {
+    return String(s || '').replace(/[^\p{L}\p{N}]+/gu, ' ').replace(/\s+/g, ' ').trim();
+  }
+  // A word may carry a possessive clitic and still be the same word, so
+  // "مهاراتك" counts as "مهارات". Nothing else is allowed to hang off it.
+  var AR_CLITIC = ['ه', 'ها', 'هم', 'هن', 'ك', 'كم', 'كن', 'نا', 'ي'];
+  var AR_PREFIX = ['وال', 'بال', 'كال', 'فال', 'ال', 'لل'];
+  function arStrip(w) {
+    for (var i = 0; i < AR_PREFIX.length; i++) {
+      var p = AR_PREFIX[i];
+      if (w.length > p.length + 1 && w.indexOf(p) === 0) return w.slice(p.length);
+    }
+    return w;
+  }
+  function arWordHit(qw, pw) {
+    if (qw === pw) return true;
+    var qb = arStrip(qw), pb = arStrip(pw);
+    if (qb === pb) return true;
+    if (qb.indexOf(pb) !== 0) return false;
+    return AR_CLITIC.indexOf(qb.slice(pb.length)) !== -1;
+  }
   function hasPhrase(nq, np) {
     if (!np) return false;
-    if (/[\u0600-\u06ff]/.test(np)) return nq.indexOf(np) !== -1;
+    if (/[\u0600-\u06ff]/.test(np)) {
+      var p = arWords(np), qw = arWords(nq).split(' '), pw = p.split(' ');
+      if (!p || pw.length > qw.length) return false;
+      for (var i = 0; i + pw.length <= qw.length; i++) {
+        var ok = true;
+        for (var j = 0; j < pw.length; j++) {
+          var hit = (j === pw.length - 1) ? arWordHit(qw[i + j], pw[j]) : qw[i + j] === pw[j];
+          if (!hit) { ok = false; break; }
+        }
+        if (ok) return true;
+      }
+      return false;
+    }
     var esc = np.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
     return new RegExp('(^|[^\\p{L}\\p{N}])' + esc + '($|[^\\p{L}\\p{N}])', 'u').test(nq);
   }
