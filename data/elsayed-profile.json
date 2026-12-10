@@ -345,14 +345,14 @@
    "plate": "Plate 06: Education",
    "anchor": "education",
    "title": "Two degrees, one direction.",
-   "text": "CISC-867 Deep Learning (Speech emotion recognition ↗) Fall 2026 Semester GPA 4.30/4.30 CISC-898 Master's Project MSc thesis 2026 MinimalLM Excellent (A) Token-efficient language model inference A training-free method that makes an unchanged model generate fewer tokens and still finish its answer: a decoding controller, then an entailment-licensed sentence-elision step. Fewer generated tokens are only a saving when the answer is still complete, so the evaluation is the other half of the work. Papers ORCID ↗ arXiv:2611.04107 · arXiv preprint, cs.CL · November 2026",
+   "text": "CISC-867 Deep Learning (Speech emotion recognition ↗) Fall 2026 Semester GPA 4.30/4.30 CISC-898 Master's Project MSc thesis 2026 MinimalLM Excellent (A) Token-efficient language model inference A training-free method that makes an unchanged model generate fewer tokens and still finish its answer: a decoding controller, then an entailment-licensed sentence-elision step. Fewer generated tokens are only a saving when the answer is still complete, so the evaluation is the other half of the work. Papers ORCID ↗ ",
    "kind": "text"
   },
   {
    "plate": "Plate 06: Education",
    "anchor": "education",
    "title": "Two degrees, one direction.",
-   "text": "Say Less, Mean Better: Training-Free Verbosity Control for Language Models Mahmoud Alyosify, Mirna Imbabi, Elsayed Elmandoua, Eman Elkhamisi, Rahatara Ferdousi  arXiv:2611.08975 · arXiv preprint, cs.CL · v2, November 2026 Beyond Truncation: When Can LLMs Safely Omit Generated Text? Mahmoud Alyosify, Mirna Imbabi, Elsayed Elmandoua, Eman Elkhamisi, Rahatara Ferdousi  StackPyTorch · Hugging Face · custom decoding Result25–35% fewer output tokens on 3 open models, audited against matched-length truncation SupportDeloitte-sponsored Thesis · Queen's UniversityPrivate repository",
+   "text": "Say Less, Mean Better: Training-Free Verbosity Control for Language Models Mahmoud Alyosify, Mirna Imbabi, Elsayed Elmandoua, Eman Elkhamisi, Rahatara Ferdousi  Beyond Truncation: When Can LLMs Safely Omit Generated Text? Mahmoud Alyosify, Mirna Imbabi, Elsayed Elmandoua, Eman Elkhamisi, Rahatara Ferdousi  StackPyTorch · Hugging Face · custom decoding Result25–35% fewer output tokens on 3 open models, audited against matched-length truncation SupportDeloitte-sponsored Thesis · Queen's UniversityPrivate repository",
    "kind": "text"
   },
   {
@@ -870,8 +870,7 @@
     "emnlp",
     "paper",
     "publication",
-    "arxiv",
-    "research paper",
+        "research paper",
     "ورقة",
     "بحث",
     "نشر"
@@ -880,8 +879,8 @@
     "Plate 09: Awards",
     "Plate 06: Education"
    ],
-   "en": "Two arXiv preprints and one workshop submission, all with the same team: Mahmoud Alyosify, Mirna Imbabi, Elsayed Elmandoua, Eman Elkhamisi and Rahatara Ferdousi. \"Say Less, Mean Better: Training-Free Verbosity Control for Language Models\" and \"Beyond Truncation: When Can LLMs Safely Omit Generated Text?\" are on arXiv. For LUHME 2026, the 3rd Workshop on Language Understanding in the Human-Machine Era at EMNLP 2026 in Budapest (28 October 2026), they submitted submission 38, \"Say Fewer, Mean Better: Decoding-Time Verbosity Control for Human–AI Communicative Alignment\". The method is a decoding controller plus an entailment-licensed sentence-elision step, and the result was 25–35% fewer output tokens on three open models.",
-   "ar": "نسختين على arXiv ومشاركة واحدة في ورشة، كلها بنفس الفريق: محمود اليوسفي، ميرنا إمبابي، السيد المندوه، إيمان الخميسي، ورهاتارا فردوسي. \"Say Less, Mean Better: Training-Free Verbosity Control for Language Models\" و\"Beyond Truncation: When Can LLMs Safely Omit Generated Text?\" على arXiv. وفي LUHME 2026، الورشة الثالثة لفهم اللغة في عصر الإنسان والآلة ضمن EMNLP 2026 في بودابست (28 أكتوبر 2026)، قدّموا المشاركة رقم 38 \"Say Fewer, Mean Better: Decoding-Time Verbosity Control for Human–AI Communicative Alignment\". الطريقة: متحكّم في فك التشفير مع خطوة حذف جمل مرخّص بالاستلزام، والنتيجة أقل بـ 25–35% توكنز على ثلاثة موديلات مفتوحة."
+   "en": "Two preprints and one workshop submission, all with the same team: Mahmoud Alyosify, Mirna Imbabi, Elsayed Elmandoua, Eman Elkhamisi and Rahatara Ferdousi. \"Say Less, Mean Better: Training-Free Verbosity Control for Language Models\" and \"Beyond Truncation: When Can LLMs Safely Omit Generated Text?\" are on For LUHME 2026, the 3rd Workshop on Language Understanding in the Human-Machine Era at EMNLP 2026 in Budapest (28 October 2026), they submitted submission 38, \"Say Fewer, Mean Better: Decoding-Time Verbosity Control for Human–AI Communicative Alignment\". The method is a decoding controller plus an entailment-licensed sentence-elision step, and the result was 25–35% fewer output tokens on three open models.",
+   "ar": "نسختين ومشاركة واحدة في ورشة، كلها بنفس الفريق: محمود اليوسفي، ميرنا إمبابي، السيد المندوه، إيمان الخميسي، ورهاتارا فردوسي. \"Say Less, Mean Better: Training-Free Verbosity Control for Language Models\" و\"Beyond Truncation: When Can LLMs Safely Omit Generated Text?\" على وفي LUHME 2026، الورشة الثالثة لفهم اللغة في عصر الإنسان والآلة ضمن EMNLP 2026 في بودابست (28 أكتوبر 2026)، قدّموا المشاركة رقم 38 \"Say Fewer, Mean Better: Decoding-Time Verbosity Control for Human–AI Communicative Alignment\". الطريقة: متحكّم في فك التشفير مع خطوة حذف جمل مرخّص بالاستلزام، والنتيجة أقل بـ 25–35% توكنز على ثلاثة موديلات مفتوحة."
   },
   {
    "id": "certificates",
@@ -1078,8 +1077,8 @@
     "Plate 02: Work",
     "Plate 03: Projects"
    ],
-   "en": "The site's own case: two years shipping production ML at Electro PI, an MSc in AI and Data Science from Queen's finished with a 4.03 / 4.30 CGPA, a Deloitte-sponsored thesis on LLM efficiency with two arXiv preprints behind it, bilingual retrieval work in Arabic and English, and 230+ students taught. The projects carry their numbers rather than adjectives: recall, MRR, abstention, mAP, tokens saved. If you want a specific claim checked, ask about that project and the answer will come from its plate.",
-   "ar": "حجة الموقع نفسه: سنتين تسليم أنظمة ML في الإنتاج في Electro PI، وماجستير ذكاء اصطناعي وعلوم بيانات من كوينز بـ CGPA 4.03 / 4.30، ورسالة برعاية Deloitte عن كفاءة الموديلات ومعاها نسختين على arXiv، وشغل استرجاع ثنائي اللغة عربي وإنجليزي، وأكثر من 230 طالب درّسهم. المشاريع معاها أرقام مش أوصاف: recall وMRR ونسبة امتناع وmAP وتوكنز موفّرة. لو عايز تتحقق من ادعاء معين، اسأل عن المشروع والجواب هيكون من صفحته."
+   "en": "The site's own case: two years shipping production ML at Electro PI, an MSc in AI and Data Science from Queen's finished with a 4.03 / 4.30 CGPA, a Deloitte-sponsored thesis on LLM efficiency with two preprints behind it, bilingual retrieval work in Arabic and English, and 230+ students taught. The projects carry their numbers rather than adjectives: recall, MRR, abstention, mAP, tokens saved. If you want a specific claim checked, ask about that project and the answer will come from its plate.",
+   "ar": "حجة الموقع نفسه: سنتين تسليم أنظمة ML في الإنتاج في Electro PI، وماجستير ذكاء اصطناعي وعلوم بيانات من كوينز بـ CGPA 4.03 / 4.30، ورسالة برعاية Deloitte عن كفاءة الموديلات ومعاها نسختين، وشغل استرجاع ثنائي اللغة عربي وإنجليزي، وأكثر من 230 طالب درّسهم. المشاريع معاها أرقام مش أوصاف: recall وMRR ونسبة امتناع وmAP وتوكنز موفّرة. لو عايز تتحقق من ادعاء معين، اسأل عن المشروع والجواب هيكون من صفحته."
   },
   {
    "id": "bot",

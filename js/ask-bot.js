@@ -125,7 +125,7 @@
     resume: ['cv', 'السيرة'], job: ['role', 'hiring', 'position', 'opportunity', 'available'],
     hire: ['hiring', 'job', 'role', 'available', 'recruit'], study: ['education', 'degree', 'university', 'msc', 'bsc'],
     uni: ['university', 'queens', 'eru'], masters: ['msc', 'master', 'thesis', 'queens'],
-    thesis: ['minimallm', 'msc', 'research'], paper: ['arxiv', 'luhme', 'publication', 'research'],
+    thesis: ['minimallm', 'msc', 'research'], paper: ['luhme', 'publication', 'research'],
     email: ['contact', 'reach', 'mail'], contact: ['email', 'reach', 'linkedin', 'phone'],
     experience: ['work', 'job', 'career', 'employer', 'role'], work: ['experience', 'job', 'employer'],
     skill: ['skills', 'stack', 'tools', 'expertise'], project: ['projects', 'built', 'build'],
