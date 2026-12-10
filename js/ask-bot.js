@@ -27,7 +27,7 @@
     // Egyptian Arabic when the visitor writes Arabic, and routes money and
     // availability to his email. Turn this off to answer from the corpus alone.
     fluent: true,
-    profileUrl: 'data/elsayed-profile.json?v=17', // bump with the corpus: Pages caches for ten minutes
+    profileUrl: 'data/elsayed-profile.json?v=18', // bump with the corpus: Pages caches for ten minutes
     email: 'elsayedelmandoh7@gmail.com',
     topK: 3,
     minScore: 2.6,                // below this, the site has nothing to say
