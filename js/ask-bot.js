@@ -1,10 +1,12 @@
 /* ============================================================
    Ask Elsayed AI — the site's own assistant
-   A floating button that opens a chat panel. Every answer is
-   built from this site's published text: data/elsayed-profile.json
-   is generated from index.html, so the bot cannot know more than
-   the page says. When the site does not cover a question it says
-   so and points at his email.
+   A floating button that opens a chat panel. It speaks in the first
+   person, as Elsayed. Anything about him comes from this site's
+   published text: data/elsayed-profile.json is generated from
+   index.html, so it cannot claim more than the page does. A small set
+   of general AI answers covers questions about the field that the site
+   never claims, and those are marked as general in the answer. Anything
+   else it declines and points at his email.
 
    Two layers:
    1. local  — BM25 over the profile, curated answers, no network
@@ -32,45 +34,47 @@
     en: {
       fab: 'Ask Elsayed AI',
       title: 'Ask Elsayed AI',
-      sub: 'Answers from this site only',
+      sub: 'My work, my projects, and general AI',
       placeholder: 'Ask about his work, projects, skills…',
       send: 'Send',
       close: 'Close',
-      greeting: 'Hello. I answer from the ten plates of this site: his work, projects, services, education, awards and how to reach him. What would you like to know?',
+      greeting: 'Hello. Ask me about my work, projects, services, education, awards or how to reach me, and I answer from this site. I also take general AI questions that are not about me.',
       chips: ['What has he built?', 'His experience', 'Skills and stack', 'Is he available?'],
       from: 'From',
       site: 'the site',
-      unknown: 'The site does not cover that, and I would rather say so than guess. Ask him directly: ',
+      unknown: 'I do not cover that here, and I would rather say so than guess. Write to me directly: ',
       emailBtn: 'Write to Elsayed',
       cite: 'Plate',
-      note: 'Answers are read from this site. Nothing you type is stored.',
+      note: 'Site answers are read from this site. General AI answers come from the model. Nothing you type is stored.',
       thinking: 'Reading the site…',
-      fallback: 'Read from the site\'s text.',
+      fallback: 'From my site\'s text.',
+      generalNote: 'General background, not from this site',
       meta: {
-        identity: "I'm the assistant on Elsayed's site, so I answer from what the site itself says. If you meant Elsayed: he's an AI Engineer, and I can tell you about his work, projects, skills, education or availability. For anything the site doesn't cover, write to him at elsayedelmandoh7@gmail.com.",
-        greeting: "Hi. Ask me about Elsayed's work, projects, skills or availability, and I'll answer from what this site says."
+        identity: "I'm the assistant on Elsayed's site, and I answer in his voice: first person, from the ten plates here, plus general AI questions that are not about him. If you want him himself, email elsayedelmandoh7@gmail.com.",
+        greeting: "Hi. Ask me about my work, projects, skills or availability, and I answer from what this site says. General AI questions are welcome too."
       }
     },
     ar: {
       fab: 'اسأل السيد',
       title: 'اسأل السيد',
-      sub: 'إجابات من الموقع ده بس',
+      sub: 'شغلي، مشاريعي، وأسئلة عامة عن الذكاء الاصطناعي',
       placeholder: 'اسأل عن شغله، مشاريعه، مهاراته…',
       send: 'إرسال',
       close: 'إغلاق',
-      greeting: 'أهلاً. بجاوب من لوحات الموقع العشرة: شغله، مشاريعه، خدماته، تعليمه، جوائزه، وإزاي توصله. تحب تعرف إيه؟',
+      greeting: 'أهلاً. اسألني عن شغلي، مشاريعي، خدماتي، تعليمي، جوائزي، أو إزاي توصلني، وبجاوبك من الموقع. وبقبل كمان أسئلة عامة عن الذكاء الاصطناعي مش عني.',
       chips: ['بنى إيه؟', 'خبرته', 'المهارات', 'متاح للشغل؟'],
       from: 'من',
       site: 'الموقع',
-      unknown: 'الموقع مش بيغطي الحاجة دي، وأفضل أقول كده بدل ما أخمّن. اسأله مباشرة: ',
+      unknown: 'الحاجة دي مش موجودة عندي هنا، وأفضل أقول كده بدل ما أخمّن. اكتبلي مباشرة: ',
       emailBtn: 'اكتب للسيد',
       cite: 'لوحة',
-      note: 'الإجابات مقروءة من الموقع. اللي بتكتبه مش بيتخزن.',
+      note: 'إجابات الموقع من الموقع. الإجابات العامة من الموديل. واللي بتكتبه مش بيتخزن.',
       thinking: 'بقرأ الموقع…',
-      fallback: 'مقروء من نص الموقع.',
+      fallback: 'من نص موقعي.',
+      generalNote: 'معرفة عامة، مش من الموقع',
       meta: {
-        identity: 'أنا المساعد بتاع موقع السيد، بجاوب من اللي الموقع نفسه بيقوله. لو قصدك السيد: هو مهندس NLP وLLM، وأقدر أحكيلك عن شغله، مشاريعه، مهاراته، تعليمه، أو إنه متاح للشغل. وأي حاجة الموقع مش بيغطيها، اكتبله على elsayedelmandoh7@gmail.com.',
-        greeting: 'أهلاً. اسألني عن شغله، مشاريعه، مهاراته، أو إنه متاح للشغل، وبجاوب من اللي الموقع بيقوله.'
+        identity: 'أنا المساعد على موقع السيد، وبجاوب بصوته: بضمير المتكلم، من العشر لوحات اللي هنا، وكمان أسئلة عامة عن الذكاء الاصطناعي مش عنه. ولو عايزه هو بنفسه، إيميله elsayedelmandoh7@gmail.com.',
+        greeting: 'أهلاً. اسألني عن شغلي، مشاريعي، مهاراتي، أو إني متاح للشغل، وبجاوب من اللي الموقع بيقوله. والأسئلة العامة عن الذكاء الاصطناعي كمان مرحّب بيها.'
       }
     }
   };
@@ -303,7 +307,7 @@
     if (meta) return { text: t.meta[meta], plates: [], kind: 'meta' };
     var hit = curated(q);
     if (hit) {
-      return { text: hit[arabic ? 'ar' : 'en'], plates: hit.plates || [], kind: 'curated' };
+      return { text: hit[arabic ? 'ar' : 'en'], plates: hit.plates || [], general: !!hit.general, kind: 'curated' };
     }
     // a question built on words this site never uses has no answer here
     var base = tokens(q);
@@ -328,9 +332,10 @@
       picked.push(c);
     }
     if (!picked.length) return { text: null, plates: [], kind: 'unknown' };
-    var lead = arabic ? 'الموقع بيقول:' : 'The site says:';
+    var lead = arabic ? 'من موقعي:' : 'From my site:';
     var body = picked.map(function (c) {
-      var t = c.text.replace(/^This section of the site, /, '');
+      var t = (arabic && c.ar) ? c.ar : c.text;
+      t = t.replace(/^This section of the site, /, '');
       if (c.kind === 'project' || c.kind === 'role') t = c.title + ' — ' + t;
       return clip(t, 620);
     }).join('\n\n');
@@ -462,15 +467,22 @@
         ui.input.focus();
         return;
       }
-      var ctx = rank(q).slice(0, 3).map(function (r) {
-        return { plate: r.chunk.plate, title: r.chunk.title, text: clip(r.chunk.text, 900) };
-      });
+      var ctx = local.kind === 'curated'
+        ? [{ plate: '', title: '', text: clip(local.text, 1200) }]
+        : rank(q).slice(0, 3).map(function (r) {
+            var body = (isArabic(q) && r.chunk.ar) ? r.chunk.ar : r.chunk.text;
+            return { plate: r.chunk.plate, title: r.chunk.title, text: clip(body, 900) };
+          });
       return askWorker(q, ctx).then(function (fluent) {
         dots.remove();
         var text = fluent || local.text;
         var row = bubble('bot', text);
-        var c = cites(local.plates);
-        if (c) row.appendChild(c);
+        if (local.general) {
+          row.appendChild(el('p', 'ask-note', L().generalNote));
+        } else {
+          var c = cites(local.plates);
+          if (c) row.appendChild(c);
+        }
         if (!fluent) {
           row.appendChild(el('p', 'ask-note', L().fallback));
         }
