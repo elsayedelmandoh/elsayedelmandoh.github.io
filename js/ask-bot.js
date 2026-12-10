@@ -152,7 +152,9 @@
   var open = false, busy = false, lastFocus = null;
   var ui = {};
 
-  function L() { return T[lang]; }
+  // Chrome (labels, greeting, chips, notes) is English on every page of the site.
+  // The answers still follow the language the visitor writes in.
+  function L() { return T.en; }
 
   /* ── load + index ──────────────────────────────────────── */
 
@@ -510,6 +512,7 @@
   function bubble(who, text) {
     var row = el('div', 'ask-msg ask-msg--' + who);
     var b = el('div', 'ask-bubble');
+    if (isArabic(text)) { b.setAttribute('dir', 'rtl'); b.classList.add('ask-bubble--ar'); }
     String(text || '').split('\n\n').forEach(function (para, i) {
       if (i) b.appendChild(el('br'));
       if (i) b.appendChild(el('br'));
@@ -575,8 +578,8 @@
     q = String(q || '').trim();
     if (activeReveal) activeReveal();
     if (!q || busy) return;
-    lang = isArabic(q) ? 'ar' : 'en';
-    document.documentElement.setAttribute('data-ask-lang', lang);
+    lang = isArabic(q) ? 'ar' : 'en';   // answer language only; the panel chrome stays English
+    document.documentElement.setAttribute('data-ask-lang', 'en');
     ui.suggest.hidden = true;
     if (window.__eeTrack) window.__eeTrack('ask');
     bubble('user', q);
