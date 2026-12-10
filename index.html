@@ -34,7 +34,7 @@
 <!-- stylesheet version: the ?v= value is the first 10 hex characters of sha256(css/identity.css),
      so any CSS edit changes the URL. Recompute after editing the CSS with:
      sha256sum css/identity.css | cut -c1-10 -->
-<link rel="stylesheet" href="css/identity.css?v=86a18c57ef">
+<link rel="stylesheet" href="css/identity.css?v=0c9b4251d0">
 <link rel="stylesheet" href="css/ask-bot.css?v=1">
 
 <script>
@@ -807,7 +807,7 @@
         <figcaption class="video__cap">Sada Elbalad TV interview · 2:20</figcaption>
       </figure>
                 <figure class="film__thumb tl__film">
-        <button class="edu__thumb video__thumb" type="button" data-video-file="media/digilians-cohort.mp4" data-video-title="DigiLians cohort" aria-label="Play: DigiLians cohort">
+        <button class="edu__thumb video__thumb" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/obH0ft5HEsg?autoplay=1&amp;rel=0" data-video-title="DigiLians cohort" aria-label="Play: DigiLians cohort">
           <img src="media/digilians-cohort-poster.jpg" alt="The DigiLians cohort in a lecture hall during a DigiLians workshop" width="480" height="270" loading="lazy" decoding="async">
         </button>
         <figcaption class="video__cap">DigiLians cohort · 0:40</figcaption>
@@ -2515,25 +2515,8 @@
     var vid = document.getElementById('cert-view-video');
     var title = document.getElementById('cert-view-title');
     document.addEventListener('click', function (e) {
-      var btn = e.target.closest ? e.target.closest('[data-cert-full], [data-video-embed], [data-video-file], [data-svg-full]') : null;
+      var btn = e.target.closest ? e.target.closest('[data-cert-full], [data-video-embed], [data-svg-full]') : null;
       if (btn) {
-        var file = btn.getAttribute('data-video-file');
-        if (file) {
-          var player = document.createElement('video');
-          player.src = file;
-          player.controls = true;
-          player.autoplay = true;
-          player.setAttribute('playsinline', '');
-          player.setAttribute('preload', 'metadata');
-          vid.innerHTML = '';
-          vid.appendChild(player);
-          vid.hidden = false;
-          img.hidden = true;
-          img.removeAttribute('src');
-          title.textContent = btn.getAttribute('data-video-title') || '';
-          dlg.showModal();
-          return;
-        }
         var embed = btn.getAttribute('data-video-embed');
         if (embed) {
           var frame = document.createElement('iframe');
