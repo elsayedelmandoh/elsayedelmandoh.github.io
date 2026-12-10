@@ -27,7 +27,7 @@
     // is rewritten, the widget answers from the local corpus, which is in his
     // own voice in both languages. Flip this to true to re-enable it.
     fluent: false,
-    profileUrl: 'data/elsayed-profile.json',
+    profileUrl: 'data/elsayed-profile.json?v=9', // bump with the corpus: Pages caches for ten minutes
     email: 'elsayedelmandoh7@gmail.com',
     topK: 3,
     minScore: 2.6,                // below this, the site has nothing to say
