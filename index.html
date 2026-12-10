@@ -706,9 +706,9 @@
               <p class="about__lead" data-reveal>I am an AI engineer in Egypt. I build end-to-end bilingual NLP — hybrid retrieval, reranking, agents and models that answer with the sources they used, or say that the answer is not in the documents.</p>
 
               <div class="about__body" data-reveal>
-                <p>I studied artificial intelligence at the Egyptian Russian University in Cairo and graduated in 2024 with honours. My graduation project, LinkedUp, was an academic networking platform for the Egyptian education sector: students, teachers and universities, matched by recommendation models.</p>
+                <p>I studied artificial intelligence at the Egyptian Russian University in Cairo and graduated in 2024 with honours.</p>
                 <p>After graduating I spent two years at Electro PI shipping production ML systems — harmful-prompt detection, a customer-service chatbot, a code-quality evaluator, medical imaging and a zero-code AutoML platform.</p>
-                <p>In January 2026 I started an MSc in Artificial Intelligence and Data Science at Queen's University in Canada, through the Digilians program of the Egyptian Military Academy and MCIT, selected from 40K+ applicants, and finished it in December 2026 with a CGPA of 4.03 / 4.30. My thesis, MinimalLM, is about making a language model answer in fewer tokens without retraining it: a decoding controller cut output tokens 25–35% on Mistral-7B, Llama-3.1-8B and Qwen2.5-3B, but my own audit showed the gain was learned early stopping, so I rebuilt it as entailment-licensed sentence elision, which then beat matched-length truncation. Deloitte sponsored the work.</p>
+                <p>In January 2026 I started an MSc in Artificial Intelligence and Data Science at Queen's University in Canada, through the Digilians program of the Egyptian Military Academy and MCIT, and finished it in December 2026 with a CGPA of 4.03 / 4.30.</p>
                 <p>In October 2026 I joined the AI and Data Science internship at the Administrative Capital for Urban Development, where the team built SpaceEye GeoAI: inspection priority for 12 coded compounds from free satellite data, with a dashboard and a hybrid RAG chatbot. Since then: hybrid RAG for Arabic and English, an offline RAG tutor that keeps university material inside its own network, and inspection-priority screening for a new city.</p>
                 <p>I care about the unglamorous half — the abstain threshold, the evaluation set, the row an answer can be traced back to, and checking what the models actually do.</p>
                 <p>Off the keyboard: chess, the gym, a streak on LeetCode, and information warfare (fifth and sixth generation warfare).</p>
@@ -814,7 +814,6 @@
               <ul class="tl__points">
                 <li>Deloitte-sponsored research at Queen's University on LLM efficiency.</li>
                 <li>Designed MinimalLM, a training-free LogitsProcessor that reduces output tokens while preserving quality, measured with ROUGE, BERTScore and SQuAD.</li>
-                <li>The thesis work behind it cut output tokens 25–35% on Mistral-7B, Llama-3.1-8B and Qwen2.5-3B. My own audit showed the gain was learned early stopping, so I rebuilt it as entailment-licensed sentence elision, which beat matched-length truncation.</li>
                 <li>Worked with Deloitte mentors on bridging academic NLP with enterprise AI deployment.</li>
               </ul>
               <p class="tl__para"><span class="card__badge">Private repository</span></p>
@@ -836,9 +835,7 @@
                     <li>Designed a sentiment analysis system with TF-IDF and Naive Bayes at 93% accuracy, plus an LSTM at 92%.</li>
                     <li>Developed a skin cancer detection model with VGG16, 78% validation accuracy on medical imaging data.</li>
                     <li>Created a device price prediction system with feature selection and a Random Forest, about 93% accuracy.</li>
-                    <li>Built a Streamlit app for AI-generated blogs with Hugging Face models for both text and image generation.</li>
-                    <li>Engineered a code evaluator that scores logic, modularity and AI-generated code detection.</li>
-                    <li>Designed a data analytics dashboard for Electro PI to monitor user activity, course stats and engagement metrics.</li>
+                    <li>Six internal tools shipped, each with its own card in Projects: code evaluator, analytics dashboard, AutoEDA, AutoML platform, OCR ID reader, AI blog generator.</li>
                   </ul>
                 </section>
                 <section class="tl__sub">
@@ -850,13 +847,10 @@
                     <li>Built a Transformer-based customer service chatbot using GPT-2 and the Ubuntu Dialogue Corpus with a fine-tuned conversational flow.</li>
                     <li>Developed medical image classifiers with VGG16, ResNet and CNN for X-ray diagnostics, at 77% test accuracy.</li>
                     <li>Created an LSTM-based social media sentiment analyzer at 89% test accuracy using TF-IDF and NLTK.</li>
-                    <li>Designed an OCR-powered ID recognition app with Streamlit and Tesseract to extract university ID card data.</li>
                     <li>Built a pipeline for disaster tweet classification with Naive Bayes and LSTM models, each at 85% accuracy.</li>
                     <li>Applied dense neural networks for market segmentation, minimizing MAE for targeted marketing strategies.</li>
                     <li>Developed a K-means clustering model with PCA for e-commerce customer segmentation and personalization.</li>
-                    <li>Engineered a zero-code AutoML platform for end-to-end model building and deployment for classification tasks.</li>
                     <li>Performed Airbnb EDA revealing pricing trends and availability patterns across Amsterdam from 2014 to 2023.</li>
-                    <li>Built a no-code AutoEDA app for fast, user-friendly data analysis, including preprocessing and visualization.</li>
                     <li>Developed a Tic Tac Toe game in Python, showcasing logical structuring and interactive gameplay.</li>
                   </ul>
                 </section>
@@ -980,8 +974,8 @@
         <p class="section__index">
           <span class="section__no">Plate 03: Projects</span>
         </p>
-        <h2 class="section__title display">Twenty-two featured; fifty-five projects, <span class="mark">fifteen live demos</span>.</h2>
-        <p class="section__sub">Retrieval, speech and voice, geospatial screening, reinforcement learning and applied ML. Each sheet carries its stack and its result, and where a project runs live the link to open it. Company work from ACUD at 03.5.</p>
+        <h2 class="section__title display">Twenty-one featured; fifty-five projects, <span class="mark">fifteen live demos</span>.</h2>
+        <p class="section__sub">Retrieval, speech and voice, reinforcement learning and applied ML. Each sheet carries its stack and its result, and where a project runs live the link to open it.</p>
       </header>
 
       <div class="figrow">
@@ -1202,31 +1196,9 @@
 <img class="spec__shot" src="img/demo-egyptian-tts.jpg" alt="Space preview: Egyptian Arabic and English text, the synthesised audio and its timings" width="480" height="300" loading="lazy" decoding="async">
 </figure></div></article>
 
-              <article class="card projrow projrow--fig" data-reveal style="--d: 0ms;">
-          <div class="card__meta">
-            <span class="card__no">03.5</span>
-            <span class="card__kind">Geospatial AI</span>
-            <span class="card__kind">ACUD · Nov 2026</span>
-          </div>
-          <div class="card__body">
-            <h3 class="card__title">SpaceEye GeoAI</h3>
-            <p class="card__sub">Who the inspection committee visits first, out of 600+ projects</p>
-            <p class="card__desc">Built in the ACUD AI and Data internship with DigiLians. ACUD's chairman, Eng. Khaled Abbas, said in a public TV interview that the capital has more than 500 developers and more than 600 projects, a field review every 3 months, and no more than 7-8% of developers late. A committee cannot visit everything. So the system screens the 12 coded compounds of district R7 using free public satellite data (Dynamic World, Open Buildings, Esri Wayback) and published developer statements. Three clocks (K2, K3, K6) are read each quarter, <strong>the worst signal sets the priority level, with no weights</strong>, and the cycle list holds 4 compounds, each with a reason. Around that rule: a Streamlit dashboard (map, compound file, district view, what-if, visit form, search and filters) and a hybrid RAG chatbot (DuckDB facts + Chroma search, Gemini within an approved budget) that answers in Arabic with sources.</p>
-            <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python · Streamlit · DuckDB · Chroma · Gemini · GIS</b></div>
-            <div class="card__stack"><span>Output</span><span class="lead-dots"></span><b>12 compounds screened · 4-compound visit cycle, each with a reason</b></div>
-            
-            <div class="card__foot"><a class="link" href="https://www.linkedin.com/feed/update/urn:li:activity:7525983525574131712/" target="_blank" rel="noopener">LinkedIn post <span>↗</span></a><a class="link" href="https://github.com/elsayedelmandoh/spaceeye-geoai" target="_blank" rel="noopener">GitHub <span>↗</span></a></div>
-          </div>
-        <div class="projrow__fig"><figure class="film__thumb">
-    <button class="edu__thumb video__thumb" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/eO9E-tUWriw?autoplay=1&amp;rel=0" data-video-title="Intro video - SpaceEye GeoAI" aria-label="Play: Intro video - SpaceEye GeoAI">
-      <img src="https://github.com/user-attachments/assets/b1bb128e-40c6-4421-be0f-3514306d5236" alt="The SpaceEye GeoAI intro video, Arabic narration" width="1280" height="720" loading="lazy" decoding="async">
-    </button>
-    <figcaption class="video__cap">Intro video · Arabic narration · 1 min 19 s · <a class="link" href="https://github.com/elsayedelmandoh/spaceeye-geoai/blob/main/docs/deliverables/02-video/intro-ai-voice.mp4" target="_blank" rel="noopener">Source file <span>↗</span></a></figcaption>
-  </figure></div></article>
-
         <article class="card projrow projrow--fig" data-reveal style="--d: 0ms;">
           <div class="card__meta">
-            <span class="card__no">03.6</span>
+            <span class="card__no">03.5</span>
             <span class="card__kind">Retrieval</span>
             <span class="card__kind">2026</span>
           </div>
@@ -1247,7 +1219,7 @@
 
         <article class="card projrow" data-reveal style="--d: 70ms;">
           <div class="card__meta">
-            <span class="card__no">03.7</span>
+            <span class="card__no">03.6</span>
             <span class="card__kind">Reinforcement learning</span>
             <span class="card__kind">2026</span>
           </div>
@@ -1262,7 +1234,7 @@
 
         <article class="card projrow projrow--fig" data-reveal style="--d: 0ms;">
           <div class="card__meta">
-            <span class="card__no">03.8</span>
+            <span class="card__no">03.7</span>
             <span class="card__kind">Classic ML</span>
             <span class="card__kind">2026</span>
           </div>
@@ -1287,7 +1259,7 @@
 
         <article class="card projrow" data-reveal style="--d: 70ms;">
           <div class="card__meta">
-            <span class="card__no">03.9</span>
+            <span class="card__no">03.8</span>
             <span class="card__kind">Threat detection</span>
             <span class="card__kind">2026 — present</span>
           </div>
@@ -1304,7 +1276,7 @@
 
         <article class="card projrow" data-reveal>
           <div class="card__meta">
-            <span class="card__no">03.10</span>
+            <span class="card__no">03.9</span>
             <span class="card__kind">Grounded search</span>
             <span class="card__kind">2026</span>
           </div>
@@ -1320,7 +1292,7 @@
 
         <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
-            <span class="card__no">03.11</span>
+            <span class="card__no">03.10</span>
             <span class="card__kind">Multimodal</span>
             <span class="card__kind">2026</span>
           </div>
@@ -1339,7 +1311,7 @@
 
         <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
-            <span class="card__no">03.12</span>
+            <span class="card__no">03.11</span>
             <span class="card__kind">Agentic AI</span>
             <span class="card__kind">2026</span>
           </div>
@@ -1358,7 +1330,7 @@
 
         <article class="card projrow" data-reveal>
           <div class="card__meta">
-            <span class="card__no">03.13</span>
+            <span class="card__no">03.12</span>
             <span class="card__kind">Data analysis</span>
             <span class="card__kind">2023 — 2026</span>
           </div>
@@ -1373,7 +1345,7 @@
 
         <article class="card projrow" data-reveal>
           <div class="card__meta">
-            <span class="card__no">03.14</span>
+            <span class="card__no">03.13</span>
             <span class="card__kind">AutoML</span>
             <span class="card__kind">2023 — 2026</span>
           </div>
@@ -1388,7 +1360,7 @@
 
         <article class="card projrow" data-reveal>
           <div class="card__meta">
-            <span class="card__no">03.15</span>
+            <span class="card__no">03.14</span>
             <span class="card__kind">Code grading</span>
             <span class="card__kind">2023 — 2026</span>
           </div>
@@ -1403,7 +1375,7 @@
 
         <article class="card projrow" data-reveal>
           <div class="card__meta">
-            <span class="card__no">03.16</span>
+            <span class="card__no">03.15</span>
             <span class="card__kind">Text generation</span>
             <span class="card__kind">2023 — 2026</span>
           </div>
@@ -1418,7 +1390,7 @@
 
         <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
-            <span class="card__no">03.17</span>
+            <span class="card__no">03.16</span>
             <span class="card__kind">Browser tool</span>
             <span class="card__kind">Dec 2026</span>
           </div>
@@ -1436,7 +1408,7 @@
 
         <article class="card projrow" data-reveal>
           <div class="card__meta">
-            <span class="card__no">03.18</span>
+            <span class="card__no">03.17</span>
             <span class="card__kind">Document AI</span>
             <span class="card__kind">2023 — 2026</span>
           </div>
@@ -1451,7 +1423,7 @@
 
         <article class="card projrow" data-reveal>
           <div class="card__meta">
-            <span class="card__no">03.19</span>
+            <span class="card__no">03.18</span>
             <span class="card__kind">Dashboards</span>
             <span class="card__kind">2023 — 2026</span>
           </div>
@@ -1466,7 +1438,7 @@
 
         <article class="card projrow" data-reveal>
           <div class="card__meta">
-            <span class="card__no">03.20</span>
+            <span class="card__no">03.19</span>
             <span class="card__kind">Portfolio site</span>
             <span class="card__kind">2026</span>
           </div>
@@ -1481,7 +1453,7 @@
 
         <article class="card projrow" data-reveal>
           <div class="card__meta">
-            <span class="card__no">03.21</span>
+            <span class="card__no">03.20</span>
             <span class="card__kind">Applied ML</span>
             <span class="card__kind">2026</span>
           </div>
@@ -1497,7 +1469,7 @@
         </article>
         <article class="card projrow" data-reveal>
           <div class="card__meta">
-            <span class="card__no">03.22</span>
+            <span class="card__no">03.21</span>
             <span class="card__kind">Cloud ML</span>
             <span class="card__kind">2026</span>
           </div>
@@ -1631,7 +1603,6 @@
                 <p class="edu__grade">Excellent with Honors · CGPA 4.03 / 4.30</p>
               </div>
               <p class="edu__where">Queen's University · Kingston, Canada</p>
-              <p class="edu__note">Thesis: MinimalLM, verbosity-aware decoding for LLMs. Supervisor Dr. Rahatara Ferdousi, sponsored by Deloitte, and built with a Deloitte mentor to fit enterprise AI deployment. A training-free LogitsProcessor cut output tokens <strong>25–35%</strong> on Mistral-7B, Llama-3.1-8B and Qwen2.5-3B inside pre-registered BERTScore margins. The audit showed it was learned early stopping, so the work moved to an entailment-licensed sentence-elision method that beats matched-length truncation.</p>
               <p class="edu__note">DigiLians scholarship (Egyptian Military Academy · MCIT), selected from 40K+ applicants. Workshops from Deloitte, IBM, DotPy, Cairo ICT and EDEX.</p>
               <div class="edu__terms">
                 <div class="edu__term">
@@ -1901,7 +1872,7 @@
           <div>
             <h3 class="edu__name">Machine Learning Specialization</h3>
             <p class="edu__where">Stanford Online · DeepLearning.AI</p>
-            <p class="edu__note">Three courses: regression and regularisation from scratch in NumPy, neural networks and tree ensembles in TensorFlow, then unsupervised learning, recommenders and deep reinforcement learning.</p>
+            <p class="edu__note">The three-course specialisation; each course is listed below with its own certificate.</p>
           
             <p class="edu__links"><a class="link" href="https://coursera.org/share/f91711f5db99e5df531f51a54c1b9219" target="_blank" rel="noopener">Certificate verification <span>↗</span></a></p></div>
           
@@ -1934,6 +1905,17 @@
         <button class="edu__thumb" type="button" data-cert-full="img/03-advanced-learning-algorithms-full.jpg" data-cert-title="Advanced Learning Algorithms · DeepLearning.AI · Sep 2026" aria-label="Advanced Learning Algorithms certificate, DeepLearning.AI, issued 20 September 2026, opens larger view">
             <img src="img/03-advanced-learning-algorithms-thumb.jpg" alt="Advanced Learning Algorithms certificate, DeepLearning.AI, issued 20 September 2026" width="420" height="324" loading="lazy" decoding="async">
           </button></article>
+        <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">2026</p><p class="edu__grade">Course 1</p></div>
+          
+          
+          <div>
+            <h3 class="edu__name">Supervised Machine Learning: Regression and Classification</h3>
+            <p class="edu__where">DeepLearning.AI</p>
+            <p class="edu__note">Regression and regularisation from scratch in NumPy, then neural networks and tree ensembles in TensorFlow.</p>
+          
+            <p class="edu__links"><a class="link" href="https://www.linkedin.com/in/elsayed-elmandoh-b5849a1b8/overlay/Certifications/2082814442/treasury/?profileId=ACoAADKeEvQBHt4xOmwiQTXdmYQjiJS81WuE3sc&amp;lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3BC3ziUVRFT6aDY14eUNAhyA%3D%3D" target="_blank" rel="noopener">Certificate verification <span>↗</span></a></p></div>
+          
+          </article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Jul 2026</p><p class="edu__grade">Google</p></div>
           
           
