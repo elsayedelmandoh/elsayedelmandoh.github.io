@@ -1153,7 +1153,7 @@
             </figcaption>
           </figure></div></article>
 
-        <article class="card projrow" data-reveal>
+        <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
             <span class="card__no">03.2</span>
             <span class="card__kind">Backend</span>
@@ -1167,7 +1167,17 @@
             <div class="card__stack"><span>Score</span><span class="lead-dots"></span><b>91/100</b></div>
             <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/rate-limiter" target="_blank" rel="noopener">Code <span>↗</span></a><a class="link" href="https://leetcode.com/project/rate-limiter/report/a48i32/" target="_blank" rel="noopener">Report <span>↗</span></a></div>
           </div>
-        </article>
+        <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
+            <div class="spec__head">
+              <span class="mono spec__fig">Fig. 09</span>
+              <span class="mono">offered load</span>
+            </div>
+            <img class="spec__shot" src="img/2-rate-limiter-benchmark.png" alt="Measured chart: 300 requests per second offered against a 100 per second limit for ten seconds; policy A, the sliding window, bursts once a second and is refused in between, while policy B, the token bucket, admits a full bucket at the start and then holds flat at 100 per second" width="1600" height="900" loading="lazy" decoding="async">
+            <figcaption class="spec__cap">
+              <span class="mono">measured, not drawn · 300/s offered, 100/s limit</span>
+              <span class="mono">A bursts a second, B holds flat</span>
+            </figcaption>
+          </figure></div></article>
 
         <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
