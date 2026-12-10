@@ -706,32 +706,112 @@
     "مسيرتك",
     "رحلتك",
     "إزاي دخلت المجال",
-    "ازاي دخلت مجال"
+    "ازاي دخلت مجال",
+    "Who are you?",
+    "انت مين؟"
    ],
    "plates": [
     "Plate 01: Biography"
    ],
-   "en": "I'm an AI engineer in Egypt. I build end-to-end bilingual NLP: hybrid retrieval, reranking, agents and models that answer with the sources they used, or say that the answer is not in the documents. I studied AI at the Egyptian Russian University and graduated in 2024 with honours, spent two years at Electro PI shipping production ML, and finished an MSc in Artificial Intelligence and Data Science at Queen's University in December 2026. I was born on 18 June 2002, I'm based in 10th of Ramadan City, Egypt, and I'm open to remote work or relocation.",
-   "ar": "أنا مهندس ذكاء اصطناعي في مصر. ببني أنظمة NLP كاملة بالعربي والإنجليزي: استرجاع هجين، إعادة ترتيب، ووكلاء وموديلات بترد ومعاها مصادرها، أو بتقول إن الإجابة مش موجودة في المستندات. درست الذكاء الاصطناعي في الجامعة المصرية الروسية وتخرّجت 2024 بمرتبة الشرف، واشتغلت سنتين في Electro PI على أنظمة ML في الإنتاج، وخلّصت ماجستير الذكاء الاصطناعي وعلوم البيانات في جامعة كوينز في ديسمبر 2026. اتولدت 18 يونيو 2002، ومقيم في العاشر من رمضان، ومتاح للشغل عن بُعد أو الانتقال."
+   "en": "I'm Elsayed Elmandoh, an AI engineer. I build end-to-end bilingual NLP: hybrid retrieval, reranking, agents, and models that answer with the sources they used or say the answer isn't in the documents. I was born on 18 June 2002 and I'm based in 10th of Ramadan City, Egypt.",
+   "ar": "أنا السيد المندوه، مهندس ذكاء اصطناعي. ببني أنظمة NLP من الأول للآخر بالعربي والإنجليزي: استرجاع هجين، وإعادة ترتيب، ووكلاء، وموديلات بتجاوب ومعاها المصادر اللي استخدمتها أو بتقول إن الإجابة مش في المستندات. اتولدت 18 يونيو 2002، وساكن في مدينة العاشر من رمضان في مصر."
   },
   {
-   "id": "age",
+   "id": "qa-path",
    "phrases": [
-    "how old are you",
-    "your age",
-    "what is your age",
-    "when were you born",
-    "birthday",
-    "عندك كام سنة",
-    "عمرك كام",
-    "سنة ميلادك",
-    "امتى اتولدت"
+    "How did you get into AI?",
+    "how did you get into ai",
+    "how did you start in ai",
+    "your background",
+    "دخلت مجال الذكاء الاصطناعي إزاي؟"
    ],
    "plates": [
     "Plate 01: Biography"
    ],
-   "en": "I was born on 18 June 2002, so I'm 24.",
-   "ar": "اتولدت 18 يونيو 2002، يعني عندي 24 سنة."
+   "en": "I studied artificial intelligence at the Egyptian Russian University and never really left the subject. My graduation project was an academic networking platform that matched students, teachers and universities to opportunities with a recommendation engine. From there it went to production work: harmful-prompt detection, a customer-service chatbot, a code-quality evaluator, medical imaging and a zero-code AutoML platform at Electro PI.",
+   "ar": "درست الذكاء الاصطناعي في الجامعة الروسية المصرية ومشيت في الموضوع لآخره. مشروع التخرج كان منصة تواصل أكاديمية بتربط الطلبة والمدرسين والجامعات بفرص شغل بمحرك توصيات. وبعدها دخلت شغل حقيقي: كشف البرومبتات الضارة، وشات بوت لخدمة العملاء، ومقيّم لجودة الكود، وأشعة طبية، ومنصة AutoML من غير كود في Electro PI."
+  },
+  {
+   "id": "education",
+   "phrases": [
+    "education",
+    "university",
+    "universities",
+    "studied",
+    "study at",
+    "which university",
+    "degree",
+    "degrees",
+    "where did he study",
+    "تعليم",
+    "جامعة",
+    "درست",
+    "درس فين",
+    "شهادته",
+    "what did you study",
+    "where did you study",
+    "درست فين",
+    "درست ايه",
+    "شهاداتك",
+    "تعليمك",
+    "What did you study?",
+    "درست إيه؟"
+   ],
+   "plates": [
+    "Plate 06: Education"
+   ],
+   "en": "Two degrees, both in this field. An MSc in Artificial Intelligence and Data Science at Queen's University in Kingston, Canada, finished in 2026 with Excellent with Honors. Before that a BSc at the Egyptian Russian University, Very Good with Honors. I came into the MSc on the DigiLians scholarship, selected from more than 40,000 applicants.",
+   "ar": "شهادتين، الاتنين في نفس المجال. ماجستير في الذكاء الاصطناعي وعلوم البيانات من جامعة كوينز في كينجستون بكندا، خلصته 2026 بامتياز مع مرتبة الشرف. وقبله بكالوريوس من الجامعة الروسية المصرية بجيد جدًا مع مرتبة الشرف. دخلت الماجستير بمنحة DigiLians، واتاخترت من أكتر من 40 ألف متقدم."
+  },
+  {
+   "id": "msc",
+   "phrases": [
+    "msc",
+    "master",
+    "masters",
+    "master's",
+    "queens university",
+    "queen's university",
+    "queens",
+    "digilians",
+    "postgraduate",
+    "ماجستير",
+    "كوينز",
+    "الدراسات العليا",
+    "master's degree",
+    "What was your master's thesis about?",
+    "رسالة الماجستير كانت عن إيه؟"
+   ],
+   "plates": [
+    "Plate 06: Education"
+   ],
+   "en": "MinimalLM: making a language model say the same thing in fewer tokens without touching its weights. It's a training-free LogitsProcessor that pushes the model to drop words it doesn't need, and I measured it with ROUGE, BERTScore and SQuAD to check the quality held. Supervised by Dr. Rahatara Ferdousi and sponsored by Deloitte, with a Deloitte mentor so it fit an enterprise setting.",
+   "ar": "MinimalLM: إن الموديل يقول نفس الكلام بتوكنات أقل من غير ما نلمس أوزانه. هو LogitsProcessor من غير تدريب بيخلي الموديل يسيب الكلمات اللي مش محتاجها، وقسته بـ ROUGE وBERTScore وSQuAD عشان أتأكد إن الجودة ثابتة. بإشراف د. رهاتارا فردوسي وبرعاية Deloitte، ومعايا منتور من الشركة عشان الشغل يناسب بيئة الشركات."
+  },
+  {
+   "id": "luhme",
+   "phrases": [
+    "luhme",
+    "emnlp",
+    "paper",
+    "publication",
+    "research paper",
+    "ورقة",
+    "بحث",
+    "نشر",
+    "papers",
+    "publications",
+    "preprints",
+    "ورقة بحثية",
+    "أبحاث",
+    "What have you published?",
+    "نشرت إيه؟"
+   ],
+   "plates": [
+    "Plate 06: Education"
+   ],
+   "en": "Two papers, both with the same team: \"Say Less, Mean Better: Training-Free Verbosity Control for Language Models\" and \"Beyond Truncation: When Can LLMs Safely Omit Generated Text?\". Both with Mahmoud Alyosify, Mirna Imbabi, Eman Elkhamisi and Dr. Rahatara Ferdousi. The second went to the third workshop on Language Understanding in the Human-Machine Era at EMNLP 2026 in Budapest.",
+   "ar": "ورقتين، الاتنين مع نفس الفريق: \"Say Less, Mean Better: Training-Free Verbosity Control for Language Models\" و\"Beyond Truncation: When Can LLMs Safely Omit Generated Text?\". مع محمود اليوسفي وميرنا إمبابي وإيمان الخميسي ود. رهاتارا فردوسي. التانية اتقدمت للورشة التالتة لـ Language Understanding in the Human-Machine Era في EMNLP 2026 في بودابست."
   },
   {
    "id": "experience",
@@ -762,13 +842,738 @@
     "خبرتك",
     "ايه خبرتك",
     "خبرتك في الذكاء الاصطناعي",
-    "خبرتك ايه"
+    "خبرتك ايه",
+    "What's your work history in one line?",
+    "تاريخ شغلك في سطر؟"
    ],
    "plates": [
     "Plate 02: Work"
    ],
-   "en": "Eleven roles across eight organisations, newest first. I'm an AI Engineer at Digilians (Sep 2025 – Dec 2026). I was a Data Science Trainee at the Administrative Capital for Urban Development in Oct–Nov 2026, and an LLM Engineer at Deloitte in Aug–Sep 2026. Before that I spent two years and a month as a Machine Learning Engineer at Electro PI (Aug 2023 – Aug 2025), I was Head of Artificial Intelligence at International Modern School Sayed Galal (Dec 2024 – Jun 2025), and I taught AI as a volunteer instructor at Student Activities Family (Aug – Sep 2024) and at Skills Area (Apr – May 2024). The earliest is Huawei ICT Academy-Egypt, where I was an AI Instructor from Oct 2022 to Feb 2023.",
-   "ar": "حداشر دور في تمن مؤسسات، الأحدث الأول. أنا مهندس ذكاء اصطناعي في Digilians (سبتمبر 2025 – ديسمبر 2026). وكنت متدرب علوم بيانات في العاصمة الإدارية للتنمية العمرانية في أكتوبر ونوفمبر 2026، ومهندس LLM في Deloitte في أغسطس وسبتمبر 2026. وقبلهم قضيت سنتين وشهر مهندس تعلّم آلي في Electro PI (أغسطس 2023 – أغسطس 2025)، وكنت رئيس قسم الذكاء الاصطناعي في مدرسة سيد جلال (ديسمبر 2024 – يونيو 2025)، ودرّست الذكاء الاصطناعي كمتطوّع في Student Activities Family (أغسطس – سبتمبر 2024) وفي Skills Area (أبريل – مايو 2024). وأقدمهم أكاديمية هواوي، كنت فيها مدرّب ذكاء اصطناعي من أكتوبر 2022 لفبراير 2023."
+   "en": "Eleven roles across eight organisations, newest first: AI engineer at Digilians, LLM engineer at Deloitte, data science trainee at the Administrative Capital for Urban Development, two years as a machine learning engineer at Electro PI, head of AI at International Modern School Sayed Galal, two volunteer teaching roles, and an AI instructor role at Huawei ICT Academy.",
+   "ar": "حداشر دور في تمن مؤسسات، الأحدث الأول: مهندس ذكاء اصطناعي في Digilians، ومهندس LLM في Deloitte، ومتدرب علوم بيانات في العاصمة الإدارية للتنمية العمرانية، وسنتين مهندس تعلّم آلي في Electro PI، ورئيس قسم الذكاء الاصطناعي في مدرسة سيد جلال، ودورين تطوع في التدريس، ومدرّب ذكاء اصطناعي في أكاديمية هواوي."
+  },
+  {
+   "id": "qa-now",
+   "phrases": [
+    "What are you doing now?",
+    "what are you doing now",
+    "current role",
+    "where do you work now",
+    "بتشتغل في إيه دلوقتي؟"
+   ],
+   "plates": [
+    "Plate 02: Work"
+   ],
+   "en": "I'm an AI engineer at Digilians, and before that I was an LLM engineer on Deloitte-sponsored research at Queen's. In October and November 2026 I did the AI and Data Science internship at the Administrative Capital for Urban Development, where the team built SpaceEye GeoAI for inspection priority over 600+ projects.",
+   "ar": "أنا مهندس ذكاء اصطناعي في Digilians، وقبلها كنت مهندس LLM في بحث برعاية Deloitte في جامعة كوينز. وفي أكتوبر ونوفمبر 2026 عملت تدريب الذكاء الاصطناعي وعلوم البيانات في العاصمة الإدارية للتنمية العمرانية، والفريق هناك بنى SpaceEye GeoAI لترتيب أولوية التفتيش على أكتر من 600 مشروع."
+  },
+  {
+   "id": "qa-based",
+   "phrases": [
+    "Where are you based?",
+    "where are you based",
+    "where do you live",
+    "your location",
+    "where in egypt",
+    "ساكن فين؟"
+   ],
+   "plates": [
+    "Plate 12: Contact"
+   ],
+   "en": "10th of Ramadan City, Egypt. The site says remote or relocation, and the rest of that conversation is better by email: elsayedelmandoh7@gmail.com.",
+   "ar": "مدينة العاشر من رمضان في مصر. الموقع بيقول ريموت أو انتقال، وباقي الكلام في الموضوع ده أحسن على الإيميل: elsayedelmandoh7@gmail.com."
+  },
+  {
+   "id": "rag",
+   "phrases": [
+    "rag",
+    "hybrid rag",
+    "retrieval augmented",
+    "arabic-hybrid-rag",
+    "retrieval augmented generation",
+    "استرجاع",
+    "bilingual rag",
+    "arabic rag",
+    "استرجاع هجين",
+    "rag عربي",
+    "What's the project you'd show first?",
+    "أول مشروع هتوريني إيه؟"
+   ],
+   "plates": [
+    "Plate 03: Projects"
+   ],
+   "en": "arabic-hybrid-rag: it answers questions over your own documents in Arabic or English. BM25 and bge-m3 fused with RRF, a bge reranker, an abstain threshold, then ALLaM-7B in 4-bit answering with numbered citations, over 32 documents and 415 chunks. It runs end to end on a free T4, with Recall@5 and MRR both at 0.875 and abstention at 1.000.",
+   "ar": "arabic-hybrid-rag: بيجاوب على أسئلة من مستنداتك بالعربي أو الإنجليزي. BM25 وbge-m3 مدموجين بـ RRF، وبعدهم إعادة ترتيب بـ bge، وعتبة امتناع، وبعدهم ALLaM-7B بـ 4-bit بيجاوب مع مصادر مرقّمة، على 32 مستند و415 قطعة. بيشتغل من الأول للآخر على T4 مجاني، وRecall@5 وMRR الاتنين 0.875، والامتناع 1.000."
+  },
+  {
+   "id": "qa-voice",
+   "phrases": [
+    "Have you built anything with voice?",
+    "voice agent",
+    "egyptian dialect agent",
+    "arabic speech",
+    "tts",
+    "عملت حاجة بالصوت؟"
+   ],
+   "plates": [
+    "Plate 03: Projects"
+   ],
+   "en": "Two things. egyptian-dialect-agent is a fully local voice agent for Egyptian Arabic: faster-whisper hears the question, a Jais-3-7B agent loop with three local tools answers, and tiny-voca speaks it back, all on a CPU with no API key and no network at inference time. egyptian-tts-tiny-voca is the voice itself: a 4.54M-parameter Arabic model, male and female at 24 kHz, about 18 MB of weights on ONNX Runtime.",
+   "ar": "حاجتين. egyptian-dialect-agent وكيل صوتي محلي بالكامل للعربي المصري: faster-whisper بيسمع السؤال، ولوب وكيل بـ Jais-3-7B مع تلات أدوات محلية بيجاوب، وtiny-voca بيرجع يقولها، كله على CPU من غير مفتاح API ومن غير إنترنت وقت التشغيل. وegyptian-tts-tiny-voca هو الصوت نفسه: موديل عربي بـ 4.54 مليون بارامتر، صوت رجالي ونسائي على 24 كيلوهرتز، حوالي 18 ميجا أوزان على ONNX Runtime."
+  },
+  {
+   "id": "spaceeye",
+   "phrases": [
+    "spaceeye",
+    "acud",
+    "satellite",
+    "administrative capital",
+    "smart city",
+    "العاصمة الإدارية",
+    "أقمار",
+    "new capital",
+    "urban development",
+    "What is SpaceEye GeoAI?",
+    "SpaceEye GeoAI إيه هو؟"
+   ],
+   "plates": [
+    "Plate 03: Projects"
+   ],
+   "en": "Who the inspection committee visits first, out of more than 600 projects. I built it in the ACUD internship: inspection priority for 12 coded compounds from free satellite data, with a dashboard behind it. The point was to rank with open data instead of paid imagery.",
+   "ar": "مين لجنة التفتيش تزوره الأول، من أكتر من 600 مشروع. بنيته في تدريب العاصمة الإدارية: أولوية تفتيش لـ 12 كومباوند مرمّز من صور أقمار مجانية، وراه داشبورد. الفكرة إن الترتيب يتم ببيانات مفتوحة بدل صور مدفوعة."
+  },
+  {
+   "id": "qa-rl",
+   "phrases": [
+    "What's the reinforcement learning work?",
+    "reinforcement learning",
+    "atari",
+    "dqn",
+    "ppo",
+    "شغل التعلم المعزز إيه؟"
+   ],
+   "plates": [
+    "Plate 03: Projects"
+   ],
+   "en": "Atari RL benchmarking: DQN, PPO and a custom DiscreteSAC from pixels, on Pong, Breakout and Space Invaders. A reproducible pipeline with CSV tracking, TensorBoard logs and an MP4 of every run, built so a result can be re-run rather than trusted.",
+   "ar": "Atari RL benchmarking: DQN وPPO وDiscreteSAC مخصص، من البكسلات، على Pong وBreakout وSpace Invaders. خط إنتاج قابل للتكرار مع تسجيل CSV ولوجز TensorBoard وفيديو MP4 لكل تشغيل، مبني عشان النتيجة تتعاد مش تتاخد على الثقة."
+  },
+  {
+   "id": "qa-horus",
+   "phrases": [
+    "What is Horus?",
+    "horus",
+    "threat detection",
+    "red team blue team",
+    "Horus إيه؟"
+   ],
+   "plates": [
+    "Plate 03: Projects"
+   ],
+   "en": "An AI threat-detection system built as two opposing halves: a red team that simulates attacks and a blue team that detects them. The blue team reads Arabic and English text, profiles accounts, and runs graph-theory detection over the account network.",
+   "ar": "نظام كشف تهديدات بالذكاء الاصطناعي مبني على نصين متقابلين: فريق أحمر بيحاكي الهجمات وفريق أزرق بيكتشفها. الفريق الأزرق بيقرأ نص عربي وإنجليزي، ويعمل بروفايلات للحسابات، ويشغّل كشف بنظرية الجراف على شبكة الحسابات."
+  },
+  {
+   "id": "qa-russ",
+   "phrases": [
+    "What is RUSS?",
+    "russ",
+    "offline rag tutor",
+    "course material rag",
+    "RUSS إيه؟"
+   ],
+   "plates": [
+    "Plate 03: Projects"
+   ],
+   "en": "An offline RAG tutor for course material: Queen's course PDFs indexed into Chroma with Hugging Face embeddings, answers coming back with citations, and a local model so everything stays inside the university's data-privacy boundary.",
+   "ar": "مدرّس RAG أوفلاين على مواد الكورسات: PDFs كورسات كوينز مفهرسة في Chroma بـ embeddings من Hugging Face، والإجابات بترجع مع مصادر، وموديل محلي عشان كل حاجة تفضل جوه حدود خصوصية بيانات الجامعة."
+  },
+  {
+   "id": "qa-clouddeploy",
+   "phrases": [
+    "Have you deployed anything to the cloud?",
+    "deployed to the cloud",
+    "cloud deployment",
+    "aws deployment",
+    "ec2",
+    "نشرت حاجة على الكلاود؟"
+   ],
+   "plates": [
+    "Plate 03: Projects"
+   ],
+   "en": "Yes. The cloud-based conversational chatbot is TinyLlama 1.1B fine-tuned with 4-bit QLoRA on Python, JavaScript and Go, preprocessed with Spark on EMR, then served by Ollama behind Open WebUI on EC2. And this site is a hand-written HTML page on GitHub Pages, no framework and no build step.",
+   "ar": "أيوه. الـ cloud-based conversational chatbot هو TinyLlama 1.1B متدرّب بـ 4-bit QLoRA على Python وJavaScript وGo، ومتجهز بـ Spark على EMR، وبيتقدم بـ Ollama ورا Open WebUI على EC2. والموقع ده صفحة HTML مكتوبة بإيدي على GitHub Pages، من غير framework ومن غير build step."
+  },
+  {
+   "id": "qa-code",
+   "phrases": [
+    "Where can I see your code?",
+    "where can i see your code",
+    "github",
+    "your repositories",
+    "source code",
+    "أشوف كودك فين؟"
+   ],
+   "plates": [
+    "Plate 03: Projects"
+   ],
+   "en": "GitHub, and there are fifty-five projects there with fifteen live demos. Twenty-two of them are on the site's Projects plate with the stack and the result each one carries, and the rest are on the GitHub profile.",
+   "ar": "على GitHub، وفيه خمسة وخمسين مشروع وخمستاشر ديمو شغال. اتنين وعشرين منهم على لوحة المشاريع في الموقع، وكل واحد معاه الـ stack والنتيجة، والباقي على بروفايل GitHub."
+  },
+  {
+   "id": "skills",
+   "phrases": [
+    "skills",
+    "stack",
+    "technologies",
+    "tech stack",
+    "what can he do",
+    "expertise",
+    "tools does he use",
+    "مهارات",
+    "مهارته",
+    "المهارات",
+    "تكنولوجي",
+    "أدوات",
+    "What's your stack?",
+    "الـ stack بتاعك إيه؟"
+   ],
+   "plates": [
+    "Plate 05: Skills"
+   ],
+   "en": "Four groups, forty-three instruments. Retrieval, LLM systems and NLP is the deepest: hybrid retrieval, reranking, LangChain, LangGraph agents, evaluation. Modelling covers machine learning, deep learning, CNNs, computer vision, DQN, PPO and SAC. Data and delivery is Python, DuckDB, Pandas, FastAPI, Streamlit, Docker, AWS and vector stores.",
+   "ar": "أربع مجموعات، وتلاتة وأربعين أداة. الاسترجاع وأنظمة الـ LLM والـ NLP هو الأعمق: استرجاع هجين، وإعادة ترتيب، وLangChain، ووكلاء LangGraph، وتقييم. والمودلينج فيه تعلّم آلة وتعلّم عميق وCNNs ورؤية حاسوبية وDQN وPPO وSAC. والبيانات والتسليم: Python وDuckDB وPandas وFastAPI وStreamlit وDocker وAWS ومخازن المتجهات."
+  },
+  {
+   "id": "qa-llmrag",
+   "phrases": [
+    "Do you work with LLMs and RAG?",
+    "do you work with llms",
+    "do you work with rag",
+    "llm experience",
+    "retrieval",
+    "بتشتغل على LLMs وRAG؟"
+   ],
+   "plates": [
+    "Plate 05: Skills"
+   ],
+   "en": "That's where most of the research and production work lives. Hybrid retrieval, reranking, abstain thresholds, evaluation with Recall@k and faithfulness, and the Arabic side of it, which is where the open models are weakest. LangChain and LangGraph for orchestration.",
+   "ar": "ده مكان أغلب البحث والشغل الحقيقي. استرجاع هجين، وإعادة ترتيب، وعتبات امتناع، وتقييم بـ Recall@k والأمانة للدليل، والجانب العربي اللي الموديلات المفتوحة أضعف حاجة فيه. وLangChain وLangGraph للتنسيق."
+  },
+  {
+   "id": "qa-cvrl",
+   "phrases": [
+    "Do you do computer vision and reinforcement learning?",
+    "computer vision",
+    "do you do computer vision",
+    "image models",
+    "بتشتغل رؤية حاسوبية وتعلم معزز؟"
+   ],
+   "plates": [
+    "Plate 05: Skills"
+   ],
+   "en": "Yes, on the modelling side: CNNs, computer vision, DQN, PPO and SAC, with Optuna for tuning. The Atari benchmark and the medical imaging work are the clearest examples, and the Egyptian ID reader is a small production-shaped one.",
+   "ar": "أيوه، في جانب المودلينج: CNNs ورؤية حاسوبية وDQN وPPO وSAC، ومعاهم Optuna للضبط. الـ Atari benchmark وشغل الأشعة أوضح أمثلة، وقارئ الرقم القومي المصري مثال صغير قريب من الشغل الحقيقي."
+  },
+  {
+   "id": "qa-dataeng",
+   "phrases": [
+    "What do you use for data engineering?",
+    "data engineering",
+    "spark",
+    "duckdb",
+    "pipelines",
+    "بتستخدم إيه في هندسة البيانات؟"
+   ],
+   "plates": [
+    "Plate 05: Skills"
+   ],
+   "en": "Python, SQL and DuckDB for the heavy local work, Pandas for the rest, Spark on EMR when it has to scale, and S3 for storage. At ACUD I cleaned and integrated IoT and GIS feeds with documented quality checks and PII masking under Law 151/2020, and built a KPI pipeline with variance and root-cause analysis.",
+   "ar": "Python وSQL وDuckDB للشغل التقيل محليًا، وPandas للباقي، وSpark على EMR لما يحتاج يكبر، وS3 للتخزين. في العاصمة الإدارية نظّفت ودمجت بيانات IoT وGIS بفحوصات جودة موثّقة وإخفاء بيانات شخصية حسب القانون 151/2020، وبنت خط مؤشرات بتحليل فروق وأسباب جذرية."
+  },
+  {
+   "id": "languages",
+   "phrases": [
+    "languages",
+    "english level",
+    "speak english",
+    "speak arabic",
+    "speak russian",
+    "french",
+    "لغات",
+    "إنجليزي",
+    "انجليزي",
+    "روسي",
+    "فرنساوي",
+    "الفرنساوي",
+    "بيتكلم",
+    "What languages do you speak?",
+    "بتتكلم إيه من لغات؟"
+   ],
+   "plates": [
+    "Plate 05: Skills"
+   ],
+   "en": "Native Arabic, professional English, and basics in Russian from Russian 1 and 2 at the Egyptian Russian University, where I got an A+ in both.",
+   "ar": "عربي أصلي، وإنجليزي احترافي، وأساسيات روسي من Russian 1 و2 في الجامعة الروسية المصرية، وجبت فيهم A+."
+  },
+  {
+   "id": "qa-langchain",
+   "phrases": [
+    "Do you use LangChain and LangGraph?",
+    "langchain",
+    "langgraph",
+    "orchestration",
+    "بتستخدم LangChain وLangGraph؟"
+   ],
+   "plates": [
+    "Plate 05: Skills"
+   ],
+   "en": "Yes, both, mainly for orchestration rather than as a framework to hide behind: LangChain for the retrieval and tool plumbing, LangGraph when the flow needs state and branches. The agent work is written so the tool contracts, stopping conditions and trace are explicit.",
+   "ar": "أيوه الاتنين، أساسًا للتنسيق مش عشان الـ framework يخبّي الشغل: LangChain لخطوط الاسترجاع والأدوات، وLangGraph لما التدفق يحتاج حالة وتفرعات. وشغل الوكلاء مكتوب بحيث عقود الأدوات وشروط التوقف والـ trace تكون واضحة."
+  },
+  {
+   "id": "qa-awscert",
+   "phrases": [
+    "Any cloud certifications?",
+    "aws certification",
+    "cloud certification",
+    "aws certified",
+    "عندك شهادات كلاود؟"
+   ],
+   "plates": [
+    "Plate 07: Certificates"
+   ],
+   "en": "AWS Certified Cloud Practitioner, certified in September 2026 and valid to September 2029. Before that the AWS Academy Machine Learning Foundations and Cloud Foundations courses, both in November 2025. The badges are on Credly.",
+   "ar": "AWS Certified Cloud Practitioner، معتمد من سبتمبر 2026 وساري لسبتمبر 2029. وقبله كورسي AWS Academy Machine Learning Foundations وCloud Foundations في نوفمبر 2025. الشهادات على Credly."
+  },
+  {
+   "id": "services",
+   "phrases": [
+    "services",
+    "freelance",
+    "clients",
+    "what does he offer",
+    "gigs",
+    "consulting",
+    "خدمات",
+    "فريلانس",
+    "شغل حر",
+    "عملاء",
+    "What can you build for me?",
+    "تقدر تبنيلي إيه؟"
+   ],
+   "plates": [
+    "Plate 04: Services"
+   ],
+   "en": "Retrieval systems, multimodal apps, platforms, small tools, and the analysis behind them: KPIs, pipelines, dashboards. Built, shipped and analysed, in Arabic and English. If it's a fit, mail me at elsayedelmandoh7@gmail.com with the brief.",
+   "ar": "أنظمة استرجاع، وتطبيقات متعددة الوسائط، ومنصات، وأدوات صغيرة، والتحليل اللي وراهم: مؤشرات وخطوط بيانات وداشبوردات. مبني ومسلَّم ومحلَّل، بالعربي والإنجليزي. لو مناسب، ابعتلي على elsayedelmandoh7@gmail.com بالتفاصيل."
+  },
+  {
+   "id": "qa-ragbiz",
+   "phrases": [
+    "Have you built RAG for a real business?",
+    "rag for a business",
+    "rag chatbot for my store",
+    "rag for ecommerce",
+    "عملت RAG لبيزنس حقيقي؟"
+   ],
+   "plates": [
+    "Plate 04: Services"
+   ],
+   "en": "Yes: a bilingual RAG chatbot for a beauty e-commerce store, answering in Arabic and English from the store's own content. The same pattern is what arabic-hybrid-rag does in the open, with an abstain threshold so it says it doesn't know instead of inventing.",
+   "ar": "أيوه: شات بوت RAG بالعربي والإنجليزي لمتجر تجميل، بيجاوب من محتوى المتجر نفسه. ونفس النمط موجود مفتوح في arabic-hybrid-rag، وفيه عتبة امتناع تخليه يقول مش عارف بدل ما يخترع."
+  },
+  {
+   "id": "qa-booking",
+   "phrases": [
+    "Can you build a booking bot for a small business?",
+    "booking bot",
+    "appointment bot",
+    "automation for a small business",
+    "تقدر تبني بوت حجز لبيزنس صغير؟"
+   ],
+   "plates": [
+    "Plate 04: Services"
+   ],
+   "en": "I did: a home-visit booking bot for a home-visit nurse business, delivered for Rahab. One engine that replies, books and reminds: it takes the request, checks coverage and price rules, and escalates emergencies. It runs on Cloudflare Workers with D1 and answers only from the business's own data, handing off to a human when it should.",
+   "ar": "عملتها: بوت حجز زيارات منزلية لبيزنس تمريض منزلي، متسلّم لرحاب. محرك واحد بيردّ ويحجز ويفكّر: بياخد الطلب، يشيّك على التغطية وقواعد السعر، ويصعّد الحالات الطارئة. شغال على Cloudflare Workers مع D1، وبجاوب من بيانات البيزنس بس، وبيحوّل لإنسان لما يلزم."
+  },
+  {
+   "id": "qa-saas",
+   "phrases": [
+    "Do you build SaaS platforms?",
+    "saas platform",
+    "build a saas",
+    "subscription platform",
+    "بتبني منصات SaaS؟"
+   ],
+   "plates": [
+    "Plate 04: Services"
+   ],
+   "en": "Yes. A subscription SaaS coaching platform for fitness trainers, with owner, coach and client roles and a bilingual Arabic and English interface. It's one of the four freelance gigs on the Services plate.",
+   "ar": "أيوه. منصة تدريب باشتراك لمدربي اللياقة، فيها أدوار للمالك والمدرب والعميل، وواجهة عربي وإنجليزي. دي واحدة من أربع شغلانات فريلانس على لوحة الخدمات."
+  },
+  {
+   "id": "teaching",
+   "phrases": [
+    "teaching",
+    "students",
+    "taught",
+    "instructor",
+    "teacher",
+    "تدريس",
+    "طلبة",
+    "درّس",
+    "درّسته",
+    "teaching experience",
+    "درّست",
+    "Do you teach or tutor?",
+    "بتدرّس أو بتدّي دروس؟"
+   ],
+   "plates": [
+    "Plate 04: Services"
+   ],
+   "en": "Yes, and it's the work I've done longest: paid one-to-one Python tutoring over 16 sessions in July and August 2025, ten on Python basics and six on a game and a project. Before that, more than 30 university students trained on the Huawei HCIA syllabus, AI sessions for adults with Student Activities Family, and AI at Skills Area.",
+   "ar": "أيوه، وده أطول شغل عملته: دروس Python فردية مدفوعة على 16 جلسة في يوليو وأغسطس 2025، عشر في أساسيات Python وستة على لعبة ومشروع. وقبلها درّبت أكتر من 30 طالب جامعي على منهج HCIA بتاع هواوي، وجلسات ذكاء اصطناعي للكبار مع Student Activities Family، وذكاء اصطناعي في Skills Area."
+  },
+  {
+   "id": "qa-writing",
+   "phrases": [
+    "Do you write and translate?",
+    "translation",
+    "translate chinese",
+    "cv writing",
+    "write my cv",
+    "بتكتب وتترجم؟"
+   ],
+   "plates": [
+    "Plate 04: Services"
+   ],
+   "en": "Yes. I wrote a professional CV for a client relocating to the UAE, and translated a Chinese business document into Arabic for an Egyptian business, with the parties anonymised. The translation sample is on the Services plate.",
+   "ar": "أيوه. كتبت CV احترافي لعميل بينتقل للإمارات، وترجمت مستند أعمال صيني للعربي لشركة مصرية، والأطراف مجهولة. ونموذج الترجمة موجود على لوحة الخدمات."
+  },
+  {
+   "id": "qa-reporting",
+   "phrases": [
+    "Can you do the data and reporting side?",
+    "kpi",
+    "dashboards",
+    "reporting",
+    "data analysis",
+    "بتعمل جانب البيانات والتقارير؟"
+   ],
+   "plates": [
+    "Plate 04: Services"
+   ],
+   "en": "Yes: KPIs, pipelines and dashboards are on the Services plate next to the models. At ACUD I built a KPI pipeline with variance and root-cause analysis over smart-city data, and the ElectroPi dashboard was a Streamlit app for visualising and interrogating an organisation's data.",
+   "ar": "أيوه: المؤشرات وخطوط البيانات والداشبوردات موجودة على لوحة الخدمات جنب الموديلات. في العاصمة الإدارية بنيت خط مؤشرات بتحليل فروق وأسباب جذرية على بيانات مدينة ذكية، وداشبورد ElectroPi كان تطبيق Streamlit لعرض بيانات مؤسسة وتحليلها."
+  },
+  {
+   "id": "qa-start",
+   "phrases": [
+    "How do I start a project with you?",
+    "how do i start a project",
+    "work with you",
+    "hire you for a project",
+    "أبدأ مشروع معاك إزاي؟"
+   ],
+   "plates": [
+    "Plate 12: Contact"
+   ],
+   "en": "Send the brief by email: elsayedelmandoh7@gmail.com. I don't agree scope, price or dates on this site, so the email is where that conversation starts.",
+   "ar": "ابعت التفاصيل على الإيميل: elsayedelmandoh7@gmail.com. أنا مش بتفق على نطاق أو سعر أو مواعيد على الموقع، فالكلام ده يبدأ على الإيميل."
+  },
+  {
+   "id": "qa-fulltime",
+   "phrases": [
+    "Are you open to full-time roles?",
+    "full-time role",
+    "full time job",
+    "open to a job",
+    "employment",
+    "بتقبل شغل full-time؟"
+   ],
+   "plates": [
+    "Plate 12: Contact"
+   ],
+   "en": "That's a conversation for email rather than a chat window: elsayedelmandoh7@gmail.com. I don't confirm or rule out a role on the site.",
+   "ar": "الكلام في ده على الإيميل مش في الشات: elsayedelmandoh7@gmail.com. مش بأكد ولا بأستبعد أي دور على الموقع."
+  },
+  {
+   "id": "available",
+   "plates": [
+    "Plate 12: Contact"
+   ],
+   "phrases": [
+    "are you available",
+    "availability",
+    "when can you start",
+    "start date",
+    "notice period",
+    "free to start",
+    "open to work",
+    "looking for work",
+    "متاح",
+    "متاح للشغل",
+    "امتى تبدأ",
+    "فاضي",
+    "بتدور على شغل",
+    "What's your notice period, or when could you start?",
+    "فترة الإخطار عندك كام، أو تبدأ امتى؟"
+   ],
+   "ar": "مش بحدد مواعيد بدء هنا. ابعتلي على elsayedelmandoh7@gmail.com وهنتفق على التوقيت هناك.",
+   "en": "I don't settle start dates here. Mail me at elsayedelmandoh7@gmail.com and we'll work out the timing there."
+  },
+  {
+   "id": "money",
+   "plates": [
+    "Plate 12: Contact"
+   ],
+   "phrases": [
+    "day rate",
+    "rate",
+    "hourly rate",
+    "per hour",
+    "consulting fee",
+    "fee",
+    "charge",
+    "what do you charge",
+    "how much do you charge",
+    "price",
+    "cost",
+    "budget",
+    "salary",
+    "quote",
+    "كام بتاخد",
+    "سعرك",
+    "تكلفة",
+    "فلوس",
+    "راتب",
+    "يومية",
+    "أجر",
+    "What do you charge?",
+    "بتاخد كام؟"
+   ],
+   "ar": "مش بحدد أسعار على الموقع، ومبحبش أحط رقم من غير السياق. ابعتلي على elsayedelmandoh7@gmail.com واكتب فكرتك.",
+   "en": "I don't quote rates or fees on the site, and I'd rather not put a number where it can't carry the context. Mail me at elsayedelmandoh7@gmail.com with what you have in mind."
+  },
+  {
+   "id": "workabroad",
+   "phrases": [
+    "work in canada",
+    "work abroad",
+    "work in another country",
+    "visa",
+    "countries",
+    "relocate to",
+    "work outside egypt",
+    "العمل بالخارج",
+    "فيزا",
+    "بره مصر",
+    "relocate",
+    "abroad",
+    "remote work",
+    "انتقال",
+    "تأشيرة",
+    "شغل بره",
+    "Would you relocate?",
+    "ممكن تنتقل؟"
+   ],
+   "plates": [
+    "Plate 12: Contact"
+   ],
+   "en": "The site says remote or relocation, and that's as far as it goes here. The specifics belong in an email: elsayedelmandoh7@gmail.com.",
+   "ar": "الموقع بيقول ريموت أو انتقال، وده آخر الكلام هنا. التفاصيل على الإيميل: elsayedelmandoh7@gmail.com."
+  },
+  {
+   "id": "qa-call",
+   "phrases": [
+    "Can we book a call?",
+    "contract work",
+    "freelance availability",
+    "consulting engagement",
+    "نقدر نحدد مكالمة؟"
+   ],
+   "plates": [
+    "Plate 12: Contact"
+   ],
+   "en": "Not through the site. Mail me at elsayedelmandoh7@gmail.com and we'll arrange it there.",
+   "ar": "مش من الموقع. ابعتلي على elsayedelmandoh7@gmail.com وهنرتبها هناك."
+  },
+  {
+   "id": "qa-contract",
+   "phrases": [
+    "Are you free for contract work?",
+    "book a call",
+    "schedule a call",
+    "meeting",
+    "متاح لشغل بعقد؟"
+   ],
+   "plates": [
+    "Plate 12: Contact"
+   ],
+   "en": "I don't confirm availability or dates in a chat. Send me a note at elsayedelmandoh7@gmail.com and I'll answer there.",
+   "ar": "مش بأكد إتاحة أو مواعيد في الشات. ابعتلي على elsayedelmandoh7@gmail.com وهرد هناك."
+  },
+  {
+   "id": "qa-cv",
+   "phrases": [
+    "Can I download your CV?",
+    "download your cv",
+    "resume",
+    "cv pdf",
+    "أنزّل الـ CV بتاعك؟"
+   ],
+   "plates": [
+    "Plate 12: Contact"
+   ],
+   "en": "Yes: CV PDF, CV with photo PDF, and an Arabic CV PDF, all on the Contact plate next to the business card.",
+   "ar": "أيوه: CV PDF، وCV بصورة PDF، وCV عربي PDF، كلهم على لوحة التواصل جنب الكارت الشخصي."
+  },
+  {
+   "id": "gen-llm-vs-agent",
+   "phrases": [
+    "difference between llm and agent",
+    "llm vs agent",
+    "agents vs models",
+    "الفرق بين الموديل والوكيل",
+    "llm ولا agent",
+    "difference between an llm and an agent",
+    "what is an agent",
+    "agent vs llm",
+    "difference between a model and an agent",
+    "llm and an agent difference",
+    "What's the difference between an LLM and an agent?",
+    "الفرق بين LLM والوكيل إيه؟"
+   ],
+   "plates": [],
+   "general": true,
+   "en": "A language model predicts the next token, and that is the whole of it: one pass, no memory of the world, no ability to act. An agent is a system built around one or more model calls, with tools, state, a loop and a stopping rule. The model is the part that decides, and the agent is the part that gets something done.",
+   "ar": "الموديل اللغوي بيتنبأ بالتوكن الجاي، وده كل حاجة: مرة واحدة، من غير ذاكرة عن العالم ومن غير قدرة على التصرف. الوكيل نظام مبني حوالين نداء أو أكتر للموديل، بأدوات وحالة ولوب وقاعدة توقف. يعني الموديل هو اللي بيقرر، والوكيل هو اللي بيخلّص شغل."
+  },
+  {
+   "id": "gen-rag-vs-finetune",
+   "phrases": [
+    "rag vs fine-tuning",
+    "rag or fine-tune",
+    "difference between rag and fine tuning",
+    "rag ولا finetuning",
+    "الفرق بين rag والتدريب",
+    "rag vs fine tuning",
+    "rag and fine tuning",
+    "فين تيونينج",
+    "الفرق بين rag و fine tuning",
+    "rag ولا fine tuning",
+    "الفرق بين rag",
+    "fine tuning",
+    "finetuning",
+    "fine-tuning",
+    "RAG or fine-tuning?",
+    "أعمل RAG ولا fine-tuning؟"
+   ],
+   "plates": [],
+   "general": true,
+   "en": "RAG changes what the model can see at answer time: retrieve passages, put them in the prompt, and the knowledge stays current and citable. Fine-tuning changes the model itself and is the right tool for a behaviour, a format or a style, not for storing facts. A price list that changes weekly is a retrieval problem; answers that are right but in the wrong tone are a fine-tuning problem.",
+   "ar": "الـ RAG بيغيّر اللي الموديل بيشوفه وقت الإجابة: بتسترجع مقاطع وتحطها في البرومبت، فالمعرفة تفضل حديثة ومعاها مصدر. والتدريب بيغيّر الموديل نفسه، وهو الأداة الصح لسلوك أو فورمات أو ستايل، مش لتخزين حقائق. قائمة أسعار بتتغير كل أسبوع دي مشكلة استرجاع؛ وإجابات صح بنبرة غلط دي مشكلة تدريب."
+  },
+  {
+   "id": "gen-embeddings",
+   "phrases": [
+    "what are embeddings",
+    "what is an embedding",
+    "embedding model",
+    "ايه هي embeddings",
+    "الـ embedding يعني ايه",
+    "What are embeddings?",
+    "الـ embeddings إيه؟"
+   ],
+   "plates": [],
+   "general": true,
+   "en": "An embedding turns text into a vector so that similar meanings land near each other, which is what makes search work on meaning instead of on words. You embed the corpus once, embed the question at query time, and compare with cosine similarity. A search for \"how do I cancel\" then finds \"ending your subscription\", which shares no keywords with it.",
+   "ar": "الـ embedding بيحوّل النص لمتجه عشان المعاني المتقاربة تبقى قريبة من بعض، وده اللي بيخلي البحث بالمعنى مش بالكلمات. بتعمل embedding للمستندات مرة، وللسؤال وقت البحث، وتقارن بالتشابه الجيبي. بحث عن \"إزاي ألغي الاشتراك\" بيلاقي \"إنهاء الاشتراك\" مع إنهم مش شاريكن كلمة."
+  },
+  {
+   "id": "gen-quantization",
+   "phrases": [
+    "what is quantization",
+    "quantization 4-bit",
+    "quantize a model",
+    "ايه هو التكميم",
+    "quantization يعني ايه",
+    "What is quantization?",
+    "التكميم (quantization) إيه؟"
+   ],
+   "plates": [],
+   "general": true,
+   "en": "It stores the weights in fewer bits, 8, 4 or lower, so the model takes less memory and runs faster, at some cost in quality. A 7B model needs roughly 14 GB of weights at fp16 and about 4 GB at 4-bit, which is the difference between a rented GPU and a laptop. Long-context recall and exact arithmetic are usually the first things to suffer.",
+   "ar": "بيخزّن الأوزان بعدد بتات أقل، 8 أو 4 أو أقل، فالموديل يشيل ذاكرة أقل ويشتغل أسرع، مقابل شوية نقص في الجودة. موديل 7B بياخد حوالي 14 جيجا على fp16 وحوالي 4 جيجا على 4-bit، وده الفرق بين جي بي يو مستأجر ولابتوب. وأول حاجة بتتأثر عادة هي استرجاع السياق الطويل والحساب الدقيق."
+  },
+  {
+   "id": "gen-lora",
+   "phrases": [
+    "what is lora",
+    "qlora",
+    "lora fine-tuning",
+    "ايه هو lora",
+    "التدريب بـ lora",
+    "What is LoRA?",
+    "الـ LoRA إيه؟"
+   ],
+   "plates": [],
+   "general": true,
+   "en": "LoRA freezes the original weights and trains two small matrices added to them, so fine-tuning costs a fraction of the memory and you can keep several adapters and swap between them. QLoRA does the same on a quantized base, which is how a 7B model fine-tunes on a single consumer GPU. It changes behaviour well and is still a poor way to teach facts.",
+   "ar": "الـ LoRA بيجمّد الأوزان الأصلية ويدرّب مصفوفتين صغيرين تتضافوا عليها، فالتدريب يكلّف جزء بسيط من الذاكرة وتقدر تحتفظ بأكتر من adapter وتبدّل بينهم. QLoRA بيعمل نفس الحاجة على أساس مكمّم، وده اللي بيخلي موديل 7B يتدرّب على كارت واحد. بيغيّر السلوك كويس، لكنه لسه طريقة ضعيفة لتعليم حقائق."
+  },
+  {
+   "id": "gen-hallucination",
+   "phrases": [
+    "why do llms hallucinate",
+    "hallucination",
+    "model makes things up",
+    "ليه الموديل بيهلوس",
+    "الهلاوس",
+    "Why do models hallucinate?",
+    "الموديلات بتخترع ليه؟"
+   ],
+   "plates": [],
+   "general": true,
+   "en": "A model produces the most plausible continuation, and plausible is not the same as true, so it fills a gap rather than leaving it empty. Retrieval narrows the gap by putting evidence in the prompt, and an abstain threshold catches the case where retrieval came back weak. The honest fix is a system that can say it doesn't know, with citations so a reader can check.",
+   "ar": "الموديل بيطلّع أكتر تكملة معقولة، والمعقول مش بالضرورة صح، فبيملأ الفراغ بدل ما يسيبه فاضي. الاسترجاع بيضيّق الفراغ لأنه بيحط الدليل في البرومبت، وعتبة الامتناع بتلقط الحالة اللي الاسترجاع رجع فيها ضعيف. الحل الأمين نظام يقدر يقول مش عارف، ومعاه مصادر عشان القارئ يتأكد."
+  },
+  {
+   "id": "gen-eval",
+   "phrases": [
+    "how do you evaluate rag",
+    "rag evaluation",
+    "metrics for rag",
+    "بتقييم rag ازاي",
+    "مقاييس التقييم",
+    "How do you evaluate a RAG system?",
+    "بتقيّم نظام RAG إزاي؟"
+   ],
+   "plates": [],
+   "general": true,
+   "en": "Retrieval and answering separately: Recall@k and MRR for retrieval, faithfulness and answer relevance for the generation, and abstention on questions the corpus cannot answer. A held-out set of real questions beats a synthetic one, and the abstain rate belongs next to the accuracy. A number without its evaluation set is decoration.",
+   "ar": "الاسترجاع والإجابة كل واحد لوحده: Recall@k وMRR للاسترجاع، والأمانة للدليل وملاءمة الإجابة للتوليد، ونسبة الامتناع على الأسئلة اللي المستندات مش قادرة تجاوبها. مجموعة أسئلة حقيقية محجوزة أحسن من مصنوعة، ونسبة الامتناع لازم تتحط جنب الدقة. رقم من غير مجموعة تقييم مش قياس."
+  },
+  {
+   "id": "age",
+   "phrases": [
+    "how old are you",
+    "your age",
+    "what is your age",
+    "when were you born",
+    "birthday",
+    "عندك كام سنة",
+    "عمرك كام",
+    "سنة ميلادك",
+    "امتى اتولدت"
+   ],
+   "plates": [
+    "Plate 01: Biography"
+   ],
+   "en": "I was born on 18 June 2002, so I'm 24.",
+   "ar": "اتولدت 18 يونيو 2002، يعني عندي 24 سنة."
   },
   {
    "id": "electropi",
@@ -806,29 +1611,6 @@
    "ar": "كمهندس LLM في Deloitte (أغسطس – سبتمبر 2026) عملت بحث برعاية Deloitte في جامعة كوينز عن كفاءة الموديلات. MinimalLM، رسالة الماجستير بتاعتي، LogitsProcessor من غير تدريب بيقلّل التوكنز الناتجة مع الحفاظ على الجودة (ROUGE وBERTScore وSQuAD): أقل بـ 25–35% توكنز على Mistral-7B وLlama-3.1-8B وQwen2.5-3B. مراجعتي أنا بيّنت إن المكسب كان توقف مبكر متعلّم، فأعدت بناءه كحذف جمل مرخّص بالاستلزام. بإشراف د. رهاتارا فردوسي ورعاية Deloitte."
   },
   {
-   "id": "msc",
-   "phrases": [
-    "msc",
-    "master",
-    "masters",
-    "master's",
-    "queens university",
-    "queen's university",
-    "queens",
-    "digilians",
-    "postgraduate",
-    "ماجستير",
-    "كوينز",
-    "الدراسات العليا",
-    "master's degree"
-   ],
-   "plates": [
-    "Plate 06: Education"
-   ],
-   "en": "My MSc is in Artificial Intelligence and Data Science at Queen's University, Kingston, Canada, finished in December 2026 with Excellent with Honors and a CGPA of 4.03 / 4.30. I came in through the DigiLians scholarship of the Egyptian Military Academy and MCIT, selected from 40K+ applicants, with workshops from Deloitte, IBM, DotPy, Cairo ICT and EDEX. My thesis is MinimalLM, verbosity-aware decoding for LLMs, supervised by Dr. Rahatara Ferdousi and sponsored by Deloitte.",
-   "ar": "الماجستير بتاعي في الذكاء الاصطناعي وعلوم البيانات في جامعة كوينز بكندا، خلّصته ديسمبر 2026 بامتياز مع مرتبة الشرف وCGPA 4.03 / 4.30. دخلت من خلال منحة DigiLians من الأكاديمية العسكرية المصرية ووزارة الاتصالات، متختار من أكثر من 40 ألف متقدم، مع ورش من Deloitte وIBM وDotPy وCairo ICT وEDEX. الرسالة MinimalLM عن تقليل الإطالة في توليد الموديلات، بإشراف د. رهاتارا فردوسي ورعاية Deloitte."
-  },
-  {
    "id": "bsc",
    "phrases": [
     "bsc",
@@ -848,58 +1630,6 @@
    ],
    "en": "My BSc is in Artificial Intelligence at the Egyptian Russian University, 2020–2024, Very Good with Honors, CGPA 3.17 / 4.00. My graduation project LinkedUp was an academic networking platform for the Egyptian education sector, connecting students, teachers and universities with relevant opportunities through a cosine-similarity recommendation system, built with Python, Django and REST APIs in a team of five. It was graded Excellent.",
    "ar": "البكالوريوس بتاعي في الذكاء الاصطناعي في الجامعة المصرية الروسية، 2020–2024، جيد جداً مع مرتبة الشرف، CGPA 3.17 / 4.00. مشروع التخرج LinkedUp منصة تواصل أكاديمي لقطاع التعليم في مصر، بتربط الطلبة والمدرسين والجامعات بفرص مناسبة عن طريق نظام توصية بالتشابه الجيبي، مبني بـ Python وDjango وREST APIs في فريق من خمسة. اتقيّم بامتياز."
-  },
-  {
-   "id": "skills",
-   "phrases": [
-    "skills",
-    "stack",
-    "technologies",
-    "tech stack",
-    "what can he do",
-    "expertise",
-    "tools does he use",
-    "مهارات",
-    "مهارته",
-    "المهارات",
-    "تكنولوجي",
-    "أدوات"
-   ],
-   "plates": [
-    "Plate 05: Skills"
-   ],
-   "en": "Forty-three instruments in four groups. Retrieval, LLM systems and NLP: hybrid retrieval, reranking, LangChain and LangGraph agents, LoRA and QLoRA, custom decoding, Hugging Face, bilingual RAG, Arabic NLP, ALLaM-7B, bge-m3, BM25. Modelling: deep learning, CNNs, computer vision, DQN, PPO and SAC, Optuna. Data and delivery: Python, DuckDB, Pandas, FastAPI, Streamlit, Docker, AWS EC2, EMR and S3, ChromaDB, FAISS, MySQL, Linux. Languages: Arabic native, English professional, Russian basics.",
-   "ar": "43 أداة في أربع مجموعات. الاسترجاع وأنظمة LLM ومعالجة اللغة: استرجاع هجين، إعادة ترتيب، وكلاء LangChain وLangGraph، LoRA وQLoRA، فك تشفير مخصص، Hugging Face، RAG ثنائي اللغة، معالجة عربية، ALLaM-7B، bge-m3، BM25. النمذجة: تعلّم عميق، CNNs، رؤية حاسوبية، DQN وPPO وSAC، Optuna. البيانات والتسليم: Python وDuckDB وPandas وFastAPI وStreamlit وDocker وAWS EC2 وEMR وS3 وChromaDB وFAISS وMySQL وLinux. اللغات: العربية أم، الإنجليزية احترافي، الروسية أساسيات."
-  },
-  {
-   "id": "education",
-   "phrases": [
-    "education",
-    "university",
-    "universities",
-    "studied",
-    "study at",
-    "which university",
-    "degree",
-    "degrees",
-    "where did he study",
-    "تعليم",
-    "جامعة",
-    "درست",
-    "درس فين",
-    "شهادته",
-    "what did you study",
-    "where did you study",
-    "درست فين",
-    "درست ايه",
-    "شهاداتك",
-    "تعليمك"
-   ],
-   "plates": [
-    "Plate 06: Education"
-   ],
-   "en": "Two degrees, one direction. A BSc in Artificial Intelligence at the Egyptian Russian University, 2020–2024, Very Good with Honors, CGPA 3.17 / 4.00, with LinkedUp as my graduation project, graded Excellent. Then an MSc in Artificial Intelligence and Data Science at Queen's University, Kingston, Canada, finished in December 2026 with Excellent with Honors and a CGPA of 4.03 / 4.30, thesis MinimalLM, supervised by Dr. Rahatara Ferdousi and sponsored by Deloitte.",
-   "ar": "شهادتين في اتجاه واحد. بكالوريوس ذكاء اصطناعي في الجامعة المصرية الروسية 2020–2024، جيد جداً مع مرتبة الشرف، CGPA 3.17 / 4.00، ومشروع التخرج LinkedUp بتقييم امتياز. وبعدها ماجستير الذكاء الاصطناعي وعلوم البيانات في جامعة كوينز بكندا، خلّصته ديسمبر 2026 بامتياز مع مرتبة الشرف وCGPA 4.03 / 4.30، والرسالة MinimalLM بإشراف د. رهاتارا فردوسي ورعاية Deloitte."
   },
   {
    "id": "projects",
@@ -928,68 +1658,6 @@
    "ar": "21 مشروع مميز، 55 في الإجمالي، و15 عرض حي. منهم: arabic-hybrid-rag (أسئلة وأجوبة على مستنداتك بالعربي والإنجليزي مع مصادر وبوابة امتناع)، egyptian-dialect-agent (وكيل صوتي باللهجة المصرية شغال محلياً على CPU)، egyptian-tts-tiny-voca (صوت عربي بـ 4.54 مليون بارامتر)، SpaceEye GeoAI (أولوية تفتيش لأكثر من 600 مشروع من بيانات أقمار مجانية)، RUSS (مدرّس RAG أوفلاين لمادة دراسية)، Atari RL (DQN وPPO وDiscreteSAC)، Sentiment Sleuth، Horus (كشف تهديدات بالذكاء الاصطناعي)، والصفحة اللي بتقراها دي."
   },
   {
-   "id": "rag",
-   "phrases": [
-    "rag",
-    "hybrid rag",
-    "retrieval augmented",
-    "arabic-hybrid-rag",
-    "retrieval augmented generation",
-    "استرجاع",
-    "bilingual rag",
-    "arabic rag",
-    "استرجاع هجين",
-    "rag عربي"
-   ],
-   "plates": [
-    "Plate 03: Projects"
-   ],
-   "en": "arabic-hybrid-rag answers questions over your own documents in Arabic or English: BM25 and bge-m3 fused with RRF, a bge reranker, an abstain threshold, then ALLaM-7B in 4-bit answering with numbered citations, over 32 documents and 415 chunks. It runs end to end on a free T4. Recall@5 and MRR both came out at 0.875, and abstention at 1.000. The abstain threshold is the point: a QA system that invents an answer when the corpus is silent is worse than one that says nothing.",
-   "ar": "arabic-hybrid-rag بيجاوب على أسئلة من مستنداتك بالعربي أو الإنجليزي: BM25 وbge-m3 مدموجين بـ RRF، ثم إعادة ترتيب بـ bge، ثم عتبة امتناع، ثم ALLaM-7B بـ 4-bit بيجاوب مع مصادر مرقّمة، على 32 مستند و415 قطعة. بيشتغل من الأول للآخر على T4 مجاني. Recall@5 وMRR الاتنين 0.875، والامتناع 1.000. عتبة الامتناع هي الفكرة: نظام بيخترع إجابة لما المستندات ساكتة أسوأ من نظام بيقول مش عارف."
-  },
-  {
-   "id": "spaceeye",
-   "phrases": [
-    "spaceeye",
-    "acud",
-    "satellite",
-    "administrative capital",
-    "smart city",
-    "العاصمة الإدارية",
-    "أقمار",
-    "new capital",
-    "urban development"
-   ],
-   "plates": [
-    "Plate 02: Work",
-    "Plate 03: Projects"
-   ],
-   "en": "At the Administrative Capital for Urban Development (Oct – Nov 2026), with DigiLians, the team built SpaceEye GeoAI: a screening tool that tells the inspection committee which of the 12 coded R7 compounds to visit first, up to four per cycle, each with a reason, from free satellite data, with a dashboard and a hybrid RAG chatbot. The committee decides; the tool only orders the queue. I also cleaned and integrated IoT and GIS feeds in Python and SQL/DuckDB, with quality checks, PII masking under Law 151/2020, and a KPI pipeline with variance and root-cause analysis.",
-   "ar": "في العاصمة الإدارية للتنمية العمرانية (أكتوبر – نوفمبر 2026) مع DigiLians، الفريق بنى SpaceEye GeoAI: أداة فرز بتقول لجنة التفتيش تزور أنهي مجمع من 12 مجمع R7 الأول، بحد أقصى أربعة في الدورة، وكل واحد بسبب، من بيانات أقمار مجانية، مع داشبورد وشات بوت RAG هجين. اللجنة هي اللي بتقرر؛ الأداة بترتّب الطابور بس. وكذلك نظّفت ودمجت بيانات IoT وGIS بـ Python وSQL/DuckDB، مع فحوصات جودة وإخفاء بيانات شخصية وفق القانون 151/2020، وخط مؤشرات بتحليل تباين وأسباب جذرية."
-  },
-  {
-   "id": "teaching",
-   "phrases": [
-    "teaching",
-    "students",
-    "taught",
-    "instructor",
-    "teacher",
-    "تدريس",
-    "طلبة",
-    "درّس",
-    "درّسته",
-    "teaching experience",
-    "درّست"
-   ],
-   "plates": [
-    "Plate 02: Work",
-    "Plate 08: Volunteering"
-   ],
-   "en": "I've taught AI to more than 230 students. At International Modern School Sayed Galal (Oct 2024 – Jun 2025) I led the AI curriculum and taught Python and AI to Years 5–8 and Grades 7–10 across the American and British curricula, coaching 25 students in teams. At Huawei ICT Academy-Egypt (Oct 2022 – Feb 2023) I trained more than 30 university students in Python and machine learning on the HCIA syllabus, and I wrote the session plans, assignments and labs. I've also volunteered AI sessions for adults and for children aged 10 to 15.",
-   "ar": "درّست الذكاء الاصطناعي لأكثر من 230 طالب. في مدرسة سيد جلال (أكتوبر 2024 – يونيو 2025) قدت منهج الذكاء الاصطناعي ودرّست Python والذكاء الاصطناعي للصفوف من الخامس للثامن وللصفوف 7–10 في المنهجين الأمريكي والبريطاني، ودرّبت 25 طالب في فرق. وفي أكاديمية هواوي (أكتوبر 2022 – فبراير 2023) درّبت أكثر من 30 طالب جامعي في Python وتعلّم الآلة على منهج HCIA وكتبت خطط الجلسات والواجبات والتمارين. وكذلك تطوّعت بجلسات للكبار وللأطفال من 10 لـ 15 سنة."
-  },
-  {
    "id": "awards",
    "phrases": [
     "awards",
@@ -1008,30 +1676,6 @@
    ],
    "en": "Competitions, and what came out of them: the HackerRank Orchestrate 24-hour agent hackathon (Dec 2026), the NASA Space Apps Challenge with a public SPHEREx blink tool at Zewail City (Nov 2026), a LUHME 2026 paper submission at the EMNLP 2026 workshop in Budapest (Jul 2026), top participants at the Egyptian Startup Olympics (Jul 2024), LinkedUp at the SU Real Life Competition at AUC (Apr 2024), Medgenius at the 16th UGRF healthcare AI competition (Aug 2023), Sela at the lablab MENA e-health hackathon (Aug 2023), and three entries at ITC-EGYPT 2023, including Detect Terrorists at 0.738 mAP50.",
    "ar": "مسابقات ونتايجها: هاكاثون HackerRank Orchestrate لمدة 24 ساعة (ديسمبر 2026)، تحدّي NASA Space Apps بأداة SPHEREx عامة في مدينة زويل (نوفمبر 2026)، ورقة LUHME 2026 في ورشة EMNLP 2026 في بودابست (يوليو 2026)، من أفضل المشاركين في أولمبياد الشركات الناشئة المصري (يوليو 2024)، LinkedUp في مسابقة SU Real Life بالجامعة الأمريكية (أبريل 2024)، Medgenius في مسابقة UGRF للذكاء الاصطناعي الصحي (أغسطس 2023)، Sela في هاكاثون الصحة الإلكترونية lablab MENA (أغسطس 2023)، وثلاث مشاركات في ITC-EGYPT 2023 منها Detect Terrorists بـ 0.738 mAP50."
-  },
-  {
-   "id": "luhme",
-   "phrases": [
-    "luhme",
-    "emnlp",
-    "paper",
-    "publication",
-    "research paper",
-    "ورقة",
-    "بحث",
-    "نشر",
-    "papers",
-    "publications",
-    "preprints",
-    "ورقة بحثية",
-    "أبحاث"
-   ],
-   "plates": [
-    "Plate 09: Awards",
-    "Plate 06: Education"
-   ],
-   "en": "Two preprints and one workshop submission, all with the same team: Mahmoud Alyosify, Mirna Imbabi, Elsayed Elmandoua, Eman Elkhamisi and Rahatara Ferdousi. The preprints are \"Say Less, Mean Better: Training-Free Verbosity Control for Language Models\" and \"Beyond Truncation: When Can LLMs Safely Omit Generated Text?\". For LUHME 2026, the 3rd Workshop on Language Understanding in the Human-Machine Era at EMNLP 2026 in Budapest (28 October 2026), we submitted submission 38, \"Say Fewer, Mean Better: Decoding-Time Verbosity Control for Human–AI Communicative Alignment\". The method is a decoding controller plus an entailment-licensed sentence-elision step, and it gave 25–35% fewer output tokens on three open models.",
-   "ar": "نسختين ومشاركة واحدة في ورشة، كلها بنفس الفريق: محمود اليوسفي، ميرنا إمبابي، السيد المندوه، إيمان الخميسي، ورهاتارا فردوسي. النسختين: \"Say Less, Mean Better: Training-Free Verbosity Control for Language Models\" و\"Beyond Truncation: When Can LLMs Safely Omit Generated Text?\". وفي LUHME 2026، الورشة الثالثة لفهم اللغة في عصر الإنسان والآلة ضمن EMNLP 2026 في بودابست (28 أكتوبر 2026)، قدّمنا المشاركة رقم 38 \"Say Fewer, Mean Better: Decoding-Time Verbosity Control for Human–AI Communicative Alignment\". الطريقة: متحكّم في فك التشفير مع خطوة حذف جمل مرخّص بالاستلزام، والنتيجة أقل بـ 25–35% توكنز على ثلاثة موديلات مفتوحة."
   },
   {
    "id": "certificates",
@@ -1082,32 +1726,6 @@
    "ar": "الإيميل بتاعي: elsayedelmandoh7@gmail.com، والتليفون: +20 106 789 3405. لينكدإن: linkedin.com/in/elsayed-elmandoh-b5849a1b8 وجيت هاب: github.com/elsayedelmandoh. السيرة الذاتية PDF على الموقع بثلاث نسخ: عادية، وبصورة، وبالعربي. قسم التواصل فيه كذلك الكارت الشخصي ولينك إيميل مباشر."
   },
   {
-   "id": "workabroad",
-   "phrases": [
-    "work in canada",
-    "work abroad",
-    "work in another country",
-    "visa",
-    "countries",
-    "relocate to",
-    "work outside egypt",
-    "العمل بالخارج",
-    "فيزا",
-    "بره مصر",
-    "relocate",
-    "abroad",
-    "remote work",
-    "انتقال",
-    "تأشيرة",
-    "شغل بره"
-   ],
-   "plates": [
-    "Plate 12: Contact"
-   ],
-   "en": "I'm open to remote work or relocation, and I'm available for AI and NLP engineering roles. The site doesn't name countries or describe visa status, so I won't guess: write to me at elsayedelmandoh7@gmail.com and I'll answer directly.",
-   "ar": "أنا مستعد للشغل عن بُعد أو الانتقال، ومتاح لوظايف هندسة الذكاء الاصطناعي ومعالجة اللغة. الموقع مش بيذكر دول معينة ولا وضع التأشيرة، فمش هخمّن: اكتبلي على elsayedelmandoh7@gmail.com وأرد عليك."
-  },
-  {
    "id": "availability",
    "phrases": [
     "available",
@@ -1135,29 +1753,6 @@
    ],
    "en": "I'm available for AI and NLP engineering roles. I'm based in 10th of Ramadan City, Egypt, and open to remote work or relocation, and I'm open to hiring, research collaboration, or a question about a project. For notice period, salary or a start date, the site doesn't say and I won't invent it: write to me at elsayedelmandoh7@gmail.com.",
    "ar": "أنا متاح لوظايف هندسة الذكاء الاصطناعي ومعالجة اللغة. مقيم في العاشر من رمضان بمصر، ومستعد للشغل عن بُعد أو الانتقال، ومتاح للتوظيف أو التعاون البحثي أو أي سؤال عن مشروع. أما مدة الإشعار والراتب وتاريخ البدء فمش مذكورة على الموقع ومش هخترعها: اكتبلي على elsayedelmandoh7@gmail.com."
-  },
-  {
-   "id": "languages",
-   "phrases": [
-    "languages",
-    "english level",
-    "speak english",
-    "speak arabic",
-    "speak russian",
-    "french",
-    "لغات",
-    "إنجليزي",
-    "انجليزي",
-    "روسي",
-    "فرنساوي",
-    "الفرنساوي",
-    "بيتكلم"
-   ],
-   "plates": [
-    "Plate 05: Skills"
-   ],
-   "en": "I speak three languages: Arabic native, English professional, and Russian at basics level (Russian 1 and 2 at the Egyptian Russian University, A+ in both). The site doesn't list French.",
-   "ar": "بتكلم تلات لغات: العربية لغة أم، الإنجليزية احترافي، والروسية أساسيات (روسي 1 و2 في الجامعة المصرية الروسية بدرجة A+ في الاتنين). الموقع مش بيذكر الفرنساوي."
   },
   {
    "id": "hobbies",
@@ -1206,26 +1801,6 @@
    "ar": "في توصية واحدة على الموقع، مكتوبة على لينكدإن ومنقولة زي ما هي. منة حامد، محللة بيانات مستقلة وخبيرة تحليل وبيان مرئي ومدرّبة في Udacity ومدربة في EYouth، كتبتها في 28 ديسمبر 2025 بصفتها مدرّستي: \"He is a proactive and interactive student with a strong willingness to learn. He consistently engaged in discussions, showed initiative, and demonstrated genuine curiosity. I highly recommend him.\""
   },
   {
-   "id": "services",
-   "phrases": [
-    "services",
-    "freelance",
-    "clients",
-    "what does he offer",
-    "gigs",
-    "consulting",
-    "خدمات",
-    "فريلانس",
-    "شغل حر",
-    "عملاء"
-   ],
-   "plates": [
-    "Plate 04: Services"
-   ],
-   "en": "Four delivered freelance gigs, plus a training and writing practice. The gigs: a subscription SaaS coaching platform for fitness trainers with owner, coach and client roles and a bilingual Arabic and English interface; a bilingual RAG chatbot for a beauty e-commerce store; a home-visit booking bot for a home-visit nurse business on Cloudflare Workers with D1 that answers only from the business's own data and hands off to a human; and paid one-to-one Python tutoring over 16 sessions. I also wrote a professional CV for a client relocating to the UAE and translated a Chinese business document into Arabic.",
-   "ar": "أربع أعمال فريلانس مسلّمة، بالإضافة لتدريب وكتابة. الأعمال: منصة SaaS بالاشتراك لمدربي اللياقة بأدوار مالك ومدرب وعميل وواجهة عربي وإنجليزي؛ شات بوت RAG ثنائي اللغة لمتجر تجميل إلكتروني؛ بوت حجز زيارات منزلية لبيزنس تمريض منزلي على Cloudflare Workers مع D1 بيجاوب من بيانات البيزنس بس وبيسلّم لإنسان؛ وتدريس Python فردي مدفوع على 16 جلسة. وكذلك كتبت سيرة ذاتية احترافية لعميل منتقل للإمارات وترجمت مستند أعمال صيني للعربي."
-  },
-  {
    "id": "whyhire",
    "phrases": [
     "why hire",
@@ -1266,8 +1841,8 @@
     "ده بوت"
    ],
    "plates": [],
-   "en": "This is the assistant on my site. It answers in my voice, from the ten plates here, and from general AI knowledge when the question is about the field rather than about me. When it doesn't know something it says so instead of guessing, and nothing you type is stored.",
-   "ar": "ده المساعد على موقعي. بيجاوب بصوتي، من العشر لوحات اللي هنا، ومن معرفة عامة عن الذكاء الاصطناعي لما السؤال يكون عن المجال مش عني. ولما ميعرفش حاجة بيقول كده بدل ما يخمّن، واللي بتكتبه مش بيتخزن."
+   "en": "This is the assistant on my site. It answers in my voice, from the twelve plates here, and from general AI knowledge when the question is about the field rather than about me. When it doesn't know something it says so instead of guessing, and nothing you type is stored.",
+   "ar": "ده المساعد على موقعي. بيجاوب بصوتي، من الاتناشر لوحة اللي هنا، ومن معرفة عامة عن الذكاء الاصطناعي لما السؤال يكون عن المجال مش عني. ولما ميعرفش حاجة بيقول كده بدل ما يخمّن، واللي بتكتبه مش بيتخزن."
   },
   {
    "id": "cloud",
@@ -1309,118 +1884,6 @@
    "ar": "الوكيل لوب حوالين الموديل: بيقرأ الهدف والحالة الحالية، يختار أداة، يشغّلها، يقرأ النتيجة، ويقرر الخطوة الجاية لحد ما الهدف يتحقق أو يستسلم. اللي بيخليه وكيل مش شات بوت إنه بيتصرف ويلاحظ، مش بس بيجاوب. بوت دعم بيردّ بس ده شات بوت؛ واحد بيدوّر على الأوردر، يعمل الاسترجاع، ويحوّل لإنسان لما أداة الاسترجاع تفشل، ده وكيل. والهندسة كلها في عقود الأدوات وشروط التوقف والـ trace، مش في البرومبت. وأغلب فشل الوكلاء حاجتين: أداة رجّعت حاجة الموديل مفهمهاش، أو لوب من غير مخرج."
   },
   {
-   "id": "gen-llm-vs-agent",
-   "phrases": [
-    "difference between llm and agent",
-    "llm vs agent",
-    "agents vs models",
-    "الفرق بين الموديل والوكيل",
-    "llm ولا agent",
-    "difference between an llm and an agent",
-    "what is an agent",
-    "agent vs llm",
-    "difference between a model and an agent",
-    "llm and an agent difference"
-   ],
-   "plates": [],
-   "general": true,
-   "en": "A language model predicts the next token, and that is the whole of it: one pass, no memory of the world, no ability to act. An agent is a system built around one or more model calls, with tools, state, a loop and a stopping rule. So the model is the part that decides, and the agent is the part that gets something done. Ask a model to summarise an email and it answers; ask an agent to sort out next week's meetings and it reads the calendar, proposes times, sends the invitations and tells you which one it could not place.",
-   "ar": "الموديل اللغوي بيتنبأ بالتوكن الجاي، وده كل حاجة: مرة واحدة، من غير ذاكرة عن العالم ومن غير قدرة على التصرف. الوكيل نظام مبني حوالين نداء أو أكتر للموديل، بأدوات وحالة ولوب وقاعدة توقف. يعني الموديل هو الجزء اللي بيقرر، والوكيل هو الجزء اللي بيخلّص شغل. تسأل موديل يلخّص إيميل فيرد؛ تسأل وكيل يرتّب اجتماعات الأسبوع الجاي فيقرأ الكالندر، يقترح مواعيد، يبعت الدعوات، ويقولك إيه اللي مش لقي له ميعاد."
-  },
-  {
-   "id": "gen-rag-vs-finetune",
-   "phrases": [
-    "rag vs fine-tuning",
-    "rag or fine-tune",
-    "difference between rag and fine tuning",
-    "rag ولا finetuning",
-    "الفرق بين rag والتدريب",
-    "rag vs fine tuning",
-    "rag and fine tuning",
-    "فين تيونينج",
-    "الفرق بين rag و fine tuning",
-    "rag ولا fine tuning",
-    "الفرق بين rag",
-    "fine tuning",
-    "finetuning",
-    "fine-tuning"
-   ],
-   "plates": [],
-   "general": true,
-   "en": "RAG changes what the model can see at answer time: you retrieve passages and put them in the prompt, so the knowledge stays current and citable and you can swap the corpus without retraining. Fine-tuning changes the model itself, and it is the right tool for a behaviour, a format or a house style, not for storing facts, because a fine-tuned model will still confabulate them. In practice the two stack: fine-tune when the model has to behave differently, retrieve when the answer has to come from documents you can point at, and keep an abstain path for when retrieval comes back empty. A price list that changes every week is a retrieval problem; answers that are right but in the wrong tone are a fine-tuning problem.",
-   "ar": "الـ RAG بيغيّر اللي الموديل بيشوفه وقت الإجابة: بتسترجع مقاطع وتحطها في البرومبت، فالمعرفة تفضل حديثة ومعاها مصدر وتقدر تبدّل المستندات من غير تدريب. التدريب (fine-tuning) بيغيّر الموديل نفسه، وهو الأداة الصح لسلوك أو فورمات أو ستايل، مش لتخزين حقائق، لأن الموديل المدرَّب لسه بيخترعها. عملياً الاتنين بيتجمعوا: درّب لما الموديل لازم يتصرف بشكل مختلف، واسترجع لما الإجابة لازم تيجي من مستندات تقدر تشاور عليها، وسيب مسار امتناع لما الاسترجاع يرجع فاضي. قائمة أسعار بتتغير كل أسبوع دي مشكلة استرجاع؛ وإجابات صح بنبرة غلط دي مشكلة تدريب."
-  },
-  {
-   "id": "gen-embeddings",
-   "phrases": [
-    "what are embeddings",
-    "what is an embedding",
-    "embedding model",
-    "ايه هي embeddings",
-    "الـ embedding يعني ايه"
-   ],
-   "plates": [],
-   "general": true,
-   "en": "An embedding turns text into a vector so that similar meanings land near each other, and that is what makes search work on meaning instead of on words. You embed the corpus once, embed the question at query time, and compare with cosine similarity or a dot product. A search for \"how do I cancel\" then finds \"ending your subscription\", which shares no keywords with it. The ceiling on quality is the embedding model, so pick it on your own data with recall measured, not from a leaderboard. Chunk size matters as much as the model: too large and the matching passage gets diluted, too small and it loses the sentence that made it make sense.",
-   "ar": "الـ embedding بيحوّل النص لمتجه عشان المعاني المتقاربة تبقى قريبة من بعض، وده اللي بيخلي البحث بالمعنى مش بالكلمات. بتعمل embedding للمستندات مرة، وللسؤال وقت البحث، وتقارن بالتشابه الجيبي أو بالضرب الاتجاهي. بحث عن \"إزاي ألغي الاشتراك\" بيلاقي \"إنهاء الاشتراك\" مع إنهم مش شاريكن كلمة. سقف الجودة هو موديل الـ embedding، فاختاره على بياناتك وقيس الـ recall، مش من ليدر بورد. وحجم القطعة مهم زي الموديل: كبيرة أوي فالمقطع المطلوب بيتخفف، وصغيرة أوي فبتضيّع الجملة اللي كانت بتوضحه."
-  },
-  {
-   "id": "gen-quantization",
-   "phrases": [
-    "what is quantization",
-    "quantization 4-bit",
-    "quantize a model",
-    "ايه هو التكميم",
-    "quantization يعني ايه"
-   ],
-   "plates": [],
-   "general": true,
-   "en": "Quantization stores the weights in fewer bits, 8, 4 or lower, so the model fits in less memory and runs faster, at some cost in quality. In practice 4-bit is where most local deployment lands: it usually keeps quality close while cutting memory to about a quarter of fp16. A 7B model needs roughly 14 GB of weights at fp16 and about 4 GB at 4-bit, which is the difference between a rented GPU and a laptop. Measure the drop on your own task, because an average benchmark number hides the cases that break. Long-context recall and exact arithmetic are usually the first things to suffer.",
-   "ar": "التكميم بيخزّن الأوزان بعدد بتات أقل، 8 أو 4 أو أقل، فالموديل يشيل ذاكرة أقل ويشتغل أسرع، مقابل شوية نقص في الجودة. عملياً أغلب التشغيل المحلي بيستقر على 4-bit: بيحافظ على الجودة قريب وبيقلل الذاكرة لحوالي ربع الـ fp16. موديل 7B بياخد حوالي 14 جيجا أوزان على fp16 وحوالي 4 جيجا على 4-bit، وده الفرق بين جي بي يو مستأجر ولابتوب. قيس النقص على مهمتك، لأن رقم متوسط من بنشمارك بيخفي الحالات اللي بتتكسر. وأول حاجة بتتأثر عادة هي استرجاع السياق الطويل والحساب الدقيق."
-  },
-  {
-   "id": "gen-lora",
-   "phrases": [
-    "what is lora",
-    "qlora",
-    "lora fine-tuning",
-    "ايه هو lora",
-    "التدريب بـ lora"
-   ],
-   "plates": [],
-   "general": true,
-   "en": "LoRA freezes the original weights and trains two small matrices added to them, so fine-tuning costs a fraction of the memory and you can keep several adapters and swap between them. QLoRA does the same on a quantized base, which is how a 7B model fine-tunes on a single consumer GPU: about 16 GB of memory instead of a rack. It changes behaviour and style well; it is still a poor way to teach facts. If you need the model to know a new document set, retrieve it rather than train it.",
-   "ar": "الـ LoRA بيجمّد الأوزان الأصلية ويدرّب مصفوفتين صغيرين تتضافوا عليها، فالتدريب يكلّف جزء بسيط من الذاكرة وتقدر تحتفظ بأكتر من adapter وتبدّل بينهم. QLoRA بيعمل نفس الحاجة على أساس مكمّم، وده اللي بيخلي موديل 7B يتدرّب على كارت واحد: حوالي 16 جيجا ذاكرة بدل رف سيرفرات. بيغيّر السلوك والستايل كويس، لكنه لسه طريقة ضعيفة لتعليم حقائق. لو محتاج الموديل يعرف مستندات جديدة، استرجعها بدل ما تدرّبه عليها."
-  },
-  {
-   "id": "gen-hallucination",
-   "phrases": [
-    "why do llms hallucinate",
-    "hallucination",
-    "model makes things up",
-    "ليه الموديل بيهلوس",
-    "الهلاوس"
-   ],
-   "plates": [],
-   "general": true,
-   "en": "A model produces the most plausible continuation, and plausible is not the same as true, so it fills a gap rather than leaving it empty. Retrieval narrows the gap by putting evidence in the prompt, and an abstain threshold catches the case where retrieval came back weak. Ask about a clause that is not in the contract and the safe answer is \"that clause is not in this document\", not a plausible invented clause. The honest fix is a system that can say it does not know, with citations so a reader can check. Lowering the temperature makes the invention more boring, not less frequent.",
-   "ar": "الموديل بيطلّع أكتر تكملة معقولة، والمعقول مش بالضرورة صح، فبيملأ الفراغ بدل ما يسيبه فاضي. الاسترجاع بيضيّق الفراغ لأنه بيحط الدليل في البرومبت، وعتبة الامتناع بتلقط الحالة اللي الاسترجاع رجع فيها ضعيف. لو سألته عن بند مش موجود في العقد، الإجابة الآمنة إنك تقول البند ده مش في المستند، مش تخترع بندًا معقولًا. الحل الأمين نظام يقدر يقول مش عارف، ومعاه مصادر عشان القارئ يتأكد. تقليل الـ temperature بيخلي الاختراع أهدى، مش أقل."
-  },
-  {
-   "id": "gen-eval",
-   "phrases": [
-    "how do you evaluate rag",
-    "rag evaluation",
-    "metrics for rag",
-    "بتقييم rag ازاي",
-    "مقاييس التقييم"
-   ],
-   "plates": [],
-   "general": true,
-   "en": "For a RAG system I measure retrieval and answering separately: Recall@k and MRR for retrieval, then faithfulness and answer relevance for the generation, and abstention on questions the corpus cannot answer. A held-out set of real questions beats a synthetic one, and the abstain rate belongs next to the accuracy. Reporting 87% without saying on which questions is decoration, not a measurement. Keep a small set of the failures and rerun it on every change, because most regressions show up there first.",
-   "ar": "في نظام RAG بقيس الاسترجاع والإجابة كل واحد لوحده: Recall@k وMRR للاسترجاع، وبعدين الأمانة للدليل وملاءمة الإجابة للتوليد، ونسبة الامتناع على أسئلة المستندات مش قادرة تجاوبها. مجموعة أسئلة حقيقية محجوزة أحسن من مجموعة مصنوعة، ونسبة الامتناع لازم تتحط جنب الدقة. تقول 87% من غير ما تقول على أنهي أسئلة، ده مش قياس. واحتفظ بمجموعة صغيرة من حالات الفشل وأعد تشغيلها مع كل تغيير، لأن أغلب التراجعات بتظهر هناك الأول."
-  },
-  {
    "id": "gen-vectordb",
    "phrases": [
     "vector database",
@@ -1434,62 +1897,6 @@
    "general": true,
    "en": "A vector index is what lets you search millions of embeddings in milliseconds; FAISS, ChromaDB, pgvector and the hosted services differ in filtering, updates and how much you have to operate. For a small corpus a flat index over a few thousand vectors is faster than anything clever, and a full scan over 5,000 chunks beats an approximate index in both speed and simplicity. Reach for an approximate index when the flat scan stops fitting the latency budget. Pick on the operational question first, which is whether the vectors live next to the rows they belong to or in a second system you now have to keep in sync.",
    "ar": "فهرس المتجهات هو اللي بيخليك تبحث في ملايين الـ embeddings في أجزاء من الثانية؛ FAISS وChromaDB وpgvector والخدمات المستضافة بيختلفوا في الفلترة والتحديث وقد إيه تشغيل عليك. لمجموعة صغيرة، فهرس flat على كام ألف متجه أسرع من أي حاجة متقدمة، ومسح كامل على 5 آلاف قطعة بيكسب الفهرس التقريبي في السرعة والبساطة. تلجأ للفهرس التقريبي لما المسح الكامل يخرج بره ميزانية الوقت. واختار على السؤال التشغيلي الأول: المتجهات قاعدة جنب الصفوف بتاعتها ولا في نظام تاني لازم تفضل بتزامنه."
-  },
-  {
-   "id": "money",
-   "general": false,
-   "plates": [
-    "Plate 04: Services"
-   ],
-   "phrases": [
-    "day rate",
-    "rate",
-    "hourly rate",
-    "per hour",
-    "consulting fee",
-    "fee",
-    "charge",
-    "what do you charge",
-    "how much do you charge",
-    "price",
-    "cost",
-    "budget",
-    "salary",
-    "quote",
-    "كام بتاخد",
-    "سعرك",
-    "تكلفة",
-    "فلوس",
-    "راتب",
-    "يومية",
-    "أجر"
-   ],
-   "ar": "مش بحدد أسعار أو أرقام هنا، ومبحبش أحط رقم على صفحة مش هتقدر تشيل التفاصيل. ابعتلي على elsayedelmandoh7@gmail.com واكتب فكرتك وإيه اللي محتاجه، وهرد عليك هناك.",
-   "en": "I don't quote rates or fees here, and I'd rather not put a number on a page that can't hold the context. Mail me at elsayedelmandoh7@gmail.com with what you have in mind and I'll answer there."
-  },
-  {
-   "id": "available",
-   "general": false,
-   "plates": [
-    "Plate 12: Contact"
-   ],
-   "phrases": [
-    "are you available",
-    "availability",
-    "when can you start",
-    "start date",
-    "notice period",
-    "free to start",
-    "open to work",
-    "looking for work",
-    "متاح",
-    "متاح للشغل",
-    "امتى تبدأ",
-    "فاضي",
-    "بتدور على شغل"
-   ],
-   "ar": "مش بحدد إتاحتي أو ميعاد بدء هنا في الشات. ابعتلي على elsayedelmandoh7@gmail.com وهنتكلم في التوقيت هناك.",
-   "en": "I don't settle availability or start dates in a chat window. Mail me at elsayedelmandoh7@gmail.com and we'll talk about timing there."
   }
  ]
 }
