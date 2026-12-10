@@ -346,6 +346,8 @@
   @media (max-width:860px){
     #services .svcrow{grid-template-columns:minmax(0,1fr) !important;row-gap:12px !important;}
     #services .svcrow__fig{grid-column:1 !important;grid-row:2 !important;}
+    /* the reserved video box only holds space where the row has a right column; stacked, it collapses */
+    #services .svcrow__slot--video{aspect-ratio:auto;height:0;}
   }
   @media (max-width:860px){#services .svc-pair{grid-template-columns:minmax(0,1fr)}}
   
