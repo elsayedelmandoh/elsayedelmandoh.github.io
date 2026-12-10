@@ -1076,8 +1076,8 @@
         <p class="section__index">
           <span class="section__no">Plate 03: Projects</span>
         </p>
-        <h2 class="section__title display">Twenty-one featured; fifty-four projects, <span class="mark">fifteen live demos</span>.</h2>
-        <p class="section__sub">Retrieval, speech and voice, geospatial screening, reinforcement learning and applied ML. Each sheet carries its stack and its result, and where a project runs live the link to open it. Company work from ACUD at 03.4.</p>
+        <h2 class="section__title display">Twenty-two featured; fifty-five projects, <span class="mark">fifteen live demos</span>.</h2>
+        <p class="section__sub">Retrieval, speech and voice, geospatial screening, reinforcement learning and applied ML. Each sheet carries its stack and its result, and where a project runs live the link to open it. Company work from ACUD at 03.5.</p>
       </header>
 
       <div class="figrow">
@@ -1156,6 +1156,32 @@
         <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
             <span class="card__no">03.2</span>
+            <span class="card__kind">Backend</span>
+            <span class="card__kind">Dec 2026</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Rate Limiter</h3>
+            <p class="card__sub">Thread-safe API rate limiting in Python</p>
+            <p class="card__desc">Two strategies behind one interface: a sliding window per client and endpoint, and a token bucket with time-based refill. The check, the counter update and the statistics share one lock, so <strong>concurrent requests can't corrupt state</strong>, and the clock is monotonic so limits survive wall-clock changes. Ships with an aiohttp server, a demo client, and tests for the policy edge cases, client isolation and concurrency.</p>
+            <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python · aiohttp · threading</b></div>
+            <div class="card__stack"><span>Score</span><span class="lead-dots"></span><b>91/100</b></div>
+            <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/rate-limiter" target="_blank" rel="noopener">Code <span>↗</span></a><a class="link" href="https://leetcode.com/project/rate-limiter/report/a48i32/" target="_blank" rel="noopener">Report <span>↗</span></a></div>
+          </div>
+        <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
+            <div class="spec__head">
+              <span class="mono spec__fig">Fig. 09</span>
+              <span class="mono">offered load</span>
+            </div>
+            <img class="spec__shot" src="img/2-rate-limiter-benchmark.png" alt="Measured chart: 300 requests per second offered against a 100 per second limit for ten seconds; policy A, the sliding window, bursts once a second and is refused in between, while policy B, the token bucket, admits a full bucket at the start and then holds flat at 100 per second" width="1600" height="900" loading="lazy" decoding="async">
+            <figcaption class="spec__cap">
+              <span class="mono">measured, not drawn · 300/s offered, 100/s limit</span>
+              <span class="mono">A bursts a second, B holds flat</span>
+            </figcaption>
+          </figure></div></article>
+
+        <article class="card projrow projrow--fig" data-reveal>
+          <div class="card__meta">
+            <span class="card__no">03.3</span>
             <span class="card__kind">Voice agent</span>
             <span class="card__kind">Dec 2026</span>
           </div>
@@ -1213,7 +1239,7 @@
 
         <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
-            <span class="card__no">03.3</span>
+            <span class="card__no">03.4</span>
             <span class="card__kind">Speech synthesis</span>
             <span class="card__kind">Dec 2026</span>
           </div>
@@ -1274,7 +1300,7 @@
 
               <article class="card projrow projrow--fig" data-reveal style="--d: 0ms;">
           <div class="card__meta">
-            <span class="card__no">03.4</span>
+            <span class="card__no">03.5</span>
             <span class="card__kind">Geospatial AI</span>
             <span class="card__kind">ACUD · Nov 2026</span>
           </div>
@@ -1296,7 +1322,7 @@
 
         <article class="card projrow projrow--fig" data-reveal style="--d: 0ms;">
           <div class="card__meta">
-            <span class="card__no">03.5</span>
+            <span class="card__no">03.6</span>
             <span class="card__kind">Retrieval</span>
             <span class="card__kind">2026</span>
           </div>
@@ -1317,7 +1343,7 @@
 
         <article class="card projrow" data-reveal style="--d: 70ms;">
           <div class="card__meta">
-            <span class="card__no">03.6</span>
+            <span class="card__no">03.7</span>
             <span class="card__kind">Reinforcement learning</span>
             <span class="card__kind">2026</span>
           </div>
@@ -1332,7 +1358,7 @@
 
         <article class="card projrow projrow--fig" data-reveal style="--d: 0ms;">
           <div class="card__meta">
-            <span class="card__no">03.7</span>
+            <span class="card__no">03.8</span>
             <span class="card__kind">Classic ML</span>
             <span class="card__kind">2026</span>
           </div>
@@ -1357,7 +1383,7 @@
 
         <article class="card projrow" data-reveal style="--d: 70ms;">
           <div class="card__meta">
-            <span class="card__no">03.8</span>
+            <span class="card__no">03.9</span>
             <span class="card__kind">Threat detection</span>
             <span class="card__kind">2026 — present</span>
           </div>
@@ -1374,7 +1400,7 @@
 
         <article class="card projrow" data-reveal>
           <div class="card__meta">
-            <span class="card__no">03.9</span>
+            <span class="card__no">03.10</span>
             <span class="card__kind">Grounded search</span>
             <span class="card__kind">2026</span>
           </div>
@@ -1390,7 +1416,7 @@
 
         <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
-            <span class="card__no">03.10</span>
+            <span class="card__no">03.11</span>
             <span class="card__kind">Multimodal</span>
             <span class="card__kind">2026</span>
           </div>
@@ -1409,7 +1435,7 @@
 
         <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
-            <span class="card__no">03.11</span>
+            <span class="card__no">03.12</span>
             <span class="card__kind">Agentic AI</span>
             <span class="card__kind">2026</span>
           </div>
@@ -1428,7 +1454,7 @@
 
         <article class="card projrow" data-reveal>
           <div class="card__meta">
-            <span class="card__no">03.12</span>
+            <span class="card__no">03.13</span>
             <span class="card__kind">Data analysis</span>
             <span class="card__kind">2023 — 2026</span>
           </div>
@@ -1443,7 +1469,7 @@
 
         <article class="card projrow" data-reveal>
           <div class="card__meta">
-            <span class="card__no">03.13</span>
+            <span class="card__no">03.14</span>
             <span class="card__kind">AutoML</span>
             <span class="card__kind">2023 — 2026</span>
           </div>
@@ -1458,7 +1484,7 @@
 
         <article class="card projrow" data-reveal>
           <div class="card__meta">
-            <span class="card__no">03.14</span>
+            <span class="card__no">03.15</span>
             <span class="card__kind">Code grading</span>
             <span class="card__kind">2023 — 2026</span>
           </div>
@@ -1473,7 +1499,7 @@
 
         <article class="card projrow" data-reveal>
           <div class="card__meta">
-            <span class="card__no">03.15</span>
+            <span class="card__no">03.16</span>
             <span class="card__kind">Text generation</span>
             <span class="card__kind">2023 — 2026</span>
           </div>
@@ -1488,7 +1514,7 @@
 
         <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
-            <span class="card__no">03.16</span>
+            <span class="card__no">03.17</span>
             <span class="card__kind">Browser tool</span>
             <span class="card__kind">Dec 2026</span>
           </div>
@@ -1506,7 +1532,7 @@
 
         <article class="card projrow" data-reveal>
           <div class="card__meta">
-            <span class="card__no">03.17</span>
+            <span class="card__no">03.18</span>
             <span class="card__kind">Document AI</span>
             <span class="card__kind">2023 — 2026</span>
           </div>
@@ -1521,7 +1547,7 @@
 
         <article class="card projrow" data-reveal>
           <div class="card__meta">
-            <span class="card__no">03.18</span>
+            <span class="card__no">03.19</span>
             <span class="card__kind">Dashboards</span>
             <span class="card__kind">2023 — 2026</span>
           </div>
@@ -1536,7 +1562,7 @@
 
         <article class="card projrow" data-reveal>
           <div class="card__meta">
-            <span class="card__no">03.19</span>
+            <span class="card__no">03.20</span>
             <span class="card__kind">Portfolio site</span>
             <span class="card__kind">2026</span>
           </div>
@@ -1551,7 +1577,7 @@
 
         <article class="card projrow" data-reveal>
           <div class="card__meta">
-            <span class="card__no">03.20</span>
+            <span class="card__no">03.21</span>
             <span class="card__kind">Applied ML</span>
             <span class="card__kind">2026</span>
           </div>
@@ -1567,7 +1593,7 @@
         </article>
         <article class="card projrow" data-reveal>
           <div class="card__meta">
-            <span class="card__no">03.21</span>
+            <span class="card__no">03.22</span>
             <span class="card__kind">Cloud ML</span>
             <span class="card__kind">2026</span>
           </div>
@@ -1581,6 +1607,8 @@
             <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/cisc886-cloud-based-conversational-chatbot" target="_blank" rel="noopener">GitHub <span>↗</span></a></div>
           </div>
         </article>
+
+
         
 
     
