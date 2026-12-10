@@ -23,10 +23,10 @@
 
   var CFG = {
     endpoint: 'https://ask-elsayed.elsayedelmandoh.workers.dev', // fluent layer (Cloudflare Worker, key stays server-side)
-    // The fluent layer speaks in the third person and in MSA. Until its prompt
-    // is rewritten, the widget answers from the local corpus, which is in his
-    // own voice in both languages. Flip this to true to re-enable it.
-    fluent: false,
+    // The fluent layer is back on: its prompt now answers in his own voice, in
+    // Egyptian Arabic when the visitor writes Arabic, and routes money and
+    // availability to his email. Turn this off to answer from the corpus alone.
+    fluent: true,
     profileUrl: 'data/elsayed-profile.json?v=11', // bump with the corpus: Pages caches for ten minutes
     email: 'elsayedelmandoh7@gmail.com',
     topK: 3,
