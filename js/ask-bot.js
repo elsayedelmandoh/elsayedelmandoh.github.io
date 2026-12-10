@@ -470,6 +470,7 @@
   function reveal(row, text, done) {
     var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     var b = el('div', 'ask-bubble');
+    if (isArabic(text)) { b.setAttribute('dir', 'rtl'); b.classList.add('ask-bubble--ar'); }
     var words = [];
     String(text || '').split('\n\n').forEach(function (para, i) {
       if (i) { b.appendChild(el('br')); b.appendChild(el('br')); }
