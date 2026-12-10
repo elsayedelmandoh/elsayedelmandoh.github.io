@@ -1339,7 +1339,11 @@
     "rag and fine tuning",
     "فين تيونينج",
     "الفرق بين rag و fine tuning",
-    "rag ولا fine tuning"
+    "rag ولا fine tuning",
+    "الفرق بين rag",
+    "fine tuning",
+    "finetuning",
+    "fine-tuning"
    ],
    "plates": [],
    "general": true,
@@ -1460,8 +1464,8 @@
     "يومية",
     "أجر"
    ],
-   "text": "I don't quote rates or fees here, and I'd rather not put a number on a page that can't hold the context. Mail me at elsayedelmandoh7@gmail.com with what you have in mind and I'll answer there.",
-   "ar": "مش بحدد أسعار أو أرقام هنا، ومبحبش أحط رقم على صفحة مش هتقدر تشيل التفاصيل. ابعتلي على elsayedelmandoh7@gmail.com واكتب فكرتك وإيه اللي محتاجه، وهرد عليك هناك."
+   "ar": "مش بحدد أسعار أو أرقام هنا، ومبحبش أحط رقم على صفحة مش هتقدر تشيل التفاصيل. ابعتلي على elsayedelmandoh7@gmail.com واكتب فكرتك وإيه اللي محتاجه، وهرد عليك هناك.",
+   "en": "I don't quote rates or fees here, and I'd rather not put a number on a page that can't hold the context. Mail me at elsayedelmandoh7@gmail.com with what you have in mind and I'll answer there."
   },
   {
    "id": "available",
@@ -1484,8 +1488,8 @@
     "فاضي",
     "بتدور على شغل"
    ],
-   "text": "I don't settle availability or start dates in a chat window. Mail me at elsayedelmandoh7@gmail.com and we'll talk about timing there.",
-   "ar": "مش بحدد إتاحتي أو ميعاد بدء هنا في الشات. ابعتلي على elsayedelmandoh7@gmail.com وهنتكلم في التوقيت هناك."
+   "ar": "مش بحدد إتاحتي أو ميعاد بدء هنا في الشات. ابعتلي على elsayedelmandoh7@gmail.com وهنتكلم في التوقيت هناك.",
+   "en": "I don't settle availability or start dates in a chat window. Mail me at elsayedelmandoh7@gmail.com and we'll talk about timing there."
   }
  ]
 }
