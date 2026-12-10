@@ -723,20 +723,21 @@ html.is-prologue body { background-image: none; }
 .facts__v { display: block; margin-top: 2px; font-size: var(--fs-xs); color: var(--ink-3); }
 
 /* ── WORK: the ledger ─────────────────────────────────────── */
-.tl { position: relative; padding-left: 26px; }
+.tl { position: relative; padding-left: 26px; padding-block: var(--s6); }
+/* no horizontal rules inside the work ledger: the entries are separated by space
+   alone, with a wider gap between two employers than between an employer and its roles */
 .tl-item {
   position: relative;
   display: grid;
   grid-template-columns: 132px minmax(0, 1fr);
   gap: var(--s5);
-  padding-block: var(--s5);
-  border-bottom: 1px solid var(--rule);
+  padding-block: 0;
 }
-.tl-item:last-child { border-bottom: 0; }
+.tl-item + .tl-item { margin-top: var(--s8); }
 .tl-item::before {
   content: '';
   position: absolute;
-  left: -26px; top: calc(var(--s5) + 8px);
+  left: -26px; top: 8px;
   width: 7px; height: 7px;
   border-radius: 50%;
   background: var(--paper);
@@ -755,8 +756,8 @@ html.is-prologue body { background-image: none; }
 .tl__org { margin-top: 4px; font-size: var(--fs-sm); color: var(--ink-2); }
 .tl__org a { border-bottom: 1px solid var(--rule-2); }
 .tl__org a:hover { border-bottom-color: var(--gold); }
-.tl__roles { display: grid; gap: 16px; margin-top: 16px; }
-.tl__sub { padding-top: 16px; border-top: 1px solid var(--rule); }
+.tl__roles { display: grid; gap: var(--s6); margin-top: var(--s6); }
+.tl__sub { padding-top: 0; border-top: 0; }
 .tl__sub:first-child { padding-top: 0; border-top: 0; }
 .tl__subdate {
   font-family: var(--font-mono);
@@ -1484,6 +1485,8 @@ html.is-prologue body { background-image: none; }
 .figrow__fig::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 0 1px rgba(210,167,90,.12)}
 .figcap{font-family:var(--font-mono);font-size:var(--fs-micro);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);margin:0 0 16px}
 .figfoot{font-family:var(--font-mono);font-size:var(--fs-micro);letter-spacing:.1em;color:var(--ink-3);margin:16px 0 0;padding-top:12px;border-top:1px solid var(--rule)}
+  /* the work plate carries no inner rules at all */
+  #work .figfoot{border-top:0;padding-top:0}
 .figtwo{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:14px 12px}
 .figtwo li{display:grid;gap:7px;min-width:0}
 .figtwo img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block;border:1px solid var(--rule)}
