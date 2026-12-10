@@ -786,17 +786,11 @@ html.is-prologue body { background-image: none; }
   color: var(--ink-3);
 }
 .tl__points { display: grid; gap: 6px; margin-top: 10px; }
+/* No leading dash on these bullets: each line starts flush with the entry's own
+   text edge, so nothing reads as a rule in front of the words. */
 .tl__points li {
-  position: relative;
-  padding-left: 16px;
   font-size: var(--fs-sm);
   color: var(--ink-2);
-}
-.tl__points li::before {
-  content: '—';
-  position: absolute;
-  left: 0;
-  color: var(--gold);
 }
 
 /* a course certificate inside a timeline role: the same small pages, side by side */
