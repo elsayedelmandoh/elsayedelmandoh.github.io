@@ -525,6 +525,17 @@
 .spec--widehead .spec__head .mono{letter-spacing:.03em;}
 /* work figure: pinned beside its rows on small screens */
 @media (max-width:860px){#work .figrow{display:flex;flex-direction:column;gap:24px;}}
+
+/* the ACUD entry keeps the SpaceEye intro video beside its text */
+.tl__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,280px);gap:clamp(20px,2.6vw,44px);align-items:start}
+.tl__film{display:grid;align-items:start;gap:8px;margin:0;min-width:0}
+.tl__film .edu__thumb{width:100%;height:auto}
+.tl__slot{width:100%;aspect-ratio:16/9;border:1px solid var(--rule);background:var(--paper-2)}
+.tl__film img{width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:cover}
+.tl__media{display:grid;gap:12px;align-content:start;min-width:0}
+.tl__cohort{display:grid;gap:8px;margin:var(--s4) 0 0;max-width:160px}
+.tl__cohort img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;border:1px solid var(--rule)}
+@media (max-width:860px){.tl__grid{grid-template-columns:minmax(0,1fr);gap:16px}.tl__media{order:2}.tl__cohort{max-width:100%}}
 </style>
 </head>
 <body>
@@ -745,9 +756,10 @@
         <div class="figrow__text">
         <div class="tl" id="tl">
 
-          <article class="tl-item is-on" data-reveal>
+          <article class="tl-item is-on tl-item--film" data-reveal>
             <p class="tl__date"><button class="rail-mark__btn" type="button" data-cert-full="img/mil-academy.png?v=2" data-cert-title="Egyptian Military Academy" aria-label="Egyptian Military Academy, opens the full-size logo"><img class="rail-mark rail-mark--mil" src="img/mil-academy.png?v=2" alt="Egyptian Military Academy" width="283" height="284" loading="lazy" decoding="async"></button><button class="rail-mark__btn" type="button" data-cert-full="img/digilians-logo.png" data-cert-title="DigiLians" aria-label="DigiLians, opens the full-size logo"><img class="rail-mark rail-mark--digi" src="img/digilians-logo.png" alt="DigiLians" width="256" height="320" loading="lazy" decoding="async"></button><button class="rail-mark__btn" type="button" data-cert-full="img/mcit-logo.png" data-cert-title="Ministry of Communications and Information Technology" aria-label="Ministry of Communications and Information Technology, opens the full-size logo"><img class="rail-mark rail-mark--mcit" src="img/mcit-logo.png" alt="Ministry of Communications and Information Technology" width="315" height="158" loading="lazy" decoding="async"></button>Sep 2025 — Dec 2026</p>
-            <div>
+            <div class="tl__grid">
+              <div>
               <h3 class="tl__role">Artificial Intelligence Engineer</h3>
               <p class="tl__org">Digilians · MCIT program · Internship · New Capital, Cairo</p>
               <ul class="tl__points">
@@ -757,40 +769,47 @@
               </ul>
               <p class="tl__para"><a class="link" href="https://www.linkedin.com/feed/update/urn:li:activity:7420160557699239936/" target="_blank" rel="noopener">LinkedIn post - Day 1 of the track <span>↗</span></a></p>
               <p class="tl__para"><a class="link" href="https://www.linkedin.com/feed/update/urn:li:activity:7416437896439660545/" target="_blank" rel="noopener">LinkedIn post - TV interviews <span>↗</span></a></p>
-              <p class="tl__para tl__para--tv"><a class="link" href="https://www.youtube.com/watch?v=DAh_xL8k5Rg" target="_blank" rel="noopener">TV interview - ON, <span lang="ar" dir="rtl">كلمة أخيرة</span> <span dir="ltr">↗</span></a></p>
-              <div class="film__row">
-  <figure class="film__thumb">
-        <button class="edu__thumb video__thumb" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/EwNucXy_4xg?autoplay=1&amp;rel=0" data-video-title="ON TV interview" aria-label="Play: ON TV interview">
-          <img src="https://i.ytimg.com/vi/EwNucXy_4xg/maxresdefault.jpg" alt="Elsayed Elmandoh in the ON TV interview" width="1280" height="720" loading="lazy" decoding="async">
-        </button>
-        <figcaption class="video__cap">ON TV interview</figcaption>
-      </figure>
-  <figure class="film__thumb">
-        <button class="edu__thumb video__thumb" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/Eer9zdusiVQ?autoplay=1&amp;rel=0" data-video-title="DigiLians interview" aria-label="Play: DigiLians interview">
-          <img src="https://i.ytimg.com/vi/Eer9zdusiVQ/maxresdefault.jpg" alt="Elsayed Elmandoh in the DigiLians interview" width="1280" height="720" loading="lazy" decoding="async">
-        </button>
-        <figcaption class="video__cap">DigiLians interview · 4:25</figcaption>
-      </figure>  <figure class="film__thumb">
-        <button class="edu__thumb video__thumb" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/aRiWVS4FZnM?autoplay=1&amp;rel=0" data-video-title="Sada El Balad TV interview" aria-label="Play: Sada El Balad TV interview">
-          <img src="https://i.ytimg.com/vi/aRiWVS4FZnM/hqdefault.jpg" alt="Elsayed Elmandoh in the Sada El Balad TV interview" width="480" height="360" loading="lazy" decoding="async">
-        </button>
-        <figcaption class="video__cap">Sada El Balad TV interview · 2:20</figcaption>
-      </figure>  <figure class="film__thumb">
+              <p class="tl__para tl__para--tv"><a class="link" href="https://www.youtube.com/watch?v=DAh_xL8k5Rg" target="_blank" rel="noopener">TV interview - ON · full episode 21:37 <span>↗</span></a></p>
+              <p class="tl__para tl__para--tv"><a class="link" href="https://lnkd.in/d2WUhfMd" target="_blank" rel="noopener">TV interview - Mehwar TV · full episode 47:42 <span>↗</span></a></p>
+              <p class="tl__para tl__para--tv"><a class="link" href="https://lnkd.in/d5Q9_kf8" target="_blank" rel="noopener">TV interview - Sada Elbalad · full episode 1:14:48 <span>↗</span></a></p>
+              <figure class="film__thumb tl__cohort">
         <img src="https://github.com/user-attachments/assets/4e2b950e-c43c-4cf6-a9d0-f14f02f63058" alt="The DigiLians cohort" loading="lazy" decoding="async">
         <figcaption class="video__cap">DigiLians cohort</figcaption>
       </figure>
-              </div>
               <figure class="tl__quote">
                 <blockquote>“It's all about discipline, and you will succeed in life.”</blockquote>
                 <figcaption>Lieutenant General Ashraf Salem Zaher · Director of the Egyptian Military Academy</figcaption>
                 <p>By discipline, I mean building a structured life system: organizing my sleep, focus, Quran, nutrition, gym training, studying, reading books, and learning new languages such as Russian and Spanish.</p>
               </figure>
+
+              </div>
+              <div class="tl__media">
+                <figure class="film__thumb tl__film">
+        <button class="edu__thumb video__thumb" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/EwNucXy_4xg?autoplay=1&amp;rel=0" data-video-title="ON TV interview" aria-label="Play: ON TV interview">
+          <img src="https://i.ytimg.com/vi/EwNucXy_4xg/maxresdefault.jpg" alt="Elsayed Elmandoh in the ON TV interview" width="1280" height="720" loading="lazy" decoding="async">
+        </button>
+        <figcaption class="video__cap">ON TV interview · 0:31</figcaption>
+      </figure>
+                <figure class="film__thumb tl__film">
+        <button class="edu__thumb video__thumb" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/Eer9zdusiVQ?autoplay=1&amp;rel=0" data-video-title="DigiLians interview" aria-label="Play: DigiLians interview">
+          <img src="https://i.ytimg.com/vi/Eer9zdusiVQ/maxresdefault.jpg" alt="Elsayed Elmandoh in the DigiLians interview" width="1280" height="720" loading="lazy" decoding="async">
+        </button>
+        <figcaption class="video__cap">DigiLians interview · 4:24</figcaption>
+      </figure>
+                <figure class="film__thumb tl__film">
+        <button class="edu__thumb video__thumb" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/aRiWVS4FZnM?autoplay=1&amp;rel=0" data-video-title="Sada El Balad TV interview" aria-label="Play: Sada El Balad TV interview">
+          <img src="https://i.ytimg.com/vi/aRiWVS4FZnM/hqdefault.jpg" alt="Elsayed Elmandoh in the Sada El Balad TV interview" width="480" height="360" loading="lazy" decoding="async">
+        </button>
+        <figcaption class="video__cap">Sada Elbalad TV interview · 2:20</figcaption>
+      </figure>
+              </div>
             </div>
           </article>
 
-          <article class="tl-item is-on" data-reveal>
+          <article class="tl-item is-on tl-item--film" data-reveal>
             <p class="tl__date"><button class="rail-mark__btn" type="button" data-cert-full="img/acud-logo.png" data-cert-title="Administrative Capital for Urban Development" aria-label="Administrative Capital for Urban Development, opens the full-size logo"><img class="rail-mark rail-mark--acud" src="img/acud-logo.png" alt="Administrative Capital for Urban Development" width="400" height="207" loading="lazy" decoding="async"></button>Oct 2026 — Nov 2026</p>
-            <div>
+            <div class="tl__grid">
+              <div>
               <h3 class="tl__role">Data Science Trainee</h3>
               <p class="tl__org">Administrative Capital for Urban Development (ACUD) · Internship · Cairo</p>
               <ul class="tl__points">
@@ -803,12 +822,20 @@
               </ul>
               <p class="tl__para"><a class="link" href="https://www.linkedin.com/feed/update/urn:li:activity:7525983525574131712/" target="_blank" rel="noopener">LinkedIn post <span>↗</span></a></p>
               <p class="tl__para"><a class="link" href="https://github.com/elsayedelmandoh/spaceeye-geoai" target="_blank" rel="noopener">SpaceEye GeoAI <span>↗</span></a></p>
+              </div>
+              <figure class="film__thumb tl__film">
+    <button class="edu__thumb video__thumb" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/eO9E-tUWriw?autoplay=1&amp;rel=0" data-video-title="Intro video - SpaceEye GeoAI" aria-label="Play: Intro video - SpaceEye GeoAI">
+      <img src="https://github.com/user-attachments/assets/b1bb128e-40c6-4421-be0f-3514306d5236" alt="The SpaceEye GeoAI intro video, Arabic narration" width="1280" height="720" loading="lazy" decoding="async">
+    </button>
+    <figcaption class="video__cap">Intro video · Arabic narration · 1 min 19 s · <a class="link" href="https://github.com/elsayedelmandoh/spaceeye-geoai/blob/main/docs/deliverables/02-video/intro-ai-voice.mp4" target="_blank" rel="noopener">Source file <span>↗</span></a></figcaption>
+  </figure>
             </div>
           </article>
 
-          <article class="tl-item is-on" data-reveal>
+          <article class="tl-item is-on tl-item--film" data-reveal>
             <p class="tl__date"><button class="rail-mark__btn" type="button" data-cert-full="img/deloitte-logo.svg" data-cert-title="Deloitte" aria-label="Deloitte, opens the full-size logo"><img class="rail-mark" src="img/deloitte-logo.svg" alt="Deloitte" width="182" height="34" loading="lazy" decoding="async"></button>Aug 2026 — Sep 2026</p>
-            <div>
+            <div class="tl__grid">
+              <div>
               <h3 class="tl__role">LLM Engineer</h3>
               <p class="tl__org">Deloitte · Internship · Cairo, remote</p>
               <ul class="tl__points">
@@ -817,12 +844,15 @@
                 <li>Worked with Deloitte mentors on bridging academic NLP with enterprise AI deployment.</li>
               </ul>
               <p class="tl__para"><span class="card__badge">Private repository</span></p>
+              </div>
+              <div class="tl__slot" aria-hidden="true"></div>
             </div>
           </article>
 
-          <article class="tl-item tl-item--company is-on" data-reveal>
+          <article class="tl-item tl-item--company is-on tl-item--film" data-reveal>
             <p class="tl__date"><button class="rail-mark__btn" type="button" data-cert-full="img/electropi-logo.png" data-cert-title="Electro Pi" aria-label="Electro Pi, opens the full-size logo"><img class="rail-mark" src="img/electropi-logo.png" alt="Electro Pi" width="1080" height="292" loading="lazy" decoding="async"></button>Aug 2023 — Aug 2025</p>
-            <div>
+            <div class="tl__grid">
+              <div>
               <h3 class="tl__role">Electro PI</h3>
               <p class="tl__org">Internship · 2 yrs 1 mo · New Cairo, Cairo, Egypt</p>
               <div class="tl__roles">
@@ -855,6 +885,8 @@
                   </ul>
                 </section>
               </div>
+              </div>
+              <div class="tl__slot" aria-hidden="true"></div>
             </div>
           </article>
 
