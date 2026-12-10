@@ -274,6 +274,22 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .btn__arrow { transition: transform var(--t-fast); }
 .btn:hover .btn__arrow { transform: translateX(3px); }
 
+/* The fold on a plate: five cards, then the rest behind one control.
+   Hairline above it so it reads as part of the sheet, not a widget. */
+.plate-more {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--s5);
+  padding-top: var(--s4);
+  border-top: 1px solid var(--rule-2);
+}
+.btn--more { background: transparent; }
+.btn--more .btn__arrow { transform: none; }
+.btn--more:hover .btn__arrow { transform: translateY(2px); }
+.btn--more[aria-expanded="true"] .btn__arrow { transform: none; }
+.btn--more[aria-expanded="true"]:hover .btn__arrow { transform: translateY(-2px); }
+.is-folded { display: none !important; }
+
 /* A text link with a dotted leader, the way a spec sheet lists a value */
 .link {
   display: inline-flex;
