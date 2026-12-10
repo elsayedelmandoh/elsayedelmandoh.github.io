@@ -530,12 +530,12 @@
 .tl__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,280px);gap:clamp(20px,2.6vw,44px);align-items:start}
 .tl__film{display:grid;align-items:start;gap:8px;margin:0;min-width:0}
 .tl__film .edu__thumb{width:100%;height:auto}
-.tl__slot{width:100%;aspect-ratio:16/9;border:1px solid var(--rule);background:var(--paper-2)}
+.tl__slot{width:100%;aspect-ratio:16/9}
 .tl__film img{width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:cover}
 .tl__media{display:grid;gap:12px;align-content:start;min-width:0}
 .tl__cohort{display:grid;gap:8px;margin:var(--s4) 0 0;max-width:160px}
 .tl__cohort img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;border:1px solid var(--rule)}
-@media (max-width:860px){.tl__grid{grid-template-columns:minmax(0,1fr);gap:16px}.tl__media{order:2}.tl__cohort{max-width:100%}}
+@media (max-width:860px){.tl__grid{grid-template-columns:minmax(0,1fr);gap:16px}.tl__media{order:2}.tl__slot{display:none}.tl__cohort{max-width:100%}}
 </style>
 </head>
 <body>
@@ -770,8 +770,8 @@
               <p class="tl__para"><a class="link" href="https://www.linkedin.com/feed/update/urn:li:activity:7420160557699239936/" target="_blank" rel="noopener">LinkedIn post - Day 1 of the track <span>↗</span></a></p>
               <p class="tl__para"><a class="link" href="https://www.linkedin.com/feed/update/urn:li:activity:7416437896439660545/" target="_blank" rel="noopener">LinkedIn post - TV interviews <span>↗</span></a></p>
               <p class="tl__para tl__para--tv"><a class="link" href="https://www.youtube.com/watch?v=DAh_xL8k5Rg" target="_blank" rel="noopener">TV interview - ON · full episode 21:37 <span>↗</span></a></p>
-              <p class="tl__para tl__para--tv"><a class="link" href="https://lnkd.in/d2WUhfMd" target="_blank" rel="noopener">TV interview - Mehwar TV · full episode 47:42 <span>↗</span></a></p>
-              <p class="tl__para tl__para--tv"><a class="link" href="https://lnkd.in/d5Q9_kf8" target="_blank" rel="noopener">TV interview - Sada Elbalad · full episode 1:14:48 <span>↗</span></a></p>
+              <p class="tl__para tl__para--tv"><a class="link" href="https://www.youtube.com/watch?v=JNBon_o3JVo" target="_blank" rel="noopener">TV interview - Mehwar TV · full episode 47:42 <span>↗</span></a></p>
+              <p class="tl__para tl__para--tv"><a class="link" href="https://www.youtube.com/watch?v=9QGZb1yzREM" target="_blank" rel="noopener">TV interview - Sada Elbalad · full episode 1:14:48 <span>↗</span></a></p>
               <figure class="film__thumb tl__cohort">
         <img src="https://github.com/user-attachments/assets/4e2b950e-c43c-4cf6-a9d0-f14f02f63058" alt="The DigiLians cohort" loading="lazy" decoding="async">
         <figcaption class="video__cap">DigiLians cohort</figcaption>
@@ -890,9 +890,10 @@
             </div>
           </article>
 
-          <article class="tl-item tl-item--company is-on" data-reveal>
+          <article class="tl-item tl-item--company is-on tl-item--film" data-reveal>
             <p class="tl__date">Oct 2024 — Jun 2025</p>
-            <div>
+            <div class="tl__grid">
+              <div>
               <h3 class="tl__role">International Modern School Sayed Galal</h3>
               <p class="tl__org">9 mos · Cairo, Egypt · On-site</p>
               <div class="tl__roles">
@@ -916,19 +917,25 @@
                   <p class="tl__para">Taught foundational concepts in Python and computer science to primary and middle school students (Years 6–8 and Grades 7–9) across both curricula.</p>
                 </section>
               </div>
+              </div>
+              <div class="tl__slot" aria-hidden="true"></div>
             </div>
           </article>
-          <article class="tl-item is-on" data-reveal>
+          <article class="tl-item is-on tl-item--film" data-reveal>
             <p class="tl__date">Aug — Sep 2024</p>
-            <div>
+            <div class="tl__grid">
+              <div>
               <h3 class="tl__role">AI Instructor</h3>
               <p class="tl__org">Student Activities Family · Volunteering · 2 months</p>
               <p class="tl__para">AI Sessions for Adults, leading practical AI sessions on advanced machine learning, NLP, and deep learning, refining teaching skills, and empowering participants with AI knowledge.</p>
+              </div>
+              <div class="tl__slot" aria-hidden="true"></div>
             </div>
           </article>
-          <article class="tl-item is-on" data-reveal>
+          <article class="tl-item is-on tl-item--film" data-reveal>
             <p class="tl__date">Apr — May 2024</p>
-            <div>
+            <div class="tl__grid">
+              <div>
               <h3 class="tl__role">AI Instructor</h3>
               <p class="tl__org">Skills Area · Education · 2 months</p>
               <p class="tl__para">Conducted age-appropriate AI sessions for children aged 10 to 15 on machine learning, computer vision, NLP, deep learning, and speech recognition, and fostered early AI learning.</p>
@@ -936,11 +943,14 @@
                 <span class="mono">LinkedIn post</span>
                 <a class="link" href="https://www.linkedin.com/posts/elsayed-elmandoh-b5849a1b8_artificialintelligence-gdsc-gdscmena-share-7190767496298192897-ZR7A/" target="_blank" rel="noopener">AI sessions for children <span>↗</span></a>
               </p>
+              </div>
+              <div class="tl__slot" aria-hidden="true"></div>
             </div>
           </article>
-          <article class="tl-item tl-item--company" data-reveal>
+          <article class="tl-item tl-item--company tl-item--film" data-reveal>
             <p class="tl__date">Oct 2022 — Feb 2023</p>
-            <div>
+            <div class="tl__grid">
+              <div>
               <h3 class="tl__role">Huawei ICT Academy-Egypt</h3>
               <p class="tl__org">5 mos · Cairo, Egypt · Remote</p>
               <div class="tl__roles">
@@ -989,6 +999,8 @@
                   </div>
                 </section>
               </div>
+              </div>
+              <div class="tl__slot" aria-hidden="true"></div>
             </div>
           </article>
         </div>
