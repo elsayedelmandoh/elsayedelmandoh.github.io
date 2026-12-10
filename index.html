@@ -219,13 +219,14 @@
     #skills .inst__list a.inst__lc+a.inst__lc{margin-left:8px}
     #skills .inst__list a.inst__lc:hover{border-bottom:1px solid var(--gold)}
 
-    /* Education: the project card lines up with the degree row's own two columns */
+    /* Education: the thesis card follows the folded degree row, so it no longer
+       offsets itself to line up with a rail that is no longer there */
     @media (min-width:861px){
       #education .edu__terms{grid-template-columns:minmax(0,1fr)}
-      #education .edu__card{margin-left:calc(-170px - 30px)}
-      #education .edu__card .card{grid-template-columns:170px minmax(0,1fr);column-gap:30px}
-      #education .edu__card .card__meta{grid-column:1}
-      #education .edu__card .card__body{grid-column:2}
+      #education .edu__card{margin-left:0}
+      #education .edu__card .card{grid-template-columns:minmax(0,1fr);column-gap:0;row-gap:6px}
+      #education .edu__card .card__meta{grid-column:1;grid-row:1;display:flex;flex-wrap:wrap;align-items:baseline;gap:10px}
+      #education .edu__card .card__body{grid-column:1;grid-row:2}
     }
 
     /* Languages: the 03 card is the section body */
@@ -241,26 +242,39 @@
 
   #projects .figrow{grid-template-columns:minmax(0,1fr) !important;}
 
-  /* ---- shared row template: meta 170 | content 1fr | figure ---- */
-  #projects .card.projrow{display:grid !important;grid-template-columns:170px minmax(0,1fr) !important;column-gap:30px !important;align-items:start !important;padding:20px 0 !important;border-bottom:1px solid var(--rule) !important;}
-  #projects .card.projrow--fig{grid-template-columns:170px minmax(0,1fr) 340px !important;}
-  #projects .card.projrow > .card__meta{grid-column:1 !important;grid-row:1 !important;display:flex !important;flex-direction:column !important;align-items:flex-start !important;gap:7px !important;}
-  #projects .card.projrow > .card__body{grid-column:2 !important;grid-row:1 !important;min-width:0 !important;}
-  #projects .card.projrow > .projrow__fig{grid-column:3 !important;grid-row:1 !important;min-width:0 !important;}
+  /* ---- shared row template: the date/mark line sits above the entry at every width,
+     and only the right-hand figure column keeps a column of its own ---- */
+  #projects .card.projrow{display:grid !important;grid-template-columns:minmax(0,1fr) !important;column-gap:0 !important;row-gap:6px !important;align-items:start !important;padding:20px 0 !important;border-bottom:1px solid var(--rule) !important;}
+  #projects .card.projrow--fig{grid-template-columns:minmax(0,1fr) 340px !important;column-gap:30px !important;}
+  #projects .card.projrow > .card__meta{grid-column:1 !important;grid-row:1 !important;display:flex !important;flex-direction:row !important;flex-wrap:wrap !important;align-items:baseline !important;gap:10px !important;}
+  #projects .card.projrow > .card__body{grid-column:1 !important;grid-row:2 !important;min-width:0 !important;}
+  #projects .card.projrow > .projrow__fig{grid-column:2 !important;grid-row:1 / span 2 !important;align-self:start !important;min-width:0 !important;}
   #projects .card.projrow > .projrow__fig figure{width:100% !important;margin:0 !important;}
   #projects .card.projrow > .projrow__fig img,#projects .card.projrow > .projrow__fig video{width:100% !important;height:auto !important;display:block !important;}
 /* ---- certificates ---- */
-  #certificates .edu--certs .edu__row{display:grid !important;grid-template-columns:170px minmax(0,1fr) 340px !important;column-gap:30px !important;align-items:start !important;padding:20px 0 !important;}
-  #certificates .edu--certs .edu__row > .rows__meta{grid-column:1 !important;grid-row:1 !important;display:flex !important;flex-direction:column !important;gap:8px !important;align-items:flex-start !important;}
-  #certificates .edu--certs .edu__row > div:not(.rows__meta){grid-column:2 !important;grid-row:1 !important;min-width:0 !important;}
-  #certificates .edu--certs .edu__row > .edu__thumb{grid-column:3 !important;grid-row:1 !important;width:100% !important;max-width:340px !important;display:block !important;margin:0 !important;padding:0 !important;}
+  #certificates .edu--certs .edu__row{display:grid !important;grid-template-columns:minmax(0,1fr) 340px !important;column-gap:30px !important;row-gap:6px !important;align-items:start !important;padding:20px 0 !important;}
+  #certificates .edu--certs .edu__row > .rows__meta{grid-column:1 !important;grid-row:1 !important;display:flex !important;flex-direction:row !important;flex-wrap:wrap !important;align-items:baseline !important;gap:10px !important;}
+  #certificates .edu--certs .edu__row > div:not(.rows__meta){grid-column:1 !important;grid-row:2 !important;min-width:0 !important;}
+  #certificates .edu--certs .edu__row > .edu__thumb{grid-column:2 !important;grid-row:1 / span 2 !important;align-self:start !important;width:100% !important;max-width:340px !important;display:block !important;margin:0 !important;padding:0 !important;}
   #certificates .edu--certs .edu__row > .edu__thumb img{width:100% !important;height:auto !important;display:block !important;}
   #certificates .edu--certs .edu__row .edu__year{margin:0 !important;}
 
   /* ---- education ---- */
-  #education .edu__row{display:grid !important;grid-template-columns:170px minmax(0,1fr) !important;column-gap:30px !important;align-items:start !important;padding:20px 0 !important;}
-  #education .edu__row > div{grid-column:2 !important;min-width:0 !important;}
-  #education .edu__row > .edu__year{margin:0 !important;padding-top:6px !important;}
+  #education .edu__row{display:grid !important;grid-template-columns:minmax(0,1fr) !important;column-gap:0 !important;row-gap:6px !important;align-items:start !important;padding:20px 0 !important;}
+  #education .edu__row > .edu__year{grid-column:1 !important;grid-row:1 !important;margin:0 !important;padding-top:0 !important;}
+  #education .edu__row > div{grid-column:1 !important;grid-row:2 !important;min-width:0 !important;}
+
+  /* ---- volunteering ---- */
+  #volunteering .edu__row{display:grid !important;grid-template-columns:minmax(0,1fr) auto !important;column-gap:30px !important;row-gap:6px !important;align-items:start !important;padding:20px 0 !important;}
+  #volunteering .edu__row > .edu__year{grid-column:1 !important;grid-row:1 !important;margin:0 !important;}
+  #volunteering .edu__row > div{grid-column:1 !important;grid-row:2 !important;min-width:0 !important;}
+  #volunteering .edu__row > .edu__grade{grid-column:2 !important;grid-row:1 / span 2 !important;align-self:start !important;}
+
+  /* ---- awards / competitions ---- */
+  #awards .edu--certs .edu__row{display:grid !important;grid-template-columns:minmax(0,1fr) 400px !important;column-gap:30px !important;row-gap:6px !important;align-items:start !important;padding:20px 0 !important;}
+  #awards .edu--certs .edu__row > .edu__meta{grid-column:1 !important;grid-row:1 !important;display:flex !important;flex-wrap:wrap !important;align-items:center !important;gap:10px !important;}
+  #awards .edu--certs .edu__row > div:not(.edu__meta){grid-column:1 !important;grid-row:2 !important;min-width:0 !important;}
+  #awards .edu--certs .edu__row > .edu__fig{grid-column:2 !important;grid-row:1 / span 2 !important;align-self:start !important;min-width:0 !important;}
 
   /* ---- skills ---- */
   #skills .instruments{display:block !important;background:none !important;border:0 !important;}
@@ -272,7 +286,9 @@
   #skills .inst > .inst__list{grid-column:2 !important;grid-row:3 !important;margin:0 !important;}
 
   /* ---- work ---- */
-  #work .tl-item{grid-template-columns:170px minmax(0,1fr) !important;column-gap:30px !important;}
+  #work .tl-item{grid-template-columns:minmax(0,1fr) !important;column-gap:0 !important;row-gap:6px !important;}
+  #work .tl-item > .tl__date{grid-column:1 !important;grid-row:1 !important;margin:0 !important;padding-top:0 !important;}
+  #work .tl-item > div{grid-column:1 !important;grid-row:2 !important;}
 
   #projects [data-reveal],#education [data-reveal],#skills [data-reveal],#work [data-reveal],#certificates [data-reveal]{opacity:1 !important;transform:none !important;}
 
@@ -287,19 +303,11 @@
     #skills .inst > .inst__n,#skills .inst > .inst__name,#skills .inst > .inst__note,#skills .inst > .inst__list{grid-column:1 !important;grid-row:auto !important;}
     #certificates .edu--certs .edu__row > .rows__meta{flex-direction:row !important;flex-wrap:wrap !important;}
     #certificates .edu--certs .edu__row > .edu__thumb{max-width:100% !important;}
-  }
-
-  /* ---- below 1100px the date leaves its own column and sits above the entry ---- */
-  @media (max-width:1099px){
-    #work .tl-item,#education .edu__row,#projects .card.projrow,#certificates .edu--certs .edu__row{grid-template-columns:minmax(0,1fr) !important;column-gap:0 !important;row-gap:6px !important;}
-    #work .tl-item > .tl__date,#education .edu__row > .edu__year,#projects .card.projrow > .card__meta,#certificates .edu--certs .edu__row > .rows__meta{grid-column:1 !important;grid-row:1 !important;margin:0 !important;}
-    #work .tl-item > div,#education .edu__row > div,#projects .card.projrow > .card__body,#certificates .edu--certs .edu__row > div:not(.rows__meta){grid-column:1 !important;grid-row:2 !important;}
-  }
-  /* between 861 and 1099 the figure keeps its own right column, so the text stops short of it */
-  @media (min-width:861px) and (max-width:1099px){
-    #certificates .edu--certs .edu__row,#projects .card.projrow--fig{grid-template-columns:minmax(0,1fr) 340px !important;column-gap:30px !important;}
-    #certificates .edu--certs .edu__row > .edu__thumb,#certificates .edu--certs .edu__row > .edu__thumbs{grid-column:2 !important;grid-row:1 / span 2 !important;max-width:340px !important;}
-    #projects .card.projrow > .projrow__fig{grid-column:2 !important;grid-row:1 / span 2 !important;}
+    #volunteering .edu__row,#awards .edu--certs .edu__row{grid-template-columns:1fr !important;row-gap:10px !important;}
+    #volunteering .edu__row > .edu__grade,
+    #awards .edu--certs .edu__row > .edu__meta,
+    #awards .edu--certs .edu__row > div:not(.edu__meta),
+    #awards .edu--certs .edu__row > .edu__fig{grid-column:1 !important;grid-row:auto !important;max-width:100% !important;}
   }
 
   /* ---- skills: four cards in a two-by-two grid, each carrying its own count ---- */
@@ -384,10 +392,9 @@
 .rail-mark--mcit{width:112px;height:58px}
 .rail-mark--emnlp{width:46px;height:46px}
   .rail-mark__btn{display:contents}
-  @media (max-width:1099px){
-    .rail-mark__btn{display:inline-block;padding:0;border:0;background:none;cursor:zoom-in;vertical-align:middle;height:14px;margin:0 8px 0 0;line-height:0}
-    .rail-mark__btn .rail-mark{display:block !important;width:auto !important;height:14px !important;max-width:64px !important;object-fit:contain !important;object-position:left center !important;margin:0 !important}
-  }
+  /* the rail mark rides inline on the date line, at every width now */
+  .rail-mark__btn{display:inline-block;padding:0;border:0;background:none;cursor:zoom-in;vertical-align:middle;height:14px;margin:0 8px 0 0;line-height:0}
+  .rail-mark__btn .rail-mark{display:block !important;width:auto !important;height:14px !important;max-width:64px !important;object-fit:contain !important;object-position:left center !important;margin:0 !important}
 .bcard-plate{display:flex;flex-direction:column;align-items:stretch;gap:clamp(18px,2.4vw,30px);margin-top:6px}
 .bcard-block{margin-bottom:clamp(30px,3.4vw,48px)}
 .bcard-block__label{font-family:var(--font-mono);font-size:var(--fs-micro);letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:0}
