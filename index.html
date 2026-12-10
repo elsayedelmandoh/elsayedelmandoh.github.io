@@ -392,9 +392,12 @@
 .rail-mark--mcit{width:112px;height:58px}
 .rail-mark--emnlp{width:46px;height:46px}
   .rail-mark__btn{display:contents}
-  /* the rail mark rides inline on the date line, at every width now */
-  .rail-mark__btn{display:inline-block;padding:0;border:0;background:none;cursor:zoom-in;vertical-align:middle;height:14px;margin:0 8px 0 0;line-height:0}
-  .rail-mark__btn .rail-mark{display:block !important;width:auto !important;height:14px !important;max-width:64px !important;object-fit:contain !important;object-position:left center !important;margin:0 !important}
+  /* The rail mark rides inline on the date line at every width, and this single rule
+     owns its size so no plate can drift from another: 22px tall, width taken from the
+     image's own aspect, with a guard wide enough for the widest wordmark (HackerRank
+     needs 206px at 22px tall, so a 104px cap would squash it). */
+  .rail-mark__btn{display:inline-block;padding:0;border:0;background:none;cursor:zoom-in;vertical-align:middle;height:22px;margin:0 8px 0 0;line-height:0}
+  .rail-mark__btn .rail-mark{display:block !important;width:auto !important;height:22px !important;max-width:220px !important;object-fit:contain !important;object-position:left center !important;margin:0 !important}
 .bcard-plate{display:flex;flex-direction:column;align-items:stretch;gap:clamp(18px,2.4vw,30px);margin-top:6px}
 .bcard-block{margin-bottom:clamp(30px,3.4vw,48px)}
 .bcard-block__label{font-family:var(--font-mono);font-size:var(--fs-micro);letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:0}
