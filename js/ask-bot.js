@@ -647,7 +647,9 @@
     form.appendChild(send);
     form.addEventListener('submit', function (e) {
       e.preventDefault();
-      if (activeReveal) { activeReveal(); return; }
+      // A question sent mid-reveal finishes the answer on screen and is then
+      // answered itself; the reveal is presentation, never a reason to drop it.
+      if (activeReveal) activeReveal();
       ask(input.value);
     });
     panel.appendChild(form);
