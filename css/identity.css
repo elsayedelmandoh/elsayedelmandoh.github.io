@@ -1102,7 +1102,10 @@ html.is-prologue body { background-image: none; }
 .foot {
   margin-top: clamp(56px, 8vw, 104px);
   border-top: 1px solid var(--rule-2);
-  padding-block: var(--s6) var(--s7);
+  /* the fixed Ask Elsayed bubble sits in the bottom-right corner of the
+     viewport; keep the last footer line clear of it when the page is
+     scrolled to the end (bubble is 58px + up to 30px offset) */
+  padding-block: var(--s6) calc(var(--s7) + 56px);
 }
 .foot__inner {
   display: flex;
