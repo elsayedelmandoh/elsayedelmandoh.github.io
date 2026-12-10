@@ -720,7 +720,12 @@
     "عرفني عن نفسك",
     "احكيلي عن نفسك",
     "احكيلي عنك",
-    "كلمني عن نفسك"
+    "كلمني عن نفسك",
+    "tell me about yourself",
+    "tell me about your self",
+    "tell me about u",
+    "tell me about yourself please",
+    "حدثني عن نفسك"
    ],
    "plates": [
     "Plate 01: Biography"
@@ -937,7 +942,13 @@
     "best project",
     "show first",
     "arabic hybrid rag",
-    "افضل مشروع"
+    "افضل مشروع",
+    "which of your projects are you proudest of",
+    "what are you proudest of",
+    "proudest project",
+    "your best work",
+    "أنجح مشروع",
+    "أكتر مشروع فخور بيه"
    ],
    "plates": [
     "Plate 03: Projects"
