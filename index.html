@@ -333,13 +333,17 @@
   #services .offer__count b{color:var(--gold);font-weight:500;font-size:12px}
   #services .offer__count b.none{color:var(--ink-3)}
   #services .svc-rows{display:block;}
+  #services .svc__grp{margin:clamp(30px,3.4vw,46px) 0 clamp(4px,.8vw,8px);}
+  #services .svc__grp:first-child{margin-top:0;}
   #services .svcrow{display:grid !important;grid-template-columns:minmax(0,1fr) 280px !important;column-gap:clamp(20px,2.6vw,44px) !important;row-gap:6px !important;align-items:start !important;padding:20px 0 !important;border-bottom:1px solid var(--rule) !important;}
   #services .svcrow__body{grid-column:1 !important;grid-row:1 !important;min-width:0 !important;display:grid !important;gap:6px !important;align-content:start !important;}
   #services .svcrow__fig{grid-column:2 !important;grid-row:1 !important;align-self:start !important;display:grid !important;gap:8px !important;align-content:start !important;min-width:0 !important;margin:0 !important;}
   #services .svcrow__slot{width:100%;height:0;}
   #services .svcrow__fig img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;border:1px solid var(--rule);}
+  @media (max-width:860px){
     #services .svcrow{grid-template-columns:minmax(0,1fr) !important;row-gap:10px !important;}
     #services .svcrow__slot{display:none !important;}
+  }
   @media (max-width:860px){#services .svc-pair{grid-template-columns:minmax(0,1fr)}}
   
 
@@ -530,6 +534,10 @@
   .hobby--langs .hobby__langs li span{flex:0 0 104px;font-family:var(--font-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);}
   .hobby--langs .hobby__langs li b{font-weight:500;color:var(--ink);}
   .hobby--langs .hobby__foot{grid-column:1 / -1;max-width:420px;margin-top:10px;}
+
+  /* ---- general tool list at the foot of the projects plate ---- */
+  #projects .projfoot{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin:clamp(26px,3vw,42px) 0 0;padding-top:18px;border-top:1px solid var(--rule);font-family:var(--font-mono);font-size:11px;letter-spacing:.04em;color:var(--ink-3);line-height:1.7;}
+  #projects .projfoot__k{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);}
 </style>
 </head>
 <body>
@@ -1536,6 +1544,8 @@
                   <div class="projrow__slot" aria-hidden="true"></div>
         </article>
 
+        <p class="projfoot" data-reveal><span class="projfoot__k">Also worked with</span><span class="projfoot__list">TensorFlow &middot; FAISS &middot; LangGraph &middot; Optuna &middot; DuckDB &middot; Linux &middot; CNNs</span></p>
+
 
         
 
@@ -1587,7 +1597,6 @@
             <p class="svc__gig-label">Freelance gig</p>
             <p class="svc__gig-title">Home-visit booking bot for a home-visit nurse business</p>
             <p class="svc__gig-desc">Delivered for Rahab: one engine that replies, books and reminds. It takes the request, checks coverage and price rules, and escalates emergencies. Built on Cloudflare Workers with D1, it answers only from the business's own data and hands off to a human when it should.</p>
-            <p class="edu__links"><span class="card__badge">Private repository</span></p>
           </div>
           <div class="svcrow__fig"><div class="svcrow__slot" aria-hidden="true"></div></div>
         </article>
