@@ -310,6 +310,9 @@
 }
 
 /* ── Arabic ──────────────────────────────────────────────── */
+/* Arabic answers stay right-to-left inside an English chrome */
+.ask-bubble--ar { direction: rtl; text-align: right; font-family: var(--font-ar), var(--font-body); }
+
 html[data-ask-lang='ar'] .ask-panel { direction: rtl; }
 html[data-ask-lang='ar'] .ask-panel .ask-bubble,
 html[data-ask-lang='ar'] .ask-panel .ask-input {
