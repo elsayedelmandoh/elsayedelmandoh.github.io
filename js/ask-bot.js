@@ -39,11 +39,11 @@
       fab: 'Ask Elsayed AI',
       title: 'Ask Elsayed AI',
       sub: 'My work, my projects, and general AI',
-      placeholder: 'Ask about his work, projects, skills…',
+      placeholder: 'Ask about my work, projects, skills…',
       send: 'Send',
       close: 'Close',
       greeting: 'Hello. Ask me about my work, projects, services, education, awards or how to reach me, and I answer from this site. I also take general AI questions that are not about me.',
-      chips: ['What has he built?', 'His experience', 'Skills and stack', 'Is he available?'],
+      chips: ['What have I built?', 'My experience', 'Skills and stack', 'Am I available?'],
       from: 'From',
       site: 'the site',
       unknown: 'I do not cover that here, and I would rather say so than guess. Write to me directly: ',
@@ -54,7 +54,7 @@
       fallback: 'From my site\'s text.',
       generalNote: 'General background, not from this site',
       meta: {
-        identity: "I'm the assistant on Elsayed's site, and I answer in his voice: first person, from the ten plates here, plus general AI questions that are not about him. If you want him himself, email elsayedelmandoh7@gmail.com.",
+        identity: "I'm Elsayed. Ask me about my work, my projects, my skills or how to reach me. I answer from this site, and I take general AI questions that aren't about me. Or just email me: elsayedelmandoh7@gmail.com.",
         greeting: "Hi. Ask me about my work, projects, skills or availability, and I answer from what this site says. General AI questions are welcome too."
       }
     },
@@ -62,11 +62,11 @@
       fab: 'اسأل السيد',
       title: 'اسأل السيد',
       sub: 'شغلي، مشاريعي، وأسئلة عامة عن الذكاء الاصطناعي',
-      placeholder: 'اسأل عن شغله، مشاريعه، مهاراته…',
+      placeholder: 'اسأل عن شغلي، مشاريعي، مهاراتي…',
       send: 'إرسال',
       close: 'إغلاق',
       greeting: 'أهلاً. اسألني عن شغلي، مشاريعي، خدماتي، تعليمي، جوائزي، أو إزاي توصلني، وبجاوبك من الموقع. وبقبل كمان أسئلة عامة عن الذكاء الاصطناعي مش عني.',
-      chips: ['بنى إيه؟', 'خبرته', 'المهارات', 'متاح للشغل؟'],
+      chips: ['بنيت إيه؟', 'خبرتي', 'المهارات', 'متاح للشغل؟'],
       from: 'من',
       site: 'الموقع',
       unknown: 'الحاجة دي مش موجودة عندي هنا، وأفضل أقول كده بدل ما أخمّن. اكتبلي مباشرة: ',
@@ -77,7 +77,7 @@
       fallback: 'من نص موقعي.',
       generalNote: 'معرفة عامة، مش من الموقع',
       meta: {
-        identity: 'أنا المساعد على موقع السيد، وبجاوب بصوته: بضمير المتكلم، من العشر لوحات اللي هنا، وكمان أسئلة عامة عن الذكاء الاصطناعي مش عنه. ولو عايزه هو بنفسه، إيميله elsayedelmandoh7@gmail.com.',
+        identity: 'أنا السيد. اسألني عن شغلي، مشاريعي، مهاراتي أو إزاي توصلني. بجاوب من الموقع، وبقبل أسئلة عامة عن الذكاء الاصطناعي مش عني. أو ابعتلي على elsayedelmandoh7@gmail.com.',
         greeting: 'أهلاً. اسألني عن شغلي، مشاريعي، مهاراتي، أو إني متاح للشغل، وبجاوب من اللي الموقع بيقوله. والأسئلة العامة عن الذكاء الاصطناعي كمان مرحّب بيها.'
       }
     }
