@@ -20,6 +20,8 @@ Safety rules enforced here:
   - an answer in the file that the tab does not carry stops the run (never drop)
   - a tab row whose Arabic is empty where the file has Arabic stops the run (never blank)
   - an entry that cannot be matched confidently stops the run (never pick a side)
+  - a row whose English answer is still blank (a pending row from the TRAFFIC pull) is
+    skipped and reported, never published as an empty answer
   - everything outside the answers array is asserted byte-identical after the write
 """
 
@@ -158,6 +160,8 @@ def plates_from_source(source):
 # ------------------------------------------------------------ merge and diff
 
 def build(tab, prof):
+    pending = [r for r in tab if r["en"] == ""]
+    tab = [r for r in tab if r["en"] != ""]
     answers = prof["answers"]
     if not isinstance(answers, list):
         fail("answers is not an array")
@@ -250,11 +254,14 @@ def build(tab, prof):
         out.append(entry)
 
     same_order = all(match[r] in (None, r) for r in range(len(tab)))
-    return out, added, changed, reordered, same_order
+    return out, added, changed, reordered, same_order, pending
 
 
-def print_diff(tab, file_count, added, changed, reordered, same_order):
-    print("tab rows: %d   file answers: %d" % (len(tab), file_count))
+def print_diff(tab, file_count, added, changed, reordered, same_order, pending):
+    print("tab rows: %d   file answers: %d" % (len(tab) + len(pending), file_count))
+    if pending:
+        print("pending rows skipped: %d (blank answer, not published): %s"
+              % (len(pending), "; ".join(r["question"][:50] for r in pending[:5])))
     print("added: %d   changed: %d   removed: 0" % (len(added), len(changed)))
     if not same_order:
         print("order: the tab's order differs from the file's")
@@ -403,8 +410,8 @@ def main():
     prof = json.loads(original_text)
     print("file answers: %d" % len(prof["answers"]))
 
-    new_answers, added, changed, reordered, same_order = build(tab, prof)
-    print_diff(tab, len(prof["answers"]), added, changed, reordered, same_order)
+    new_answers, added, changed, reordered, same_order, pending = build(tab, prof)
+    print_diff(tab, len(prof["answers"]), added, changed, reordered, same_order, pending)
 
     nothing = not added and not changed and same_order
 
