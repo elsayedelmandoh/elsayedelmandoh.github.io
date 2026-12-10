@@ -369,7 +369,10 @@
 
   // A question the widget answers without the model is still a question a
   // visitor asked: send it so the log has it, and ignore the receipt.
-  function logQuestion(q, text) {
+  // The worker cannot tell a real answer from the decline line, so the page
+  // says which one it is showing: meta, curated and extract are answers from
+  // this site, unknown is the decline line. Nothing is guessed from the text.
+  function logQuestion(q, text, kind) {
     if (!CFG.endpoint) return;
     try {
       fetch(CFG.endpoint, {
@@ -378,13 +381,14 @@
         keepalive: true,
         body: JSON.stringify({
           q: q, lang: isArabic(q) ? 'ar' : 'en', context: [],
-          local: text, session: sessionId(), mode: 'log'
+          local: text, session: sessionId(), mode: 'log',
+          local_kind: kind || ''
         })
       }).catch(function () {});
     } catch (e) {}
   }
 
-  function askWorker(q, ctx, localText) {
+  function askWorker(q, ctx, localText, kind) {
     if (!CFG.endpoint || fluentFailures >= 2) return Promise.resolve(null);
     var ctrl = new AbortController();
     var timer = setTimeout(function () { ctrl.abort(); }, CFG.fluentTimeout);
@@ -393,7 +397,8 @@
       headers: { 'Content-Type': 'text/plain;charset=UTF-8' },
       body: JSON.stringify({
         q: q, lang: isArabic(q) ? 'ar' : 'en', context: ctx,
-        local: localText || '', session: sessionId()
+        local: localText || '', session: sessionId(),
+        local_kind: kind || ''
       }),
       signal: ctrl.signal
     }).then(function (r) {
@@ -548,7 +553,7 @@
       if (local.kind === 'meta') {
         dots.remove();
         bubble('bot', local.text);
-        logQuestion(q, local.text);
+        logQuestion(q, local.text, 'meta');
         setBusy(false);
         ui.input.focus();
         return;
@@ -556,7 +561,7 @@
       if (local.kind === 'unknown') {
         dots.remove();
         unknownAnswer(L());
-        logQuestion(q, L().unknown || '');
+        logQuestion(q, L().unknown || '', 'unknown');
         setBusy(false);
         ui.input.focus();
         return;
@@ -567,7 +572,7 @@
             var body = (isArabic(q) && r.chunk.ar) ? r.chunk.ar : r.chunk.text;
             return { plate: r.chunk.plate, title: r.chunk.title, text: clip(body, 900) };
           });
-      var fluentP = CFG.fluent ? askWorker(q, ctx, local.text) : Promise.resolve(null);
+      var fluentP = CFG.fluent ? askWorker(q, ctx, local.text, local.kind) : Promise.resolve(null);
       return fluentP.then(function (fluent) {
         dots.remove();
         var text = fluent || local.text;
