@@ -8,7 +8,7 @@ Arabic, English, or both in one sentence, spoken as 24 kHz audio on a CPU, with 
 
 Live demo: https://elsayedelmandoh-egyptian-tts-tiny-voca.hf.space/
 
-![Egyptian TTS demo page](../../img/egyptian-tts-tiny-voca.png)
+![Egyptian TTS demo page](egyptian-tts-tiny-voca.png)
 
 ## Instructor for Agentic AI
 
@@ -16,7 +16,7 @@ A Gradio chat app on the Groq API, framed as an instructor for agentic AI. Model
 
 Live demo: https://elsayedelmandoh-instructor-for-agentic-ai.hf.space
 
-![Instructor for Agentic AI demo page](../../img/instructor-for-agentic-ai.png)
+![Instructor for Agentic AI demo page](instructor-for-agentic-ai.png)
 
 ## Arabic Meeting Interpreter
 
@@ -24,7 +24,7 @@ A browser tool that interprets an Arabic meeting in the page, with no install.
 
 Live demo: https://elsayedelmandoh-arabic-meeting-interpreter.static.hf.space
 
-![Arabic Meeting Interpreter demo page](../../img/arabic-meeting-interpreter.png)
+![Arabic Meeting Interpreter demo page](arabic-meeting-interpreter.png)
 
 ## Multimodal Chatbot
 
@@ -32,4 +32,4 @@ A Gradio chat app that accepts text and image input together. An uploaded pictur
 
 Live demo: https://elsayedelmandoh-multimodal-chatbot.hf.space
 
-![Multimodal Chatbot demo page](../../img/gemini-multimodal-chatbot.png)
+![Multimodal Chatbot demo page](gemini-multimodal-chatbot.png)
