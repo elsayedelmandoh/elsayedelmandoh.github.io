@@ -530,10 +530,11 @@
 
   /* ---- languages, a cell in the hobbies grid ---- */
   .hobby--langs .hobby__langs{grid-column:1 / -1;list-style:none;margin:10px 0 0;padding:0;display:grid;gap:0;max-width:420px;}
-  .hobby--langs .hobby__langs li{display:flex;align-items:baseline;gap:16px;padding:5px 0;border-bottom:1px solid var(--rule);font-size:var(--fs-xs);color:var(--ink-3);}
-  .hobby--langs .hobby__langs li span{flex:0 0 104px;font-family:var(--font-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);}
-  .hobby--langs .hobby__langs li b{font-weight:500;color:var(--ink);}
-  .hobby--langs .hobby__foot{grid-column:1 / -1;max-width:420px;margin-top:10px;}
+  .hobby--langs .hobby__langs li{display:flex;align-items:baseline;gap:12px;padding:5px 0;border-bottom:1px solid var(--rule);font-size:var(--fs-xs);color:var(--ink-3);}
+  .hobby--langs .langrow__text{flex:1 1 auto;min-width:0;}
+  .hobby--langs .langrow__text b{font-weight:500;color:var(--ink);}
+  .hobby--langs .langrow__lvl{flex:0 0 auto;margin-left:auto;font-family:var(--font-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);}
+  .hobby--langs .hobby__aside{font-style:normal;font-size:10px;line-height:1.35;letter-spacing:0;text-transform:none;color:var(--ink-3);opacity:.72;}
 
   #projects .section__more{margin-top:14px;font-family:var(--font-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;}
   #projects .section__more a{color:var(--gold);}
@@ -2348,11 +2349,10 @@
           <span class="hobby__no">12</span>
           <h3 class="hobby__name">Languages</h3>
           <ul class="hobby__langs">
-            <li><span>Native</span> <b>Arabic</b></li>
-            <li><span>Professional</span> <b>English</b></li>
-            <li><span>Basics</span> <b>Russian</b></li>
+            <li><span class="langrow__text"><b>Arabic</b></span><span class="langrow__lvl">Native</span></li>
+            <li><span class="langrow__text"><b>English</b></span><span class="langrow__lvl">Professional</span></li>
+            <li><span class="langrow__text"><b>Russian</b> <em class="hobby__aside">(Russian 1 and 2 at the Egyptian Russian University, A+ in both)</em></span><span class="langrow__lvl">Basics</span></li>
           </ul>
-          <p class="hobby__note hobby__foot">Russian 1 and 2 at the Egyptian Russian University, A+ in both</p>
         </li>
       </ul>
     </div>
