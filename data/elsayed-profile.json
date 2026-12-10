@@ -352,7 +352,7 @@
    "plate": "Plate 06: Education",
    "anchor": "education",
    "title": "Two degrees, one direction.",
-   "text": "Say Less, Mean Better: Training-Free Verbosity Control for Language Models Mahmoud Alyosify, Eman R. Ahmed, Elsayed Elmandoua, Mirna Imbabi, Rahatara Ferdousi arXiv page ↗PDF ↗ arXiv:2611.08975 · arXiv preprint, cs.CL · v2, November 2026 Beyond Truncation: When Can LLMs Safely Omit Generated Text? Mahmoud Alyosify, Eman R. Ahmed, Elsayed Elmandoua, Mirna Imbabi, Rahatara Ferdousi arXiv page ↗PDF ↗ StackPyTorch · Hugging Face · custom decoding Result25–35% fewer output tokens on 3 open models SupportDeloitte-sponsored Thesis · Queen's UniversityPrivate repository",
+   "text": "Say Less, Mean Better: Training-Free Verbosity Control for Language Models Mahmoud Alyosify, Eman R. Ahmed, Elsayed Elmandoua, Mirna Imbabi, Rahatara Ferdousi arXiv page ↗PDF ↗ arXiv:2611.08975 · arXiv preprint, cs.CL · v2, November 2026 Beyond Truncation: When Can LLMs Safely Omit Generated Text? Mahmoud Alyosify, Eman R. Ahmed, Elsayed Elmandoua, Mirna Imbabi, Rahatara Ferdousi arXiv page ↗PDF ↗ StackPyTorch · Hugging Face · custom decoding Result25–35% fewer output tokens on 3 open models, audited against matched-length truncation SupportDeloitte-sponsored Thesis · Queen's UniversityPrivate repository",
    "kind": "text"
   },
   {
