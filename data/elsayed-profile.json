@@ -1305,8 +1305,8 @@
    ],
    "plates": [],
    "general": true,
-   "en": "An agent is a loop around a model: it reads the goal and the current state, picks a tool, runs it, reads the result, and decides the next step until the goal is met or it gives up. What makes it an agent rather than a chatbot is that it acts and observes instead of only answering. The engineering sits in the tool contracts, the stopping conditions and the trace, not in the prompt.",
-   "ar": "الوكيل لوب حوالين الموديل: بيقرأ الهدف والحالة الحالية، يختار أداة، يشغّلها، يقرأ النتيجة، ويقرر الخطوة الجاية لحد ما الهدف يتحقق أو يستسلم. اللي بيخليه وكيل مش شات بوت إنه بيتصرف ويلاحظ، مش بس بيجاوب. والشغل الهندسي في عقود الأدوات وشروط التوقف والتتبع، مش في البرومبت."
+   "en": "An agent is a loop around a model: it reads the goal and the current state, picks a tool, runs it, reads the result, and decides the next step until the goal is met or it gives up. What makes it an agent rather than a chatbot is that it acts and observes instead of only answering. A support bot that drafts a reply is a chatbot; one that looks up the order, issues the refund and hands over to a person when the refund tool fails is an agent. The engineering sits in the tool contracts, the stopping conditions and the trace, not in the prompt. Most agent failures are one of two things: a tool returned something the model could not interpret, or the loop had no exit.",
+   "ar": "الوكيل لوب حوالين الموديل: بيقرأ الهدف والحالة الحالية، يختار أداة، يشغّلها، يقرأ النتيجة، ويقرر الخطوة الجاية لحد ما الهدف يتحقق أو يستسلم. اللي بيخليه وكيل مش شات بوت إنه بيتصرف ويلاحظ، مش بس بيجاوب. بوت دعم بيردّ بس ده شات بوت؛ واحد بيدوّر على الأوردر، يعمل الاسترجاع، ويحوّل لإنسان لما أداة الاسترجاع تفشل، ده وكيل. والهندسة كلها في عقود الأدوات وشروط التوقف والـ trace، مش في البرومبت. وأغلب فشل الوكلاء حاجتين: أداة رجّعت حاجة الموديل مفهمهاش، أو لوب من غير مخرج."
   },
   {
    "id": "gen-llm-vs-agent",
@@ -1324,8 +1324,8 @@
    ],
    "plates": [],
    "general": true,
-   "en": "A language model predicts the next token, and that is the whole of it: one pass, no memory of the world, no ability to act. An agent is a system built around one or more model calls, with tools, state, a loop and a stopping rule. So the model is the part that decides, and the agent is the part that gets something done.",
-   "ar": "الموديل اللغوي بيتنبأ بالتوكن الجاي، وده كل حاجة: مرة واحدة، من غير ذاكرة عن العالم ومن غير قدرة على التصرف. الوكيل نظام مبني حوالين نداء أو أكتر للموديل، بأدوات وحالة ولوب وقاعدة توقف. يعني الموديل هو الجزء اللي بيقرر، والوكيل هو الجزء اللي بينجز."
+   "en": "A language model predicts the next token, and that is the whole of it: one pass, no memory of the world, no ability to act. An agent is a system built around one or more model calls, with tools, state, a loop and a stopping rule. So the model is the part that decides, and the agent is the part that gets something done. Ask a model to summarise an email and it answers; ask an agent to sort out next week's meetings and it reads the calendar, proposes times, sends the invitations and tells you which one it could not place.",
+   "ar": "الموديل اللغوي بيتنبأ بالتوكن الجاي، وده كل حاجة: مرة واحدة، من غير ذاكرة عن العالم ومن غير قدرة على التصرف. الوكيل نظام مبني حوالين نداء أو أكتر للموديل، بأدوات وحالة ولوب وقاعدة توقف. يعني الموديل هو الجزء اللي بيقرر، والوكيل هو الجزء اللي بيخلّص شغل. تسأل موديل يلخّص إيميل فيرد؛ تسأل وكيل يرتّب اجتماعات الأسبوع الجاي فيقرأ الكالندر، يقترح مواعيد، يبعت الدعوات، ويقولك إيه اللي مش لقي له ميعاد."
   },
   {
    "id": "gen-rag-vs-finetune",
@@ -1347,8 +1347,8 @@
    ],
    "plates": [],
    "general": true,
-   "en": "RAG changes what the model can see at answer time: you retrieve passages and put them in the prompt, so the knowledge stays current and citable and you can swap the corpus without retraining. Fine-tuning changes the model itself, and it is the right tool for a behaviour, a format or a house style, not for storing facts, because a fine-tuned model will still confabulate them. In practice the two stack: fine-tune when the model has to behave differently, retrieve when the answer has to come from documents you can point at, and keep an abstain path for when retrieval comes back empty.",
-   "ar": "الـ RAG بيغيّر اللي الموديل بيشوفه وقت الإجابة: بتسترجع مقاطع وتحطها في البرومبت، فالمعرفة تفضل حديثة ومعاها مصدر وتقدر تبدّل المستندات من غير تدريب. التدريب (fine-tuning) بيغيّر الموديل نفسه، وهو الأداة الصح لسلوك أو فورمات أو ستايل، مش لتخزين حقائق، لأن الموديل المدرَّب لسه بيخترعها. عملياً الاتنين بيتجمعوا: درّب لما الموديل لازم يتصرف بشكل مختلف، واسترجع لما الإجابة لازم تيجي من مستندات تقدر تشاور عليها، وسيب مسار امتناع لما الاسترجاع يرجع فاضي."
+   "en": "RAG changes what the model can see at answer time: you retrieve passages and put them in the prompt, so the knowledge stays current and citable and you can swap the corpus without retraining. Fine-tuning changes the model itself, and it is the right tool for a behaviour, a format or a house style, not for storing facts, because a fine-tuned model will still confabulate them. In practice the two stack: fine-tune when the model has to behave differently, retrieve when the answer has to come from documents you can point at, and keep an abstain path for when retrieval comes back empty. A price list that changes every week is a retrieval problem; answers that are right but in the wrong tone are a fine-tuning problem.",
+   "ar": "الـ RAG بيغيّر اللي الموديل بيشوفه وقت الإجابة: بتسترجع مقاطع وتحطها في البرومبت، فالمعرفة تفضل حديثة ومعاها مصدر وتقدر تبدّل المستندات من غير تدريب. التدريب (fine-tuning) بيغيّر الموديل نفسه، وهو الأداة الصح لسلوك أو فورمات أو ستايل، مش لتخزين حقائق، لأن الموديل المدرَّب لسه بيخترعها. عملياً الاتنين بيتجمعوا: درّب لما الموديل لازم يتصرف بشكل مختلف، واسترجع لما الإجابة لازم تيجي من مستندات تقدر تشاور عليها، وسيب مسار امتناع لما الاسترجاع يرجع فاضي. قائمة أسعار بتتغير كل أسبوع دي مشكلة استرجاع؛ وإجابات صح بنبرة غلط دي مشكلة تدريب."
   },
   {
    "id": "gen-embeddings",
@@ -1361,8 +1361,8 @@
    ],
    "plates": [],
    "general": true,
-   "en": "An embedding turns text into a vector so that similar meanings land near each other, and that is what makes search work on meaning instead of on words. You embed the corpus once, embed the question at query time, and compare with cosine similarity or a dot product. The ceiling on quality is the embedding model, so pick it on your own data with recall measured, not from a leaderboard.",
-   "ar": "الـ embedding بيحوّل النص لمتجه عشان المعاني المتقاربة تبقى قريبة من بعض، وده اللي بيخلي البحث بالمعنى مش بالكلمات. بتعمل embedding للمستندات مرة، وللسؤال وقت البحث، وتقارن بالتشابه الجيبي أو بالضرب النقطي. سقف الجودة هو موديل الـ embedding، فاختاره على بياناتك بمقياس recall، مش من ليدر بورد."
+   "en": "An embedding turns text into a vector so that similar meanings land near each other, and that is what makes search work on meaning instead of on words. You embed the corpus once, embed the question at query time, and compare with cosine similarity or a dot product. A search for \"how do I cancel\" then finds \"ending your subscription\", which shares no keywords with it. The ceiling on quality is the embedding model, so pick it on your own data with recall measured, not from a leaderboard. Chunk size matters as much as the model: too large and the matching passage gets diluted, too small and it loses the sentence that made it make sense.",
+   "ar": "الـ embedding بيحوّل النص لمتجه عشان المعاني المتقاربة تبقى قريبة من بعض، وده اللي بيخلي البحث بالمعنى مش بالكلمات. بتعمل embedding للمستندات مرة، وللسؤال وقت البحث، وتقارن بالتشابه الجيبي أو بالضرب الاتجاهي. بحث عن \"إزاي ألغي الاشتراك\" بيلاقي \"إنهاء الاشتراك\" مع إنهم مش شاريكن كلمة. سقف الجودة هو موديل الـ embedding، فاختاره على بياناتك وقيس الـ recall، مش من ليدر بورد. وحجم القطعة مهم زي الموديل: كبيرة أوي فالمقطع المطلوب بيتخفف، وصغيرة أوي فبتضيّع الجملة اللي كانت بتوضحه."
   },
   {
    "id": "gen-quantization",
@@ -1375,8 +1375,8 @@
    ],
    "plates": [],
    "general": true,
-   "en": "Quantization stores the weights in fewer bits, 8, 4 or lower, so the model fits in less memory and runs faster, at some cost in quality. In practice 4-bit is where most local deployment lands: it usually keeps quality close while cutting memory to about a quarter of fp16. Measure the drop on your own task, because an average benchmark number hides the cases that break.",
-   "ar": "التكميم بيخزّن الأوزان بعدد بتات أقل، 8 أو 4 أو أقل، فالموديل يشيل ذاكرة أقل ويشتغل أسرع، مقابل شوية نقص في الجودة. عملياً أغلب التشغيل المحلي بيستقر على 4-bit: بيحافظ على الجودة قريب وبيقلل الذاكرة لحوالي ربع الـ fp16. قِس النقص على مهمتك أنت، لأن رقم البنشمارك المتوسط بيخفي الحالات اللي بتتكسر."
+   "en": "Quantization stores the weights in fewer bits, 8, 4 or lower, so the model fits in less memory and runs faster, at some cost in quality. In practice 4-bit is where most local deployment lands: it usually keeps quality close while cutting memory to about a quarter of fp16. A 7B model needs roughly 14 GB of weights at fp16 and about 4 GB at 4-bit, which is the difference between a rented GPU and a laptop. Measure the drop on your own task, because an average benchmark number hides the cases that break. Long-context recall and exact arithmetic are usually the first things to suffer.",
+   "ar": "التكميم بيخزّن الأوزان بعدد بتات أقل، 8 أو 4 أو أقل، فالموديل يشيل ذاكرة أقل ويشتغل أسرع، مقابل شوية نقص في الجودة. عملياً أغلب التشغيل المحلي بيستقر على 4-bit: بيحافظ على الجودة قريب وبيقلل الذاكرة لحوالي ربع الـ fp16. موديل 7B بياخد حوالي 14 جيجا أوزان على fp16 وحوالي 4 جيجا على 4-bit، وده الفرق بين جي بي يو مستأجر ولابتوب. قيس النقص على مهمتك، لأن رقم متوسط من بنشمارك بيخفي الحالات اللي بتتكسر. وأول حاجة بتتأثر عادة هي استرجاع السياق الطويل والحساب الدقيق."
   },
   {
    "id": "gen-lora",
@@ -1389,8 +1389,8 @@
    ],
    "plates": [],
    "general": true,
-   "en": "LoRA freezes the original weights and trains two small matrices added to them, so fine-tuning costs a fraction of the memory and you can keep several adapters and swap between them. QLoRA does the same on a quantized base, which is how a 7B model fine-tunes on a single consumer GPU. It changes behaviour and style well; it is still a poor way to teach facts.",
-   "ar": "الـ LoRA بيجمّد الأوزان الأصلية ويدرّب مصفوفتين صغيرين تتضافوا عليها، فالتدريب يكلّف جزء بسيط من الذاكرة وتقدر تحتفظ بأكتر من adapter وتبدّل بينهم. QLoRA بيعمل نفس الحاجة على أساس مكمّم، وده اللي بيخلي موديل 7B يتدرّب على كارت واحد. بيغيّر السلوك والستايل كويس؛ لكنه لسه طريقة ضعيفة لتعليم حقائق."
+   "en": "LoRA freezes the original weights and trains two small matrices added to them, so fine-tuning costs a fraction of the memory and you can keep several adapters and swap between them. QLoRA does the same on a quantized base, which is how a 7B model fine-tunes on a single consumer GPU: about 16 GB of memory instead of a rack. It changes behaviour and style well; it is still a poor way to teach facts. If you need the model to know a new document set, retrieve it rather than train it.",
+   "ar": "الـ LoRA بيجمّد الأوزان الأصلية ويدرّب مصفوفتين صغيرين تتضافوا عليها، فالتدريب يكلّف جزء بسيط من الذاكرة وتقدر تحتفظ بأكتر من adapter وتبدّل بينهم. QLoRA بيعمل نفس الحاجة على أساس مكمّم، وده اللي بيخلي موديل 7B يتدرّب على كارت واحد: حوالي 16 جيجا ذاكرة بدل رف سيرفرات. بيغيّر السلوك والستايل كويس، لكنه لسه طريقة ضعيفة لتعليم حقائق. لو محتاج الموديل يعرف مستندات جديدة، استرجعها بدل ما تدرّبه عليها."
   },
   {
    "id": "gen-hallucination",
@@ -1403,8 +1403,8 @@
    ],
    "plates": [],
    "general": true,
-   "en": "A model produces the most plausible continuation, and plausible is not the same as true, so it fills a gap rather than leaving it empty. Retrieval narrows the gap by putting evidence in the prompt, and an abstain threshold catches the case where retrieval came back weak. The honest fix is a system that can say it does not know, with citations so a reader can check.",
-   "ar": "الموديل بيطلّع أكتر تكملة معقولة، والمعقول مش بالضرورة صح، فبيملأ الفراغ بدل ما يسيبه فاضي. الاسترجاع بيضيّق الفراغ لأنه بيحط الدليل في البرومبت، وعتبة الامتناع بتلقط الحالة اللي الاسترجاع رجع فيها ضعيف. الحل الأمين نظام يعرف يقول مش عارف، ومعاه مصادر عشان القارئ يتحقق."
+   "en": "A model produces the most plausible continuation, and plausible is not the same as true, so it fills a gap rather than leaving it empty. Retrieval narrows the gap by putting evidence in the prompt, and an abstain threshold catches the case where retrieval came back weak. Ask about a clause that is not in the contract and the safe answer is \"that clause is not in this document\", not a plausible invented clause. The honest fix is a system that can say it does not know, with citations so a reader can check. Lowering the temperature makes the invention more boring, not less frequent.",
+   "ar": "الموديل بيطلّع أكتر تكملة معقولة، والمعقول مش بالضرورة صح، فبيملأ الفراغ بدل ما يسيبه فاضي. الاسترجاع بيضيّق الفراغ لأنه بيحط الدليل في البرومبت، وعتبة الامتناع بتلقط الحالة اللي الاسترجاع رجع فيها ضعيف. لو سألته عن بند مش موجود في العقد، الإجابة الآمنة إنك تقول البند ده مش في المستند، مش تخترع بندًا معقولًا. الحل الأمين نظام يقدر يقول مش عارف، ومعاه مصادر عشان القارئ يتأكد. تقليل الـ temperature بيخلي الاختراع أهدى، مش أقل."
   },
   {
    "id": "gen-eval",
@@ -1417,8 +1417,8 @@
    ],
    "plates": [],
    "general": true,
-   "en": "For a RAG system I measure retrieval and answering separately: Recall@k and MRR for retrieval, then faithfulness and answer relevance for the generation, and abstention on questions the corpus cannot answer. A held-out set of real questions beats a synthetic one, and the abstain rate belongs next to the accuracy. A number without its evaluation set is decoration.",
-   "ar": "في نظام RAG بقيس الاسترجاع والإجابة كل واحد لوحده: Recall@k وMRR للاسترجاع، وبعدين الأمانة للدليل وملاءمة الإجابة للتوليد، ونسبة الامتناع على أسئلة المستندات مش قادرة تجاوبها. مجموعة أسئلة حقيقية محجوزة أفضل من مجموعة مصنوعة، ونسبة الامتناع لازم تتحسب جنب الدقة. رقم من غير مجموعة تقييم بيبقى ديكور."
+   "en": "For a RAG system I measure retrieval and answering separately: Recall@k and MRR for retrieval, then faithfulness and answer relevance for the generation, and abstention on questions the corpus cannot answer. A held-out set of real questions beats a synthetic one, and the abstain rate belongs next to the accuracy. Reporting 87% without saying on which questions is decoration, not a measurement. Keep a small set of the failures and rerun it on every change, because most regressions show up there first.",
+   "ar": "في نظام RAG بقيس الاسترجاع والإجابة كل واحد لوحده: Recall@k وMRR للاسترجاع، وبعدين الأمانة للدليل وملاءمة الإجابة للتوليد، ونسبة الامتناع على أسئلة المستندات مش قادرة تجاوبها. مجموعة أسئلة حقيقية محجوزة أحسن من مجموعة مصنوعة، ونسبة الامتناع لازم تتحط جنب الدقة. تقول 87% من غير ما تقول على أنهي أسئلة، ده مش قياس. واحتفظ بمجموعة صغيرة من حالات الفشل وأعد تشغيلها مع كل تغيير، لأن أغلب التراجعات بتظهر هناك الأول."
   },
   {
    "id": "gen-vectordb",
@@ -1432,8 +1432,8 @@
    ],
    "plates": [],
    "general": true,
-   "en": "A vector index is what lets you search millions of embeddings in milliseconds; FAISS, ChromaDB, pgvector and the hosted services differ in filtering, updates and how much you have to operate. For a small corpus a flat index over a few thousand vectors is faster than anything clever. Reach for an approximate index when the flat scan stops fitting the latency budget.",
-   "ar": "فهرس المتجهات هو اللي بيخليك تبحث في ملايين الـ embeddings في أجزاء من الثانية؛ FAISS وChromaDB وpgvector والخدمات المستضافة بيختلفوا في الفلترة والتحديث وقد إيه تشغيل عليك. لمجموعة صغيرة، فهرس flat على كام ألف متجه أسرع من أي حل ذكي. استخدم فهرس approximate لما المسح الكامل يخرج عن ميزانية الوقت."
+   "en": "A vector index is what lets you search millions of embeddings in milliseconds; FAISS, ChromaDB, pgvector and the hosted services differ in filtering, updates and how much you have to operate. For a small corpus a flat index over a few thousand vectors is faster than anything clever, and a full scan over 5,000 chunks beats an approximate index in both speed and simplicity. Reach for an approximate index when the flat scan stops fitting the latency budget. Pick on the operational question first, which is whether the vectors live next to the rows they belong to or in a second system you now have to keep in sync.",
+   "ar": "فهرس المتجهات هو اللي بيخليك تبحث في ملايين الـ embeddings في أجزاء من الثانية؛ FAISS وChromaDB وpgvector والخدمات المستضافة بيختلفوا في الفلترة والتحديث وقد إيه تشغيل عليك. لمجموعة صغيرة، فهرس flat على كام ألف متجه أسرع من أي حاجة متقدمة، ومسح كامل على 5 آلاف قطعة بيكسب الفهرس التقريبي في السرعة والبساطة. تلجأ للفهرس التقريبي لما المسح الكامل يخرج بره ميزانية الوقت. واختار على السؤال التشغيلي الأول: المتجهات قاعدة جنب الصفوف بتاعتها ولا في نظام تاني لازم تفضل بتزامنه."
   },
   {
    "id": "money",
