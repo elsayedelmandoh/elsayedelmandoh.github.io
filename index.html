@@ -344,10 +344,10 @@
   #services .svcrow__body{grid-column:1 !important;grid-row:1 !important;min-width:0 !important;display:grid !important;gap:6px !important;align-content:start !important;}
   #services .svcrow__fig{grid-column:2 !important;grid-row:1 !important;align-self:start !important;display:grid !important;gap:8px !important;align-content:start !important;min-width:0 !important;margin:0 !important;}
   #services .svcrow__slot{width:100%;height:0;}
-  #services .svcrow__fig .vid{width:100%;aspect-ratio:16/9;border:0;padding:0;background:transparent;display:grid;place-items:center;cursor:pointer;}
-  #services .svcrow__fig .vid__play{width:0;height:0;border-left:15px solid var(--gold);border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:5px;opacity:.55;transition:opacity .18s ease;}
-  #services .svcrow__fig .vid:hover .vid__play,#services .svcrow__fig .vid:focus-visible .vid__play{opacity:1;}
-  #services .svcrow__fig .vid:focus-visible{outline:1px solid var(--gold);outline-offset:4px;}
+  #services .svcrow__fig .video__thumb{width:100%;border:1px solid var(--rule);padding:0;background:var(--paper-3);display:block;overflow:hidden;}
+  #services .svcrow__fig .video__thumb img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;border:0;}
+  #services .svcrow__fig .video__thumb:hover{border-color:var(--gold);}
+  #services .svcrow__fig .video__thumb:focus-visible{outline:2px solid var(--gold);outline-offset:3px;}
   #services .svcrow__fig iframe{width:100%;aspect-ratio:16/9;border:0;display:block;}
   #services .svcrow__fig img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;border:1px solid var(--rule);}
   @media (max-width:860px){
@@ -1827,8 +1827,8 @@
             <p class="svc__gig-stack"><span class="stack__k">Stack</span><span class="stack__dots" aria-hidden="true"></span><span class="stack__v">TypeScript, Vite, hash router, local storage and +3 skills</span></p>
             <p class="edu__links"><a class="link" href="https://elsayedelmandoh-lord-fit.static.hf.space/" target="_blank" rel="noopener">Live demo <span>&#8599;</span></a><a class="link" href="https://github.com/elsayedelmandoh/lord-fit" target="_blank" rel="noopener">GitHub <span>&#8599;</span></a></p>
           </div>
-          <!-- demo video: click-to-load, nothing is requested from YouTube until play (js/video-facade.js) -->
-          <div class="svcrow__fig"><button class="vid" type="button" data-yt="sTVlmJxnrjw" aria-label="Play the lord.fit demo, 34 seconds"><span class="vid__play" aria-hidden="true"></span></button></div>
+          <!-- demo video: poster frame shown, the player opens in the site dialog on click -->
+          <div class="svcrow__fig"><button class="video__thumb" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/sTVlmJxnrjw?autoplay=1&amp;rel=0" data-video-title="lord.fit demo" aria-label="Play: lord.fit demo, 34 seconds"><img src="https://i.ytimg.com/vi/sTVlmJxnrjw/maxresdefault.jpg" alt="A frame from the lord.fit demo video" width="1280" height="720" loading="lazy" decoding="async"></button></div>
         </article>
         <article class="svcrow">
           <div class="svcrow__body">
@@ -1838,8 +1838,8 @@
             <p class="svc__gig-stack"><span class="stack__k">Stack</span><span class="stack__dots" aria-hidden="true"></span><span class="stack__v">Pyodide, BM25, character n-grams, hybrid retrieval, abstain gate and +2 skills</span></p>
             <p class="edu__links"><a class="link" href="https://elsayedelmandoh-storefront-concierge.static.hf.space" target="_blank" rel="noopener">Live demo <span>&#8599;</span></a><a class="link" href="https://github.com/elsayedelmandoh/storefront-concierge" target="_blank" rel="noopener">GitHub <span>&#8599;</span></a></p>
           </div>
-          <!-- demo video: click-to-load, nothing is requested from YouTube until play (js/video-facade.js) -->
-          <div class="svcrow__fig"><button class="vid" type="button" data-yt="wEoAWem2O2s" aria-label="Play the Storefront Concierge demo, 27 seconds"><span class="vid__play" aria-hidden="true"></span></button></div>
+          <!-- demo video: poster frame shown, the player opens in the site dialog on click -->
+          <div class="svcrow__fig"><button class="video__thumb" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/wEoAWem2O2s?autoplay=1&amp;rel=0" data-video-title="Storefront Concierge demo" aria-label="Play: Storefront Concierge demo, 27 seconds"><img src="https://i.ytimg.com/vi/wEoAWem2O2s/maxresdefault.jpg" alt="A frame from the Storefront Concierge demo video" width="1280" height="720" loading="lazy" decoding="async"></button></div>
         </article>
         <article class="svcrow">
           <div class="svcrow__body">
@@ -1849,8 +1849,8 @@
             <p class="svc__gig-stack"><span class="stack__k">Stack</span><span class="stack__dots" aria-hidden="true"></span><span class="stack__v">Pyodide, numpy, Pillow, image measurement and +3 skills</span></p>
             <p class="edu__links"><a class="link" href="https://elsayedelmandoh-viewing-desk.static.hf.space" target="_blank" rel="noopener">Live demo <span>&#8599;</span></a><a class="link" href="https://github.com/elsayedelmandoh/viewing-desk" target="_blank" rel="noopener">GitHub <span>&#8599;</span></a></p>
           </div>
-          <!-- demo video: click-to-load, nothing is requested from YouTube until play (js/video-facade.js) -->
-          <div class="svcrow__fig"><button class="vid" type="button" data-yt="sAV3riZj05M" aria-label="Play the Viewing Desk demo, 26 seconds"><span class="vid__play" aria-hidden="true"></span></button></div>
+          <!-- demo video: poster frame shown, the player opens in the site dialog on click -->
+          <div class="svcrow__fig"><button class="video__thumb" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/sAV3riZj05M?autoplay=1&amp;rel=0" data-video-title="The Viewing Desk demo" aria-label="Play: Viewing Desk demo, 26 seconds"><img src="https://i.ytimg.com/vi/sAV3riZj05M/maxresdefault.jpg" alt="A frame from the Viewing Desk demo video" width="1280" height="720" loading="lazy" decoding="async"></button></div>
         </article>
         <article class="svcrow">
           <div class="svcrow__body">
@@ -1860,7 +1860,7 @@
             <p class="svc__gig-stack"><span class="stack__k">Stack</span><span class="stack__dots" aria-hidden="true"></span><span class="stack__v">Cloudflare Workers, D1, TypeScript, WhatsApp Cloud API, Groq and +2 skills</span></p>
             <p class="edu__links"><a class="link" href="https://elsayedelmandoh-home-visit-bot-demo.static.hf.space/" target="_blank" rel="noopener">Live demo <span>&#8599;</span></a><a class="link" href="https://github.com/elsayedelmandoh/home-visit-whatsapp-bot" target="_blank" rel="noopener">GitHub <span>&#8599;</span></a></p>
           </div>
-          <div class="svcrow__fig"><button class="vid" type="button" data-yt="Pw0ArebG30o" aria-label="Play the home-visit WhatsApp bot demo, 43 seconds"><span class="vid__play" aria-hidden="true"></span></button></div>
+          <div class="svcrow__fig"><button class="video__thumb" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/Pw0ArebG30o?autoplay=1&amp;rel=0" data-video-title="Home-visit WhatsApp bot demo" aria-label="Play: home-visit WhatsApp bot demo, 43 seconds"><img src="https://i.ytimg.com/vi/Pw0ArebG30o/maxresdefault.jpg" alt="A frame from the home-visit WhatsApp bot demo video" width="1280" height="720" loading="lazy" decoding="async"></button></div>
         </article>
         <article class="svc__grp"><div class="svc__grp-head"><p class="grp__n">04.2</p><h3 class="grp__name">Training, writing &amp; career</h3><p class="grp__note">Work done with people: teaching, writing and career.</p><p class="grp__note svcgrp__meta">3 delivered</p></div></article>
         <article class="svcrow">
@@ -3049,7 +3049,6 @@
 <script src="js/show-more.js?v=2" defer></script>
 <script src="js/ask-bot.js?v=35" defer></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "07060b7ccb024824a01cd06591976ae3"}'></script><!-- End Cloudflare Web Analytics -->
-<script src="js/video-facade.js?v=1" defer></script>
 <script src="js/track.js" defer></script>
 </body>
                                                                                                                                                                                                                                                                                                                                                           </html>
