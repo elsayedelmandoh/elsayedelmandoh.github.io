@@ -352,14 +352,47 @@
 
   /* ── the fluent layer (optional) ───────────────────────── */
 
-  function askWorker(q, ctx) {
+  // The page-visit token track.js keeps in sessionStorage. Same key and the
+  // same shape, so a question and the pageviews around it carry one session.
+  function sessionId() {
+    try {
+      var s = sessionStorage.getItem('ee_session');
+      if (!s) {
+        s = Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
+        sessionStorage.setItem('ee_session', s);
+      }
+      return s;
+    } catch (e) { return ''; }
+  }
+
+  // A question the widget answers without the model is still a question a
+  // visitor asked: send it so the log has it, and ignore the receipt.
+  function logQuestion(q, text) {
+    if (!CFG.endpoint) return;
+    try {
+      fetch(CFG.endpoint, {
+        method: 'POST',
+        headers: { 'Content-Type': 'text/plain;charset=UTF-8' },
+        keepalive: true,
+        body: JSON.stringify({
+          q: q, lang: isArabic(q) ? 'ar' : 'en', context: [],
+          local: text, session: sessionId(), mode: 'log'
+        })
+      }).catch(function () {});
+    } catch (e) {}
+  }
+
+  function askWorker(q, ctx, localText) {
     if (!CFG.endpoint || fluentFailures >= 2) return Promise.resolve(null);
     var ctrl = new AbortController();
     var timer = setTimeout(function () { ctrl.abort(); }, CFG.fluentTimeout);
     return fetch(CFG.endpoint, {
       method: 'POST',
       headers: { 'Content-Type': 'text/plain;charset=UTF-8' },
-      body: JSON.stringify({ q: q, lang: isArabic(q) ? 'ar' : 'en', context: ctx }),
+      body: JSON.stringify({
+        q: q, lang: isArabic(q) ? 'ar' : 'en', context: ctx,
+        local: localText || '', session: sessionId()
+      }),
       signal: ctrl.signal
     }).then(function (r) {
       clearTimeout(timer);
@@ -513,6 +546,7 @@
       if (local.kind === 'meta') {
         dots.remove();
         bubble('bot', local.text);
+        logQuestion(q, local.text);
         setBusy(false);
         ui.input.focus();
         return;
@@ -520,6 +554,7 @@
       if (local.kind === 'unknown') {
         dots.remove();
         unknownAnswer(L());
+        logQuestion(q, L().unknown || '');
         setBusy(false);
         ui.input.focus();
         return;
@@ -530,7 +565,7 @@
             var body = (isArabic(q) && r.chunk.ar) ? r.chunk.ar : r.chunk.text;
             return { plate: r.chunk.plate, title: r.chunk.title, text: clip(body, 900) };
           });
-      var fluentP = CFG.fluent ? askWorker(q, ctx) : Promise.resolve(null);
+      var fluentP = CFG.fluent ? askWorker(q, ctx, local.text) : Promise.resolve(null);
       return fluentP.then(function (fluent) {
         dots.remove();
         var text = fluent || local.text;
