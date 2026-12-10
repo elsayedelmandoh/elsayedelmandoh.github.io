@@ -124,6 +124,7 @@
 .svc__gig-label { font-family: var(--font-mono); font-size: var(--fs-micro); letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); }
 .svc__gig-title { font-size: var(--fs-sm); color: var(--ink); }
 .svc__gig-desc { font-size: var(--fs-xs); line-height: 1.6; color: var(--ink-3); }
+.svc__gig-stack { font-family: var(--font-mono); font-size: var(--fs-micro); letter-spacing: 0.04em; color: var(--ink-3); }
 
 .lang__note { margin: 2px 0 0; font-size: var(--fs-xs); color: var(--ink-3); line-height: 1.5; max-width: 34ch; }
 /* ── hobbies: start year + books in the Reading cell ────── */
@@ -1825,9 +1826,10 @@
         </article>
         <article class="svcrow">
           <div class="svcrow__body">
-            <p class="svc__gig-label">Freelance gig</p>
+            <p class="svc__gig-label">Freelance gig &middot; August 2026</p>
             <p class="svc__gig-title">Storefront Concierge</p>
             <p class="svc__gig-desc">A shop assistant for online beauty stores. It answers product, price, sizing, shipping and order questions from the store's own catalog and policies, in Arabic, with the source shown under every reply.</p>
+            <p class="svc__gig-stack">Runs in the browser on Pyodide: BM25 over Arabic-normalised tokens plus character n-gram embeddings, no server and no model download.</p>
             <p class="edu__links"><a class="link" href="https://elsayedelmandoh-storefront-concierge.static.hf.space" target="_blank" rel="noopener">Live demo <span>&#8599;</span></a><a class="link" href="https://github.com/elsayedelmandoh/storefront-concierge" target="_blank" rel="noopener">GitHub <span>&#8599;</span></a></p>
           </div>
           <!-- demo video: click-to-load, nothing is requested from YouTube until play (js/video-facade.js) -->
@@ -1835,9 +1837,10 @@
         </article>
         <article class="svcrow">
           <div class="svcrow__body">
-            <p class="svc__gig-label">Freelance gig</p>
+            <p class="svc__gig-label">Freelance gig &middot; October 2026</p>
             <p class="svc__gig-title">Viewing Desk for Estate Agencies</p>
             <p class="svc__gig-desc">A photo-aware desk for estate agencies. A buyer sends a question with a photo of a property, and it answers from what the image shows, matches the listings and books the viewing.</p>
+            <p class="svc__gig-stack">Runs in the browser on Pyodide with numpy and Pillow: the photo reading is deterministic measurement, no model weights.</p>
             <p class="edu__links"><a class="link" href="https://elsayedelmandoh-viewing-desk.static.hf.space" target="_blank" rel="noopener">Live demo <span>&#8599;</span></a><a class="link" href="https://github.com/elsayedelmandoh/viewing-desk" target="_blank" rel="noopener">GitHub <span>&#8599;</span></a></p>
           </div>
           <!-- demo video: click-to-load, nothing is requested from YouTube until play (js/video-facade.js) -->
@@ -1845,9 +1848,10 @@
         </article>
         <article class="svcrow">
           <div class="svcrow__body">
-            <p class="svc__gig-label">Freelance gig</p>
+            <p class="svc__gig-label">Freelance gig &middot; December 2026</p>
             <p class="svc__gig-title">Home-visit booking bot for a home-visit nurse business</p>
             <p class="svc__gig-desc">Delivered for a home-visit nursing business: one engine that replies, books and reminds. It takes the request, checks coverage and price rules, and escalates emergencies. Built on Cloudflare Workers with D1, it answers only from the business's own data and hands off to a human when it should.</p>
+            <p class="svc__gig-stack">TypeScript on Cloudflare Workers with D1, the WhatsApp Cloud API and Groq&#8217;s llama-3.3-70b for triage.</p>
             <p class="edu__links"><a class="link" href="https://elsayedelmandoh-home-visit-bot-demo.static.hf.space/" target="_blank" rel="noopener">Live demo <span>&#8599;</span></a><a class="link" href="https://github.com/elsayedelmandoh/home-visit-whatsapp-bot" target="_blank" rel="noopener">GitHub <span>&#8599;</span></a></p>
           </div>
           <div class="svcrow__fig"><button class="vid" type="button" data-yt="Pw0ArebG30o" aria-label="Play the home-visit WhatsApp bot demo, 43 seconds"><span class="vid__play" aria-hidden="true"></span></button></div>
