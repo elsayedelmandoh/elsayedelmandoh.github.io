@@ -47,7 +47,7 @@
       thinking: 'Reading the site…',
       fallback: 'Read from the site\'s text.',
       meta: {
-        identity: "I'm the assistant on Elsayed's site, so I answer from what the site itself says. If you meant Elsayed: he's an NLP and LLM engineer, and I can tell you about his work, projects, skills, education or availability. For anything the site doesn't cover, write to him at elsayedelmandoh7@gmail.com.",
+        identity: "I'm the assistant on Elsayed's site, so I answer from what the site itself says. If you meant Elsayed: he's an AI Engineer, and I can tell you about his work, projects, skills, education or availability. For anything the site doesn't cover, write to him at elsayedelmandoh7@gmail.com.",
         greeting: "Hi. Ask me about Elsayed's work, projects, skills or availability, and I'll answer from what this site says."
       }
     },
