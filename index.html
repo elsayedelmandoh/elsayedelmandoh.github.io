@@ -1076,7 +1076,7 @@
         <p class="section__index">
           <span class="section__no">Plate 03: Projects</span>
         </p>
-        <h2 class="section__title display">Twenty-one featured; fifty-four projects, <span class="mark">fifteen live demos</span>.</h2>
+        <h2 class="section__title display">Twenty-two featured; fifty-five projects, <span class="mark">fifteen live demos</span>.</h2>
         <p class="section__sub">Retrieval, speech and voice, geospatial screening, reinforcement learning and applied ML. Each sheet carries its stack and its result, and where a project runs live the link to open it. Company work from ACUD at 03.4.</p>
       </header>
 
@@ -1579,6 +1579,22 @@
             <div class="card__stack"><span>Model</span><span class="lead-dots"></span><b>TinyLlama 1.1B · 4-bit QLoRA · 2048 context</b></div>
             <div class="card__stack"><span>Cost</span><span class="lead-dots"></span><b>$1.35 to $3.65 for the whole run</b></div>
             <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/cisc886-cloud-based-conversational-chatbot" target="_blank" rel="noopener">GitHub <span>↗</span></a></div>
+          </div>
+        </article>
+
+        <article class="card projrow" data-reveal>
+          <div class="card__meta">
+            <span class="card__no">03.22</span>
+            <span class="card__kind">Backend</span>
+            <span class="card__kind">Dec 2026</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Rate Limiter</h3>
+            <p class="card__sub">Thread-safe API rate limiting in Python</p>
+            <p class="card__desc">Two strategies behind one interface: a sliding window per client and endpoint, and a token bucket with time-based refill. The check, the counter update and the statistics share one lock, so <strong>concurrent requests can't corrupt state</strong>, and the clock is monotonic so limits survive wall-clock changes. Ships with an aiohttp server, a demo client, and tests for the policy edge cases, client isolation and concurrency.</p>
+            <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python · aiohttp · threading</b></div>
+            <div class="card__stack"><span>Score</span><span class="lead-dots"></span><b>91/100</b></div>
+            <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/rate-limiter" target="_blank" rel="noopener">Code <span>↗</span></a><a class="link" href="https://leetcode.com/project/rate-limiter/report/a48i32/" target="_blank" rel="noopener">Report <span>↗</span></a></div>
           </div>
         </article>
         
