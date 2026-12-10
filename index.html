@@ -352,6 +352,36 @@
   #services .offer__count{font-family:var(--font-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3)}
   #services .offer__count b{color:var(--gold);font-weight:500;font-size:12px}
   #services .offer__count b.none{color:var(--ink-3)}
+  #services .svc-rows{display:block;}
+  #services .svcrow{display:grid !important;grid-template-columns:minmax(0,1fr) minmax(0,280px) !important;column-gap:clamp(20px,2.6vw,44px) !important;row-gap:6px !important;align-items:start !important;padding:20px 0 !important;border-bottom:1px solid var(--rule) !important;}
+  #services .svcrow__body{grid-column:1 !important;grid-row:1 !important;min-width:0 !important;display:grid !important;gap:6px !important;align-content:start !important;}
+  #services .svcrow__fig{grid-column:2 !important;grid-row:1 !important;align-self:start !important;display:grid !important;gap:8px !important;align-content:start !important;min-width:0 !important;margin:0 !important;}
+  #services .svcrow__slot{width:100%;aspect-ratio:16/9;}
+  #services .svcrow__fig img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;border:1px solid var(--rule);}
+    #services .svcrow{grid-template-columns:minmax(0,1fr) !important;row-gap:10px !important;}
+    #services .svcrow__slot{display:none !important;}
+            <div class="svc-rows">
+        <article class="svcrow">
+          <div class="svcrow__body">
+          <div class="svcrow__fig"><div class="svcrow__slot" aria-hidden="true"></div></div>
+        <article class="svcrow">
+          <div class="svcrow__body">
+          <div class="svcrow__fig"><div class="svcrow__slot" aria-hidden="true"></div></div>
+        <article class="svcrow">
+          <div class="svcrow__body">
+          <div class="svcrow__fig"><div class="svcrow__slot" aria-hidden="true"></div></div>
+        <article class="svcrow">
+          <div class="svcrow__body">
+          <div class="svcrow__fig"><div class="svcrow__slot" aria-hidden="true"></div></div>
+        <article class="svcrow">
+          <div class="svcrow__body">
+          <figure class="svcrow__fig">
+        <article class="svcrow">
+          <div class="svcrow__body">
+          <div class="svcrow__fig"><div class="svcrow__slot" aria-hidden="true"></div></div>
+        <article class="svcrow">
+          <div class="svcrow__body">
+          <div class="svcrow__fig"><div class="svcrow__slot" aria-hidden="true"></div></div>
   @media (max-width:860px){#services .svc-pair{grid-template-columns:minmax(0,1fr)}}
   
 
@@ -1609,38 +1639,71 @@
         <h2 class="section__title display">What I can <span class="mark">build</span> for you.</h2>
       </header>
 
-      <div class="svc-split"><div class="svc-pair"><article class="grp"><div class="grp__head"><p class="grp__n">04.1</p><h3 class="grp__name">AI, software &amp; analytics</h3><p class="grp__note">Built, shipped and analysed: retrieval, multimodal, platforms, small tools, KPIs and pipelines.</p><p class="grp__note svcgrp__meta">4 delivered</p></div><div class="grp__offers"><div class="svc__gig">
+            <div class="svc-rows">
+        <article class="svc__grp"><div class="svc__grp-head"><p class="grp__n">05.1</p><h3 class="grp__name">AI, software &amp; analytics</h3><p class="grp__note">Built, shipped and analysed: retrieval, multimodal, platforms, small tools, KPIs and pipelines.</p><p class="grp__note svcgrp__meta">4 delivered</p></div></article>
+        <article class="svcrow">
+          <div class="svcrow__body">
             <p class="svc__gig-label">Freelance gig</p>
             <p class="svc__gig-title">SaaS coaching platform for fitness trainers</p>
             <p class="svc__gig-desc">A subscription coaching platform for fitness trainers. It has owner, coach and client roles, with workout plans, nutrition programs, a video library, subscription management and a bilingual Arabic and English interface.</p>
-          </div><div class="svc__gig">
+          </div>
+          <div class="svcrow__fig"><div class="svcrow__slot" aria-hidden="true"></div></div>
+        </article>
+        <article class="svcrow">
+          <div class="svcrow__body">
             <p class="svc__gig-label">Freelance gig</p>
             <p class="svc__gig-title">Beauty E-Commerce RAG Chatbot</p>
             <p class="svc__gig-desc">A bilingual RAG chatbot for a beauty e-commerce store. It answers product, price and order questions using the store catalog.</p>
-          </div><div class="svc__gig">
+          </div>
+          <div class="svcrow__fig"><div class="svcrow__slot" aria-hidden="true"></div></div>
+        </article>
+        <article class="svcrow">
+          <div class="svcrow__body">
             <p class="svc__gig-label">Freelance gig</p>
             <p class="svc__gig-title">Real Estate Multimodal Chatbot</p>
             <p class="svc__gig-desc">A multimodal AI chatbot for real estate agencies. Clients send text questions and property photos, and the assistant answers based on what the images show.</p>
-          </div><div class="svc__gig">
+          </div>
+          <div class="svcrow__fig"><div class="svcrow__slot" aria-hidden="true"></div></div>
+        </article>
+        <article class="svcrow">
+          <div class="svcrow__body">
             <p class="svc__gig-label">Freelance gig</p>
             <p class="svc__gig-title">Home-visit booking bot for a home-visit nurse business</p>
             <p class="svc__gig-desc">Delivered for Rahab: one engine that replies, books and reminds. It takes the request, checks coverage and price rules, and escalates emergencies. Built on Cloudflare Workers with D1, it answers only from the business's own data and hands off to a human when it should.</p>
             <p class="edu__links"><span class="card__badge">Private repository</span></p>
-          </div></div></article><article class="grp"><div class="grp__head"><p class="grp__n">04.2</p><h3 class="grp__name">Training, writing &amp; career</h3><p class="grp__note">Work done with people: teaching, writing and career.</p><p class="grp__note svcgrp__meta">3 delivered</p></div><div class="grp__offers"><div class="svc__gig">
+          </div>
+          <div class="svcrow__fig"><div class="svcrow__slot" aria-hidden="true"></div></div>
+        </article>
+        <article class="svc__grp"><div class="svc__grp-head"><p class="grp__n">05.2</p><h3 class="grp__name">Training, writing &amp; career</h3><p class="grp__note">Work done with people: teaching, writing and career.</p><p class="grp__note svcgrp__meta">3 delivered</p></div></article>
+        <article class="svcrow">
+          <div class="svcrow__body">
             <p class="svc__gig-label">Freelance gig</p>
             <p class="svc__gig-title">Python Crash Course - 1:1 Tutoring</p>
             <p class="svc__gig-desc">Paid one-to-one Python tutoring over 16 sessions in July-August 2025: 10 sessions on Python basics, then 6 on a game and a final project. Session material and exercises are in the repo.</p>
             <p class="edu__links"><a class="link" href="https://github.com/elsayedelmandoh/python-crash-course" target="_blank" rel="noopener">Repository <span>↗</span></a></p>
-          </div><div class="svc__gig">
+          </div>
+          <figure class="svcrow__fig">
+            <button class="spec__btn" type="button" data-cert-full="img/svc-python-crash-course.jpg" data-cert-title="Python Crash Course &middot; the session notebooks and the game script" aria-label="The python-crash-course repository, opens larger view"><img src="img/svc-python-crash-course.jpg" alt="The python-crash-course repository: the chapter notebooks, the tic-tac-toe notebook and main.py" width="800" height="450" loading="lazy" decoding="async"></button>
+            <figcaption class="video__cap">Repository &middot; the chapter notebooks and the game script</figcaption>
+          </figure>
+        </article>
+        <article class="svcrow">
+          <div class="svcrow__body">
             <p class="svc__gig-label">Freelance gig</p>
             <p class="svc__gig-title">Professional CV for a client relocating to the UAE</p>
             <p class="svc__gig-desc">Sample page from a CV written and reviewed for an Egyptian special education graduate moving to the UAE for teaching work: experience reworked around inclusive classroom support and individual education plans, summary rewritten for the target role, formatted to pass ATS screening. The client's details are removed.</p>
-          </div><div class="svc__gig">
+          </div>
+          <div class="svcrow__fig"><div class="svcrow__slot" aria-hidden="true"></div></div>
+        </article>
+        <article class="svcrow">
+          <div class="svcrow__body">
             <p class="svc__gig-label">Freelance gig</p>
             <p class="svc__gig-title">Chinese to Arabic business document translation</p>
             <p class="svc__gig-desc">Sample page from a Chinese-to-Arabic business document translation, parties anonymised. Chinese commercial paperwork translated into Arabic for an Egyptian businessman closing a deal with Chinese partners.</p>
-          </div></div></article></div>
-</div>
+          </div>
+          <div class="svcrow__fig"><div class="svcrow__slot" aria-hidden="true"></div></div>
+        </article>
+      </div>
 
       
     </div>
