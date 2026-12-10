@@ -546,19 +546,12 @@
 .tl__cohort img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;border:1px solid var(--rule)}
 @media (max-width:860px){.tl__grid{grid-template-columns:minmax(0,1fr);gap:16px}.tl__media{order:2}.tl__slot{display:none}.tl__cohort{max-width:100%}}
 
-  /* ---- languages, moved from the dissolved skills plate ---- */
-  #hobbies .hobby-langs{margin-top:clamp(24px,3vw,40px);padding-top:24px;border-top:1px solid var(--rule-2);}
-  #hobbies .hobby-langs .inst{border:0;background:none;padding:0;display:block;}
-  #hobbies .hobby-langs .inst::before{display:none;}
-  #hobbies .hobby-langs .inst__name{font-family:var(--font-display);font-size:clamp(18px,1.6vw,22px);line-height:1.2;margin:0 0 8px;color:var(--ink);}
-  #hobbies .hobby-langs .inst__note{margin:0 0 12px;color:var(--ink-3);font-size:.86rem;}
-  #hobbies .hobby-langs .inst__count{margin-left:10px;font-family:var(--font-mono);font-size:var(--fs-micro);letter-spacing:.08em;color:var(--gold);text-transform:none;}
-  #hobbies .hobby-langs .inst__langs{display:grid;gap:0;max-width:420px;list-style:none;margin:0;padding:0;border-top:0;}
-  #hobbies .hobby-langs .inst__langs li{display:flex;justify-content:flex-start;gap:18px;padding:6px 0;border-bottom:1px solid var(--rule);}
-  #hobbies .hobby-langs .inst__langs li::after,#hobbies .hobby-langs .inst__langs li::before{content:none;}
-  #hobbies .hobby-langs .inst__langs li span{flex:0 0 128px;font-family:var(--font-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);}
-  #hobbies .hobby-langs .inst__langs li b{font-weight:500;color:var(--ink);}
-  #hobbies .hobby-langs .inst__foot{margin:12px 0 0;color:var(--ink-3);font-size:.78rem;max-width:640px;}
+  /* ---- languages, a cell in the hobbies grid ---- */
+  .hobby--langs .hobby__langs{grid-column:1 / -1;list-style:none;margin:10px 0 0;padding:0;display:grid;gap:0;max-width:420px;}
+  .hobby--langs .hobby__langs li{display:flex;align-items:baseline;gap:16px;padding:5px 0;border-bottom:1px solid var(--rule);font-size:var(--fs-xs);color:var(--ink-3);}
+  .hobby--langs .hobby__langs li span{flex:0 0 104px;font-family:var(--font-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);}
+  .hobby--langs .hobby__langs li b{font-weight:500;color:var(--ink);}
+  .hobby--langs .hobby__foot{grid-column:1 / -1;max-width:420px;margin-top:10px;}
 </style>
 </head>
 <body>
@@ -2361,7 +2354,7 @@
           <h3 class="hobby__name">Music</h3>
           <p class="hobby__note">Perfect (Acoustic) · Ed Sheeran</p>
         </li>
-        <li class="hobby">
+        <li class="hobby hobby--wide">
           <span class="hobby__no">10</span>
           <h3 class="hobby__name">Movies</h3>
           <p class="hobby__note">Mission: Impossible</p>
@@ -2369,7 +2362,7 @@
           <p class="hobby__note">Black Widow (2021)</p>
           <p class="hobby__note">Ghosted (2023)</p>
         </li>
-        <li class="hobby">
+        <li class="hobby hobby--wide">
           <span class="hobby__no">11</span>
           <h3 class="hobby__name">TV shows</h3>
           <p class="hobby__note">CIA</p>
@@ -2378,17 +2371,17 @@
           <p class="hobby__note">Special Ops: Lioness</p>
           <p class="hobby__note">The Queen's Gambit</p>
         </li>
+        <li class="hobby hobby--wide hobby--langs">
+          <span class="hobby__no">12</span>
+          <h3 class="hobby__name">Languages</h3>
+          <ul class="hobby__langs">
+            <li><span>Native</span> <b>Arabic</b></li>
+            <li><span>Professional</span> <b>English</b></li>
+            <li><span>Basics</span> <b>Russian</b></li>
+          </ul>
+          <p class="hobby__note hobby__foot">Russian 1 and 2 at the Egyptian Russian University, A+ in both</p>
+        </li>
       </ul>
-        <div class="hobby-langs" data-reveal style="--d: 70ms;">
-          <article class="inst inst--lang">
-            <div class="inst__body">
-              <h3 class="inst__name">Languages <span class="inst__count">3 languages</span></h3>
-              <p class="inst__note">languages in use</p>
-              <ul class="inst__list inst__langs"><li><span>Native</span><b>Arabic</b></li><li><span>Professional</span><b>English</b></li><li><span>Basics</span><b>Russian</b></li></ul>
-              <p class="inst__note inst__foot">Russian 1 and 2 at the Egyptian Russian University, A+ in both</p>
-            </div>
-          </article>
-        </div>
     </div>
   </section>
 
