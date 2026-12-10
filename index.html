@@ -34,7 +34,7 @@
 <!-- stylesheet version: the ?v= value is the first 10 hex characters of sha256(css/identity.css),
      so any CSS edit changes the URL. Recompute after editing the CSS with:
      sha256sum css/identity.css | cut -c1-10 -->
-<link rel="stylesheet" href="css/identity.css?v=47998dd2ee">
+<link rel="stylesheet" href="css/identity.css?v=854dc07c8e">
 <link rel="stylesheet" href="css/ask-bot.css?v=1">
 
 <script>
@@ -531,6 +531,9 @@
 .tl__film{display:grid;align-items:start;gap:8px;margin:0;min-width:0}
 .tl__film .edu__thumb{width:100%;height:auto}
 .tl__slot{width:100%;aspect-ratio:16/9}
+.tl__certs{display:grid;gap:12px;align-content:start;min-width:0}
+.tl__certs .edu__thumb{width:100%;height:auto;padding:0}
+.tl__certs .edu__thumb img{width:100%;height:auto;object-fit:contain;display:block}
 .tl__film img{width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:cover}
 .tl__media{display:grid;gap:12px;align-content:start;min-width:0}
 .tl__cohort{display:grid;gap:8px;margin:var(--s4) 0 0;max-width:160px}
@@ -767,20 +770,18 @@
                 <li>IBM: resume building, strategic networking, and interview storytelling with the STAR method. DotPy: startup fundamentals, freelancing economics, Upwork proposal writing, and client communication.</li>
                 <li>Cairo ICT (Cyshield): real-world AI agents and the path to autonomy. EDEX: AI integration in drones, air defence and defence systems.</li>
               </ul>
-              <p class="tl__para"><a class="link" href="https://www.linkedin.com/feed/update/urn:li:activity:7420160557699239936/" target="_blank" rel="noopener">LinkedIn post - Day 1 of the track <span>↗</span></a></p>
-              <p class="tl__para"><a class="link" href="https://www.linkedin.com/feed/update/urn:li:activity:7416437896439660545/" target="_blank" rel="noopener">LinkedIn post - TV interviews <span>↗</span></a></p>
-              <p class="tl__para tl__para--tv"><a class="link" href="https://www.youtube.com/watch?v=DAh_xL8k5Rg" target="_blank" rel="noopener">TV interview - ON · full episode 21:37 <span>↗</span></a></p>
-              <p class="tl__para tl__para--tv"><a class="link" href="https://www.youtube.com/watch?v=JNBon_o3JVo" target="_blank" rel="noopener">TV interview - Mehwar TV · full episode 47:42 <span>↗</span></a></p>
-              <p class="tl__para tl__para--tv"><a class="link" href="https://www.youtube.com/watch?v=9QGZb1yzREM" target="_blank" rel="noopener">TV interview - Sada Elbalad · full episode 1:14:48 <span>↗</span></a></p>
-              <figure class="film__thumb tl__cohort">
-        <img src="https://github.com/user-attachments/assets/4e2b950e-c43c-4cf6-a9d0-f14f02f63058" alt="The DigiLians cohort" loading="lazy" decoding="async">
-        <figcaption class="video__cap">DigiLians cohort</figcaption>
-      </figure>
               <figure class="tl__quote">
                 <blockquote>“It's all about discipline, and you will succeed in life.”</blockquote>
                 <figcaption>Lieutenant General Ashraf Salem Zaher · Director of the Egyptian Military Academy</figcaption>
                 <p>By discipline, I mean building a structured life system: organizing my sleep, focus, Quran, nutrition, gym training, studying, reading books, and learning new languages such as Russian and Spanish.</p>
               </figure>
+              <p class="tl__para"><a class="link" href="https://www.linkedin.com/feed/update/urn:li:activity:7420160557699239936/" target="_blank" rel="noopener">LinkedIn post - Day 1 of the track <span>↗</span></a></p>
+              <p class="tl__para"><a class="link" href="https://www.linkedin.com/feed/update/urn:li:activity:7416437896439660545/" target="_blank" rel="noopener">LinkedIn post - TV interviews <span>↗</span></a></p>
+              <p class="tl__para tl__para--tv"><a class="link" href="https://www.youtube.com/watch?v=DAh_xL8k5Rg" target="_blank" rel="noopener">TV interview - ON · full episode 21:37 <span>↗</span></a></p>
+              <p class="tl__para tl__para--tv"><a class="link" href="https://www.youtube.com/watch?v=JNBon_o3JVo" target="_blank" rel="noopener">TV interview - Mehwar TV · full episode 47:42 <span>↗</span></a></p>
+              <p class="tl__para tl__para--tv"><a class="link" href="https://www.youtube.com/watch?v=9QGZb1yzREM" target="_blank" rel="noopener">TV interview - Sada Elbalad · full episode 1:14:48 <span>↗</span></a></p>
+
+
 
               </div>
               <div class="tl__media">
@@ -801,6 +802,12 @@
           <img src="https://i.ytimg.com/vi/aRiWVS4FZnM/hqdefault.jpg" alt="Elsayed Elmandoh in the Sada El Balad TV interview" width="480" height="360" loading="lazy" decoding="async">
         </button>
         <figcaption class="video__cap">Sada Elbalad TV interview · 2:20</figcaption>
+      </figure>
+                <figure class="film__thumb tl__film">
+        <button class="edu__thumb video__thumb" type="button" data-video-file="media/digilians-cohort.mp4" data-video-title="DigiLians cohort" aria-label="Play: DigiLians cohort">
+          <img src="https://github.com/user-attachments/assets/4e2b950e-c43c-4cf6-a9d0-f14f02f63058" alt="The DigiLians cohort" loading="lazy" decoding="async">
+        </button>
+        <figcaption class="video__cap">DigiLians cohort · 0:40</figcaption>
       </figure>
               </div>
             </div>
@@ -973,14 +980,6 @@
                   <div class="tl__course">
                     <p class="tl__subdate">Course &middot; 22 to 28 October 2022</p>
                     <h4 class="tl__subrole">HCIA-AI Course <span class="edu__grade">Completed</span></h4>
-                    <div class="edu__thumbs">
-                      <button class="edu__thumb" type="button" data-cert-full="img/11-hcia-ai-appreciation-full.jpg" data-cert-title="Certificate of appreciation &middot; Huawei HCIA-AI Learning Course &middot; Oct 2022" aria-label="Certificate of appreciation, Huawei HCIA-AI Learning Course, 22 to 28 October 2022, opens larger view">
-                        <img src="img/11-hcia-ai-appreciation-thumb.jpg" alt="Certificate of appreciation presented to Elsayed Elmandoh for completing the Huawei HCIA-AI Learning Course, 22 to 28 October 2022" width="420" height="291" loading="lazy" decoding="async">
-                      </button>
-                      <button class="edu__thumb" type="button" data-cert-full="img/12-hcia-ai-talent-full.jpg" data-cert-title="Huawei Talent Online course certificate &middot; HCIA-AI Course &middot; Nov 2022" aria-label="Huawei Talent Online course certificate, HCIA-AI Course, issued 6 November 2022, opens larger view">
-                        <img src="img/12-hcia-ai-talent-thumb.jpg" alt="Huawei Talent Online course certificate for the HCIA-AI Course, issued 6 November 2022" width="297" height="420" loading="lazy" decoding="async">
-                      </button>
-                    </div>
                     <p class="edu__note">Successfully completed and received a passing grade in the HCIA-AI Course. The course ran 22 to 28 October 2022.</p>
                     <p class="edu__note">Skills: Unsupervised Learning &middot; Supervised Learning &middot; Artificial Intelligence (AI) &middot; Deep Learning &middot; Machine Learning</p>
                     <div class="edu__certs">
@@ -1000,7 +999,14 @@
                 </section>
               </div>
               </div>
-              <div class="tl__slot" aria-hidden="true"></div>
+              <div class="tl__certs">
+                      <button class="edu__thumb" type="button" data-cert-full="img/11-hcia-ai-appreciation-full.jpg" data-cert-title="Certificate of appreciation &middot; Huawei HCIA-AI Learning Course &middot; Oct 2022" aria-label="Certificate of appreciation, Huawei HCIA-AI Learning Course, 22 to 28 October 2022, opens larger view">
+                        <img src="img/11-hcia-ai-appreciation-thumb.jpg" alt="Certificate of appreciation presented to Elsayed Elmandoh for completing the Huawei HCIA-AI Learning Course, 22 to 28 October 2022" width="420" height="291" loading="lazy" decoding="async">
+                      </button>
+                      <button class="edu__thumb" type="button" data-cert-full="img/12-hcia-ai-talent-full.jpg" data-cert-title="Huawei Talent Online course certificate &middot; HCIA-AI Course &middot; Nov 2022" aria-label="Huawei Talent Online course certificate, HCIA-AI Course, issued 6 November 2022, opens larger view">
+                        <img src="img/12-hcia-ai-talent-thumb.jpg" alt="Huawei Talent Online course certificate for the HCIA-AI Course, issued 6 November 2022" width="297" height="420" loading="lazy" decoding="async">
+                      </button>
+              </div>
             </div>
           </article>
         </div>
@@ -2494,8 +2500,25 @@
     var vid = document.getElementById('cert-view-video');
     var title = document.getElementById('cert-view-title');
     document.addEventListener('click', function (e) {
-      var btn = e.target.closest ? e.target.closest('[data-cert-full], [data-video-embed]') : null;
+      var btn = e.target.closest ? e.target.closest('[data-cert-full], [data-video-embed], [data-video-file]') : null;
       if (btn) {
+        var file = btn.getAttribute('data-video-file');
+        if (file) {
+          var player = document.createElement('video');
+          player.src = file;
+          player.controls = true;
+          player.autoplay = true;
+          player.setAttribute('playsinline', '');
+          player.setAttribute('preload', 'metadata');
+          vid.innerHTML = '';
+          vid.appendChild(player);
+          vid.hidden = false;
+          img.hidden = true;
+          img.removeAttribute('src');
+          title.textContent = btn.getAttribute('data-video-title') || '';
+          dlg.showModal();
+          return;
+        }
         var embed = btn.getAttribute('data-video-embed');
         if (embed) {
           var frame = document.createElement('iframe');
