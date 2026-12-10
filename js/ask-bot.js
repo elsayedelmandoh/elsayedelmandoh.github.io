@@ -379,6 +379,61 @@
 
   function scrollLog() { ui.log.scrollTop = ui.log.scrollHeight; }
 
+  /* ── the reveal ────────────────────────────────────────── */
+  // The answer is already computed; this is presentation. Every word goes into
+  // the bubble up front and is only hidden, so the bubble takes its final size
+  // on the first frame: nothing reflows line by line, and Arabic right-to-left
+  // lays out exactly as it will when finished. A tap, or the send button,
+  // finishes it at once; reduced motion skips it.
+
+  var activeReveal = null;
+
+  function reveal(row, text, done) {
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var b = el('div', 'ask-bubble');
+    var words = [];
+    String(text || '').split('\n\n').forEach(function (para, i) {
+      if (i) { b.appendChild(el('br')); b.appendChild(el('br')); }
+      para.split(/(\s+)/).forEach(function (tok) {
+        if (!tok) return;
+        if (/^\s+$/.test(tok)) { b.appendChild(document.createTextNode(tok)); return; }
+        var w = el('span', 'ask-w');
+        w.textContent = tok;
+        if (!reduce) w.style.visibility = 'hidden';
+        b.appendChild(w);
+        words.push(w);
+      });
+    });
+    row.appendChild(b);
+    var finished = false;
+    function finish() {
+      if (finished) return;
+      finished = true;
+      for (var i = 0; i < words.length; i++) words[i].style.visibility = 'visible';
+      row.classList.remove('is-revealing');
+      if (activeReveal === finish) activeReveal = null;
+      if (done) done();
+    }
+    if (reduce || !words.length) { finish(); return; }
+    row.classList.add('is-revealing');
+    activeReveal = finish;
+    row.addEventListener('click', finish);
+    // five sentences land in about four seconds whatever the word count
+    var per = Math.max(14, Math.min(52, 4000 / words.length));
+    var i = 0;
+    (function step() {
+      if (finished) return;
+      var t0 = (window.performance && performance.now) ? performance.now() : Date.now();
+      while (i < words.length) {
+        words[i].style.visibility = 'visible';
+        i++;
+        if (((window.performance && performance.now) ? performance.now() : Date.now()) - t0 > 10) break;
+      }
+      if (i >= words.length) { finish(); return; }
+      setTimeout(step, per);
+    })();
+  }
+
   function bubble(who, text) {
     var row = el('div', 'ask-msg ask-msg--' + who);
     var b = el('div', 'ask-bubble');
@@ -445,6 +500,7 @@
 
   function ask(q) {
     q = String(q || '').trim();
+    if (activeReveal) activeReveal();
     if (!q || busy) return;
     lang = isArabic(q) ? 'ar' : 'en';
     document.documentElement.setAttribute('data-ask-lang', lang);
@@ -481,17 +537,21 @@
       return fluentP.then(function (fluent) {
         dots.remove();
         var text = fluent || local.text;
-        var row = bubble('bot', text);
-        if (local.general) {
-          row.appendChild(el('p', 'ask-note', L().generalNote));
-        } else {
-          var c = cites(local.plates);
-          if (c) row.appendChild(c);
-        }
-        if (CFG.fluent && !fluent) {
-          row.appendChild(el('p', 'ask-note', L().fallback));
-        }
+        var row = el('div', 'ask-msg ask-msg--bot');
+        ui.log.appendChild(row);
         scrollLog();
+        reveal(row, text, function () {
+          if (local.general) {
+            row.appendChild(el('p', 'ask-note', L().generalNote));
+          } else {
+            var c = cites(local.plates);
+            if (c) row.appendChild(c);
+          }
+          if (CFG.fluent && !fluent) {
+            row.appendChild(el('p', 'ask-note', L().fallback));
+          }
+          scrollLog();
+        });
         setBusy(false);
         ui.input.focus();
       });
@@ -578,14 +638,22 @@
     input.setAttribute('aria-label', T.en.placeholder);
     input.addEventListener('input', autosize);
     input.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); ask(input.value); }
+      if (e.key === 'Enter' && !e.shiftKey) {
+        e.preventDefault();
+        if (activeReveal) { activeReveal(); return; }
+        ask(input.value);
+      }
     });
     var send = el('button', 'ask-send', '→');
     send.type = 'submit';
     send.setAttribute('aria-label', T.en.send);
     form.appendChild(input);
     form.appendChild(send);
-    form.addEventListener('submit', function (e) { e.preventDefault(); ask(input.value); });
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (activeReveal) { activeReveal(); return; }
+      ask(input.value);
+    });
     panel.appendChild(form);
 
     var note = el('p', 'ask-foot', T.en.note);
