@@ -1461,6 +1461,17 @@ html.is-prologue body { background-image: none; }
   background: var(--paper-3);
 }
 .certview__img { display: block; width: auto; height: auto; max-width: 100%; max-height: 76vh; }
+
+/* a project figure opens larger in the viewer: screenshots as they are, diagrams as vectors */
+.spec__btn {
+  display: block; width: 100%; padding: 0; margin: 0;
+  border: 0; background: none; color: inherit; font: inherit;
+  text-align: inherit; cursor: zoom-in;
+}
+.spec__btn:focus-visible { outline: 1px solid var(--gold); outline-offset: 3px; }
+.spec__btn .spec__svg, .spec__btn .spec__shot { display: block; width: 100%; height: auto; }
+.certview__plate { width: min(92vw, 900px); max-width: none; margin: 0; }
+.certview__plate .spec__svg { display: block; width: 100%; height: auto; }
 @media (max-width: 720px) {
   .edu--certs .edu__row { grid-template-columns: 1fr; }
   .edu--certs .edu__row > .edu__thumb,
