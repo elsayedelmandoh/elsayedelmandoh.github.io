@@ -45,7 +45,11 @@
       cite: 'Plate',
       note: 'Answers are read from this site. Nothing you type is stored.',
       thinking: 'Reading the site…',
-      fallback: 'Read from the site\'s text.'
+      fallback: 'Read from the site\'s text.',
+      meta: {
+        identity: "I'm the assistant on Elsayed's site, so I answer from what the site itself says. If you meant Elsayed: he's an NLP and LLM engineer, and I can tell you about his work, projects, skills, education or availability. For anything the site doesn't cover, write to him at elsayedelmandoh7@gmail.com.",
+        greeting: "Hi. Ask me about Elsayed's work, projects, skills or availability, and I'll answer from what this site says."
+      }
     },
     ar: {
       fab: 'اسأل السيد',
@@ -63,7 +67,11 @@
       cite: 'لوحة',
       note: 'الإجابات مقروءة من الموقع. اللي بتكتبه مش بيتخزن.',
       thinking: 'بقرأ الموقع…',
-      fallback: 'مقروء من نص الموقع.'
+      fallback: 'مقروء من نص الموقع.',
+      meta: {
+        identity: 'أنا المساعد بتاع موقع السيد، بجاوب من اللي الموقع نفسه بيقوله. لو قصدك السيد: هو مهندس NLP وLLM، وأقدر أحكيلك عن شغله، مشاريعه، مهاراته، تعليمه، أو إنه متاح للشغل. وأي حاجة الموقع مش بيغطيها، اكتبله على elsayedelmandoh7@gmail.com.',
+        greeting: 'أهلاً. اسألني عن شغله، مشاريعه، مهاراته، أو إنه متاح للشغل، وبجاوب من اللي الموقع بيقوله.'
+      }
     }
   };
 
@@ -243,11 +251,56 @@
     return (stop > n * 0.5 ? cut.slice(0, stop + 1) : cut.replace(/[,;: ]+\S*$/, '') + '…');
   }
 
+  /* ── who the bot is, and hello ─────────────────────────── */
+  // Two kinds of message are about the assistant itself, not about him: a
+  // question about who is answering, and a plain greeting. They get a short
+  // human reply instead of the abstain line, which is for questions about him
+  // that the site cannot answer. Nothing here claims anything about him that
+  // the site does not already say.
+
+  var META_EN = [
+    /\b(who|what) (are|r|is) (you|u)\b/,
+    /\bwho r u\b/,
+    /\bare you (a |an |the )?(bot|robot|ai|human|real|person|assistant|chatbot|chatgpt|gemini|gpt)\b/,
+    /\bwhat (can|do) you do\b/,
+    /\bwho (made|built|created|trained|programmed) you\b/,
+    /\bwhat('s| is) your name\b/,
+    /\bhow do you work\b/,
+    /\bwhat is this (chat|bot|assistant)\b/
+  ];
+
+  var META_AR = [
+    /(انت|انتي) (مين|ايه)/,
+    /مين (انت|انتي)/,
+    /انت (بوت|روبوت|ذكاء|مساعد|برنامج|شات)/,
+    /بتعمل (ايه)/,
+    /مين (عملك|بناك|صنعك|طورك)/,
+    /اسمك (ايه|مين)/,
+    /بتشتغل ازاي/
+  ];
+
+  var HELLO_EN = /^(hi|hey|hello|yo|hola|salam|salaam|salam alaikum|assalamu alaikum|good (morning|afternoon|evening)|greetings|howdy)\b/;
+  var HELLO_AR = /^(اهلا|هاي|هلا|مرحبا|السلام عليكم|سلام|صباح الخير|مساء الخير|ازيك)/;
+
+  function matchMeta(q) {
+    var nq = norm(q).replace(/[^\p{L}\p{N}\s]/gu, ' ').replace(/\s+/g, ' ').trim();
+    if (!nq) return null;
+    var ar = isArabic(q);
+    var pats = ar ? META_AR : META_EN;
+    for (var i = 0; i < pats.length; i++) {
+      if (pats[i].test(nq)) return 'identity';
+    }
+    if (nq.split(' ').length <= 4 && (ar ? HELLO_AR : HELLO_EN).test(nq)) return 'greeting';
+    return null;
+  }
+
   /* ── the local answer ──────────────────────────────────── */
 
   function answerLocal(q) {
     var arabic = isArabic(q);
     var t = T[arabic ? 'ar' : 'en'];
+    var meta = matchMeta(q);
+    if (meta) return { text: t.meta[meta], plates: [], kind: 'meta' };
     var hit = curated(q);
     if (hit) {
       return { text: hit[arabic ? 'ar' : 'en'], plates: hit.plates || [], kind: 'curated' };
@@ -395,6 +448,13 @@
 
     load().then(function () {
       var local = answerLocal(q);
+      if (local.kind === 'meta') {
+        dots.remove();
+        bubble('bot', local.text);
+        setBusy(false);
+        ui.input.focus();
+        return;
+      }
       if (local.kind === 'unknown') {
         dots.remove();
         unknownAnswer(L());
