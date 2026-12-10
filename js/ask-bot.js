@@ -566,31 +566,24 @@
         ui.input.focus();
         return;
       }
-      var ctx = local.kind === 'curated'
-        ? [{ plate: '', title: '', text: clip(local.text, 1200) }]
-        : rank(q).slice(0, 3).map(function (r) {
+      // A curated answer is his own approved sentence: show it exactly and do
+      // not ask the worker to reword it. No fallback note, since it was not asked.
+      if (local.kind === 'curated') {
+        dots.remove();
+        showAnswer(local, null, false);
+        logQuestion(q, local.text, 'curated');
+        setBusy(false);
+        ui.input.focus();
+        return;
+      }
+      var ctx = rank(q).slice(0, 3).map(function (r) {
             var body = (isArabic(q) && r.chunk.ar) ? r.chunk.ar : r.chunk.text;
             return { plate: r.chunk.plate, title: r.chunk.title, text: clip(body, 900) };
           });
       var fluentP = CFG.fluent ? askWorker(q, ctx, local.text, local.kind) : Promise.resolve(null);
       return fluentP.then(function (fluent) {
         dots.remove();
-        var text = fluent || local.text;
-        var row = el('div', 'ask-msg ask-msg--bot');
-        ui.log.appendChild(row);
-        scrollLog();
-        reveal(row, text, function () {
-          if (local.general) {
-            row.appendChild(el('p', 'ask-note', L().generalNote));
-          } else {
-            var c = cites(local.plates);
-            if (c) row.appendChild(c);
-          }
-          if (CFG.fluent && !fluent) {
-            row.appendChild(el('p', 'ask-note', L().fallback));
-          }
-          scrollLog();
-        });
+        showAnswer(local, fluent, true);
         setBusy(false);
         ui.input.focus();
       });
@@ -598,6 +591,27 @@
       dots.remove();
       unknownAnswer(L());
       setBusy(false);
+    });
+  }
+
+  // Renders one answer bubble. asked tells it whether the worker was consulted,
+  // so the fallback note only appears when a fluent answer was expected.
+  function showAnswer(local, fluent, asked) {
+    var text = fluent || local.text;
+    var row = el('div', 'ask-msg ask-msg--bot');
+    ui.log.appendChild(row);
+    scrollLog();
+    reveal(row, text, function () {
+      if (local.general) {
+        row.appendChild(el('p', 'ask-note', L().generalNote));
+      } else {
+        var c = cites(local.plates);
+        if (c) row.appendChild(c);
+      }
+      if (asked && CFG.fluent && !fluent) {
+        row.appendChild(el('p', 'ask-note', L().fallback));
+      }
+      scrollLog();
     });
   }
 
