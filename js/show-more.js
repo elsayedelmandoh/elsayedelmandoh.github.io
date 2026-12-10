@@ -58,7 +58,8 @@
         }
       });
       paint(!open);
-      button.focus({ preventScroll: true });
+      // the button keeps focus through a keyboard toggle, so no ring is forced
+      // onto a pointer click by calling focus() here
     });
 
     list.parentNode.insertBefore(control, list.nextSibling);
