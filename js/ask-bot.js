@@ -23,6 +23,10 @@
 
   var CFG = {
     endpoint: 'https://ask-elsayed.elsayedelmandoh.workers.dev', // fluent layer (Cloudflare Worker, key stays server-side)
+    // The fluent layer speaks in the third person and in MSA. Until its prompt
+    // is rewritten, the widget answers from the local corpus, which is in his
+    // own voice in both languages. Flip this to true to re-enable it.
+    fluent: false,
     profileUrl: 'data/elsayed-profile.json',
     email: 'elsayedelmandoh7@gmail.com',
     topK: 3,
@@ -473,7 +477,8 @@
             var body = (isArabic(q) && r.chunk.ar) ? r.chunk.ar : r.chunk.text;
             return { plate: r.chunk.plate, title: r.chunk.title, text: clip(body, 900) };
           });
-      return askWorker(q, ctx).then(function (fluent) {
+      var fluentP = CFG.fluent ? askWorker(q, ctx) : Promise.resolve(null);
+      return fluentP.then(function (fluent) {
         dots.remove();
         var text = fluent || local.text;
         var row = bubble('bot', text);
@@ -483,7 +488,7 @@
           var c = cites(local.plates);
           if (c) row.appendChild(c);
         }
-        if (!fluent) {
+        if (CFG.fluent && !fluent) {
           row.appendChild(el('p', 'ask-note', L().fallback));
         }
         scrollLog();
