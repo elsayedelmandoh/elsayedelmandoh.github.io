@@ -1312,11 +1312,9 @@ html.is-prologue body { background-image: none; }
 .video__thumb:hover { border-color: var(--gold); }
 .video__thumb:hover::after { border-left-color: var(--ink); }
 .certview__video { width: 100%; }
-.certview__video:has(video) { display: flex; justify-content: center; }
-.certview__video video { display: block; width: auto; max-width: 100%; height: auto; max-height: min(78vh, 760px); background: #000; }
 .certview__video iframe {
-  display: block; width: 100%; aspect-ratio: 16 / 9; height: auto;
-  border: 0; background: #000;
+  display: block; width: min(100%, calc(78vh * 16 / 9)); aspect-ratio: 16 / 9; height: auto;
+  max-height: 78vh; border: 0; background: #000;
 }
 
 /* ── Portrait plate ──────────────────────────────────────── */
