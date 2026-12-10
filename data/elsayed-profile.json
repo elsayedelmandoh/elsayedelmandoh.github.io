@@ -708,7 +708,13 @@
     "ازاي دخلت مجال",
     "Who are you?",
     "انت مين؟",
-    "about yourself"
+    "about yourself",
+    "انت مين",
+    "انتي مين",
+    "مين انت",
+    "مين انتي",
+    "أنت مين",
+    "انتى مين"
    ],
    "plates": [
     "Plate 01: Biography"
@@ -2024,7 +2030,6 @@
     "who built this bot",
     "how do you know",
     "إزاي البوت",
-    "أنت مين",
     "البوت ده",
     "بتشتغل إزاي",
     "are you a bot",
