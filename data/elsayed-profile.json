@@ -99,8 +99,8 @@
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "Twenty-one featured; fifty-four projects, fifteen live demos.",
-   "text": "This section of the site, Twenty-one featured; fifty-four projects, fifteen live demos. Retrieval, speech and voice, geospatial screening, reinforcement learning and applied ML. Each sheet carries its stack and its result, and where a project runs live the link to open it. Company work from ACUD at 03.4.",
+   "title": "Twenty-two featured; fifty-five projects, fifteen live demos.",
+   "text": "This section of the site, Twenty-two featured; fifty-five projects, fifteen live demos. Retrieval, speech and voice, geospatial screening, reinforcement learning and applied ML. Each sheet carries its stack and its result, and where a project runs live the link to open it. Company work from ACUD at 03.5.",
    "kind": "section"
   },
   {
@@ -113,140 +113,147 @@
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "egyptian-dialect-agent (03.2)",
+   "title": "Rate Limiter (03.2)",
+   "text": "Thread-safe API rate limiting in Python Two strategies behind one interface: a sliding window per client and endpoint, and a token bucket with time-based refill. The check, the counter update and the statistics share one lock, so concurrent requests can't corrupt state, and the clock is monotonic so limits survive wall-clock changes. Ships with aiohttp server, a demo client, and tests for the policy edge cases, client isolation and concurrency. | Stack | Score",
+   "kind": "project"
+  },
+  {
+   "plate": "Plate 03: Projects",
+   "anchor": "projects",
+   "title": "egyptian-dialect-agent (03.3)",
    "text": "A fully local voice agent for Egyptian Arabic faster-whisper hears the question, a Jais-3-7B agent loop with three local tools answers, and tiny-voca speaks it back, all on a CPU with no API key and no network at inference time. Twenty Egyptian prompts, from proverb and Arabizi to a sum that needs a calculator, are scored by a deterministic string rubric rather than a judge model. Jais-3-7B scores 59.2% on two CPU cores | Evaluation | Tools | Spoken turn",
    "kind": "project"
   },
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "egyptian-tts-tiny-voca (03.3)",
+   "title": "egyptian-tts-tiny-voca (03.4)",
    "text": "Arabic text to speech on the CPU, with English words inside the sentence A 4.54M-parameter Arabic voice, male and female at 24 kHz, run through ONNX Runtime with no PyTorch import and about 18 MB of weights, offline after the first download. Text goes through the model's own front end one sentence at a time, so the first audio of a four-sentence paragraph arrives in 0.27 s. Measured on one virtual core: 5.5x to 15x real time for a new sentence | Speed | Voices",
    "kind": "project"
   },
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "SpaceEye GeoAI (03.4)",
+   "title": "SpaceEye GeoAI (03.5)",
    "text": "Who the inspection committee visits first, out of 600+ projects Built in the ACUD AI and Data internship with DigiLians. ACUD's chairman, Eng. Khaled Abbas, said in a public TV interview that the capital has more than 500 developers and more than 600 projects, a field review every 3 months, and no more than 7-8% of developers late. A committee cannot visit everything. So the system screens the 12 coded compounds of district R7 using free public satellite data (Dynamic World, Open Buildings, Esri Wayback) and published developer statements. Three clocks (K2, K3, K6) are read each quarter, the worst signal sets the priority level, with no weights | Output",
    "kind": "project"
   },
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "RUSS (03.5)",
+   "title": "RUSS (03.6)",
    "text": "An offline RAG tutor for course material Queen's course PDFs indexed into Chroma with Hugging Face embeddings; answers come back with citations, and a local model keeps everything inside the university's data-privacy boundary. Private by requirement, not by preference.",
    "kind": "project"
   },
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "Atari RL benchmarking (03.6)",
+   "title": "Atari RL benchmarking (03.7)",
    "text": "DQN, PPO and a custom DiscreteSAC, from pixels Three algorithms on Pong, Breakout and Space Invaders with a reproducible pipeline, CSV tracking, TensorBoard logs and MP4 playback of every run — built so a result can be re-run rather than remembered",
    "kind": "project"
   },
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "Sentiment Sleuth (03.7)",
+   "title": "Sentiment Sleuth (03.8)",
    "text": "How far classic ML goes on a production task SGD with TF-IDF reaching 0.8903 accuracy and 0.8902 F1",
    "kind": "project"
   },
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "Horus (03.8)",
+   "title": "Horus (03.9)",
    "text": "A red team that simulates attacks, a blue team that detects them An AI threat-detection system built as two opposing halves. The blue team reads Arabic and English text, profiles accounts, runs graph-theory detection over the account network and covers DFIR forensics. The red team runs attack modules, a C2 orchestrator, containment, and a feedback loop that carries each round into the next. | Blue team | Red team",
    "kind": "project"
   },
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "Gemini 3 Web Search (03.9)",
+   "title": "Gemini 3 Web Search (03.10)",
    "text": "Gemini answering, with Google Search behind it A Gradio chat app that combines Google Search with Gemini to produce grounded, contextual answers. Web search is a checkbox you can turn off, and the model is a dropdown: gemini-2.5-flash, gemini-2.5-pro, and the two Gemini 3 previews. | Models",
    "kind": "project"
   },
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "Multimodal Chatbot (03.10)",
+   "title": "Multimodal Chatbot (03.11)",
    "text": "Text and images in the same conversation A Gradio chat app that accepts text and image input together. An uploaded picture is read for composition, objects and context, and the answer is written against what the image shows. Same model dropdown as the search app: gemini-2.5-flash, gemini-2.5-pro and the Gemini 3 previews. | Inputs",
    "kind": "project"
   },
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "Instructor for Agentic AI (03.11)",
+   "title": "Instructor for Agentic AI (03.12)",
    "text": "A Groq-hosted chat app built as an instructor A Gradio chat app on the Groq API, framed as an instructor for agentic AI. Model, temperature and max tokens are exposed as controls, so a session can be tuned while you talk to it. | Controls",
    "kind": "project"
   },
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "Automated EDA (03.12)",
+   "title": "Automated EDA (03.13)",
    "text": "Upload a dataset, get the whole exploratory pass A Streamlit app that runs the whole exploratory-analysis lifecycle on an uploaded dataset.",
    "kind": "project"
   },
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "Automated ML (03.13)",
+   "title": "Automated ML (03.14)",
    "text": "The ML lifecycle end to end, without writing code A Streamlit app that optimises the ML lifecycle end to end, from data ingest to model export, for non-technical users.",
    "kind": "project"
   },
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "Code Evaluator (03.14)",
+   "title": "Code Evaluator (03.15)",
    "text": "A solution graded against the task it answers A Streamlit app that grades a code solution against a task description.",
    "kind": "project"
   },
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "AI Blog Generator (03.15)",
+   "title": "AI Blog Generator (03.16)",
    "text": "A prompt in, a blog post out A Streamlit app that writes a blog post from a prompt using open models on Hugging Face.",
    "kind": "project"
   },
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "Arabic Meeting Interpreter (03.16)",
+   "title": "Arabic Meeting Interpreter (03.17)",
    "text": "An Arabic meeting interpreted in the page A browser tool that interprets an Arabic meeting in the page, with no install.",
    "kind": "project"
   },
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "National ID Recognition (03.17)",
+   "title": "National ID Recognition (03.18)",
    "text": "An Egyptian ID card read from a photo A Streamlit app that reads an Egyptian national ID card from a photo and extracts its fields.",
    "kind": "project"
   },
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "ElectroPi Dashboard (03.18)",
+   "title": "ElectroPi Dashboard (03.19)",
    "text": "An organisation's data, visualised and interrogated A Streamlit dashboard for visualising and analysing an organisation's data.",
    "kind": "project"
   },
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "Portfolio Site (03.19)",
+   "title": "Portfolio Site (03.20)",
    "text": "The page you are reading, drawn from scratch One hand-written HTML page of fourteen plates, a stylesheet and a script, no framework or build step, served from GitHub Pages.",
    "kind": "project"
   },
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "Toronto bike availability risk (03.20)",
+   "title": "Toronto bike availability risk (03.21)",
    "text": "One hour ahead: will the station you are walking to be usable? Three classes, available, at risk and empty, on Toronto Bike Share trip records joined with Environment Canada hourly weather for July to September 2024. Trips under 60 seconds are dropped, times floored to the hour, and the net flow per station-hour shifted an hour to become the lag feature. A group proposal (group 27): the ensemble models are the intended experiments, and the notebook prepares the data and encodes the target. Nothing is trained yet, so there is no metric to quote. | Data | Status",
    "kind": "project"
   },
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "Cloud-based conversational chatbot (03.21)",
+   "title": "Cloud-based conversational chatbot (03.22)",
    "text": "A self-hosted coding assistant, fine-tuned and served on AWS TinyLlama 1.1B fine-tuned with 4-bit QLoRA on Python, JavaScript and Go from The Stack, preprocessed with Spark on EMR, then served by Ollama behind Open WebUI on EC2 inside a VPC. The bill was the constraint | Model | Cost",
    "kind": "project"
   },
@@ -780,8 +787,8 @@
    "plates": [
     "Plate 03: Projects"
    ],
-   "en": "Twenty-one featured projects, fifty-four in all, fifteen live demos. Among them: arabic-hybrid-rag (bilingual QA over your own documents with citations and an abstain gate), egyptian-dialect-agent (a fully local Egyptian Arabic voice agent on a CPU), egyptian-tts-tiny-voca (a 4.54M-parameter Arabic voice), SpaceEye GeoAI (inspection priority for 600+ projects from free satellite data), RUSS (an offline RAG tutor for course material), Atari RL benchmarking (DQN, PPO and a custom DiscreteSAC), Sentiment Sleuth, Horus (AI threat detection as red team against blue team) and the page you are reading.",
-   "ar": "21 مشروع مميز، 54 في الإجمالي، و15 عرض حي. منهم: arabic-hybrid-rag (أسئلة وأجوبة على مستنداتك بالعربي والإنجليزي مع مصادر وبوابة امتناع)، egyptian-dialect-agent (وكيل صوتي باللهجة المصرية شغال محلياً على CPU)، egyptian-tts-tiny-voca (صوت عربي بـ 4.54 مليون بارامتر)، SpaceEye GeoAI (أولوية تفتيش لأكثر من 600 مشروع من بيانات أقمار مجانية)، RUSS (مدرّس RAG أوفلاين لمادة دراسية)، Atari RL (DQN وPPO وDiscreteSAC)، Sentiment Sleuth، Horus (كشف تهديدات بالذكاء الاصطناعي)، والصفحة اللي بتقراها دي."
+   "en": "Twenty-two featured projects, fifty-five in all, fifteen live demos. Among them: arabic-hybrid-rag (bilingual QA over your own documents with citations and an abstain gate), egyptian-dialect-agent (a fully local Egyptian Arabic voice agent on a CPU), egyptian-tts-tiny-voca (a 4.54M-parameter Arabic voice), SpaceEye GeoAI (inspection priority for 600+ projects from free satellite data), RUSS (an offline RAG tutor for course material), Atari RL benchmarking (DQN, PPO and a custom DiscreteSAC), Sentiment Sleuth, Horus (AI threat detection as red team against blue team) and the page you are reading.",
+   "ar": "22 مشروع مميز، 55 في الإجمالي، و15 عرض حي. منهم: arabic-hybrid-rag (أسئلة وأجوبة على مستنداتك بالعربي والإنجليزي مع مصادر وبوابة امتناع)، egyptian-dialect-agent (وكيل صوتي باللهجة المصرية شغال محلياً على CPU)، egyptian-tts-tiny-voca (صوت عربي بـ 4.54 مليون بارامتر)، SpaceEye GeoAI (أولوية تفتيش لأكثر من 600 مشروع من بيانات أقمار مجانية)، RUSS (مدرّس RAG أوفلاين لمادة دراسية)، Atari RL (DQN وPPO وDiscreteSAC)، Sentiment Sleuth، Horus (كشف تهديدات بالذكاء الاصطناعي)، والصفحة اللي بتقراها دي."
   },
   {
    "id": "rag",
