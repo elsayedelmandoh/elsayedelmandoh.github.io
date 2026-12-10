@@ -471,7 +471,7 @@
    "plate": "Plate 09: Awards",
    "anchor": "awards",
    "title": "Competitions, and what came out of them.",
-   "text": "Jul 2026 Submission 38 LUHME 2026 · EMNLP 2026 Workshop Mahmoud Alyosify, Mirna Imbabi, Elsayed Elmandoua, Eman Elkhamisi, Rahatara Ferdousi 3rd Workshop on Language Understanding in the Human-Machine Era · EMNLP 2026 · Budapest, 28 October 2026 Submitted a paper to the workshop’s July 2026 round, submission 38: “Say Fewer, Mean Better: Decoding-Time Verbosity Control for Human–AI Communicative Alignment.” The method is training-free decoding: length-aware end-of-sequence encouragement, plus lexical and semantic redundancy penalties modulated by model uncertainty, with no retraining. On the primary model it cut lexical repetition 11% while holding semantic content (BERTScore-F1 0.982).",
+   "text": "Jul 2026 Submission 38 LUHME 2026 · EMNLP 2026 Workshop Mahmoud Alyosify, Eman R. Ahmed, Elsayed Elmandoua, Mirna Imbabi, Rahatara Ferdousi 3rd Workshop on Language Understanding in the Human-Machine Era · EMNLP 2026 · Budapest, 28 October 2026 Submitted a paper to the workshop’s July 2026 round, submission 38: “Say Fewer, Mean Better: Decoding-Time Verbosity Control for Human–AI Communicative Alignment.” The method is training-free decoding: length-aware end-of-sequence encouragement, plus lexical and semantic redundancy penalties modulated by model uncertainty, with no retraining. On the primary model it cut lexical repetition 11% while holding semantic content (BERTScore-F1 0.982).",
    "kind": "text"
   },
   {
