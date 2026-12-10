@@ -501,6 +501,7 @@
     lang = isArabic(q) ? 'ar' : 'en';
     document.documentElement.setAttribute('data-ask-lang', lang);
     ui.suggest.hidden = true;
+    if (window.__eeTrack) window.__eeTrack('ask');
     bubble('user', q);
     ui.input.value = '';
     autosize();
