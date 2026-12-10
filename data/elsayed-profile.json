@@ -1095,8 +1095,8 @@
     "بتشتغل إزاي"
    ],
    "plates": [],
-   "en": "This widget answers from the site's own text, the twelve plates above. It retrieves the passages that match your question and answers from them, and when the site does not cover something it says so instead of guessing. Nothing you type is stored, and the question never leaves the page except when the AI layer is available, which reads the same retrieved passages.",
-   "ar": "الويدجت دي بتجاوب من نص الموقع نفسه، الاثنعشر لوحة اللي فوق. بتسترجع المقاطع اللي تطابق سؤالك وبتجاوب منها، ولما الموقع ميكونش بيغطي حاجة بتقول كده بدل ما تخمّن. اللي بتكتبه مش بيتخزن، والسؤال مبيخرجش من الصفحة إلا لو طبقة الذكاء الاصطناعي متاحة، وهي بتقرأ نفس المقاطع المسترجعة."
+   "en": "This widget answers from the site's own text, the ten plates above. It retrieves the passages that match your question and answers from them, and when the site does not cover something it says so instead of guessing. Nothing you type is stored, and the question never leaves the page except when the AI layer is available, which reads the same retrieved passages.",
+   "ar": "الويدجت دي بتجاوب من نص الموقع نفسه، العشر لوحات اللي فوق. بتسترجع المقاطع اللي تطابق سؤالك وبتجاوب منها، ولما الموقع ميكونش بيغطي حاجة بتقول كده بدل ما تخمّن. اللي بتكتبه مش بيتخزن، والسؤال مبيخرجش من الصفحة إلا لو طبقة الذكاء الاصطناعي متاحة، وهي بتقرأ نفس المقاطع المسترجعة."
   },
   {
    "id": "cloud",
