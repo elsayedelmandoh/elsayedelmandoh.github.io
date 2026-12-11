@@ -35,7 +35,7 @@
      so any CSS edit changes the URL. Recompute after editing the CSS with:
      sha256sum css/identity.css | cut -c1-10 -->
 <link rel="stylesheet" href="css/identity.css?v=e3ae760b6c">
-<link rel="stylesheet" href="css/ask-bot.css?v=1">
+<link rel="stylesheet" href="css/ask-bot.css?v=2">
 
 <script>
   /* First paint: the saved theme, and whether the opening sheet was seen. */
@@ -122,8 +122,12 @@
 .edu__cert figcaption { margin-top: var(--s2); font-family: var(--font-mono); font-size: var(--fs-micro); letter-spacing: 0.06em; color: var(--ink-3); max-width: 420px; }
 .svc__gig { margin-top: var(--s3); padding-top: var(--s3); border-top: 1px solid var(--rule); display: grid; gap: 4px; }
 .svc__gig-label { font-family: var(--font-mono); font-size: var(--fs-micro); letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); }
-.svc__gig-title { font-size: var(--fs-sm); color: var(--ink); }
+.svc__gig-title { font-family: var(--font-display); font-size: var(--fs-h3); font-weight: 400; letter-spacing: -0.015em; line-height: 1.62; color: var(--gold); }
 .svc__gig-desc { font-size: var(--fs-xs); line-height: 1.6; color: var(--ink-3); }
+.svc__gig-stack { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; font-family: var(--font-mono); font-size: var(--fs-micro); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); }
+.svc__gig-stack .stack__k { flex: none; }
+.svc__gig-stack .stack__dots { flex: 1 1 40px; min-width: 24px; align-self: center; height: 2px; background-image: radial-gradient(circle, currentColor 1px, transparent 1.2px); background-size: 5px 2px; background-repeat: repeat-x; opacity: 0.6; }
+.svc__gig-stack .stack__v { flex: 1 1 320px; min-width: 0; font-family: var(--font-body); font-size: var(--fs-xs); letter-spacing: 0; text-transform: none; color: var(--ink-3); }
 
 .lang__note { margin: 2px 0 0; font-size: var(--fs-xs); color: var(--ink-3); line-height: 1.5; max-width: 34ch; }
 /* ── hobbies: start year + books in the Reading cell ────── */
@@ -340,6 +344,11 @@
   #services .svcrow__body{grid-column:1 !important;grid-row:1 !important;min-width:0 !important;display:grid !important;gap:6px !important;align-content:start !important;}
   #services .svcrow__fig{grid-column:2 !important;grid-row:1 !important;align-self:start !important;display:grid !important;gap:8px !important;align-content:start !important;min-width:0 !important;margin:0 !important;}
   #services .svcrow__slot{width:100%;height:0;}
+  #services .svcrow__fig .video__thumb{width:100%;border:1px solid var(--rule);padding:0;background:var(--paper-3);display:block;overflow:hidden;}
+  #services .svcrow__fig .video__thumb img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;border:0;}
+  #services .svcrow__fig .video__thumb:hover{border-color:var(--gold);}
+  #services .svcrow__fig .video__thumb:focus-visible{outline:2px solid var(--gold);outline-offset:3px;}
+  #services .svcrow__fig iframe{width:100%;aspect-ratio:16/9;border:0;display:block;}
   #services .svcrow__fig img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;border:1px solid var(--rule);}
   @media (max-width:860px){
     #services .svcrow{grid-template-columns:minmax(0,1fr) !important;row-gap:12px !important;}
@@ -559,7 +568,6 @@
       </span>
       <span class="nav__name">
         <b>Elsayed Elmandoh</b>
-        <span lang="ar" dir="rtl">السيد المندوه</span>
       </span>
     </a>
 
@@ -605,7 +613,7 @@
       <div class="pl-line pl-name" id="pl-name">
         <span class="display">Elsayed Elmandoh</span>
       </div>
-      <div class="pl-line pl-ar-name ar" id="pl-ar">السيد المندوه</div>
+      <div class="pl-line pl-ar-name ar" id="pl-ar"></div>
 
       <svg class="pl-line pl-underline" id="pl-underline" viewBox="0 0 760 14" fill="none" preserveAspectRatio="none">
         <path d="M2 9C120 4.5 260 3.2 400 4.6S650 8 758 5.4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"></path>
@@ -1813,43 +1821,54 @@
         <article class="svc__grp"><div class="svc__grp-head"><p class="grp__n">04.1</p><h3 class="grp__name">AI, software &amp; analytics</h3><p class="grp__note">Built, shipped and analysed: retrieval, multimodal, platforms, small tools, KPIs and pipelines.</p><p class="grp__note svcgrp__meta">4 delivered</p></div></article>
         <article class="svcrow">
           <div class="svcrow__body">
-            <p class="svc__gig-label">Freelance gig</p>
+            <p class="svc__gig-label">Freelance gig &middot; Sep 2026</p>
             <p class="svc__gig-title">SaaS coaching platform for fitness trainers</p>
             <p class="svc__gig-desc">A subscription coaching platform for fitness trainers. It has owner, coach and client roles, with workout plans, nutrition programs, a video library, subscription management and a bilingual Arabic and English interface.</p>
+            <p class="svc__gig-stack"><span class="stack__k">Stack</span><span class="stack__dots" aria-hidden="true"></span><span class="stack__v">TypeScript, Vite, hash router, local storage, Arabic and English dictionaries, CSS custom properties, dark and light themes</span></p>
+            <p class="edu__links"><a class="link" href="https://elsayedelmandoh-lord-fit.static.hf.space/" target="_blank" rel="noopener">Live demo <span>&#8599;</span></a><a class="link" href="https://github.com/elsayedelmandoh/lord-fit" target="_blank" rel="noopener">GitHub <span>&#8599;</span></a></p>
           </div>
-          <div class="svcrow__fig"><div class="svcrow__slot" aria-hidden="true"></div></div>
+          <!-- demo video: poster frame shown, the player opens in the site dialog on click -->
+          <div class="svcrow__fig"><button class="video__thumb" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/sTVlmJxnrjw?autoplay=1&amp;rel=0" data-video-title="lord.fit demo" aria-label="Play: lord.fit demo, 34 seconds"><img src="https://i.ytimg.com/vi/sTVlmJxnrjw/maxresdefault.jpg" alt="A frame from the lord.fit demo video" width="1280" height="720" loading="lazy" decoding="async"></button></div>
         </article>
         <article class="svcrow">
           <div class="svcrow__body">
-            <p class="svc__gig-label">Freelance gig</p>
+            <p class="svc__gig-label">Freelance gig &middot; Aug 2026</p>
             <p class="svc__gig-title">Storefront Concierge</p>
             <p class="svc__gig-desc">A shop assistant for online beauty stores. It answers product, price, sizing, shipping and order questions from the store's own catalog and policies, in Arabic, with the source shown under every reply.</p>
+            <p class="svc__gig-stack"><span class="stack__k">Stack</span><span class="stack__dots" aria-hidden="true"></span><span class="stack__v">Pyodide, BM25, character n-grams, hybrid retrieval, abstain gate, numpy, numbered citations</span></p>
+            <p class="edu__links"><a class="link" href="https://elsayedelmandoh-storefront-concierge.static.hf.space" target="_blank" rel="noopener">Live demo <span>&#8599;</span></a><a class="link" href="https://github.com/elsayedelmandoh/storefront-concierge" target="_blank" rel="noopener">GitHub <span>&#8599;</span></a></p>
           </div>
-          <div class="svcrow__fig"><button class="spec__btn" type="button" data-cert-full="img/gig-cover-ecommerce.png" data-cert-title="Storefront Concierge" aria-label="Storefront Concierge, opens larger view"><img src="img/gig-cover-ecommerce.png" alt="Gig cover: a store assistant answering in Arabic and English, with the retrieved shipping, returns, catalogue, size and order documents listed beside the conversation" width="1280" height="769" loading="lazy" decoding="async"></button></div>
+          <!-- demo video: poster frame shown, the player opens in the site dialog on click -->
+          <div class="svcrow__fig"><button class="video__thumb" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/wEoAWem2O2s?autoplay=1&amp;rel=0" data-video-title="Storefront Concierge demo" aria-label="Play: Storefront Concierge demo, 27 seconds"><img src="https://i.ytimg.com/vi/wEoAWem2O2s/maxresdefault.jpg" alt="A frame from the Storefront Concierge demo video" width="1280" height="720" loading="lazy" decoding="async"></button></div>
         </article>
         <article class="svcrow">
           <div class="svcrow__body">
-            <p class="svc__gig-label">Freelance gig</p>
+            <p class="svc__gig-label">Freelance gig &middot; Oct 2026</p>
             <p class="svc__gig-title">Viewing Desk for Estate Agencies</p>
             <p class="svc__gig-desc">A photo-aware desk for estate agencies. A buyer sends a question with a photo of a property, and it answers from what the image shows, matches the listings and books the viewing.</p>
+            <p class="svc__gig-stack"><span class="stack__k">Stack</span><span class="stack__dots" aria-hidden="true"></span><span class="stack__v">Pyodide, numpy, Pillow, image measurement, photo similarity, Arabic question parsing, listing matching</span></p>
+            <p class="edu__links"><a class="link" href="https://elsayedelmandoh-viewing-desk.static.hf.space" target="_blank" rel="noopener">Live demo <span>&#8599;</span></a><a class="link" href="https://github.com/elsayedelmandoh/viewing-desk" target="_blank" rel="noopener">GitHub <span>&#8599;</span></a></p>
           </div>
-          <div class="svcrow__fig"><button class="spec__btn" type="button" data-cert-full="img/gig-cover-realestate.png" data-cert-title="Viewing Desk for Estate Agencies" aria-label="Viewing Desk for Estate Agencies, opens larger view"><img src="img/gig-cover-realestate.png" alt="Gig cover: a buyer's photo of a facade answered with matched listings, a booking confirmed for Thursday at 5 PM, and the conversation thread beside it" width="1280" height="769" loading="lazy" decoding="async"></button></div>
+          <!-- demo video: poster frame shown, the player opens in the site dialog on click -->
+          <div class="svcrow__fig"><button class="video__thumb" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/sAV3riZj05M?autoplay=1&amp;rel=0" data-video-title="The Viewing Desk demo" aria-label="Play: Viewing Desk demo, 26 seconds"><img src="https://i.ytimg.com/vi/sAV3riZj05M/maxresdefault.jpg" alt="A frame from the Viewing Desk demo video" width="1280" height="720" loading="lazy" decoding="async"></button></div>
         </article>
         <article class="svcrow">
           <div class="svcrow__body">
-            <p class="svc__gig-label">Freelance gig</p>
-            <p class="svc__gig-title">Home-visit booking bot for a home-visit nurse business</p>
+            <p class="svc__gig-label">Freelance gig &middot; Dec 2026</p>
+            <p class="svc__gig-title">Home-visit booking bot</p>
             <p class="svc__gig-desc">Delivered for a home-visit nursing business: one engine that replies, books and reminds. It takes the request, checks coverage and price rules, and escalates emergencies. Built on Cloudflare Workers with D1, it answers only from the business's own data and hands off to a human when it should.</p>
-            <p class="edu__links"><span class="card__badge">Private repository</span></p>
+            <p class="svc__gig-stack"><span class="stack__k">Stack</span><span class="stack__dots" aria-hidden="true"></span><span class="stack__v">Cloudflare Workers, D1, TypeScript, WhatsApp Cloud API, Groq, Wrangler, webhook signature checks</span></p>
+            <p class="edu__links"><a class="link" href="https://elsayedelmandoh-home-visit-bot-demo.static.hf.space/" target="_blank" rel="noopener">Live demo <span>&#8599;</span></a><a class="link" href="https://github.com/elsayedelmandoh/whatsapp-bot-templates" target="_blank" rel="noopener">GitHub <span>&#8599;</span></a></p>
           </div>
-          <div class="svcrow__fig"><div class="svcrow__slot" aria-hidden="true"></div></div>
+          <div class="svcrow__fig"><button class="video__thumb" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/Pw0ArebG30o?autoplay=1&amp;rel=0" data-video-title="Home-visit WhatsApp bot demo" aria-label="Play: home-visit WhatsApp bot demo, 43 seconds"><img src="https://i.ytimg.com/vi/Pw0ArebG30o/maxresdefault.jpg" alt="A frame from the home-visit WhatsApp bot demo video" width="1280" height="720" loading="lazy" decoding="async"></button></div>
         </article>
         <article class="svc__grp"><div class="svc__grp-head"><p class="grp__n">04.2</p><h3 class="grp__name">Training, writing &amp; career</h3><p class="grp__note">Work done with people: teaching, writing and career.</p><p class="grp__note svcgrp__meta">3 delivered</p></div></article>
         <article class="svcrow">
           <div class="svcrow__body">
-            <p class="svc__gig-label">Freelance gig</p>
+            <p class="svc__gig-label">Freelance gig &middot; Jul&ndash;Aug 2025</p>
             <p class="svc__gig-title">Python Crash Course - 1:1 Tutoring</p>
             <p class="svc__gig-desc">Paid one-to-one Python tutoring over 16 sessions in July-August 2025: 10 sessions on Python basics, then 6 on a game and a final project. Session material and exercises are in the repo.</p>
+            <p class="svc__gig-stack"><span class="stack__k">Stack</span><span class="stack__dots" aria-hidden="true"></span><span class="stack__v">Python, Jupyter notebooks, tic-tac-toe game, a final project</span></p>
             <p class="edu__links"><a class="link" href="https://github.com/elsayedelmandoh/python-crash-course" target="_blank" rel="noopener">Repository <span>↗</span></a></p>
           </div>
           <div class="svcrow__fig"><div class="svcrow__slot" aria-hidden="true"></div></div>
@@ -2306,197 +2325,320 @@
           <div>
             <h3 class="edu__name">LangChain</h3>
             <p class="edu__where">Electro Pi</p>
-            <p class="edu__note">Skills: LangChain · Retrieval-Augmented Generation (RAG)</p></div></article>
+            <p class="edu__note">Skills: LangChain · Retrieval-Augmented Generation (RAG)</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-13-langchain-full.jpg" data-cert-title="LangChain · Electro Pi · Aug 2024" aria-label="LangChain certificate, Electro Pi, issued August 2024">
+            <img src="img/li-13-langchain-thumb.jpg" alt="LangChain certificate, Electro Pi, issued August 2024" width="420" height="297" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Mar 2024</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">Entrepreneurship</h3>
-            <p class="edu__where">The Egyptian Russian University - ERU</p></div></article>
+            <p class="edu__where">The Egyptian Russian University - ERU</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-14-entrepreneurship-full.jpg" data-cert-title="Entrepreneurship · The Egyptian Russian University - ERU · Mar 2024" aria-label="Entrepreneurship certificate, The Egyptian Russian University - ERU, issued March 2024">
+            <img src="img/li-14-entrepreneurship-thumb.jpg" alt="Entrepreneurship certificate, The Egyptian Russian University - ERU, issued March 2024" width="420" height="236" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Dec 2023</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">Artificial Intelligence</h3>
             <p class="edu__where">ICT Hub Egypt</p>
             <p class="edu__note">Certificate Focused on problem-solving techniques using Python.</p>
-            <p class="edu__note">Skills: Problem Solving · Artificial Intelligence (AI)</p></div></article>
+            <p class="edu__note">Skills: Problem Solving · Artificial Intelligence (AI)</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-15-artificial-intelligence-full.jpg" data-cert-title="Artificial Intelligence · ICT Hub Egypt · Dec 2023" aria-label="Artificial Intelligence certificate, ICT Hub Egypt, issued December 2023">
+            <img src="img/li-15-artificial-intelligence-thumb.jpg" alt="Artificial Intelligence certificate, ICT Hub Egypt, issued December 2023" width="420" height="289" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Dec 2023</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">Deep Neural Network</h3>
             <p class="edu__where">Electro Pi</p>
-            <p class="edu__note">Skills: TensorFlow · Deep Learning</p></div></article>
+            <p class="edu__note">Skills: TensorFlow · Deep Learning</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-16-deep-neural-network-full.jpg" data-cert-title="Deep Neural Network · Electro Pi · Dec 2023" aria-label="Deep Neural Network certificate, Electro Pi, issued December 2023">
+            <img src="img/li-16-deep-neural-network-thumb.jpg" alt="Deep Neural Network certificate, Electro Pi, issued December 2023" width="420" height="595" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Dec 2023</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">Computer Vision</h3>
             <p class="edu__where">Electro Pi</p>
-            <p class="edu__note">Skills: Optical Character Recognition (OCR) · Computer Vision</p></div></article>
+            <p class="edu__note">Skills: Optical Character Recognition (OCR) · Computer Vision</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-17-computer-vision-full.jpg" data-cert-title="Computer Vision · Electro Pi · Dec 2023" aria-label="Computer Vision certificate, Electro Pi, issued December 2023">
+            <img src="img/li-17-computer-vision-thumb.jpg" alt="Computer Vision certificate, Electro Pi, issued December 2023" width="420" height="595" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Nov 2023</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">Natural Language Processing</h3>
             <p class="edu__where">Electro Pi</p>
-            <p class="edu__note">Skills: NLTK · Gensim</p></div></article>
+            <p class="edu__note">Skills: NLTK · Gensim</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-18-natural-language-processing-full.jpg" data-cert-title="Natural Language Processing · Electro Pi · Nov 2023" aria-label="Natural Language Processing certificate, Electro Pi, issued November 2023">
+            <img src="img/li-18-natural-language-processing-thumb.jpg" alt="Natural Language Processing certificate, Electro Pi, issued November 2023" width="420" height="595" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Nov 2023</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">Artificial Neural Networks</h3>
             <p class="edu__where">Electro Pi</p>
-            <p class="edu__note">Skills: Artificial Neural Networks · Deep Learning</p></div></article>
+            <p class="edu__note">Skills: Artificial Neural Networks · Deep Learning</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-19-artificial-neural-networks-full.jpg" data-cert-title="Artificial Neural Networks · Electro Pi · Nov 2023" aria-label="Artificial Neural Networks certificate, Electro Pi, issued November 2023">
+            <img src="img/li-19-artificial-neural-networks-thumb.jpg" alt="Artificial Neural Networks certificate, Electro Pi, issued November 2023" width="420" height="595" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Oct 2023</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">Unsupervised Machine Learning</h3>
             <p class="edu__where">Electro Pi</p>
-            <p class="edu__note">Skills: Unsupervised Learning · Machine Learning</p></div></article>
+            <p class="edu__note">Skills: Unsupervised Learning · Machine Learning</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-20-unsupervised-machine-learning-full.jpg" data-cert-title="Unsupervised Machine Learning · Electro Pi · Oct 2023" aria-label="Unsupervised Machine Learning certificate, Electro Pi, issued October 2023">
+            <img src="img/li-20-unsupervised-machine-learning-thumb.jpg" alt="Unsupervised Machine Learning certificate, Electro Pi, issued October 2023" width="420" height="595" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Sep 2023</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">Artificial Intelligence</h3>
             <p class="edu__where">Information Technology Institute (ITI)</p>
             <p class="edu__note">Computer Vision Intro to Deep Learning Certificate Focused on data scraping, analysis, machine learning, deep learning, computer vision, probabilities, and mathematics.</p>
-            <p class="edu__note">Skills: pandas · Data Scraping</p></div></article>
+            <p class="edu__note">Skills: pandas · Data Scraping</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-21-artificial-intelligence-full.jpg" data-cert-title="Artificial Intelligence · Information Technology Institute (ITI) · Sep 2023" aria-label="Artificial Intelligence certificate, Information Technology Institute (ITI), issued September 2023">
+            <img src="img/li-21-artificial-intelligence-thumb.jpg" alt="Artificial Intelligence certificate, Information Technology Institute (ITI), issued September 2023" width="420" height="259" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Sep 2023</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">Supervised Machine Learning</h3>
             <p class="edu__where">Electro Pi</p>
-            <p class="edu__note">Skills: Supervised Learning · Random Forest</p></div></article>
+            <p class="edu__note">Skills: Supervised Learning · Random Forest</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-22-supervised-machine-learning-full.jpg" data-cert-title="Supervised Machine Learning · Electro Pi · Sep 2023" aria-label="Supervised Machine Learning certificate, Electro Pi, issued September 2023">
+            <img src="img/li-22-supervised-machine-learning-thumb.jpg" alt="Supervised Machine Learning certificate, Electro Pi, issued September 2023" width="420" height="595" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Sep 2023</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">Deep Learning</h3>
             <p class="edu__where">Kaggle</p>
-            <p class="edu__note">Skills: Emotion Recognition · Speech Recognition</p></div></article>
+            <p class="edu__note">Skills: Emotion Recognition · Speech Recognition</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-23-deep-learning-full.jpg" data-cert-title="Deep Learning · Kaggle · Sep 2023" aria-label="Deep Learning certificate, Kaggle, issued September 2023">
+            <img src="img/li-23-deep-learning-thumb.jpg" alt="Deep Learning certificate, Kaggle, issued September 2023" width="420" height="259" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Sep 2023</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">Computer Vision</h3>
             <p class="edu__where">Kaggle</p>
-            <p class="edu__note">Skills: Computer Vision</p></div></article>
+            <p class="edu__note">Skills: Computer Vision</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-24-computer-vision-full.jpg" data-cert-title="Computer Vision · Kaggle · Sep 2023" aria-label="Computer Vision certificate, Kaggle, issued September 2023">
+            <img src="img/li-24-computer-vision-thumb.jpg" alt="Computer Vision certificate, Kaggle, issued September 2023" width="420" height="259" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Aug 2023</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">Python Master</h3>
             <p class="edu__where">Electro Pi</p>
-            <p class="edu__note">Skills: pandas · Python (Programming Language)</p></div></article>
+            <p class="edu__note">Skills: pandas · Python (Programming Language)</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-25-python-master-full.jpg" data-cert-title="Python Master · Electro Pi · Aug 2023" aria-label="Python Master certificate, Electro Pi, issued August 2023">
+            <img src="img/li-25-python-master-thumb.jpg" alt="Python Master certificate, Electro Pi, issued August 2023" width="420" height="595" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Aug 2023</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">New Era of Artificial Intelligence</h3>
             <p class="edu__where">Electro Pi</p>
-            <p class="edu__note">Skills: Automatic Text Summarization · Artificial Intelligence (AI)</p></div></article>
+            <p class="edu__note">Skills: Automatic Text Summarization · Artificial Intelligence (AI)</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-26-new-era-of-artificial-intelligence-full.jpg" data-cert-title="New Era of Artificial Intelligence · Electro Pi · Aug 2023" aria-label="New Era of Artificial Intelligence certificate, Electro Pi, issued August 2023">
+            <img src="img/li-26-new-era-of-artificial-intelligence-thumb.jpg" alt="New Era of Artificial Intelligence certificate, Electro Pi, issued August 2023" width="420" height="595" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Aug 2023</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">Exploratory Data Analysis</h3>
             <p class="edu__where">Electro Pi</p>
-            <p class="edu__note">Skills: Data Analytics · Exploratory Data Analysis</p></div></article>
+            <p class="edu__note">Skills: Data Analytics · Exploratory Data Analysis</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-27-exploratory-data-analysis-full.jpg" data-cert-title="Exploratory Data Analysis · Electro Pi · Aug 2023" aria-label="Exploratory Data Analysis certificate, Electro Pi, issued August 2023">
+            <img src="img/li-27-exploratory-data-analysis-thumb.jpg" alt="Exploratory Data Analysis certificate, Electro Pi, issued August 2023" width="420" height="595" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Jun 2023</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">Machine Learning Explainability</h3>
             <p class="edu__where">Kaggle</p>
-            <p class="edu__note">Skills: Machine Learning</p></div></article>
+            <p class="edu__note">Skills: Machine Learning</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-28-machine-learning-explainability-full.jpg" data-cert-title="Machine Learning Explainability · Kaggle · Jun 2023" aria-label="Machine Learning Explainability certificate, Kaggle, issued June 2023">
+            <img src="img/li-28-machine-learning-explainability-thumb.jpg" alt="Machine Learning Explainability certificate, Kaggle, issued June 2023" width="420" height="259" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Jun 2023</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">Machine Learning</h3>
             <p class="edu__where">Kaggle</p>
-            <p class="edu__note">Skills: Random Forest · Machine Learning</p></div></article>
+            <p class="edu__note">Skills: Random Forest · Machine Learning</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-29-machine-learning-full.jpg" data-cert-title="Machine Learning · Kaggle · Jun 2023" aria-label="Machine Learning certificate, Kaggle, issued June 2023">
+            <img src="img/li-29-machine-learning-thumb.jpg" alt="Machine Learning certificate, Kaggle, issued June 2023" width="420" height="259" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">May 2023</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">NLP</h3>
             <p class="edu__where">Analytics Vidhya</p>
-            <p class="edu__note">Skills: NLTK · spaCy</p></div></article>
+            <p class="edu__note">Skills: NLTK · spaCy</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-30-nlp-full.jpg" data-cert-title="NLP · Analytics Vidhya · May 2023" aria-label="NLP certificate, Analytics Vidhya, issued May 2023">
+            <img src="img/li-30-nlp-thumb.jpg" alt="NLP certificate, Analytics Vidhya, issued May 2023" width="420" height="297" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Apr 2023</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">NodeMCU</h3>
-            <p class="edu__where">Nadrus</p></div></article>
+            <p class="edu__where">Nadrus</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-31-nodemcu-full.jpg" data-cert-title="NodeMCU · Nadrus · Apr 2023" aria-label="NodeMCU certificate, Nadrus, issued April 2023">
+            <img src="img/li-31-nodemcu-thumb.jpg" alt="NodeMCU certificate, Nadrus, issued April 2023" width="420" height="297" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Apr 2023</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">IoT</h3>
-            <p class="edu__where">Nadrus</p></div></article>
+            <p class="edu__where">Nadrus</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-32-iot-full.jpg" data-cert-title="IoT · Nadrus · Apr 2023" aria-label="IoT certificate, Nadrus, issued April 2023">
+            <img src="img/li-32-iot-thumb.jpg" alt="IoT certificate, Nadrus, issued April 2023" width="420" height="297" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Feb 2023</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">ChatGPT</h3>
-            <p class="edu__where">المدرسة - Almdrasa</p>
-            <p class="edu__note">Skills: Prompt Engineering · ChatGPT</p></div></article>
+            <p class="edu__where">Almdrasa</p>
+            <p class="edu__note">Skills: Prompt Engineering · ChatGPT</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-33-chatgpt-full.jpg" data-cert-title="ChatGPT · Almdrasa · Feb 2023" aria-label="ChatGPT certificate, Almdrasa, issued February 2023">
+            <img src="img/li-33-chatgpt-thumb.jpg" alt="ChatGPT certificate, Almdrasa, issued February 2023" width="420" height="325" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Dec 2022</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">Digital Transformation</h3>
-            <p class="edu__where">AITB</p></div></article>
+            <p class="edu__where">AITB</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-34-digital-transformation-full.jpg" data-cert-title="Digital Transformation · AITB · Dec 2022" aria-label="Digital Transformation certificate, AITB, issued December 2022">
+            <img src="img/li-34-digital-transformation-thumb.jpg" alt="Digital Transformation certificate, AITB, issued December 2022" width="420" height="130" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Nov 2022</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">HCIA - AI</h3>
             <p class="edu__where">Huawei</p>
-            <p class="edu__note">Skills: Unsupervised Learning · Supervised Learning</p></div></article>
+            <p class="edu__note">Skills: Unsupervised Learning · Supervised Learning</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-35-hcia-ai-full.jpg" data-cert-title="HCIA - AI · Huawei · Nov 2022" aria-label="HCIA - AI certificate, Huawei, issued November 2022">
+            <img src="img/li-35-hcia-ai-thumb.jpg" alt="HCIA - AI certificate, Huawei, issued November 2022" width="420" height="595" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Oct 2022</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">Artificial Intelligence - HCIA</h3>
             <p class="edu__where">Ministry of Youth &amp; Sports of Egypt</p>
-            <p class="edu__note">Skills: Artificial Intelligence (AI) · Deep Learning</p></div></article>
+            <p class="edu__note">Skills: Artificial Intelligence (AI) · Deep Learning</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-36-artificial-intelligence-hcia-full.jpg" data-cert-title="Artificial Intelligence - HCIA · Ministry of Youth & Sports of Egypt · Oct 2022" aria-label="Artificial Intelligence - HCIA certificate, Ministry of Youth & Sports of Egypt, issued October 2022">
+            <img src="img/li-36-artificial-intelligence-hcia-thumb.jpg" alt="Artificial Intelligence - HCIA certificate, Ministry of Youth & Sports of Egypt, issued October 2022" width="420" height="234" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Sep 2022</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">Typing Speed Test</h3>
-            <p class="edu__where">Online Typing</p></div></article>
+            <p class="edu__where">Online Typing</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-37-typing-speed-test-full.jpg" data-cert-title="Typing Speed Test · Online Typing · Sep 2022" aria-label="Typing Speed Test certificate, Online Typing, issued September 2022">
+            <img src="img/li-37-typing-speed-test-thumb.jpg" alt="Typing Speed Test certificate, Online Typing, issued September 2022" width="420" height="594" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Aug 2022</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">Problem Solving using Python</h3>
             <p class="edu__where">Korsatcode</p>
-            <p class="edu__note">Skills: Problem Solving · Python (Programming Language)</p></div></article>
+            <p class="edu__note">Skills: Problem Solving · Python (Programming Language)</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-38-problem-solving-using-python-full.jpg" data-cert-title="Problem Solving using Python · Korsatcode · Aug 2022" aria-label="Problem Solving using Python certificate, Korsatcode, issued August 2022">
+            <img src="img/li-38-problem-solving-using-python-thumb.jpg" alt="Problem Solving using Python certificate, Korsatcode, issued August 2022" width="420" height="544" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Aug 2022</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">Ubuntu Linux</h3>
             <p class="edu__where">Korsat</p>
-            <p class="edu__note">Skills: Linux</p></div></article>
+            <p class="edu__note">Skills: Linux</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-39-ubuntu-linux-full.jpg" data-cert-title="Ubuntu Linux · Korsat · Aug 2022" aria-label="Ubuntu Linux certificate, Korsat, issued August 2022">
+            <img src="img/li-39-ubuntu-linux-thumb.jpg" alt="Ubuntu Linux certificate, Korsat, issued August 2022" width="420" height="544" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Aug 2022</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">AI Algorithms for Gaming</h3>
-            <p class="edu__where">LinkedIn</p></div></article>
+            <p class="edu__where">LinkedIn</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-40-ai-algorithms-for-gaming-full.jpg" data-cert-title="AI Algorithms for Gaming · LinkedIn · Aug 2022" aria-label="AI Algorithms for Gaming certificate, LinkedIn, issued August 2022">
+            <img src="img/li-40-ai-algorithms-for-gaming-thumb.jpg" alt="AI Algorithms for Gaming certificate, LinkedIn, issued August 2022" width="420" height="544" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Jul 2022</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">Git and GitHub</h3>
             <p class="edu__where">KorsatCode</p>
-            <p class="edu__note">Skills: Git · GitHub</p></div></article>
+            <p class="edu__note">Skills: Git · GitHub</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-41-git-and-github-full.jpg" data-cert-title="Git and GitHub · KorsatCode · Jul 2022" aria-label="Git and GitHub certificate, KorsatCode, issued July 2022">
+            <img src="img/li-41-git-and-github-thumb.jpg" alt="Git and GitHub certificate, KorsatCode, issued July 2022" width="420" height="595" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Jul 2022</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">Digital Transformation - Vision Egypt 2030</h3>
             <p class="edu__where">British International Institute</p>
-            <p class="edu__note">Skills: Linux · English</p></div></article>
+            <p class="edu__note">Skills: Linux · English</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-42-digital-transformation-vision-egypt-2030-full.jpg" data-cert-title="Digital Transformation - Vision Egypt 2030 · British International Institute · Jul 2022" aria-label="Digital Transformation - Vision Egypt 2030 certificate, British International Institute, issued July 2022">
+            <img src="img/li-42-digital-transformation-vision-egypt-2030-thumb.jpg" alt="Digital Transformation - Vision Egypt 2030 certificate, British International Institute, issued July 2022" width="420" height="297" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Jul 2022</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">Decision making</h3>
-            <p class="edu__where">LinkedIn</p></div></article>
+            <p class="edu__where">LinkedIn</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-43-decision-making-full.jpg" data-cert-title="Decision making · LinkedIn · Jul 2022" aria-label="Decision making certificate, LinkedIn, issued July 2022">
+            <img src="img/li-43-decision-making-thumb.jpg" alt="Decision making certificate, LinkedIn, issued July 2022" width="420" height="544" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Jul 2022</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">Critical Thinking</h3>
-            <p class="edu__where">LinkedIn</p></div></article>
+            <p class="edu__where">LinkedIn</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-44-critical-thinking-full.jpg" data-cert-title="Critical Thinking · LinkedIn · Jul 2022" aria-label="Critical Thinking certificate, LinkedIn, issued July 2022">
+            <img src="img/li-44-critical-thinking-thumb.jpg" alt="Critical Thinking certificate, LinkedIn, issued July 2022" width="420" height="544" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Jul 2022</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">Creativity</h3>
-            <p class="edu__where">LinkedIn</p></div></article>
+            <p class="edu__where">LinkedIn</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-45-creativity-full.jpg" data-cert-title="Creativity · LinkedIn · Jul 2022" aria-label="Creativity certificate, LinkedIn, issued July 2022">
+            <img src="img/li-45-creativity-thumb.jpg" alt="Creativity certificate, LinkedIn, issued July 2022" width="420" height="544" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Jul 2022</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">Leadership</h3>
             <p class="edu__where">LinkedIn</p>
-            <p class="edu__note">Skills: Leadership</p></div></article>
+            <p class="edu__note">Skills: Leadership</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-46-leadership-full.jpg" data-cert-title="Leadership · LinkedIn · Jul 2022" aria-label="Leadership certificate, LinkedIn, issued July 2022">
+            <img src="img/li-46-leadership-thumb.jpg" alt="Leadership certificate, LinkedIn, issued July 2022" width="420" height="544" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Jun 2022</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">Microsoft Office 365</h3>
-            <p class="edu__where">The Egyptian Russian University - ERU</p></div></article>
+            <p class="edu__where">The Egyptian Russian University - ERU</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-47-microsoft-office-365-full.jpg" data-cert-title="Microsoft Office 365 · The Egyptian Russian University - ERU · Jun 2022" aria-label="Microsoft Office 365 certificate, The Egyptian Russian University - ERU, issued June 2022">
+            <img src="img/li-47-microsoft-office-365-thumb.jpg" alt="Microsoft Office 365 certificate, The Egyptian Russian University - ERU, issued June 2022" width="420" height="544" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Apr 2022</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">Artificial Intelligence</h3>
             <p class="edu__where">Huawei</p>
-            <p class="edu__note">Skills: Artificial Intelligence (AI)</p></div></article>
+            <p class="edu__note">Skills: Artificial Intelligence (AI)</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-48-artificial-intelligence-full.jpg" data-cert-title="Artificial Intelligence · Huawei · Apr 2022" aria-label="Artificial Intelligence certificate, Huawei, issued April 2022">
+            <img src="img/li-48-artificial-intelligence-thumb.jpg" alt="Artificial Intelligence certificate, Huawei, issued April 2022" width="420" height="297" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Mar 2022</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">Python</h3>
-            <p class="edu__where">Huawei</p></div></article>
+            <p class="edu__where">Huawei</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-49-python-full.jpg" data-cert-title="Python · Huawei · Mar 2022" aria-label="Python certificate, Huawei, issued March 2022">
+            <img src="img/li-49-python-thumb.jpg" alt="Python certificate, Huawei, issued March 2022" width="420" height="297" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Mar 2022</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">Computer Vision</h3>
             <p class="edu__where">Korsatcode</p>
-            <p class="edu__note">Skills: Computer Vision</p></div></article>
+            <p class="edu__note">Skills: Computer Vision</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-50-computer-vision-full.jpg" data-cert-title="Computer Vision · Korsatcode · Mar 2022" aria-label="Computer Vision certificate, Korsatcode, issued March 2022">
+            <img src="img/li-50-computer-vision-thumb.jpg" alt="Computer Vision certificate, Korsatcode, issued March 2022" width="420" height="544" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Mar 2022</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">Command Line</h3>
             <p class="edu__where">Korsatcode</p>
-            <p class="edu__note">Skills: Linux · Git</p></div></article>
+            <p class="edu__note">Skills: Linux · Git</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-51-command-line-full.jpg" data-cert-title="Command Line · Korsatcode · Mar 2022" aria-label="Command Line certificate, Korsatcode, issued March 2022">
+            <img src="img/li-51-command-line-thumb.jpg" alt="Command Line certificate, Korsatcode, issued March 2022" width="420" height="544" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Feb 2022</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">Object Oriented Programming</h3>
             <p class="edu__where">The Egyptian Russian University - ERU</p>
-            <p class="edu__note">Skills: Object-Oriented Programming (OOP)</p></div></article>
+            <p class="edu__note">Skills: Object-Oriented Programming (OOP)</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-52-object-oriented-programming-full.jpg" data-cert-title="Object Oriented Programming · The Egyptian Russian University - ERU · Feb 2022" aria-label="Object Oriented Programming certificate, The Egyptian Russian University - ERU, issued February 2022">
+            <img src="img/li-52-object-oriented-programming-thumb.jpg" alt="Object Oriented Programming certificate, The Egyptian Russian University - ERU, issued February 2022" width="420" height="544" loading="lazy" decoding="async">
+          </button></article>
         <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Feb 2021</p><p class="edu__grade">Certified</p></div>
           <div>
             <h3 class="edu__name">PlayStation Football Tournament</h3>
-            <p class="edu__where">Ministry of Youth &amp; Sports of Egypt</p></div></article>
+            <p class="edu__where">Ministry of Youth &amp; Sports of Egypt</p></div>
+        <button class="edu__thumb" type="button" data-cert-full="img/li-53-playstation-football-tournament-full.jpg" data-cert-title="PlayStation Football Tournament · Ministry of Youth & Sports of Egypt · Feb 2021" aria-label="PlayStation Football Tournament certificate, Ministry of Youth & Sports of Egypt, issued February 2021">
+            <img src="img/li-53-playstation-football-tournament-thumb.jpg" alt="PlayStation Football Tournament certificate, Ministry of Youth & Sports of Egypt, issued February 2021" width="420" height="297" loading="lazy" decoding="async">
+          </button></article>
 
       </div>
     </div>
@@ -2754,7 +2896,7 @@
           <ul class="hobby__books">
             <li>Rich Dad Poor Dad — Robert T. Kiyosaki</li>
             <li>Atomic Habits — James Clear</li>
-            <li class="hobby__book--wide"><span lang="ar" dir="rtl">العقرب عمر سليمان مدير المخابرات العامة — محمد الباز</span></li>
+            <li class="hobby__book--wide">The Scorpion: Omar Suleiman, Director of General Intelligence — Mohamed El-Baz</li>
             <li>48 Laws of Power — Robert Greene</li>
             <li>Hands-On Machine Learning with Scikit-Learn and PyTorch — Aurélien Géron</li>
             <li>Grokking Machine Learning — Luis G. Serrano</li>
@@ -3029,7 +3171,7 @@
 
 <script src="js/ink.js" defer></script>
 <script src="js/show-more.js?v=2" defer></script>
-<script src="js/ask-bot.js?v=33" defer></script>
+<script src="js/ask-bot.js?v=38" defer></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "07060b7ccb024824a01cd06591976ae3"}'></script><!-- End Cloudflare Web Analytics -->
 <script src="js/track.js" defer></script>
 </body>
