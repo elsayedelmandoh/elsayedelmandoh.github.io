@@ -1302,7 +1302,7 @@
     "Plate 04: Services"
    ],
    "en": "I did: a home-visit booking bot for a home-visit nursing business. One engine that replies, books and reminds: it takes the request, checks coverage and price rules, and escalates emergencies. It runs on Cloudflare Workers with D1 and answers only from the business's own data, handing off to a human when it should.",
-   "ar": "عملتها: بوت حجز زيارات منزلية لبيزنس تمريض منزلي، متسلّم لرحاب. محرك واحد بيردّ ويحجز ويفكّر: بياخد الطلب، يشيّك على التغطية وقواعد السعر، ويصعّد الحالات الطارئة. شغال على Cloudflare Workers مع D1، وبجاوب من بيانات البيزنس بس، وبيحوّل لإنسان لما يلزم."
+   "ar": "عملتها: بوت حجز زيارات منزلية لبيزنس تمريض منزلي. محرك واحد بيردّ ويحجز ويفكّر: بياخد الطلب، يشيّك على التغطية وقواعد السعر، ويصعّد الحالات الطارئة. شغال على Cloudflare Workers مع D1، وبجاوب من بيانات البيزنس بس، وبيحوّل لإنسان لما يلزم."
   },
   {
    "id": "qa-saas",
