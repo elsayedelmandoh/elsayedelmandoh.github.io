@@ -2127,6 +2127,18 @@
    "general": true,
    "en": "A vector index is what lets you search millions of embeddings in milliseconds; FAISS, ChromaDB, pgvector and the hosted services differ in filtering, updates and how much you have to operate. For a small corpus a flat index over a few thousand vectors is faster than anything clever, and a full scan over 5,000 chunks beats an approximate index in both speed and simplicity. Reach for an approximate index when the flat scan stops fitting the latency budget. Pick on the operational question first, which is whether the vectors live next to the rows they belong to or in a second system you now have to keep in sync.",
    "ar": "فهرس المتجهات هو اللي بيخليك تبحث في ملايين الـ embeddings في أجزاء من الثانية؛ FAISS وChromaDB وpgvector والخدمات المستضافة بيختلفوا في الفلترة والتحديث وقد إيه تشغيل عليك. لمجموعة صغيرة، فهرس flat على كام ألف متجه أسرع من أي حاجة متقدمة، ومسح كامل على 5 آلاف قطعة بيكسب الفهرس التقريبي في السرعة والبساطة. تلجأ للفهرس التقريبي لما المسح الكامل يخرج بره ميزانية الوقت. واختار على السؤال التشغيلي الأول: المتجهات قاعدة جنب الصفوف بتاعتها ولا في نظام تاني لازم تفضل بتزامنه."
+  },
+  {
+   "id": "do-you-build-bots-for-real-estate-online",
+   "phrases": [
+    "Do you build bots for real estate, online stores and e-commerce?",
+    "do you build bots for real estate, online stores and e-commerce?"
+   ],
+   "plates": [
+    "Plate 04: Services"
+   ],
+   "en": "Yes. Two built examples: a RAG chatbot for a beauty e-commerce store that answers in Arabic from the store's own content, and a booking bot for a home-visit nursing business that replies, books, reminds and escalates emergencies. On the property side, SpaceEye-GeoAI screens 12 coded New Capital compounds from public satellite data, with a dashboard and a hybrid RAG chatbot over its own data. Same engine every time: it answers only from the business's own data and hands off to a human when it should.",
+   "ar": "أيوه. فيه مثالين اتعملوا: شات بوت RAG لمتجر تجميل بيجاوب بالعربي من محتوى المتجر نفسه، وبوت حجز لبيزنس تمريض منزلي بيردّ ويحجز ويفكّر ويصعّد الحالات الطارئة. وفي العقارات، SpaceEye-GeoAI بيفرز ١٢ كومباوند في العاصمة الإدارية من بيانات أقمار صناعية عامة، وفيه داشبورد وشات بوت RAG على بياناته. نفس المحرك كل مرة: بيجاوب من بيانات البيزنس بس، وبيحوّل لإنسان لما يلزم."
   }
  ]
 }
