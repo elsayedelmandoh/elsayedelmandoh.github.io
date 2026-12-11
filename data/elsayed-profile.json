@@ -312,9 +312,9 @@
    "plate": "Plate 04: Services",
    "anchor": "services",
    "title": "Built, shipped and analysed: retrieval, multimodal, platforms, small tools, KPIs and pipelines.",
-   "text": "Freelance gig, Home-visit booking bot for a home-visit nurse business: delivered for Rahab, one engine that replies, books and reminds. It takes the request, checks coverage and price rules, and escalates emergencies. Built on Cloudflare Workers with D1, it answers only from the business's own data and hands off to a human when it should. Private repository.",
+   "text": "Freelance gig, Home-visit booking bot for a home nursing provider: one engine that replies, books and reminds. It takes the request, checks coverage and price rules, and escalates emergencies. Built on Cloudflare Workers with D1, it answers only from the business's own data and hands off to a human when it should. Private repository.",
    "kind": "text",
-   "ar": "عمل فريلانس، بوت حجز زيارات منزلية لبيزنس تمريض منزلي: سلّمته لـ Rahab، محرك واحد بيرد ويحجز ويفكّر. بياخد الطلب، ويتشيك على التغطية وقواعد الأسعار، ويصعّد الحالات الطارئة. مبني على Cloudflare Workers مع D1، بيجاوب من بيانات البيزنس بس وبيسلّم لإنسان لما لازم. ريبو خاص."
+   "ar": "عمل فريلانس، بوت حجز زيارات منزلية لبيزنس تمريض منزلي: محرك واحد بيرد ويحجز ويفكّر. بياخد الطلب، ويتشيك على التغطية وقواعد الأسعار، ويصعّد الحالات الطارئة. مبني على Cloudflare Workers مع D1، بيجاوب من بيانات البيزنس بس وبيسلّم لإنسان لما لازم. ريبو خاص."
   },
   {
    "plate": "Plate 04: Services",
@@ -1301,7 +1301,7 @@
    "plates": [
     "Plate 04: Services"
    ],
-   "en": "I did: a home-visit booking bot for a home-visit nurse business, delivered for Rahab. One engine that replies, books and reminds: it takes the request, checks coverage and price rules, and escalates emergencies. It runs on Cloudflare Workers with D1 and answers only from the business's own data, handing off to a human when it should.",
+   "en": "I did: a home-visit booking bot for a home nursing provider. One engine that replies, books and reminds: it takes the request, checks coverage and price rules, and escalates emergencies. It runs on Cloudflare Workers with D1 and answers only from the business's own data, handing off to a human when it should.",
    "ar": "عملتها: بوت حجز زيارات منزلية لبيزنس تمريض منزلي، متسلّم لرحاب. محرك واحد بيردّ ويحجز ويفكّر: بياخد الطلب، يشيّك على التغطية وقواعد السعر، ويصعّد الحالات الطارئة. شغال على Cloudflare Workers مع D1، وبجاوب من بيانات البيزنس بس، وبيحوّل لإنسان لما يلزم."
   },
   {
