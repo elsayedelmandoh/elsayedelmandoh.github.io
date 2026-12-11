@@ -251,6 +251,9 @@
   #projects .card.projrow > .card__body{grid-column:1 !important;grid-row:2 !important;min-width:0 !important;}
   #projects .card.projrow > .projrow__fig{grid-column:2 !important;grid-row:1 / span 2 !important;align-self:start !important;min-width:0 !important;display:grid !important;gap:12px !important;align-content:start !important;}
   #projects .card.projrow > .projrow__slot{grid-column:2 !important;grid-row:1 / span 2 !important;align-self:start !important;width:100% !important;aspect-ratio:16/9 !important;}
+  #projects .projrow__video{width:100%;display:block;border:1px solid var(--rule);padding:0;background:var(--paper-3);overflow:hidden;}
+  #projects .projrow__video img{aspect-ratio:16/9;object-fit:cover;}
+  #projects .projrow__video:hover{border-color:var(--gold);}
   #projects .projrow__fig .spec--plate{max-width:none !important;width:100% !important;}
   #projects .card.projrow > .projrow__fig figure{width:100% !important;margin:0 !important;}
   #projects .card.projrow > .projrow__fig img,#projects .card.projrow > .projrow__fig video{width:100% !important;height:auto !important;display:block !important;}
@@ -1156,7 +1159,13 @@
             <div class="card__stack"><span>Spoken turn</span><span class="lead-dots"></span><b>8.2 s to hear · 121 s to answer · 4.8 s to speak</b></div>
             <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/egyptian-dialect-agent" target="_blank" rel="noopener">GitHub <span>↗</span></a><a class="link" href="https://github.com/elsayedelmandoh/egyptian-dialect-agent/tree/main/samples" target="_blank" rel="noopener">Six recorded turns <span>↗</span></a></div>
           </div>
-        <div class="projrow__fig"><figure class="spec spec--plate spec--widehead" data-reveal>
+        <div class="projrow__fig">
+          <figure class="film__thumb" data-reveal>
+            <button class="video__thumb projrow__video" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/V9nLXSnrWog?autoplay=1&amp;rel=0" data-video-title="egyptian-dialect-agent demo" aria-label="Play: egyptian-dialect-agent demo">
+              <img src="https://i.ytimg.com/vi/V9nLXSnrWog/maxresdefault.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async">
+            </button>
+          </figure>
+          <figure class="spec spec--plate spec--widehead" data-reveal>
             <div class="spec__head">
               <span class="mono spec__fig">Fig. 02</span>
               <span class="mono">dialect-agent — one spoken turn</span>
@@ -1213,7 +1222,13 @@
             <div class="card__stack"><span>Voices</span><span class="lead-dots"></span><b>arcs_male · arcs_female · 24 kHz · code-switching</b></div>
             <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/egyptian-tts-tiny-voca" target="_blank" rel="noopener">GitHub <span>↗</span></a><a class="link" href="https://elsayedelmandoh-egyptian-tts-tiny-voca.hf.space/" target="_blank" rel="noopener">Try it in the browser <span>↗</span></a></div>
           </div>
-        <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
+        <div class="projrow__fig">
+          <figure class="film__thumb" data-reveal>
+            <button class="video__thumb projrow__video" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/uXECLls2IqY?autoplay=1&amp;rel=0" data-video-title="egyptian-tts-tiny-voca demo" aria-label="Play: egyptian-tts-tiny-voca demo">
+              <img src="https://i.ytimg.com/vi/uXECLls2IqY/maxresdefault.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async">
+            </button>
+          </figure>
+          <figure class="spec spec--plate" data-reveal>
             <div class="spec__head">
               <span class="mono spec__fig">Fig. 03</span>
               <span class="mono">tiny-voca — text to audio</span>
@@ -1252,11 +1267,7 @@
               <span class="mono">1 core · 18 MB of weights</span>
               <span class="mono">offline after the first run</span>
             </figcaption>
-          </figure>
-<figure class="spec spec--plate" data-reveal>
-<div class="spec__head"><span class="mono spec__fig">Fig. 04</span><span class="mono">egyptian-tts-tiny-voca</span></div>
-<button class="spec__btn" type="button" data-cert-full="img/demo-egyptian-tts.jpg" data-cert-title="Fig. 04 &middot; egyptian-tts-tiny-voca &middot; the Space, text in and audio out" aria-label="Fig. 04, egyptian-tts-tiny-voca, the Space, text in and audio out, opens larger view"><img class="spec__shot" src="img/demo-egyptian-tts.jpg" alt="Space preview: Egyptian Arabic and English text, the synthesised audio and its timings" width="480" height="300" loading="lazy" decoding="async"></button>
-</figure></div></article>
+          </figure></div></article>
 
         <article class="card projrow projrow--fig" data-reveal style="--d: 0ms;">
           <div class="card__meta">
