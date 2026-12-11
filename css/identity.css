@@ -52,7 +52,6 @@
 
   --sheet: 1240px;
   --pad: clamp(18px, 4vw, 56px);
-  --margin-w: clamp(30px, 7.5vw, 108px);
   --gutter: clamp(16px, 1.6vw, 22px);
   --section-py: clamp(64px, 8vw, 116px);
 
@@ -96,7 +95,6 @@ html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
-  padding-left: var(--margin-w);
   background-color: var(--paper);
   background-image:
     linear-gradient(var(--grid) 1px, transparent 1px),
@@ -120,7 +118,7 @@ body {
 .margin-rail {
   position: fixed;
   inset-block: 0;
-  left: var(--margin-w);
+  left: max(12px, calc((100% - var(--sheet)) / 2));
   width: 1px;
   background: var(--gold);
   opacity: 0.55;
@@ -1210,8 +1208,7 @@ html.is-prologue body { background-image: none; }
 }
 
 @media (max-width: 860px) {
-  body { padding-left: 22px; }
-  .margin-rail { left: 22px; }
+  .margin-rail { display: none; }
   .nav__links { display: none; }
   .nav__links.is-open {
     display: grid;
