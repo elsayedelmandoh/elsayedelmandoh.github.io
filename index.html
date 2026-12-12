@@ -281,11 +281,6 @@
   #awards .edu--certs .edu__row > .edu__meta{grid-column:1 !important;grid-row:1 !important;display:flex !important;flex-wrap:wrap !important;align-items:center !important;gap:10px !important;}
   #awards .edu--certs .edu__row > div:not(.edu__meta){grid-column:1 !important;grid-row:2 !important;min-width:0 !important;}
   #awards .edu--certs .edu__row > .edu__fig{grid-column:2 !important;grid-row:1 / span 2 !important;align-self:start !important;min-width:0 !important;}
-  /* a video thumb in the awards figure column fills it, caption under it */
-  #awards .edu__fig .film__thumb{display:grid !important;grid-template-columns:minmax(0,1fr) !important;gap:8px !important;align-items:start !important;margin:0 !important;min-width:0 !important;}
-  #awards .edu__fig .film__thumb .edu__thumb{width:100% !important;max-width:none !important;padding:0 !important;min-width:0 !important;}
-  #awards .edu__fig .film__thumb img{width:100% !important;max-width:100% !important;height:auto !important;display:block !important;}
-  #awards .edu__fig .film__thumb figcaption{margin:0 !important;max-width:none !important;}
 
   /* ---- skills ---- */
 
@@ -315,9 +310,6 @@
        into the gap beside a full-width poster and pushed past the right edge */
     #projects .projrow__fig .film__thumb{display:grid !important;grid-template-columns:minmax(0,1fr) !important;gap:8px !important;align-items:start !important;}
     #projects .projrow__fig .film__thumb figcaption{margin:0 !important;}
-
-  /* the dialog plays a local clip as well as a YouTube embed */
-  .certview__video video{display:block;width:100%;height:auto;max-height:76vh;background:#000;}
     #volunteering .edu__row,#awards .edu--certs .edu__row{grid-template-columns:1fr !important;row-gap:10px !important;}
     #volunteering .edu__row > .edu__grade,
     #awards .edu--certs .edu__row > .edu__meta,
@@ -2856,7 +2848,7 @@
 <p class="edu__note">Entry R07, submitted in February 2023 to the second edition of Change Makers, the national student competition the Innovators Support Fund runs at the Ministry of Higher Education and Scientific Research, by a team of eight from Egyptian Russian University advised by Dr Tamer Saleh. The entry proposed a laser weapon meant to find enemy soldiers&#x27; eyes and take their sight. It taught me how much a competition&#x27;s rules shape what you can propose.</p>
 <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/laser-targeting-robot" target="_blank" rel="noopener">Repository <span>&#8599;</span></a></div>
 </div>
-<aside class="edu__fig"><figure class="film__thumb"><button class="edu__thumb video__thumb" type="button" data-video-file="media/detection-stage.mp4" data-video-poster="img/r07-detection-poster.jpg" data-video-title="R07 &middot; the detection stage on public footage" aria-label="Play: an object detector running on Xiph.org&#x27;s CC0 pedestrian_area clip, 23 seconds"><img src="img/r07-detection-poster.jpg" alt="A pedestrian street with boxes and class labels drawn on the people by an object detector, over Xiph.org&#x27;s CC0 pedestrian_area clip" width="1440" height="810" loading="lazy" decoding="async"></button><figcaption class="video__cap">The detection stage on Xiph.org&#x27;s CC0 pedestrian footage, not the entry&#x27;s system &middot; 0:23</figcaption></figure></aside></article>
+<aside class="edu__fig"></aside></article>
         <article class="edu__row" data-reveal style="--d: 70ms;"><div class="edu__meta"><p class="edu__year">Feb 2021</p><p class="edu__grade">Participation</p></div>
           
           
@@ -3153,7 +3145,7 @@
     var vid = document.getElementById('cert-view-video');
     var title = document.getElementById('cert-view-title');
     document.addEventListener('click', function (e) {
-      var btn = e.target.closest ? e.target.closest('[data-cert-full], [data-video-embed], [data-video-file], [data-svg-full]') : null;
+      var btn = e.target.closest ? e.target.closest('[data-cert-full], [data-video-embed], [data-svg-full]') : null;
       if (btn) {
         var embed = btn.getAttribute('data-video-embed');
         if (embed) {
@@ -3165,26 +3157,6 @@
           frame.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
           vid.innerHTML = '';
           vid.appendChild(frame);
-          vid.hidden = false;
-          img.hidden = true;
-          img.removeAttribute('src');
-          title.textContent = btn.getAttribute('data-video-title') || '';
-          dlg.showModal();
-          return;
-        }
-        var file = btn.getAttribute('data-video-file');
-        if (file) {
-          var v = document.createElement('video');
-          v.src = file;
-          v.controls = true;
-          v.autoplay = true;
-          v.playsInline = true;
-          v.setAttribute('playsinline', '');
-          v.preload = 'metadata';
-          var po = btn.getAttribute('data-video-poster');
-          if (po) v.poster = po;
-          vid.innerHTML = '';
-          vid.appendChild(v);
           vid.hidden = false;
           img.hidden = true;
           img.removeAttribute('src');
