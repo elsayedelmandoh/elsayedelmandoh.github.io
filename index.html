@@ -264,6 +264,12 @@
   #certificates .edu--certs .edu__row > .edu__thumb{grid-column:2 !important;grid-row:1 / span 2 !important;align-self:start !important;width:100% !important;max-width:340px !important;display:block !important;margin:0 !important;padding:0 !important;}
   #certificates .edu--certs .edu__row > .edu__thumb img{width:100% !important;height:auto !important;display:block !important;}
   #certificates .edu--certs .edu__row .edu__year{margin:0 !important;}
+  #certificates .edu--certs .edu__row > .edu__thumbs{grid-column:2 !important;grid-row:1 / span 2 !important;align-self:start !important;width:100% !important;max-width:340px !important;display:grid !important;grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:8px !important;margin:0 !important;}
+  #certificates .edu--certs .edu__row > .edu__thumbs .edu__thumb{width:100% !important;max-width:none !important;height:auto !important;padding:0 !important;margin:0 !important;display:block !important;}
+  #certificates .edu--certs .edu__row > .edu__thumbs .edu__thumb img{width:100% !important;height:auto !important;display:block !important;}
+  @media (max-width:860px){
+    #certificates .edu--certs .edu__row > .edu__thumbs{grid-column:1 !important;grid-row:auto !important;max-width:100% !important;grid-template-columns:repeat(3,minmax(0,1fr)) !important;}
+  }
 
   /* ---- education ---- */
   #education .edu__row{display:grid !important;grid-template-columns:minmax(0,1fr) !important;column-gap:0 !important;row-gap:6px !important;align-items:start !important;padding:20px 0 !important;}
@@ -2698,7 +2704,7 @@
           <div>
             <h3 class="edu__name">Digital Transformation - Vision Egypt 2030</h3>
             <p class="edu__where">British International Institute</p>
-            <p class="edu__note">ICDL English and Human Development, 45 hours · IT, Windows, Internet and Microsoft Office, 20 hours · Human Development, 20 hours · General Conversation, 20 hours, with the course total score sheet.</p></div>
+            <p class="edu__note">The institute's ICDL, English and soft-skills certificates, completed under this initiative: ICDL English and Human Development, 45 hours · IT, Windows, Internet and Microsoft Office, 20 hours · Human Development, 20 hours · General Conversation, 20 hours, with the course total score sheet. July to August 2022.</p></div>
         <div class="edu__thumbs">
         <button class="edu__thumb" type="button" data-cert-full="img/li-42-brit-1-total-score-sheet-full.jpg" data-cert-title="Course total score sheet &middot; British International Institute &middot; Jul 2022" aria-label="Course total score sheet, British International Institute, July 2022, opens larger view">
             <img src="img/li-42-brit-1-total-score-sheet-thumb.jpg" alt="British International Institute course total score sheet, July 2022" width="420" height="297" loading="lazy" decoding="async">
