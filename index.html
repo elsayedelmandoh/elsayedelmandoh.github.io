@@ -547,6 +547,10 @@
 
   #projects .section__more{margin-top:14px;font-family:var(--font-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;}
   #projects .section__more a{color:var(--gold);}
+
+    /* Plate 03 header: the repositories link was squeezed into one grid column and clipped */
+    #projects .section__head > .section__more{grid-column:10 / -1;justify-self:end;white-space:nowrap}
+    @media (max-width:860px){#projects .section__head > .section__more{justify-self:start;white-space:normal}}
 </style>
   <meta name="google-site-verification" content="lFnjbUHuJgO2Vxfbvc7l2zbtALNX0jjyHzfO2mFVH-c" />
 </head>
