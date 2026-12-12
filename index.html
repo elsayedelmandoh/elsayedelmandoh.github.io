@@ -2010,7 +2010,7 @@
                 <p class="pp__meta">cs.CL · Computation and Language</p>
                 <p class="pp__meta">8 pages · 3 figures · 2 tables</p>
                 <p class="pp__authors">Mahmoud Alyosify, Mirna Imbabi, <b>Elsayed Elmandoua</b>, Eman Elkhamisi, Rahatara Ferdousi</p>
-                <p class="pp__note">The method tests what shortening actually saves: an entropy-gated logits processor cut 25.5–34.9% of tokens, but a proof and a decision-level audit show its output is always a prefix of the unmodified answer, so the saving is truncation. Its successor withholds a span only when an entailment model licenses it by the text already shown, and beats matched-length truncation on three model families.</p>
+                <p class="pp__note">The method tests what shortening actually saves: an entropy-gated logits processor cut 25.5–34.9% of tokens, but a proof and a decision-level audit show its output is always a prefix of the unmodified answer, so the saving is truncation. Its successor withholds a span only when an entailment model licenses it by the text already shown, and beats matched-length truncation on three model families, though reading 936 of those elisions on 670 public prompts shows that 59% harm the answer.</p>
                 <p class="pp__links"><a class="pp__link" href="Files/Paper02_Beyond_Truncation.pdf" target="_blank" rel="noopener">PDF ↗</a></p>
               </div>
               <div class="pp">
@@ -2020,7 +2020,7 @@
                 <p class="pp__meta">cs.CL · Computation and Language</p>
                 <p class="pp__meta">16 pages · 11 figures</p>
                 <p class="pp__authors">Mahmoud Alyosify, Mirna Imbabi, <b>Elsayed Elmandoua</b>, Eman Elkhamisi, Rahatara Ferdousi</p>
-                <p class="pp__note">The method is training-free verbosity control: an uncertainty-aware, length-dependent stop-token adjustment decides when generation could end, and a structural completeness check decides whether stopping there is safe, with no parameter changes and no auxiliary model. Across three open-source models and 330 questions it cut generated tokens by 47.6%.</p>
+                <p class="pp__note">The method is training-free verbosity control: an uncertainty-aware, length-dependent stop-token adjustment decides when generation could end, and a structural completeness check decides whether stopping there is safe, with no parameter changes and no auxiliary model. Across three open-source models and 330 questions it cut generated tokens by 47.6%, at an average quality score of 8.04/10 against 8.42/10 for the unmodified models and 6.46/10 for length-matched truncation.</p>
                 <p class="pp__links"><a class="pp__link" href="Files/Paper01_Say_Less_Mean_Better.pdf" target="_blank" rel="noopener">PDF ↗</a></p>
               </div>
               <div class="pp">
