@@ -1045,7 +1045,7 @@
         <p class="section__index">
           <span class="section__no">Plate 03: Projects</span>
         </p>
-        <h2 class="section__title display">Forty-seven featured; fifty-nine projects, <span class="mark">twenty-two live demos</span>.</h2>
+        <h2 class="section__title display">Forty-nine featured; sixty-one projects, <span class="mark">twenty-two live demos</span>.</h2>
         <p class="section__sub">Retrieval, speech and voice, reinforcement learning and applied ML. Each sheet carries its stack and its result, and where a project runs live the link to open it.</p>
         <p class="section__more"><a class="link" href="repos/">All 114 repositories on GitHub ↗</a></p>
       </header>
@@ -2066,6 +2066,58 @@
 <button class="spec__btn" type="button" data-cert-full="img/fig-friend-recommender-comparison.png" data-cert-title="Fig. 24 &middot; friend recommender &middot; model comparison" aria-label="Fig. 24, friend recommender, model comparison, opens larger view"><img class="spec__shot" src="img/fig-friend-recommender-comparison.png" alt="Bar chart comparing the models on precision, recall and F1" width="1400" height="467" loading="lazy" decoding="async"></button>
 <figcaption class="spec__cap"><span class="mono">precision, recall and F1, model by model</span></figcaption>
 </figure></div> </article>
+        <article class="card projrow projrow--fig" data-reveal>
+          <div class="card__meta">
+            <span class="card__no"><span class="card__no">03.48</span></span>
+            <span class="card__kind">Intent classification</span>
+            <span class="card__kind">Aug 2023</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Medical intent chatbot</h3>
+            <p class="card__sub">A sentence in, one of nineteen intents out, a reply from that intent&#x27;s own list</p>
+            <p class="card__desc">A small medical Q&amp;A bot built for the Innovating AI Solutions hackathon that lablab MENA ran in August 2023. The sentence becomes a bag of words over 100 stemmed words, a three-layer network of 100 &rarr; 8 &rarr; 8 &rarr; 19 picks the intent, and the reply comes from that intent&#x27;s list. Nineteen tags, three conversational and sixteen medical, built from 29 training pairs; if the winning score is below 0.75 the bot answers &quot;I do not understand&hellip;&quot; rather than guessing. <strong>Closed domain, and the README says so</strong>: each medical tag has exactly one training sentence and the network has 8 hidden units, so it demonstrates the intent-classification pattern rather than being a medical model. The replies are fixed text, not medical advice. It runs in the terminal or as a page in the browser.</p>
+            <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python &middot; PyTorch &middot; NLTK &middot; Streamlit</b></div>
+            <div class="card__stack"><span>Model</span><span class="lead-dots"></span><b>100 &rarr; 8 &rarr; 8 &rarr; 19 &middot; bag of words &middot; 8 hidden units</b></div>
+            <div class="card__stack"><span>Gate</span><span class="lead-dots"></span><b>below 0.75 answers &quot;I do not understand&hellip;&quot;</b></div>
+            <div class="card__stack"><span>Built for</span><span class="lead-dots"></span><b>lablab MENA &middot; Innovating AI Solutions hackathon &middot; Aug 2023</b></div>
+            <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/medical-intent-chatbot" target="_blank" rel="noopener">GitHub <span>&#8599;</span></a><a class="link" href="https://huggingface.co/spaces/elsayedelmandoh/medical-intent-chatbot" target="_blank" rel="noopener">Live demo <span>&#8599;</span></a></div>
+          </div>
+          <div class="projrow__fig">
+            <figure class="film__thumb" data-reveal>
+              <button class="video__thumb projrow__video" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/5RLOEWKZHGw?autoplay=1&amp;rel=0" data-video-title="Medical intent chatbot — a 27-second demo" aria-label="Play: the medical intent chatbot answering in its page">
+                <img src="https://i.ytimg.com/vi/5RLOEWKZHGw/maxresdefault.jpg" alt="The bot&#x27;s page taking a question about treatment and answering it" width="1280" height="720" loading="lazy" decoding="async">
+              </button>
+              <figcaption class="video__cap">A real run &middot; 0:27</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <article class="card projrow projrow--fig" data-reveal>
+          <div class="card__meta">
+            <span class="card__no"><span class="card__no">03.49</span></span>
+            <span class="card__kind">Abstractive summarization</span>
+            <span class="card__kind">2023</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Arabic summarization with mT5</h3>
+            <p class="card__sub">An Arabic paragraph summarized from the command line, on one CPU thread</p>
+            <p class="card__desc">Built for the Artificial Intelligence Competition, the AI track of the International Competition of Military Technical College. A paragraph goes in and a summary comes out of eslamxm/mt5-base-arabic, pinned to a revision and run with the competition notebook&#x27;s decoding settings: four beams, a hundred-token summary, early stopping. Linear layers are quantized to int8 so generation runs on one CPU thread with no GPU and no API key, which is also why the output can differ from the notebook. Measured on all 154 validation pairs: <strong>ROUGE-1 F1 0.1033, ROUGE-2 0.0220, ROUGE-L 0.0822</strong>, empty predictions counted as zero rather than dropped. The model can omit or invent details, and the recording below shows exactly that: it adds a detail that is not in the input.</p>
+            <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python &middot; transformers &middot; mT5-base-arabic &middot; int8 quantization</b></div>
+            <div class="card__stack"><span>Decoding</span><span class="lead-dots"></span><b>4 beams &middot; 100-token summary &middot; early stopping</b></div>
+            <div class="card__stack"><span>Validation</span><span class="lead-dots"></span><b>154 pairs &middot; ROUGE-1 F1 0.1033 &middot; ROUGE-L 0.0822</b></div>
+            <div class="card__stack"><span>Size</span><span class="lead-dots"></span><b>2.3 GB weights &middot; CPU only &middot; no API key</b></div>
+            <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/arabic-summarization-mt5" target="_blank" rel="noopener">GitHub <span>&#8599;</span></a></div>
+          </div>
+          <div class="projrow__fig">
+            <figure class="film__thumb" data-reveal>
+              <button class="video__thumb projrow__video" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/mLFL4D4SiIw?autoplay=1&amp;rel=0" data-video-title="Arabic summarization demo — fine-tuned mT5, run from the command line" aria-label="Play: the Arabic summarization command running on the CPU">
+                <img src="https://i.ytimg.com/vi/mLFL4D4SiIw/maxresdefault.jpg" alt="A terminal: the summarize.py command with an Arabic paragraph as its argument" width="1280" height="720" loading="lazy" decoding="async">
+              </button>
+              <figcaption class="video__cap">The command on the CPU &middot; 0:25</figcaption>
+            </figure>
+          </div>
+        </article>
+
 
 
         
