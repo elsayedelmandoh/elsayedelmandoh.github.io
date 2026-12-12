@@ -23,6 +23,11 @@ Safety rules enforced here:
   - a row whose English answer is still blank (a pending row from the TRAFFIC pull) is
     skipped and reported, never published as an empty answer
   - everything outside the answers array is asserted byte-identical after the write
+
+The optional "Phrases" column holds extra match phrasings for a row, comma-separated.
+When it is filled, those phrasings (plus the Question text) are the row's phrases. When
+it is empty, a new row falls back to the Question cell and an existing entry keeps the
+phrases it already has, so an untouched tab never re-routes a single answer.
 """
 
 import argparse
@@ -87,6 +92,7 @@ def load_tab(path):
         "en": col("answer (english)", "english"),
         "ar": col("answer (arabic)", "arabic"),
         "source": col("source"),
+        "phrases": col("phrases", "match phrases"),
     }
     for k in ("question", "en"):
         if ci[k] is None:
@@ -104,6 +110,7 @@ def load_tab(path):
             "en": get("en"),
             "ar": get("ar"),
             "source": get("source"),
+            "phrases": get("phrases"),
         })
     if not out:
         fail("the tab has no data rows")
@@ -144,6 +151,19 @@ def answers_span(text):
                     return i, j + 1
         j += 1
     fail("could not find the end of the answers array")
+
+
+def split_phrases(cell):
+    """Split a Phrases cell into phrasings. Commas, semicolons and newlines separate them."""
+    return [p.strip() for p in re.split(r"[,;\n]", str(cell or "")) if p.strip()]
+
+
+def row_phrases(row):
+    """The phrases a tab row should end up with: the Question text, plus any in Phrases."""
+    q = row["question"]
+    out = {q.lower(), norm(q)}
+    out.update(split_phrases(row.get("phrases", "")))
+    return sorted(p for p in out if p)
 
 
 def slug(text):
@@ -233,7 +253,7 @@ def build(tab, prof):
                 new_id, n = "%s-%d" % (base, n), n + 1
             entry = {
                 "id": new_id,
-                "phrases": sorted({row["question"].lower(), norm(row["question"])}),
+                "phrases": row_phrases(row),
                 "plates": plates_from_source(row["source"]),
                 "en": row["en"],
                 "ar": row["ar"],
@@ -246,7 +266,14 @@ def build(tab, prof):
             entry = dict(old)
             entry["en"] = row["en"]
             entry["ar"] = row["ar"]
-            if norm(old.get("en")) != row["en"] or norm(old.get("ar")) != row["ar"]:
+            # A filled Phrases cell is authoritative for that row. An empty one leaves the
+            # entry's phrases exactly as they are, so the existing corpus never re-routes.
+            if split_phrases(row.get("phrases", "")):
+                want = row_phrases(row)
+                if want != sorted(old.get("phrases") or []):
+                    entry["phrases"] = want
+            if (norm(old.get("en")) != row["en"] or norm(old.get("ar")) != row["ar"]
+                    or entry.get("phrases") != old.get("phrases")):
                 changed.append((old, entry))
             if match[r] != r:
                 reordered.append((old.get("id"), match[r], r))
@@ -279,6 +306,20 @@ def print_diff(tab, file_count, added, changed, reordered, same_order, pending):
         if norm(old.get("ar")) != norm(new.get("ar")):
             print("  ar: %s" % norm(old.get("ar"))[:160])
             print("   -> %s" % norm(new.get("ar"))[:160])
+        if old.get("phrases") != new.get("phrases"):
+            was, now = set(old.get("phrases") or []), set(new.get("phrases") or [])
+            print("  phrases: %d -> %d" % (len(was), len(now)))
+            for p in sorted(now - was):
+                print("    + %r" % p)
+            for p in sorted(was - now):
+                print("    - %r" % p)
+    singles = [(e["id"], p) for e in added + [n for _, n in changed]
+               for p in e.get("phrases", []) if len(p.split()) == 1]
+    if singles:
+        print("\nnote: %d single-word phrase(s) on the rows above. A one-word phrase can match a"
+              " question it was not meant for; prefer two words or more:" % len(singles))
+        for ident, p in singles[:20]:
+            print("  %-14s %r" % (ident, p))
     if not added and not changed and same_order:
         print("\nNo changes. The tab and the file already agree on every answer.")
 
