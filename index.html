@@ -281,6 +281,11 @@
   #awards .edu--certs .edu__row > .edu__meta{grid-column:1 !important;grid-row:1 !important;display:flex !important;flex-wrap:wrap !important;align-items:center !important;gap:10px !important;}
   #awards .edu--certs .edu__row > div:not(.edu__meta){grid-column:1 !important;grid-row:2 !important;min-width:0 !important;}
   #awards .edu--certs .edu__row > .edu__fig{grid-column:2 !important;grid-row:1 / span 2 !important;align-self:start !important;min-width:0 !important;}
+  /* a video thumb in the awards figure column fills it, caption under it */
+  #awards .edu__fig .film__thumb{display:grid !important;grid-template-columns:minmax(0,1fr) !important;gap:8px !important;align-items:start !important;margin:0 !important;min-width:0 !important;}
+  #awards .edu__fig .film__thumb .edu__thumb{width:100% !important;max-width:none !important;padding:0 !important;min-width:0 !important;}
+  #awards .edu__fig .film__thumb img{width:100% !important;max-width:100% !important;height:auto !important;display:block !important;}
+  #awards .edu__fig .film__thumb figcaption{margin:0 !important;max-width:none !important;}
 
   /* ---- skills ---- */
 
@@ -313,12 +318,6 @@
 
   /* the dialog plays a local clip as well as a YouTube embed */
   .certview__video video{display:block;width:100%;height:auto;max-height:76vh;background:#000;}
-
-  /* the awards card carries a video thumb in its figure column */
-  #awards .edu__fig .film__thumb{display:grid !important;grid-template-columns:minmax(0,1fr) !important;gap:8px !important;align-items:start !important;}
-  #awards .edu__fig .film__thumb .edu__thumb{width:100% !important;max-width:none !important;padding:0 !important;}
-  #awards .edu__fig .film__thumb img{width:100% !important;height:auto !important;display:block !important;}
-  #awards .edu__fig .film__thumb figcaption{margin:0 !important;}
     #volunteering .edu__row,#awards .edu--certs .edu__row{grid-template-columns:1fr !important;row-gap:10px !important;}
     #volunteering .edu__row > .edu__grade,
     #awards .edu--certs .edu__row > .edu__meta,
