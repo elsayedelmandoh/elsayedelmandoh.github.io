@@ -303,6 +303,9 @@
     #certificates .edu--certs .edu__row > .edu__thumb{grid-column:1 !important;grid-row:auto !important;max-width:100% !important;}
     #awards .edu--certs .edu__row > .edu__fig{grid-column:1 !important;grid-row:auto !important;}
     #projects .card.projrow > .projrow__slot{display:none !important;}
+    /* phone: a card that carries a figure keeps it, full width beneath the text,
+       instead of being forced into the desktop's second column */
+    #projects .card.projrow > .projrow__fig{grid-column:1 !important;grid-row:auto !important;max-width:100% !important;margin-top:12px !important;}
     #volunteering .edu__row,#awards .edu--certs .edu__row{grid-template-columns:1fr !important;row-gap:10px !important;}
     #volunteering .edu__row > .edu__grade,
     #awards .edu--certs .edu__row > .edu__meta,
