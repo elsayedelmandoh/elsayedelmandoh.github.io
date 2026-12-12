@@ -306,6 +306,10 @@
     /* phone: a card that carries a figure keeps it, full width beneath the text,
        instead of being forced into the desktop's second column */
     #projects .card.projrow > .projrow__fig{grid-column:1 !important;grid-row:auto !important;max-width:100% !important;margin-top:12px !important;}
+    /* phone: a video thumb and its caption stack, so the caption is not squeezed
+       into the gap beside a full-width poster and pushed past the right edge */
+    #projects .projrow__fig .film__thumb{display:grid !important;grid-template-columns:minmax(0,1fr) !important;gap:8px !important;align-items:start !important;}
+    #projects .projrow__fig .film__thumb figcaption{margin:0 !important;}
     #volunteering .edu__row,#awards .edu--certs .edu__row{grid-template-columns:1fr !important;row-gap:10px !important;}
     #volunteering .edu__row > .edu__grade,
     #awards .edu--certs .edu__row > .edu__meta,
@@ -1501,7 +1505,7 @@
 <figcaption class="spec__cap"><span class="mono">the transcript and its translation</span></figcaption>
 </figure></div></article>
 
-        <article class="card projrow" data-reveal>
+        <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
             <span class="card__no">03.17</span>
             <span class="card__kind">Document AI</span>
@@ -1509,12 +1513,16 @@
           </div>
           <div class="card__body">
             <h3 class="card__title">National ID Recognition</h3>
-            <p class="card__sub">An Egyptian ID card read from a photo</p>
-            <p class="card__desc">A Streamlit app that reads an Egyptian national ID card from a photo and extracts its fields.</p>
+            <p class="card__sub">A student card read from a photo</p>
+            <p class="card__desc">A Streamlit app that reads a student card from a photo and pulls out four fields: the name, the university, the faculty and the card code.</p>
             <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python · Streamlit · OCR &middot; computer vision</b></div>
             <div class="card__foot"><span class="livewith"><a class="link" href="https://elsayedelmandoh-national-id-card-recognition.hf.space" target="_blank" rel="noopener">Live demo <span>↗</span></a><span class="card__kind demofl">paused</span></span><a class="link" href="https://github.com/elsayedelmandoh/recognition-id-eru" target="_blank" rel="noopener">GitHub <span>↗</span></a></div>
           </div>
-                  <div class="projrow__slot" aria-hidden="true"></div>
+                  <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
+<div class="spec__head"><span class="mono spec__fig">Fig. 25</span><span class="mono">ID card reader</span></div>
+<button class="spec__btn" type="button" data-cert-full="img/fig-id-card-reader.png" data-cert-title="Fig. 25 &middot; ID card reader &middot; a sample card read" aria-label="Fig. 25, ID card reader, a sample card read, opens larger view"><img class="spec__shot" src="img/fig-id-card-reader.png" alt="The app after reading a sample ID card: the uploaded card above and the extracted name, university, faculty and code in a table below" width="1174" height="1214" loading="lazy" decoding="async"></button>
+<figcaption class="spec__cap"><span class="mono">a sample card &middot; four fields out</span></figcaption>
+</figure></div>
         </article>
 
         <article class="card projrow" data-reveal>
