@@ -568,6 +568,8 @@ html.is-prologue body { background-image: none; }
 }
 .hero__title > span { display: block; }
 .hero__blurb { max-width: 34em; margin-bottom: var(--s4); }
+.hero__blurb--role { margin-bottom: 2px; }
+.hero__blurb--degree { color: var(--ink-2); margin-bottom: var(--s3); }
 .hero__blurb strong { color: var(--ink); font-weight: 600; }
 .hero__meta { margin-bottom: var(--s6); }
 .hero__actions { display: flex; flex-wrap: wrap; gap: var(--s3); }
