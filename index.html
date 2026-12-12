@@ -297,6 +297,11 @@
 
   #projects [data-reveal],#education [data-reveal],#work [data-reveal],#certificates [data-reveal]{opacity:1 !important;transform:none !important;}
 
+  /* a card's video thumb stacks its caption under the poster at every width, so a
+     longer caption cannot ride out past the column edge and make the page scroll */
+  #projects .projrow__fig .film__thumb{display:grid !important;grid-template-columns:minmax(0,1fr) !important;gap:8px !important;align-items:start !important;}
+  #projects .projrow__fig .film__thumb figcaption{margin:0 !important;}
+  #projects .projrow__fig .film__thumb .video__cap{float:none !important;width:auto !important;max-width:100% !important;display:block !important;text-align:left !important;overflow-wrap:anywhere !important;}
   @media(max-width:860px){
     #projects .card.projrow,#projects .card.projrow--fig,.demorow,
     #certificates .edu--certs .edu__row,#education .edu__row,#work .tl-item{grid-template-columns:1fr !important;row-gap:10px !important;}
