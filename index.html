@@ -264,11 +264,11 @@
   #certificates .edu--certs .edu__row > .edu__thumb{grid-column:2 !important;grid-row:1 / span 2 !important;align-self:start !important;width:100% !important;max-width:340px !important;display:block !important;margin:0 !important;padding:0 !important;}
   #certificates .edu--certs .edu__row > .edu__thumb img{width:100% !important;height:auto !important;display:block !important;}
   #certificates .edu--certs .edu__row .edu__year{margin:0 !important;}
-  #certificates .edu--certs .edu__row > .edu__thumbs{grid-column:2 !important;grid-row:1 / span 2 !important;align-self:start !important;width:100% !important;max-width:340px !important;display:grid !important;grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:8px !important;margin:0 !important;}
+  #certificates .edu--certs .edu__row > div.edu__thumbs[class]{grid-column:2 !important;grid-row:1 / span 2 !important;align-self:start !important;width:100% !important;max-width:340px !important;display:grid !important;grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:8px !important;margin:0 !important;}
   #certificates .edu--certs .edu__row > .edu__thumbs .edu__thumb{width:100% !important;max-width:none !important;height:auto !important;padding:0 !important;margin:0 !important;display:block !important;}
   #certificates .edu--certs .edu__row > .edu__thumbs .edu__thumb img{width:100% !important;height:auto !important;display:block !important;}
   @media (max-width:860px){
-    #certificates .edu--certs .edu__row > .edu__thumbs{grid-column:1 !important;grid-row:auto !important;max-width:100% !important;grid-template-columns:repeat(3,minmax(0,1fr)) !important;}
+    #certificates .edu--certs .edu__row > div.edu__thumbs[class]{grid-column:1 !important;grid-row:auto !important;max-width:100% !important;grid-template-columns:repeat(3,minmax(0,1fr)) !important;}
   }
 
   /* ---- education ---- */
