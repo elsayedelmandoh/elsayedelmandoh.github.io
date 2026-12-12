@@ -2010,6 +2010,7 @@
                 <p class="pp__meta">cs.CL · Computation and Language</p>
                 <p class="pp__meta">8 pages · 3 figures · 2 tables</p>
                 <p class="pp__authors">Mahmoud Alyosify, Mirna Imbabi, <b>Elsayed Elmandoua</b>, Eman Elkhamisi, Rahatara Ferdousi</p>
+                <p class="pp__note">The method measures what shortening actually saves: an entropy-gated logits processor removed 25.5–34.9% of tokens on MT-Bench development questions, and a proof and a decision-level audit showed its output is always a prefix of the unmodified answer, so the saving is truncation. It then withholds a sentence-level span only when a natural-language inference model judges it entailed by the text already shown; that beats matched-length truncation on three model families, though reading 936 of those elisions on 670 prompts found 59% harm the answer.</p>
                 <p class="pp__links"><a class="pp__link" href="Files/Paper02_Beyond_Truncation.pdf" target="_blank" rel="noopener">PDF ↗</a></p>
               </div>
               <div class="pp">
@@ -2019,6 +2020,7 @@
                 <p class="pp__meta">cs.CL · Computation and Language</p>
                 <p class="pp__meta">16 pages · 11 figures</p>
                 <p class="pp__authors">Mahmoud Alyosify, Mirna Imbabi, <b>Elsayed Elmandoua</b>, Eman Elkhamisi, Rahatara Ferdousi</p>
+                <p class="pp__note">The method is training-free verbosity control that separates two decisions: an uncertainty-aware, length-dependent stop-token adjustment decides when generation could end, and a structural completeness check decides whether stopping there is safe, with no change to the model's parameters and no auxiliary model. Across three open-source models and 330 questions it cut generated tokens by 47.6%, at 8.04/10 answer quality against 8.42 for the unmodified models and 6.46 for matched-length truncation.</p>
                 <p class="pp__links"><a class="pp__link" href="Files/Paper01_Say_Less_Mean_Better.pdf" target="_blank" rel="noopener">PDF ↗</a></p>
               </div>
               <div class="pp">
@@ -2027,6 +2029,7 @@
                 <p class="pp__meta">16 Jul 2026</p>
                 <p class="pp__meta">10 pages</p>
                 <p class="pp__authors">Mahmoud Alyosify, Eman R. Ahmed, <b>Elsayed Elmandoua</b>, Mirna Imbabi, Rahatara Ferdousi</p>
+                <p class="pp__note">Written for LUHME 2026, the language-understanding workshop at EMNLP 2026, the method is training-free decoding: length-aware end-of-sequence encouragement, plus lexical and semantic redundancy penalties modulated by model uncertainty, with no retraining. On the primary model it cut lexical repetition 11% while holding semantic content (BERTScore-F1 0.982).</p>
                 <p class="pp__links"><a class="pp__link" href="Files/Paper00_LUHME_2026.pdf" target="_blank" rel="noopener">PDF ↗</a></p>
               </div>
             </div>
