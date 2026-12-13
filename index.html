@@ -915,7 +915,7 @@
         <p class="section__index">
           <span class="section__no">Plate 03: Projects</span>
         </p>
-        <h2 class="section__title display">Forty-nine featured; sixty-four projects, <span class="mark">twenty-two live demos</span>.</h2>
+        <h2 class="section__title display">Fifty-two featured; sixty-four projects, <span class="mark">twenty-two live demos</span>.</h2>
         <p class="section__sub">Retrieval, speech and voice, reinforcement learning and applied ML. Each sheet carries its stack and its result, and where a project runs live the link to open it.</p>
         <p class="section__more"><a class="link" href="repos/">All 117 repositories on GitHub ↗</a></p>
       </header>
@@ -2043,6 +2043,60 @@
               </button>
               <figcaption class="video__cap">The command on the CPU &middot; 0:25</figcaption>
             </figure>
+          </div>
+        </article>
+
+        <article class="card projrow projrow--fig" data-reveal>
+          <div class="card__meta">
+            <span class="card__no"><span class="card__no">03.50</span></span>
+            <span class="card__kind">Halal screening</span>
+            <span class="card__kind">Dec 2026</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">OpenHalal</h3>
+            <p class="card__sub">Explainable halal screening of an ingredient list, in 9 languages</p>
+            <p class="card__desc">A fork of sTUNTOW/OpenHalal. Give it an ingredient list or a barcode and it finds pork, alcohol and doubtful additives, says why word by word, and never calls a product halal unless the pack carries a halal certification. Every rule is one line of <code>rules.json</code>, and the Python and JavaScript engines read the same rules and pass the same test cases. Version 0.2 was checked against about 220,000 Open Food Facts products, and on 40 randomly drawn products classified haram, all 40 were correct. My contribution: an Arabic negation exception, so &ldquo;contains no pork&rdquo; and &ldquo;alcohol-free&rdquo; stop reading as alarms, accepted by the maintainer on 13 December 2026.</p>
+            <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python &middot; JavaScript &middot; JSON rules &middot; pytest</b></div>
+            <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/openhalal" rel="noopener" target="_blank">Code <span>&#8599;</span></a><a class="link" href="https://stuntow.github.io/openhalal/" rel="noopener" target="_blank">Live demo <span>&#8599;</span></a></div>
+          </div>
+          <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
+            <div class="spec__head">
+              <span class="mono spec__fig">Fig. 47</span>
+              <span class="mono">halal screening — the demo</span>
+            </div>
+            <button class="spec__btn" type="button" data-cert-full="img/fig-0350-openhalal-demo.png" data-cert-title="Fig. 47 &middot; OpenHalal &middot; a French ingredient list screened" aria-label="Fig. 47, OpenHalal, a French ingredient list with pork gelatin flagged haram and rum flavouring doubtful, each with its reason, opens larger view"><img class="spec__shot" src="img/fig-0350-openhalal-demo.png" alt="The OpenHalal demo page: a French ingredient list where pork gelatin is flagged haram and rum flavouring doubtful, each with its reason" width="771" height="564" loading="lazy" decoding="async"></button>
+            <figcaption class="spec__cap">
+              <span class="mono">the project&rsquo;s own demo page</span>
+              <span class="mono">pork gelatin haram, rum flavouring doubtful</span>
+            </figcaption>
+          </figure></div>
+        </article>
+        <article class="card projrow" data-reveal>
+          <div class="card__meta">
+            <span class="card__no"><span class="card__no">03.51</span></span>
+            <span class="card__kind">Arabic numbers</span>
+            <span class="card__kind">Dec 2026</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">shamy-arqam</h3>
+            <p class="card__sub">Digits and numbers in any script, and numbers written out in Egyptian Arabic</p>
+            <p class="card__desc">A fork of omarelshamy25x/shamy-arqam. Text mixes digit systems constantly, so the library converts between all 77 decimal digit blocks Unicode has, detects which system a string is in, parses and formats with each locale&rsquo;s separators, and writes a number out in Arabic words: 1234 becomes <bdi>ألف وميتين وأربعة وتلاتين</bdi>. Pure Python, no dependencies, no network, 74 test functions. My contribution: <code>find_digits()</code>, which returns every digit in a string in order with its index, the system it belongs to and its value, with <code>digit_style()</code> rewritten on top of it; merged upstream on 13 December 2026.</p>
+            <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python &middot; Unicode &middot; pytest</b></div>
+            <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/shamy-arqam" rel="noopener" target="_blank">Code <span>&#8599;</span></a></div>
+          </div>
+        </article>
+        <article class="card projrow" data-reveal>
+          <div class="card__meta">
+            <span class="card__no"><span class="card__no">03.52</span></span>
+            <span class="card__kind">Arabic NLP</span>
+            <span class="card__kind">Dec 2026</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">shamy-arabic-nlp</h3>
+            <p class="card__sub">Normalisation, Arabizi conversion and a dialect classifier, in pure Python</p>
+            <p class="card__desc">A fork of omarelshamy25x/shamy-arabic-nlp. Normalisation strips diacritics, unifies the alef and turns Arabic-Indic digits into ASCII; Arabizi, the Latin chat Arabic people actually type, converts to Arabic script (&ldquo;ezayak ya 7abibi&rdquo; to <bdi>ازيك يا حبيبي</bdi>); and a trainable baseline classifier labels the dialect, EGY for Egyptian. No dependencies, no models to download, 186 test functions. My contribution: two lexicon pull requests merged upstream on 13 December 2026, spelling everyday Egyptian words instead of transliterating them letter by letter.</p>
+            <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python &middot; Arabizi &middot; dialect classification &middot; pytest</b></div>
+            <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/shamy-arabic-nlp" rel="noopener" target="_blank">Code <span>&#8599;</span></a></div>
           </div>
         </article>
 
