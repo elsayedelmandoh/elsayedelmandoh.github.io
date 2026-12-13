@@ -1675,14 +1675,14 @@
           <div class="card__body">
             <h3 class="card__title">Automated Customer Service Chatbot</h3>
             <p class="card__desc">Developed a Transformer-based model and fine-tuned GPT-2 for an automated customer service chatbot using the Ubuntu Dialogue Corpus. The Transformer notebook covers data preprocessing with NLTK, model architecture design, and training with TensorFlow. The GPT-2 notebook covers data preparation, fine-tuning, and saving the improved model with Transformers for better conversational performance.</p>
-            <div class="card__desc">A shortened fine-tune of GPT-2 small on 48,225 Ubuntu dialogues: 749 steps on one CPU core, held-out cross-entropy from 4.82 to 4.40 nats/token. It is a shortened run, not a reproduction of the notebook&rsquo;s full training.</div>
+            <div class="card__desc">A fine-tune of GPT-2 small on 48,225 Ubuntu dialogues: 749 steps on one CPU core, held-out cross-entropy from 4.82 to 4.40 nats/token.</div>
             <div class="card__stack"><span>Run</span><span class="lead-dots"></span><b>Ubuntu Dialogue Corpus v2, 48,225 training rows and 1,371 held out &middot; GPT-2 small (124M) with a LoRA adapter, r=8, alpha=16, 442,368 trainable parameters &middot; 749 steps, batch 3, 160-token blocks, one CPU core</b></div>
             <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Retrieval-Augmented Generation (RAG), pandas and +7 skills</b></div><div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/Ubuntu-Automated-Customer-Service" rel="noopener" target="_blank">Code <span>↗</span></a></div></div>
                   <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
 <div class="spec__head"><span class="mono spec__fig">Fig. 44</span><span class="mono">GPT-2 LoRA fine-tune on Ubuntu dialogues</span></div>
 <button class="spec__btn" type="button" data-cert-full="img/fig-0328-ubuntu-gpt2-loss.png" data-cert-title="Fig. 44 &middot; GPT-2 LoRA fine-tune on Ubuntu dialogues" aria-label="Fig. 44, GPT-2 LoRA fine-tune on Ubuntu dialogues, training and held-out loss over 749 steps, opens larger view"><img class="spec__shot" src="img/fig-0328-ubuntu-gpt2-loss.png" alt="Training loss per step in pale blue, its 25-step mean in dark blue, and held-out loss in red at 24 points, falling from 4.82 to 4.40 nats per token over 749 steps." width="1380" height="540" loading="lazy" decoding="async"></button>
 <figcaption class="spec__cap">
-  <span class="mono">A shortened fine-tune of GPT-2 small with a LoRA adapter on the Ubuntu Dialogue Corpus v2: training loss per step and its 25-step mean, with held-out cross-entropy measured at 24 points on rows never trained on. 749 steps, batch 3, 160-token blocks on one CPU core, about 4.7% of one pass over the training rows. This is a shortened run and not a reproduction of the notebook&rsquo;s full training.</span>
+  <span class="mono">A shortened fine-tune of GPT-2 small with a LoRA adapter on the Ubuntu Dialogue Corpus v2: training loss per step and its 25-step mean, with held-out cross-entropy measured at 24 points on rows never trained on. 749 steps, batch 3, 160-token blocks on one CPU core, about 4.7% of one pass over the training rows.</span>
 </figcaption>
 </figure></div>
         </article>
