@@ -915,7 +915,7 @@
         <p class="section__index">
           <span class="section__no">Plate 03: Projects</span>
         </p>
-        <h2 class="section__title display">Fifty-two featured; sixty-four projects, <span class="mark">twenty-two live demos</span>.</h2>
+        <h2 class="section__title display">Fifty-six featured; sixty-four projects, <span class="mark">twenty-two live demos</span>.</h2>
         <p class="section__sub">Retrieval, speech and voice, reinforcement learning and applied ML. Each sheet carries its stack and its result, and where a project runs live the link to open it.</p>
         <p class="section__more"><a class="link" href="repos/">All 117 repositories on GitHub ↗</a></p>
       </header>
@@ -2097,6 +2097,74 @@
             <p class="card__desc">A fork of omarelshamy25x/shamy-arabic-nlp. Normalisation strips diacritics, unifies the alef and turns Arabic-Indic digits into ASCII; Arabizi, the Latin chat Arabic people actually type, converts to Arabic script (&ldquo;ezayak ya 7abibi&rdquo; to <bdi>ازيك يا حبيبي</bdi>); and a trainable baseline classifier labels the dialect, EGY for Egyptian. No dependencies, no models to download, 186 test functions. My contribution: two lexicon pull requests merged upstream on 13 December 2026, spelling everyday Egyptian words instead of transliterating them letter by letter.</p>
             <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python &middot; Arabizi &middot; dialect classification &middot; pytest</b></div>
             <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/shamy-arabic-nlp" rel="noopener" target="_blank">Code <span>&#8599;</span></a></div>
+          </div>
+        </article>
+
+        <article class="card projrow" data-reveal>
+          <div class="card__meta">
+            <span class="card__no"><span class="card__no">03.53</span></span>
+            <span class="card__kind">RAG in production</span>
+            <span class="card__kind">Feb 2026</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Operational GenAI: from pilot to production</h3>
+            <p class="card__sub">Six notebooks that build a RAG pipeline up, then the package they feed</p>
+            <p class="card__desc">A research trail rather than an app. The notebooks go in order: setup, understanding the RAG components, guardrails, prompt engineering, context engineering, and automated testing with Ragas, which is where they stop. <code>src/</code> holds the config and utils package they feed, and <code>docs/</code> carries the reference material. As it stands today there is no single entry point and no requirements file at the root, <code>app.py</code> is empty and the <code>prod-rag</code> submodule points at files that are not stored here, so this is the research and the package, not a running pipeline.</p>
+            <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>LangChain &middot; Ragas &middot; Jupyter &middot; Python package</b></div>
+            <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/rag-in-production-from-prototype-to-deployment" rel="noopener" target="_blank">Code <span>&#8599;</span></a></div>
+          </div>
+        </article>
+        <article class="card projrow" data-reveal>
+          <div class="card__meta">
+            <span class="card__no"><span class="card__no">03.54</span></span>
+            <span class="card__kind">E-commerce &middot; classifiers</span>
+            <span class="card__kind">Jun 2023</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Brazilian e-commerce: will this order end satisfied?</h3>
+            <p class="card__sub">Five classifiers compared on the order&rsquo;s own numbers</p>
+            <p class="card__desc">Whether a Brazilian marketplace order ends with a satisfied customer, predicted from the order&rsquo;s own figures. Five classifiers trained and compared on the same split: <strong>KNN 76.61%, GaussianNB 76.12%, Random Forest 68.34%, Decision Tree 68.0%, SGD 66.43%</strong>. The saved winner is <code>Models/KNN_2_june_3.pkl</code>, and <code>app/app.py</code> is a Streamlit app that loads it and predicts from three inputs: price, freight value and payment value.</p>
+            <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>scikit-learn &middot; Streamlit &middot; pandas</b></div>
+            <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/Brazilian_E-Commerce" rel="noopener" target="_blank">Code <span>&#8599;</span></a></div>
+          </div>
+        </article>
+        <article class="card projrow projrow--fig" data-reveal>
+          <div class="card__meta">
+            <span class="card__no"><span class="card__no">03.55</span></span>
+            <span class="card__kind">Cyber security</span>
+            <span class="card__kind">Jun 2024</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Denial-of-service detection with PyCaret</h3>
+            <p class="card__sub">Model selection automated, the traffic dataset encrypted with Fernet</p>
+            <p class="card__desc">Detecting and classifying denial-of-service attacks from network-traffic features, with PyCaret running model selection, creation, tuning and evaluation, and the dataset encrypted and decrypted with Fernet so the sensitive traffic data is not held in the clear. The notebook, the two saved models (a Random Forest and a Decision Tree) and their confusion matrices and feature-importance charts are all in the repository.</p>
+            <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>PyCaret &middot; scikit-learn &middot; Fernet &middot; Jupyter</b></div>
+            <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/Detection-of-Denial-of-Service" rel="noopener" target="_blank">Code <span>&#8599;</span></a></div>
+          </div>
+          <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
+            <div class="spec__head">
+              <span class="mono spec__fig">Fig. 48</span>
+              <span class="mono">DoS detection &mdash; confusion matrix</span>
+            </div>
+            <button class="spec__btn" type="button" data-cert-full="img/fig-0355-dos-rf-cm.png" data-cert-title="Fig. 48 &middot; DoS detection &middot; the saved Random Forest model&rsquo;s confusion matrix" aria-label="Fig. 48, denial-of-service detection, the saved Random Forest model's confusion matrix, opens larger view"><img class="spec__shot" src="img/fig-0355-dos-rf-cm.png" alt="The confusion matrix of the saved Random Forest model for denial-of-service detection" width="784" height="534" loading="lazy" decoding="async"></button>
+            <figcaption class="spec__cap">
+              <span class="mono">the saved Random Forest model</span>
+              <span class="mono">confusion matrix, from the repo</span>
+            </figcaption>
+          </figure></div>
+        </article>
+        <article class="card projrow" data-reveal>
+          <div class="card__meta">
+            <span class="card__no"><span class="card__no">03.56</span></span>
+            <span class="card__kind">Tkinter game</span>
+            <span class="card__kind">May 2023</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Card Match</h3>
+            <p class="card__sub">A working card game, hand against the deck</p>
+            <p class="card__desc">A card game in Python&rsquo;s Tkinter: swap cards between your hand and the main deck to make matching sets, with the board redrawing on every turn. One script and the standard library, nothing else to install. Small, and it runs.</p>
+            <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python &middot; Tkinter</b></div>
+            <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/CARD_MATCH_CHALLENGE" rel="noopener" target="_blank">Code <span>&#8599;</span></a></div>
           </div>
         </article>
 
