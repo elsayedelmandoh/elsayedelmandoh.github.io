@@ -2339,6 +2339,20 @@
 </figcaption>
 </figure></div>
         </article>
+        <article class="card projrow" data-reveal>
+          <div class="card__meta">
+            <span class="card__no"><span class="card__no">03.59</span></span>
+            <span class="card__kind">Computer vision</span>
+            <span class="card__kind">2026</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">smart-farming</h3>
+            <p class="card__sub">Zero pesticides, built and measured, and not trusted with a laser yet</p>
+            <p class="card__desc">The computer-vision half of the 2023 ADC entry, rebuilt as software that runs. Saliency proposals decide where the classifier is allowed to look; a frozen ImageNet ResNet-18 embedding with a logistic-regression head sorts what it finds into nine classes, four pests and four insects that must not be hit plus background; and the camera geometry turns a pixel into the pan and tilt angles a head would need, including the 50 mm offset between camera and laser. On 230 held-out photos it reaches 0.678 accuracy, 0.661 macro-F1 and 0.926 pest-versus-non-target AUC, and a Gradio app runs the classifier in the browser. It also measures where it fails: at the 0.5 threshold it fires on 0.94 of frames that hold only a non-target insect, which is why nothing is connected to a laser.</p>
+            <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python &middot; PyTorch &middot; scikit-learn &middot; Gradio</b></div>
+            <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/smart-farming" target="_blank" rel="noopener">GitHub <span>&#8599;</span></a><span class="livewith"><a class="link" href="https://huggingface.co/spaces/elsayedelmandoh/smart-farming" target="_blank" rel="noopener">Live demo <span>&#8599;</span></a><span class="card__kind demofl">paused</span></span></div>
+          </div>
+        </article>
 
 
 
