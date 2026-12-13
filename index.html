@@ -403,27 +403,17 @@
     .edu--certs .edu__fig .edu__cert{margin-top:0;max-width:420px;width:100%}
   }
   /* the competition entry that sits under the bachelor's entry keeps its own shape */
-  #education .edu__row.edu__row--under-grad{display:grid !important;grid-template-columns:132px minmax(0,1fr) !important;column-gap:24px !important;row-gap:6px !important;align-items:start !important}
-  #education .edu__row.edu__row--under-grad > .edu__meta{grid-column:1 !important;grid-row:1 !important;display:grid;gap:8px;align-content:start}
-  #education .edu__row.edu__row--under-grad > div:not(.edu__meta){grid-column:2 !important;grid-row:1 !important;min-width:0 !important}
-  #education .edu__row.edu__row--under-grad > .edu__fig{grid-column:2 !important;grid-row:2 !important;margin-top:var(--s4);display:grid;gap:var(--s3);justify-items:start;max-width:420px}
+  #education .edu__row.edu__row--under-grad{display:grid !important;grid-template-columns:minmax(0,1fr) !important;column-gap:0 !important;row-gap:6px !important;align-items:start !important}
+  #education .edu__row.edu__row--under-grad > .edu__meta{grid-column:1 !important;grid-row:1 !important;display:flex !important;flex-wrap:wrap;align-items:baseline;gap:10px;align-content:start}
+  #education .edu__row.edu__row--under-grad > div:not(.edu__meta){grid-column:1 !important;grid-row:2 !important;min-width:0 !important}
+  #education .edu__row.edu__row--under-grad > .edu__fig{grid-column:1 !important;grid-row:3 !important;margin-top:var(--s4);display:grid;gap:var(--s3);justify-items:start;max-width:420px}
   #education .edu__row.edu__row--under-grad > .edu__fig .edu__thumb{width:100%;max-width:420px;height:auto;padding:0;border:1px solid var(--rule);background:none;cursor:zoom-in}
   #education .edu__row.edu__row--under-grad > .edu__fig .edu__thumb img{display:block;width:100%;height:auto}
   #education .edu__row.edu__row--under-grad > .edu__fig .edu__cert{max-width:420px;margin-top:0}
   @media (max-width:860px){
-    #education .edu__row.edu__row--under-grad{grid-template-columns:minmax(0,1fr) !important;column-gap:0 !important}
-    #education .edu__row.edu__row--under-grad > .edu__meta,
-    #education .edu__row.edu__row--under-grad > div:not(.edu__meta),
-    #education .edu__row.edu__row--under-grad > .edu__fig{grid-column:1 !important;grid-row:auto !important}
     #education .edu__row.edu__row--under-grad > .edu__fig{max-width:100% !important}
     #education .edu__row.edu__row--under-grad > .edu__fig .edu__thumb,
     #education .edu__row.edu__row--under-grad > .edu__fig .edu__cert{max-width:100% !important;width:100% !important}
-  }
-  /* the awards plate's clip captions stop pushing the page sideways on a phone */
-  @media (max-width:860px){
-    #awards .video__cap{float:none !important;width:auto !important;max-width:100% !important;display:block !important;text-align:left !important;overflow-wrap:anywhere !important;}
-    #awards .film__thumb.tl__film{flex-wrap:wrap}
-    #awards .film__thumb.tl__film .video__cap{flex:1 1 100% !important;min-width:0 !important;text-align:left !important}
   }
 </style>
   <meta name="google-site-verification" content="lFnjbUHuJgO2Vxfbvc7l2zbtALNX0jjyHzfO2mFVH-c" />
