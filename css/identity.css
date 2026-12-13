@@ -624,7 +624,7 @@ html.is-prologue body { background-image: none; }
 /* the numbers strip */
 .ledger {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   border-top: 1px solid var(--rule-2);
   border-bottom: 1px solid var(--rule-2);
   margin-top: clamp(28px, 4vw, 52px);
@@ -656,14 +656,15 @@ html.is-prologue body { background-image: none; }
   color: var(--ink-3);
 }
 
-/* six cells: two columns on narrow sheets, a rule between the rows */
+/* five cells: on narrow sheets the last one spans both columns */
 @media (max-width: 860px) {
   .ledger { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .ledger li:nth-child(odd) {
+  .ledger li:nth-child(5) {
+    grid-column: 1 / -1;
     border-inline-start: 0;
     padding-inline-start: 0;
+    border-top: 1px solid var(--rule);
   }
-  .ledger li:nth-child(n+3) { border-top: 1px solid var(--rule); }
 }
 
 /* ── SECTION / PLATE HEAD ─────────────────────────────────── */
