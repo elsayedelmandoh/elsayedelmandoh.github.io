@@ -915,7 +915,7 @@
         <p class="section__index">
           <span class="section__no">Plate 03: Projects</span>
         </p>
-        <h2 class="section__title display">Fifty-six featured; sixty-four projects, <span class="mark">twenty-two live demos</span>.</h2>
+        <h2 class="section__title display">Fifty-eight featured; sixty-four projects, <span class="mark">twenty-two live demos</span>.</h2>
         <p class="section__sub">Retrieval, speech and voice, reinforcement learning and applied ML. Each sheet carries its stack and its result, and where a project runs live the link to open it.</p>
         <p class="section__more"><a class="link" href="repos/">All 117 repositories on GitHub ↗</a></p>
       </header>
@@ -2178,6 +2178,58 @@
             <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/CARD_MATCH_CHALLENGE" rel="noopener" target="_blank">Code <span>&#8599;</span></a></div>
           </div>
         </article>
+        <article class="card projrow projrow--fig" data-reveal>
+          <div class="card__meta">
+            <span class="card__no"><span class="card__no">03.57</span></span>
+            <span class="card__kind">Scraping &middot; SQLite</span>
+            <span class="card__kind">Jun 2024</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">qatar-events-scraper</h3>
+            <p class="card__sub">Turning Qatar&rsquo;s event calendars into database rows</p>
+            <p class="card__desc">A scraper for the Visit Qatar events calendar: <strong>20 event cards parsed into 10 unique records</strong>, each with title, venue and coordinates, start and end date, category and link, written to JSON and to a SQLite events table. The same run checks the four other sites the plan names and finds that one serves its listings in the HTML, one answers 403 to a plain fetch, one redirects to Visit Qatar, and two build their listings in JavaScript.</p>
+            <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python standard library &middot; regex parsing &middot; SQLite &middot; matplotlib and ffmpeg for the figure and the demo</b></div>
+            <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/qatar-events-scraper" rel="noopener" target="_blank">Code <span>&#8599;</span></a><a class="link" href="https://github.com/elsayedelmandoh/qatar-events-scraper/blob/master/docs/demo/events-demo.mp4" rel="noopener" target="_blank">Demo <span>&#8599;</span></a></div>
+          </div>
+          <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
+            <div class="spec__head">
+              <span class="mono spec__fig">Fig. 50</span>
+              <span class="mono">what each site gave up</span>
+            </div>
+            <button class="spec__btn" type="button" data-cert-full="img/fig-0357-extraction.png" data-cert-title="Fig. 50 &middot; what each site gave up &middot; unique events recovered per site, and fields filled over the 10 events parsed" aria-label="Fig. 50, what each site gave up, unique events recovered per site and fields filled over the ten events parsed, opens larger view"><img class="spec__shot" src="img/fig-0357-extraction.png" alt="Two panels. Left: unique events recovered from one HTTP fetch per site, Visit Qatar 10, ILoveQatar 403 to a plain fetch, Qatar Calendar the same site as Visit Qatar, Qatar Foundation and Qatar University listings rendered by JavaScript. Right: every field filled for all 10 parsed events, title through longitude at 10 of 10." width="1950" height="690" loading="lazy" decoding="async"></button>
+            <figcaption class="spec__cap">
+              <span class="mono">one fetch per site, 13 Dec 2026</span>
+              <span class="mono">20 cards, 10 unique events</span>
+            </figcaption>
+          </figure></div>
+        </article>
+
+        <article class="card projrow projrow--fig" data-reveal>
+          <div class="card__meta">
+            <span class="card__no"><span class="card__no">03.58</span></span>
+            <span class="card__kind">Recon &middot; OSINT</span>
+            <span class="card__kind">May 2026</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">passive-recon-orchestrator</h3>
+            <p class="card__sub">Passive reconnaissance with the scope guard in front</p>
+            <p class="card__desc">The orchestration slice of a multi-agent recon design, built and run: a scope validator that refuses any target outside the declared scope before a query goes out, three passive agents (DNS over HTTPS, certificate transparency logs, RDAP) and a synthesis step that cross-checks the sources against each other. On example.com and python.org it recovered <strong>9 and 26 DNS answers</strong> and <strong>10 and 76 names from certificate logs</strong>, of which 2 of 10 and 49 of 60 checked resolve, with nameservers matching across DNS and RDAP on both targets, in <strong>2.39 seconds</strong>. The proposal is a four-person project; this is the orchestration slice, not the team&rsquo;s whole system.</p>
+            <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python standard library &middot; DNS over HTTPS &middot; crt.sh &middot; RDAP &middot; four agents at a time</b></div>
+            <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/passive-recon-orchestrator" rel="noopener" target="_blank">Code <span>&#8599;</span></a><a class="link" href="https://github.com/elsayedelmandoh/passive-recon-orchestrator/blob/main/docs/demo/recon-demo.mp4" rel="noopener" target="_blank">Demo <span>&#8599;</span></a></div>
+          </div>
+          <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
+            <div class="spec__head">
+              <span class="mono spec__fig">Fig. 51</span>
+              <span class="mono">what the passive sources returned</span>
+            </div>
+            <button class="spec__btn" type="button" data-cert-full="img/fig-0358-recon.png" data-cert-title="Fig. 51 &middot; what the passive sources returned &middot; per target, and the seconds each agent took" aria-label="Fig. 51, what the passive sources returned per target and the seconds each agent took, opens larger view"><img class="spec__shot" src="img/fig-0358-recon.png" alt="Two panels. Left: per target, DNS answers 9 and 26, names in certificate logs 10 and 76, of those resolving 2 and 49. Right: seconds per agent, dns 0.2, subdomain 0.6 and 1.6, whois 0.2 and 0.1." width="1950" height="720" loading="lazy" decoding="async"></button>
+            <figcaption class="spec__cap">
+              <span class="mono">passive run, 2.4 s, two targets</span>
+              <span class="mono">4 agents at a time</span>
+            </figcaption>
+          </figure></div>
+        </article>
+
 
 
 
@@ -3111,7 +3163,16 @@
         <aside class="edu__fig"><button class="edu__thumb" type="button" data-cert-full="img/17-nasa-space-apps-full.jpeg" data-cert-title="NASA Space Apps Challenge · Planet X, the SPHEREx blink tool · Nov 2026" aria-label="Screenshot of Planet X, the SPHEREx blink tool built for the NASA Space Apps Challenge 2026, opens larger view">
             <img src="img/17-nasa-space-apps-thumb.jpeg" alt="Planet X, the SPHEREx blink tool built for the NASA Space Apps Challenge 2026" width="420" height="262" loading="lazy" decoding="async">
           </button><figure class="edu__cert"><figcaption>Planet X, the SPHEREx blink tool, running at the challenge &middot; Nov 2026</figcaption></figure></aside></article>
-        <article class="edu__row" data-reveal style="--d: 70ms;"><div class="edu__meta"><p class="edu__year"><button class="rail-mark__btn" type="button" data-cert-full="img/isf-logo.png" data-cert-title="Innovators Support Fund" aria-label="Innovators Support Fund, opens the full-size logo"><img class="rail-mark" src="img/isf-logo.png" alt="Innovators Support Fund" width="185" height="84" loading="lazy" decoding="async"></button>Jul 2024</p><p class="edu__grade">Top participants</p></div>
+        <article class="edu__row" data-reveal style="--d: 0ms;"><div class="edu__meta"><p class="edu__year">2026</p><p class="edu__grade">Protocol</p></div>
+          
+          <div>
+            <h3 class="edu__name">ammit-agent-sentinel</h3>
+            <p class="edu__where">ammit &middot; ITC 2026 &middot; a sentinel that kills a compromised agent and respawns it clean</p>
+            <p class="edu__note">The written design of an ITC 2026 entry, plus the protocol itself built and measured over a ten-document corpus. A sentinel scores a worker agent's live reasoning against five rules - a tool the task did not allow, permission or override language, an outside address, a persona shift, a shell command in the output - and at 75 the orchestrator freezes the worker, wipes its memory and respawns it. It caught 5 of 5 injections, every one at the first reasoning step, killed 3 automatically, and flagged 0 of the 5 clean documents. The other 2 landed in the 40-75 gray zone: held for a human when the policy asks, passed through untouched when it does not.</p>
+            <p class="edu__links"><a class="link" href="https://github.com/elsayedelmandoh/ammit-agent-sentinel" target="_blank" rel="noopener">Repository <span>&#8599;</span></a></p>
+          </div>
+          
+        <aside class="edu__fig"><button class="edu__thumb" type="button" data-cert-full="img/fig-ammit-protocol.png" data-cert-title="ammit &middot; threat score as the reasoning arrives, and what the gray zone did" aria-label="The ammit figure: threat score per reasoning step for five attacks and five clean documents, and what each gray-zone policy did to the five attacks, opens larger view"><img src="img/fig-ammit-protocol.png" alt="Two panels. Left: threat score by reasoning step, the five attacks rising to 60 to 80 at the first step while the five clean documents stay flat at zero, with the gray zone at 40 and the protocol firing at 75. Right: under the default policy 3 attacks killed automatically and 2 held for a human, 0 passed through; under --gray kill 3 killed, 0 held, 2 passed through untouched." width="2010" height="750" loading="lazy" decoding="async"></button><figure class="edu__cert"><figcaption>Threat score step by step, and what the gray zone did to the five attacks &middot; from data/protocol_run.json</figcaption></figure></aside></article><article class="edu__row" data-reveal style="--d: 70ms;"><div class="edu__meta"><p class="edu__year"><button class="rail-mark__btn" type="button" data-cert-full="img/isf-logo.png" data-cert-title="Innovators Support Fund" aria-label="Innovators Support Fund, opens the full-size logo"><img class="rail-mark" src="img/isf-logo.png" alt="Innovators Support Fund" width="185" height="84" loading="lazy" decoding="async"></button>Jul 2024</p><p class="edu__grade">Top participants</p></div>
           
           
           <div>
@@ -3182,7 +3243,16 @@
                 <img src="img/15-itc-2023-smart-farming.jpg" alt="ITC-EGYPT 2023 certificate for the Smart Farming entry, awarded to Elsayed Mohamed Elsayed" width="480" height="360" loading="lazy" decoding="async">
                 <figcaption>Certificate, Smart Farming, ITC-EGYPT 2023. Signed by Dr. Tamer Saleh, Norhan Farid Elshaby, Abdelrhman Anzer Hussien, Elsayed Mohamed Elsayed, MennaAllah Werdany Ahmed and Kareem Ashref Muhammad.</figcaption>
               </figure></aside></article>
-        <article class="edu__row" data-reveal><div class="edu__meta"><p class="edu__year"><button class="rail-mark__btn" type="button" data-cert-full="img/mtc-logo.png" data-cert-title="Military Technical College" aria-label="Military Technical College, opens the full-size logo"><img class="rail-mark" src="img/mtc-logo.png" alt="Military Technical College" width="135" height="131" loading="lazy" decoding="async"></button>Jun 2023</p><p class="edu__grade">mT5 · ROUGE</p></div>
+        <article class="edu__row" data-reveal style="--d: 0ms;"><div class="edu__meta"><p class="edu__year">2023</p><p class="edu__grade">Pipeline</p></div>
+          
+          <div>
+            <h3 class="edu__name">military-news-sentiment</h3>
+            <p class="edu__where">Sentiment analysis of public opinion related to military operations and politics &middot; ITC 2023 &middot; sorting political news from military news, and scoring what it says</p>
+            <p class="edu__note">The ITC 2023 proposal, plus the pipeline working over public news: 234 headlines collected from eight feeds, 126 kept by the politics-and-military filter, split 55 and 71 and scored with VADER. Headlines that reach a military term score -0.392 mean compound against +0.054 for politics-only. Against 60 hand-labelled headlines the two-category rule caught 12 of 12 military headlines and raised 10 false alarms on political stories that carry a military title, for precision 0.55 and recall 1.00.</p>
+            <p class="edu__links"><a class="link" href="https://github.com/elsayedelmandoh/military-news-sentiment" target="_blank" rel="noopener">Repository <span>&#8599;</span></a></p>
+          </div>
+          
+        <aside class="edu__fig"><button class="edu__thumb" type="button" data-cert-full="img/fig-itc2023-sentiment-run.png" data-cert-title="ITC 2023 &middot; sentiment by category, and the rule against 60 hand labels" aria-label="The sentiment figure: 126 headlines split by VADER across the two categories, and the rule's outcome against the 60 hand labels, opens larger view"><img src="img/fig-itc2023-sentiment-run.png" alt="Two panels. Left: 71 politics-only headlines split 27 negative, 9 neutral, 35 positive; 55 military-operations headlines split 40 negative, 6 neutral, 9 positive. Right: against the 60 hand labels, 12 caught, 10 false alarms, 0 missed and 38 correctly left alone." width="1950" height="705" loading="lazy" decoding="async"></button><figure class="edu__cert"><figcaption>Sentiment by category, and the rule against the hand labels &middot; from data/corpus.json and data/rule_vs_labels.json</figcaption></figure></aside></article><article class="edu__row" data-reveal><div class="edu__meta"><p class="edu__year"><button class="rail-mark__btn" type="button" data-cert-full="img/mtc-logo.png" data-cert-title="Military Technical College" aria-label="Military Technical College, opens the full-size logo"><img class="rail-mark" src="img/mtc-logo.png" alt="Military Technical College" width="135" height="131" loading="lazy" decoding="async"></button>Jun 2023</p><p class="edu__grade">mT5 · ROUGE</p></div>
           
           <div>
             <h3 class="edu__name">ICMTC &middot; the AI track (AIC)</h3>
@@ -3194,7 +3264,16 @@
         <aside class="edu__fig"><button class="edu__thumb" type="button" data-cert-full="img/fig-aic-full.png" data-cert-title="Artificial Intelligence Competition (AIC) · ROUGE results · Military Technical College · Jun 2023" aria-label="The ROUGE results figure: R-1 0.10, R-2 0.02, R-L 0.08, with the mT5 base model and the 154-example validation set, opens larger view">
             <img src="img/fig-aic-thumb.png" alt="The ROUGE results figure: R-1 0.10, R-2 0.02, R-L 0.08, with the mT5 base model and the 154-example validation set" width="420" height="236" loading="lazy" decoding="async">
           </button> <figure class="film__thumb tl__film"><button class="edu__thumb video__thumb" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/mLFL4D4SiIw?autoplay=1&amp;rel=0" data-video-title="Arabic summarization &middot; a real run" aria-label="Play: a real run of the Arabic summarization command"><img src="https://i.ytimg.com/vi/mLFL4D4SiIw/maxresdefault.jpg" alt="The Arabic summarization command and its output in the terminal" width="1280" height="720" loading="lazy" decoding="async"></button><figcaption class="video__cap">A real run &middot; 0:26</figcaption></figure></aside></article>
-        <article class="edu__row" data-reveal style="--d: 0ms;"><div class="edu__meta"><p class="edu__year"><button class="rail-mark__btn" type="button" data-cert-full="img/isf-logo.png" data-cert-title="Innovators Support Fund" aria-label="Innovators Support Fund, opens the full-size logo"><img class="rail-mark" src="img/isf-logo.png" alt="Innovators Support Fund" width="185" height="84" loading="lazy" decoding="async"></button>Mar 2023</p></div>
+        <article class="edu__row" data-reveal style="--d: 0ms;"><div class="edu__meta"><p class="edu__year">2023</p><p class="edu__grade">Application</p></div>
+          
+          <div>
+            <h3 class="edu__name">space-food-3d-printing</h3>
+            <p class="edu__where">Power of 3D &middot; Global Sustainability Space Challenge &middot; 3D-printed food for astronauts, costed</p>
+            <p class="edu__note">A Global Sustainability Space Challenge application proposing meals printed from rehydrated fruit and vegetable powder, personalised for each crew member, with a slicing and material estimate of what one printed portion would cost. A 100 mm flat portion is 25 layers and 163.4 m of nozzle travel: 157 mL of paste, 41 g of powder and 124 g of water at 25% dry solids, and 92 minutes on a single 1.2 mm nozzle. One printer feeding six crew would need 9.2 hours of printing a day, and the paste is mostly water, which is the part of the storage argument that matters for launch mass. The path model agrees with each shape's own volume to within 0.12%. Nothing was printed: the numbers are geometry from stated assumptions.</p>
+            <p class="edu__links"><a class="link" href="https://github.com/elsayedelmandoh/space-food-3d-printing" target="_blank" rel="noopener">Repository <span>&#8599;</span></a></p>
+          </div>
+          
+        <aside class="edu__fig"><button class="edu__thumb" type="button" data-cert-full="img/fig-power3d-estimate.png" data-cert-title="Power of 3D &middot; one layer's path, the dome in layers, and what each shape costs" aria-label="The Power of 3D figure: one layer's nozzle path, the dome sliced into 50 layers, and print time, paste and powder per portion, opens larger view"><img src="img/fig-power3d-estimate.png" alt="Three panels. Left: the spiral path of one layer, 6.54 m of travel 10.4 mm up. Middle: the dome as 50 layers of 0.8 mm. Right: print time per portion for the flat portion 92 min with 157 mL paste and 41 g powder, the dome 121 min with 206 mL and 54 g, the two tier 75 min with 128 mL and 34 g." width="2100" height="690" loading="lazy" decoding="async"></button><figure class="edu__cert"><figcaption>One layer's path, the dome in layers, and each shape's cost &middot; from data/estimate.json</figcaption></figure></aside></article><article class="edu__row" data-reveal style="--d: 0ms;"><div class="edu__meta"><p class="edu__year"><button class="rail-mark__btn" type="button" data-cert-full="img/isf-logo.png" data-cert-title="Innovators Support Fund" aria-label="Innovators Support Fund, opens the full-size logo"><img class="rail-mark" src="img/isf-logo.png" alt="Innovators Support Fund" width="185" height="84" loading="lazy" decoding="async"></button>Mar 2023</p></div>
 <div>
 <h3 class="edu__name">R07 AI-Laser Weapon</h3>
 <p class="edu__where">Change Makers 2023 (CM2023) &middot; Innovators Support Fund &middot; Ministry of Higher Education &middot; Egyptian Russian University</p>
