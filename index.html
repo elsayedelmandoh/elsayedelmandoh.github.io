@@ -402,17 +402,15 @@
     .edu--certs .edu__fig .edu__thumb img{width:100%;height:auto;object-fit:contain}
     .edu--certs .edu__fig .edu__cert{margin-top:0;max-width:420px;width:100%}
   }
-#education .edu__row--under-grad{grid-template-columns:96px minmax(0,1fr) 400px;}
-  #education .edu__row--under-grad > .edu__meta{grid-column:1;grid-row:1 / -1;align-self:start;display:grid;gap:10px}
-  #education .edu__row--under-grad > div{grid-column:2;grid-row:1 / -1}
-  #education .edu__row--under-grad > .edu__fig{grid-column:3;grid-row:1 / -1;align-self:start;display:grid;gap:var(--s4);justify-items:stretch;margin:0}
+#education .edu__row--under-grad > .edu__meta{display:grid;gap:10px;align-self:start;align-content:start}
+  #education .edu__row--under-grad > .edu__fig{grid-column:2 / -1;grid-row:2;display:grid;gap:var(--s3);justify-items:start;margin-top:var(--s4)}
+  #education .edu__row--under-grad > .edu__fig .edu__thumb{width:100%;max-width:420px;height:auto;padding:0;border:1px solid var(--rule);background:none;cursor:zoom-in}
+  #education .edu__row--under-grad > .edu__fig .edu__thumb img{display:block;width:100%;height:auto}
+  #education .edu__row--under-grad > .edu__fig .edu__cert{max-width:420px;margin-top:0}
   @media (max-width:860px){
-    #education .edu__row--under-grad{grid-template-columns:minmax(0,1fr)}
-    #education .edu__row--under-grad > .edu__meta,
-    #education .edu__row--under-grad > div,
     #education .edu__row--under-grad > .edu__fig{grid-column:1;grid-row:auto}
   }
-.rail-mark{display:block;width:112px;height:46px;object-fit:contain;object-position:left center;margin:0 0 8px}
+  .rail-mark{display:block;width:112px;height:46px;object-fit:contain;object-position:left center;margin:0 0 8px}
 .rail-mark--eru{width:112px;height:96px}
 .rail-mark--hr{width:132px;height:46px}
 .rail-mark--harvard{width:112px;height:96px}
