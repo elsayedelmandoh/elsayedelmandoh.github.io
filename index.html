@@ -2100,19 +2100,30 @@
           </div>
         </article>
 
-        <article class="card projrow" data-reveal>
+        <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
             <span class="card__no"><span class="card__no">03.53</span></span>
             <span class="card__kind">RAG in production</span>
             <span class="card__kind">Feb 2026</span>
           </div>
           <div class="card__body">
-            <h3 class="card__title">Operational GenAI: from pilot to production</h3>
-            <p class="card__sub">Six notebooks that build a RAG pipeline up, then the package they feed</p>
-            <p class="card__desc">A research trail rather than an app. The notebooks go in order: setup, understanding the RAG components, guardrails, prompt engineering, context engineering, and automated testing with Ragas, which is where they stop. <code>src/</code> holds the config and utils package they feed, and <code>docs/</code> carries the reference material. As it stands today there is no single entry point and no requirements file at the root, <code>app.py</code> is empty and the <code>prod-rag</code> submodule points at files that are not stored here, so this is the research and the package, not a running pipeline.</p>
-            <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>LangChain &middot; Ragas &middot; Jupyter &middot; Python package</b></div>
-            <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/rag-in-production-from-prototype-to-deployment" rel="noopener" target="_blank">Code <span>&#8599;</span></a></div>
+            <h3 class="card__title">Operational GenAI: RAG in production</h3>
+            <p class="card__sub">A RAG pipeline over ten manufacturer safety data sheets, measured rather than asserted</p>
+            <p class="card__desc">Hybrid BM25 and vector retrieval reaches <strong>recall@3 1.00 and MRR 0.96</strong> on 13 questions, Ragas faithfulness and context recall both <strong>1.00</strong>, a <strong>10/10</strong> safety-guard battery, and <strong>3.5 s</strong> per answer, <strong>11.9 s</strong> with input and output guards. It also keeps the failure the evaluation caught: without a product header in each chunk the right section ranked <strong>60th of 282</strong> and answers scored 0.00 faithfulness, so every chunk now carries its product and section. Runs from a CLI and a web UI, with the notebooks&rsquo; four prompt strategies, a response cache and the Ragas harness. The work sits on the <code>feat/production-pipeline</code> branch until the merge is decided.</p>
+            <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>LangChain &middot; LangGraph &middot; FAISS &middot; Ragas &middot; Gemini</b></div>
+            <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/rag-in-production-from-prototype-to-deployment" rel="noopener" target="_blank">Code <span>&#8599;</span></a><a class="link" href="https://github.com/elsayedelmandoh/rag-in-production-from-prototype-to-deployment/blob/feat/production-pipeline/docs/demo/rag-demo.mp4" rel="noopener" target="_blank">Demo <span>&#8599;</span></a></div>
           </div>
+          <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
+            <div class="spec__head">
+              <span class="mono spec__fig">Fig. 49</span>
+              <span class="mono">retrieval by strategy</span>
+            </div>
+            <button class="spec__btn" type="button" data-cert-full="img/fig-0353-retrieval-by-strategy.png" data-cert-title="Fig. 49 &middot; retrieval by strategy &middot; recall@1, recall@3, recall@5 and MRR for BM25, vector and hybrid" aria-label="Fig. 49, retrieval by strategy, recall and MRR for BM25, vector and hybrid retrieval, opens larger view"><img class="spec__shot" src="img/fig-0353-retrieval-by-strategy.png" alt="Bar chart of recall@1, recall@3, recall@5 and MRR for BM25, vector and hybrid retrieval on 13 questions" width="1080" height="630" loading="lazy" decoding="async"></button>
+            <figcaption class="spec__cap">
+              <span class="mono">13 questions, chunk size 1000</span>
+              <span class="mono">BM25, vector and hybrid</span>
+            </figcaption>
+          </figure></div>
         </article>
         <article class="card projrow" data-reveal>
           <div class="card__meta">
