@@ -1567,3 +1567,11 @@ html.is-prologue body { background-image: none; }
    figure above it, instead of taking the small inline .edu__thumb size. */
 .projrow__fig .video__thumb { width: 100% !important; height: auto !important; padding: 0 !important; }
 .projrow__fig .video__thumb img { width: 100% !important; height: auto !important; aspect-ratio: 16 / 9; object-fit: cover; }
+
+/* ITC-EGYPT 2023: the four figures sit two by two inside the same right-hand column,
+   and drop to one column where two would crowd the captions. */
+.edu__fig-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 14px; width: 100%; align-items: start; }
+.edu__fig-grid > .edu__thumb,
+.edu__fig-grid > .edu__cert { max-width: none !important; width: 100% !important; margin-top: 0 !important; }
+.edu__fig-grid > .edu__cert figcaption { max-width: none !important; }
+@media (max-width: 700px) { .edu__fig-grid { grid-template-columns: minmax(0, 1fr); } }
