@@ -402,169 +402,20 @@
     .edu--certs .edu__fig .edu__thumb img{width:100%;height:auto;object-fit:contain}
     .edu--certs .edu__fig .edu__cert{margin-top:0;max-width:420px;width:100%}
   }
-#education .edu__row--under-grad > .edu__meta{display:grid;gap:10px;align-self:start;align-content:start}
-  #education .edu__row--under-grad > .edu__fig{grid-column:2 / -1;grid-row:2;display:grid;gap:var(--s3);justify-items:start;margin-top:var(--s4)}
-  #education .edu__row--under-grad > .edu__fig .edu__thumb{width:100%;max-width:420px;height:auto;padding:0;border:1px solid var(--rule);background:none;cursor:zoom-in}
-  #education .edu__row--under-grad > .edu__fig .edu__thumb img{display:block;width:100%;height:auto}
-  #education .edu__row--under-grad > .edu__fig .edu__cert{max-width:420px;margin-top:0}
+  /* the competition entry that sits under the bachelor's entry keeps its own shape */
+  #education .edu__row.edu__row--under-grad{display:grid !important;grid-template-columns:132px minmax(0,1fr) !important;column-gap:24px !important;row-gap:6px !important;align-items:start !important}
+  #education .edu__row.edu__row--under-grad > .edu__meta{grid-column:1 !important;grid-row:1 !important;display:grid;gap:8px;align-content:start}
+  #education .edu__row.edu__row--under-grad > div:not(.edu__meta){grid-column:2 !important;grid-row:1 !important;min-width:0 !important}
+  #education .edu__row.edu__row--under-grad > .edu__fig{grid-column:2 !important;grid-row:2 !important;margin-top:var(--s4);display:grid;gap:var(--s3);justify-items:start;max-width:420px}
+  #education .edu__row.edu__row--under-grad > .edu__fig .edu__thumb{width:100%;max-width:420px;height:auto;padding:0;border:1px solid var(--rule);background:none;cursor:zoom-in}
+  #education .edu__row.edu__row--under-grad > .edu__fig .edu__thumb img{display:block;width:100%;height:auto}
+  #education .edu__row.edu__row--under-grad > .edu__fig .edu__cert{max-width:420px;margin-top:0}
   @media (max-width:860px){
-    #education .edu__row--under-grad > .edu__fig{grid-column:1;grid-row:auto}
+    #education .edu__row.edu__row--under-grad{grid-template-columns:minmax(0,1fr) !important;column-gap:0 !important}
+    #education .edu__row.edu__row--under-grad > .edu__meta,
+    #education .edu__row.edu__row--under-grad > div:not(.edu__meta),
+    #education .edu__row.edu__row--under-grad > .edu__fig{grid-column:1 !important;grid-row:auto !important}
   }
-  .rail-mark{display:block;width:112px;height:46px;object-fit:contain;object-position:left center;margin:0 0 8px}
-.rail-mark--eru{width:112px;height:96px}
-.rail-mark--hr{width:132px;height:46px}
-.rail-mark--harvard{width:112px;height:96px}
-.rail-mark--acud{width:112px;height:58px}
-.rail-mark--mil{width:112px;height:72px}
-.rail-mark--digi{width:112px;height:72px}
-.rail-mark--mcit{width:112px;height:58px}
-.rail-mark--emnlp{width:46px;height:46px}
-  .rail-mark__btn{display:contents}
-  /* The rail mark rides inline on the date line at every width, and this single rule
-     owns its size so no plate can drift from another: 22px tall, width taken from the
-     image's own aspect, with a guard wide enough for the widest wordmark (HackerRank
-     needs 206px at 22px tall, so a 104px cap would squash it). */
-  .rail-mark__btn{display:inline-block;padding:0;border:0;background:none;cursor:zoom-in;vertical-align:middle;height:22px;margin:0 8px 0 0;line-height:0}
-  .rail-mark__btn .rail-mark{display:block !important;width:auto !important;height:22px !important;max-width:220px !important;object-fit:contain !important;object-position:left center !important;margin:0 !important}
-  /* one exception: the HackerRank wordmark is 9.4:1, so at 22px tall it outruns every
-     other mark on the plate; this keeps it in proportion at the width that balances
-     against the Deloitte mark (~118px) rather than shrinking it out of line */
-  .rail-mark__btn .rail-mark--hr{width:131px !important;max-width:131px !important;height:auto !important}
-.bcard-plate{display:flex;flex-direction:column;align-items:stretch;gap:clamp(18px,2.4vw,30px);margin-top:6px}
-.bcard-block{margin-bottom:clamp(30px,3.4vw,48px)}
-.bcard-block__label{font-family:var(--font-mono);font-size:var(--fs-micro);letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:0}
-.bcard-block__note{font-family:var(--font-body);font-size:var(--fs-xs);letter-spacing:0;text-transform:none;color:var(--ink-3)}
-.bcard-block .bcard-plate{margin-top:clamp(16px,1.8vw,24px)}
-.contact{margin-top:clamp(34px,3.6vw,54px);padding-top:clamp(22px,2.4vw,30px);border-top:1px solid var(--rule)}
-.rec{list-style:none;margin:0;padding:0}
-.rec__row{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gutter);align-items:start;padding:clamp(26px,3vw,42px) 0;border-bottom:1px solid var(--rule)}
-.rec__row:last-child{border-bottom:0;padding-bottom:0}
-.rec__row:first-child{padding-top:0}
-.rec__who{grid-column:1 / span 4;display:grid;gap:10px;align-content:start;justify-items:start}
-.rec__id{display:flex;align-items:center;gap:14px}
-.rec__photo{width:46px;height:46px;border-radius:50%;object-fit:cover;border:1px solid rgba(210,167,90,.38);filter:grayscale(.12);flex:none}
-.rec__name{font-family:var(--font-body);font-size:var(--fs-body);color:var(--ink);letter-spacing:.01em}
-.rec__role{font-size:var(--fs-xs);color:var(--ink-2);line-height:1.5}
-.rec__rel{font-family:var(--font-mono);font-size:var(--fs-micro);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);line-height:1.6}
-.rec__quote{grid-column:5 / -1;position:relative;margin:0;padding-inline-start:clamp(24px,2.6vw,40px);padding-top:11px;color:var(--ink-2);font-size:clamp(15px,1.15vw,17px);line-height:1.8}
-.rec__quote::before{content:"\201C";position:absolute;inset-inline-start:0;top:3px;font-family:var(--font-display);font-size:42px;line-height:1;color:rgba(210,167,90,.55)}
-.rec__quote p{margin:0}
-@media (max-width:900px){.rec__who,.rec__quote{grid-column:1 / -1}.rec__row{row-gap:18px}.rec__quote{padding-top:0}.rec__quote::before{top:-4px}}
-.contact__head{display:grid;gap:7px}
-.contact .contact__label{color:var(--gold);letter-spacing:.2em}
-.contact__note{font-family:var(--font-mono);font-size:var(--fs-micro);letter-spacing:.04em;color:var(--ink-3);max-width:100%}
-.contact__side .contact__label{margin-bottom:2px}
-.bcard{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,1.8vw,24px);align-items:stretch;flex:0 0 auto;min-width:0}
-.bcard__face{--ink:#F4EFE4;--ink-2:#CFC7B6;--ink-3:#9A9282;--gold:#D2A75A;--gold-ink:#E4C185;position:relative;aspect-ratio:85/55;background:#0f1113;border:1px solid rgba(210,167,90,.34);border-radius:10px;overflow:hidden;margin:0;container-type:inline-size}
-.bc-corner{position:absolute;width:7cqw;height:7cqw;color:var(--gold);opacity:.45}
-.bc-corner--tl{top:2.8cqw;left:2.8cqw}
-.bc-corner--tr{top:2.8cqw;right:2.8cqw;transform:scaleX(-1)}
-.bc-corner--bl{bottom:2.8cqw;left:2.8cqw;transform:scaleY(-1)}
-.bc-corner--br{bottom:2.8cqw;right:2.8cqw;transform:scale(-1,-1)}
-.bc-front__main{position:absolute;left:6.4cqw;top:50%;transform:translateY(-50%);width:60cqw}
-.bc-sig{width:100%;height:auto;color:var(--gold);display:block}
-.bc-name{font-family:var(--font-mono);font-size:2.1cqw;letter-spacing:.3em;text-transform:uppercase;color:var(--ink-3);margin:1.2cqw 0 0}
-.bc-role{font-size:3cqw;line-height:1.3;color:var(--ink);margin:.9cqw 0 0}
-.bc-quote{font-family:var(--font-display);font-style:italic;font-size:2.8cqw;line-height:1.4;color:var(--ink-2);margin:1.9cqw 0 0;max-width:44cqw}
-.bc-photo{position:absolute;right:5.4cqw;top:50%;transform:translateY(-50%);width:26cqw;height:auto;filter:drop-shadow(0 1.2cqw 2.4cqw rgba(0,0,0,.6))}
-.bc-tag{position:absolute;right:11.5cqw;bottom:5.4cqw;font-family:var(--font-mono);font-size:2.1cqw;letter-spacing:.28em;color:var(--gold-ink);margin:0}
-.bc-tag--top{top:5.6cqw;bottom:auto;right:12cqw}
-.bc-wm{position:absolute;left:-15cqw;top:23cqw;width:125cqw;height:auto;color:var(--gold);opacity:.055;transform:rotate(-7deg)}
-.bc-back{position:absolute;left:6.4cqw;right:6.4cqw;top:12.5cqw;bottom:6.4cqw;display:grid;grid-template-columns:auto 1fr;gap:4.6cqw;align-items:center}
-.bc-scan{display:grid;justify-items:center;gap:1.6cqw}
-.bc-scan__frame{display:block;padding:1.2cqw;border:1px solid rgba(210,167,90,.5);border-radius:1cqw;background:transparent}
-.bc-scan__frame img{width:16cqw;height:16cqw;display:block}
-.bc-scan__cap{font-family:var(--font-mono);font-size:2.1cqw;letter-spacing:.2em;color:var(--gold-ink);margin:0}
-.bc-rows{display:grid;gap:1.55cqw;margin:0;padding:0;list-style:none;justify-self:end}
-.bc-rows li{display:flex;align-items:center;gap:1.9cqw;font-size:2.7cqw;line-height:1.2;color:var(--ink-2);white-space:nowrap}
-.bc-rows a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(210,167,90,.22)}
-.bc-ico{width:2.5cqw;height:2.5cqw;color:var(--gold);flex:none}
-@media (max-width:860px){
-  .bcard{grid-template-columns:1fr}
-  .bcard-plate{flex-direction:column;gap:22px}
-}
-@media (max-width:560px){
-  .bcard__face{aspect-ratio:auto;min-height:0;padding:0}
-  .bcard__face--back{min-height:470px}
-  .bc-front__main{position:static;transform:none;width:auto;padding:26px 22px 0}
-  .bc-quote{max-width:none}
-  .bc-photo{position:static;transform:none;width:124px;margin:18px auto 0}
-  .bc-tag{position:static;margin:20px 22px 26px}
-  .bc-name{font-size:10px}.bc-role{font-size:13.5px}.bc-quote{font-size:13px}.bc-tag{font-size:10px}
-  .bc-back{position:static;grid-template-columns:1fr;gap:18px;padding:24px 22px 30px}
-  .bc-scan__frame img{width:104px;height:104px}
-  .bc-scan__cap{font-size:10px}
-  .bc-rows{display:block;justify-self:start;gap:0;margin:0}
-  .bc-rows li{display:flex;font-size:12.5px;white-space:normal;margin:0 0 9px}
-  .bc-rows li:last-child{margin-bottom:0}
-  .bc-ico{width:13px;height:13px}
-  .bc-tag--top{position:static;margin:0;padding:26px 22px 0;order:-1}
-  .bc-wm{top:130px;opacity:.05}
-}
-  .bc-wm{top:40cqw}
-}
-
-.card__papers{margin:16px 0 0;padding-top:14px;border-top:1px solid rgba(210,167,90,.18);display:grid;gap:15px}
-.card__papers-label{font-family:var(--font-mono);font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-ink);margin:0}
-.pp__meta{font-family:var(--font-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-ink);margin:0}
-.pp__title{font-family:var(--font-display);font-size:16.5px;line-height:1.3;color:var(--ink);margin:5px 0 0}
-.pp__authors{font-size:12.5px;line-height:1.5;color:var(--ink-2);margin:6px 0 0}
-.pp__authors b{color:var(--ink);font-weight:600}
-.pp__note{font-size:11.5px;line-height:1.45;color:var(--ink-3);font-style:italic;margin:4px 0 0}
-.pp__links{display:flex;gap:16px;flex-wrap:wrap;margin:9px 0 0}
-.pp__link{font-family:var(--font-mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);text-decoration:none;border-bottom:1px solid rgba(210,167,90,.45);padding-bottom:2px}
-.pp__link:hover{color:var(--gold-ink);border-bottom-color:var(--gold)}
-@media (max-width:560px){.pp__title{font-size:15px}.pp__authors{font-size:12px}}
-
-.tl__media{margin:18px 0 0}
-.tl__media .figtwo{max-width:520px}
-.figmark{padding:22px 0 18px}
-.figmark img{width:100%;max-width:320px;height:auto;display:block}
-.figmark--eru img{max-width:150px}
-.figrow--single{grid-template-columns:minmax(0,1fr)}
-
-.spec__shot{width:100%;height:auto;display:block;margin:0;}
-.livewith{display:inline-flex;align-items:baseline;}
-.livewith .demofl{margin-left:9px;}
-.demofl{white-space:nowrap;}
-.livewith .demoin{margin-left:9px;}
-.demoin{white-space:nowrap;}
-@media(max-width:520px){.livewith{flex-wrap:wrap;}.livewith .demoin{flex-basis:100%;margin-left:0;margin-top:4px;}}
-
-/* plate head: keep FIG. 0N and its title on one line */
-.spec__fig{white-space:nowrap;}
-.spec--widehead .spec__head .mono{letter-spacing:.03em;}
-/* work figure: pinned beside its rows on small screens */
-@media (max-width:860px){#work .figrow{display:flex;flex-direction:column;gap:24px;}}
-
-/* the ACUD entry keeps the SpaceEye intro video beside its text */
-.tl__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,280px);gap:clamp(20px,2.6vw,44px);align-items:start}
-.tl__film{display:grid;align-items:start;gap:8px;margin:0;min-width:0}
-.tl__film .edu__thumb{width:100%;height:auto}
-.tl__slot{width:100%;aspect-ratio:16/9}
-.tl__certs{display:grid;gap:12px;align-content:start;min-width:0}
-.tl__certs .edu__thumb{width:100%;height:auto;padding:0}
-.tl__certs .edu__thumb img{width:100%;height:auto;object-fit:contain;display:block}
-.tl__film img{width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:cover}
-.tl__media{display:grid;gap:12px;align-content:start;min-width:0}
-.tl__cohort{display:grid;gap:8px;margin:var(--s4) 0 0;max-width:160px}
-.tl__cohort img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;border:1px solid var(--rule)}
-@media (max-width:860px){.tl__grid{grid-template-columns:minmax(0,1fr);gap:16px}.tl__media{order:2}.tl__slot{display:none}.tl__cohort{max-width:100%}}
-
-  /* ---- languages, a cell in the hobbies grid ---- */
-  .hobby--langs .hobby__langs{grid-column:1 / -1;list-style:none;margin:10px 0 0;padding:0;display:grid;gap:0;max-width:420px;}
-  .hobby--langs .hobby__langs li{display:flex;align-items:baseline;gap:12px;padding:5px 0;border-bottom:1px solid var(--rule);font-size:var(--fs-xs);color:var(--ink-3);}
-  .hobby--langs .langrow__text{flex:1 1 auto;min-width:0;}
-  .hobby--langs .langrow__text b{font-weight:500;color:var(--ink);}
-  .hobby--langs .langrow__lvl{flex:0 0 auto;margin-left:auto;font-family:var(--font-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);}
-  .hobby--langs .hobby__aside{font-style:normal;font-size:10px;line-height:1.35;letter-spacing:0;text-transform:none;color:var(--ink-3);opacity:.72;}
-
-  #projects .section__more{margin-top:14px;font-family:var(--font-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;}
-  #projects .section__more a{color:var(--gold);}
-
-    /* Plate 03 header: the repositories link was squeezed into one grid column and clipped */
-    #projects .section__head > .section__more{grid-column:10 / -1;justify-self:end;white-space:nowrap}
-    @media (max-width:860px){#projects .section__head > .section__more{justify-self:start;white-space:normal}}
 </style>
   <meta name="google-site-verification" content="lFnjbUHuJgO2Vxfbvc7l2zbtALNX0jjyHzfO2mFVH-c" />
 </head>
@@ -1824,8 +1675,16 @@
           <div class="card__body">
             <h3 class="card__title">Automated Customer Service Chatbot</h3>
             <p class="card__desc">Developed a Transformer-based model and fine-tuned GPT-2 for an automated customer service chatbot using the Ubuntu Dialogue Corpus. The Transformer notebook covers data preprocessing with NLTK, model architecture design, and training with TensorFlow. The GPT-2 notebook covers data preparation, fine-tuning, and saving the improved model with Transformers for better conversational performance.</p>
+            <div class="card__desc">A shortened fine-tune of GPT-2 small on 48,225 Ubuntu dialogues: 749 steps on one CPU core, held-out cross-entropy from 4.82 to 4.40 nats/token. It is a shortened run, not a reproduction of the notebook&rsquo;s full training.</div>
+            <div class="card__stack"><span>Run</span><span class="lead-dots"></span><b>Ubuntu Dialogue Corpus v2, 48,225 training rows and 1,371 held out &middot; GPT-2 small (124M) with a LoRA adapter, r=8, alpha=16, 442,368 trainable parameters &middot; 749 steps, batch 3, 160-token blocks, one CPU core</b></div>
             <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Retrieval-Augmented Generation (RAG), pandas and +7 skills</b></div><div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/Ubuntu-Automated-Customer-Service" rel="noopener" target="_blank">Code <span>↗</span></a></div></div>
-                  <div class="projrow__slot" aria-hidden="true"></div>
+                  <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
+<div class="spec__head"><span class="mono spec__fig">Fig. 44</span><span class="mono">GPT-2 LoRA fine-tune on Ubuntu dialogues</span></div>
+<button class="spec__btn" type="button" data-cert-full="img/fig-0328-ubuntu-gpt2-loss.png" data-cert-title="Fig. 44 &middot; GPT-2 LoRA fine-tune on Ubuntu dialogues" aria-label="Fig. 44, GPT-2 LoRA fine-tune on Ubuntu dialogues, training and held-out loss over 749 steps, opens larger view"><img class="spec__shot" src="img/fig-0328-ubuntu-gpt2-loss.png" alt="Training loss per step in pale blue, its 25-step mean in dark blue, and held-out loss in red at 24 points, falling from 4.82 to 4.40 nats per token over 749 steps." width="1380" height="540" loading="lazy" decoding="async"></button>
+<figcaption class="spec__cap">
+  <span class="mono">A shortened fine-tune of GPT-2 small with a LoRA adapter on the Ubuntu Dialogue Corpus v2: training loss per step and its 25-step mean, with held-out cross-entropy measured at 24 points on rows never trained on. 749 steps, batch 3, 160-token blocks on one CPU core, about 4.7% of one pass over the training rows. This is a shortened run and not a reproduction of the notebook&rsquo;s full training.</span>
+</figcaption>
+</figure></div>
         </article>
         <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
