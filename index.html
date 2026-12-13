@@ -2339,20 +2339,7 @@
 </figcaption>
 </figure></div>
         </article>
-        <article class="card projrow" data-reveal>
-          <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.59</span></span>
-            <span class="card__kind">Computer vision</span>
-            <span class="card__kind">2026</span>
-          </div>
-          <div class="card__body">
-            <h3 class="card__title">smart-farming</h3>
-            <p class="card__sub">Zero pesticides, built and measured, and not trusted with a laser yet</p>
-            <p class="card__desc">The computer-vision half of the 2023 ADC entry, rebuilt as software that runs. Saliency proposals decide where the classifier is allowed to look; a frozen ImageNet ResNet-18 embedding with a logistic-regression head sorts what it finds into nine classes, four pests and four insects that must not be hit plus background; and the camera geometry turns a pixel into the pan and tilt angles a head would need, including the 50 mm offset between camera and laser. On 230 held-out photos it reaches 0.678 accuracy, 0.661 macro-F1 and 0.926 pest-versus-non-target AUC, and a Gradio app runs the classifier in the browser. It also measures where it fails: at the 0.5 threshold it fires on 0.94 of frames that hold only a non-target insect, which is why nothing is connected to a laser.</p>
-            <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python &middot; PyTorch &middot; scikit-learn &middot; Gradio</b></div>
-            <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/smart-farming" target="_blank" rel="noopener">GitHub <span>&#8599;</span></a><span class="livewith"><a class="link" href="https://huggingface.co/spaces/elsayedelmandoh/smart-farming" target="_blank" rel="noopener">Live demo <span>&#8599;</span></a><span class="card__kind demofl">paused</span></span></div>
-          </div>
-        </article>
+        
 
 
 
@@ -3362,7 +3349,7 @@
             <p class="edu__note">One conference, three entries. ITC-EGYPT 2023 ran 18 to 20 July 2023 at the Air Defense College in Alexandria; the certificates are issued by the College and associated with The Egyptian Russian University.</p>
             <p class="edu__sub-line"><strong>Detect Terrorists.</strong> YOLOv8x with Ultralytics for civilian-versus-military classification and weapon detection. AutoDistill handled annotation and autolabeling, and a training ontology fixed the class set. Scored 0.738 mAP50 and 0.637 mAP50-95. <a class="link" href="https://www.linkedin.com/posts/elsayed-elmandoh-b5849a1b8_itc-itcegypt-itc2023-share-7091525570701778945-PsrP/" target="_blank" rel="noopener">LinkedIn post <span>↗</span></a> <a class="link" href="https://github.com/elsayedelmandoh/detect-terrorists" target="_blank" rel="noopener">Repository <span>↗</span></a></p>
             
-            <p class="edu__sub-line"><strong>Smart Farming.</strong> A precision-farming idea against pesticide overuse: raise crop quality and stop the hard-currency loss on Egyptian fruit exports rejected for high pesticide levels, with free electricity generated from agricultural waste. <a class="link" href="https://github.com/elsayedelmandoh/smart-farming" target="_blank" rel="noopener">Repository <span>↗</span></a></p>
+            <p class="edu__sub-line"><strong>Smart Farming.</strong> A precision-farming idea against pesticide overuse: raise crop quality and stop the hard-currency loss on Egyptian fruit exports rejected for high pesticide levels, with free electricity generated from agricultural waste. The computer-vision half is now built as software that runs: saliency proposals, a frozen ImageNet ResNet-18 embedding with a logistic-regression head over nine classes, and camera geometry that turns a pixel into the pan and tilt angles a head would need. On 230 held-out photos it reaches 0.678 accuracy and 0.926 pest-versus-non-target AUC, and at the 0.5 threshold it fires on 0.94 of frames holding only a non-target insect, which is why nothing is connected to a laser. <a class="link" href="https://github.com/elsayedelmandoh/smart-farming" target="_blank" rel="noopener">Repository <span>↗</span></a> <span class="livewith"><a class="link" href="https://huggingface.co/spaces/elsayedelmandoh/smart-farming" target="_blank" rel="noopener">Live demo <span>↗</span></a><span class="card__kind demofl">paused</span></span></p>
             
             <p class="edu__sub-line"><strong>Sentiment analysis.</strong> Sentiment analysis of public opinion on military operations and politics: the ITC 2023 proposal and a working pipeline over public news headlines, sorted into politics-only and military and scored with VADER. Against 60 hand-labelled headlines the two-category keyword rule scores precision 0.55, recall 1.00, F1 0.71 and accuracy 0.83. <a class="link" href="https://github.com/elsayedelmandoh/military-news-sentiment" target="_blank" rel="noopener">Repository <span>↗</span></a></p>
           </div>
