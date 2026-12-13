@@ -1562,3 +1562,8 @@ html.is-prologue body { background-image: none; }
    badge, and keep the badge from touching whatever link follows it in inline flow. */
 .livewith { display: inline-flex; align-items: center; gap: 8px; vertical-align: middle; margin-right: 14px; }
 .card__foot .livewith { margin-right: 0; }
+
+/* A video thumbnail inside a project card's media column fills the column, like the
+   figure above it, instead of taking the small inline .edu__thumb size. */
+.projrow__fig .video__thumb { width: 100% !important; height: auto !important; padding: 0 !important; }
+.projrow__fig .video__thumb img { width: 100% !important; height: auto !important; aspect-ratio: 16 / 9; object-fit: cover; }
