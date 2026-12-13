@@ -1486,9 +1486,21 @@
 <figcaption class="spec__cap"><span class="mono">four chunk configurations &middot; two metrics</span></figcaption>
 </figure><figure class="film__thumb tl__film" data-reveal><button class="edu__thumb video__thumb" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/uyyxEDvtzWA?autoplay=1&amp;rel=0" data-video-title="arabic-hybrid-rag - hybrid Arabic RAG demo" aria-label="Play: the ask.py run, retrieval to citations"><img src="https://i.ytimg.com/vi/uyyxEDvtzWA/maxresdefault.jpg" alt="The ask.py CLI run: reranked passages with chunk ids and scores, then the citations line" width="1280" height="720" loading="lazy" decoding="async"></button><figcaption class="video__cap">The ask.py run: retrieval, reranking, the gate and the citations line</figcaption></figure></div></article>
 
-        <article class="card projrow projrow--fig" data-reveal>
+                <article class="card projrow" data-reveal>
           <div class="card__meta">
             <span class="card__no"><span class="card__no">03.15</span></span>
+            <span class="card__kind">Team repository</span><span class="card__kind">Dec 2026</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">ofinTech-Desk</h3>
+            <p class="card__sub">Arabic search that finds a word however it was written</p><p class="card__desc">A pull request against a team repository for finance and accounting work. The keyword half of its search runs on SQLite FTS5 with the porter and unicode61 tokenizers, which know English and nothing about Arabic orthography: the same word with and without the definite article, with a prefix, with a different alef, or written in Arabic-Indic digits counted as different words. The fix is one function in desk_engine/textnorm.py that writes text the same way on both sides, folding diacritics and tatweel, the four alefs, alef maqsura and yeh, teh marbuta and heh, and Arabic-Indic digits. 508 lines added and 13 removed across 8 files. Merged on 13 December 2026.</p>
+            <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python &middot; SQLite FTS5 &middot; Arabic normalisation</b></div>
+            <div class="card__foot"><span class="card__badge">Open source contribution</span><a class="link" href="https://github.com/OfinTech/ofinTech-Desk" rel="noopener" target="_blank">GitHub <span>&#8599;</span></a><a class="link" href="https://github.com/OfinTech/ofinTech-Desk/pull/140" rel="noopener" target="_blank">Pull request #140 <span>&#8599;</span></a></div>
+          </div>
+        </article>
+        <article class="card projrow projrow--fig" data-reveal>
+          <div class="card__meta">
+            <span class="card__no"><span class="card__no">03.16</span></span>
             <span class="card__kind">ACUD</span>
             <span class="card__kind">Nov 2026</span>
           </div>
@@ -1509,9 +1521,45 @@
 <figcaption class="spec__cap"><span class="mono">C01 &middot; the same site on two dates</span></figcaption>
 </figure></div>
         </article>
+                <article class="card projrow" data-reveal>
+          <div class="card__meta">
+            <span class="card__no"><span class="card__no">03.17</span></span>
+            <span class="card__kind">NLP</span><span class="card__kind">Nov 2026</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">jabarti-llm-from-scratch</h3>
+            <p class="card__sub">A bilingual Arabic and English GPT, written from scratch</p><p class="card__desc">A GPT built from the ground up rather than fine-tuned from a released model: the tokenizer, the transformer blocks and the training loop are in this repository, and the chapters folder explains why each piece is built the way it is. run_pretrain.py trains the base model and run_finetune_lora.py trains a LoRA adapter on top of it, merging the adapter back into the model when it finishes. Training is traced with Trackio. The sample run is 60 steps with a 10-step warmup, batch 32 and gradient accumulation 4 at a learning rate of 6e-4; the full run is 15 epochs at batch 56 with a 500-step warmup and weight decay 0.1.</p>
+            <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python &middot; PyTorch &middot; LoRA &middot; Trackio</b></div>
+            <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/jabarti-llm-from-scratch" rel="noopener" target="_blank">GitHub <span>&#8599;</span></a></div>
+          </div>
+        </article>
+                <article class="card projrow" data-reveal>
+          <div class="card__meta">
+            <span class="card__no"><span class="card__no">03.18</span></span>
+            <span class="card__kind">RAG</span><span class="card__kind">Oct 2026</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">mini-rag</h3>
+            <p class="card__sub">Seventeen chapters and a notebook on building a RAG service that holds up</p><p class="card__desc">A written course on the parts of a retrieval service that decide whether it survives contact with real files: an MVC layout in FastAPI, factory and interface patterns, a database migration strategy, chunking tradeoffs, file validation and I/O, cosine against dot product, what Qdrant does inside, pgvector with HNSW indexing, keeping search and generation decoupled, prompt localisation, a provider abstraction layer, the Celery and RabbitMQ lifecycle including idempotency and late acknowledgement, Docker Compose, and Prometheus with Grafana for monitoring. The last file is a RAG foundation notebook, and four diagrams map vector, SQL and graph RAG against each other.</p>
+            <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python &middot; FastAPI &middot; Qdrant &middot; pgvector &middot; Celery &middot; Docker</b></div>
+            <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/mini-rag" rel="noopener" target="_blank">GitHub <span>&#8599;</span></a></div>
+          </div>
+        </article>
+                <article class="card projrow" data-reveal>
+          <div class="card__meta">
+            <span class="card__no"><span class="card__no">03.19</span></span>
+            <span class="card__kind">Security</span><span class="card__kind">Jul 2026</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">horus</h3>
+            <p class="card__sub">Threat detection with a red team and a blue team that face each other</p><p class="card__desc">Horus is a threat-detection system built as two sides. The blue team runs a text-analysis pipeline over Arabic and English, graph-theory detection across accounts, account profiling and DFIR forensics. The red team runs attack modules behind a C2 orchestrator, containment, and a feedback loop that carries each round into the next. A notebook pipeline covers data acquisition and EDA through preprocessing, feature engineering, training, evaluation and testing. This repository is the project page; the implementation, notebooks, docs and tests live in horus-df.</p>
+            <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python &middot; graph analysis &middot; DFIR &middot; Arabic and English</b></div>
+            <div class="card__foot"><span class="card__badge">Private repository</span></div>
+          </div>
+        </article>
         <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.16</span></span>
+            <span class="card__no"><span class="card__no">03.20</span></span>
             <span class="card__kind">Queen's University</span>
             <span class="card__kind">Jun 2026</span>
           </div>
@@ -1527,7 +1575,7 @@
         </article>
         <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.17</span></span>
+            <span class="card__no"><span class="card__no">03.21</span></span>
             <span class="card__kind">Recon &middot; OSINT</span>
             <span class="card__kind">May 2026</span>
           </div>
@@ -1552,7 +1600,7 @@
         </article>
         <article class="card projrow projrow--fig" data-reveal style="--d: 70ms;">
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.18</span></span>
+            <span class="card__no"><span class="card__no">03.22</span></span>
             <span class="card__kind">Reinforcement learning</span>
             <span class="card__kind">2026</span>
           </div>
@@ -1572,7 +1620,7 @@
 
         <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.19</span></span>
+            <span class="card__no"><span class="card__no">03.23</span></span>
             <span class="card__kind">Cloud ML</span>
             <span class="card__kind">2026</span>
           </div>
@@ -1593,7 +1641,7 @@
         </article>
         <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.20</span></span>
+            <span class="card__no"><span class="card__no">03.24</span></span>
             <span class="card__kind">Applied ML</span>
             <span class="card__kind">2026</span>
           </div>
@@ -1616,7 +1664,7 @@
         </article>
         <article class="card projrow projrow--fig" data-reveal style="--d: 0ms;">
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.21</span></span>
+            <span class="card__no"><span class="card__no">03.25</span></span>
             <span class="card__kind">Classic ML</span>
             <span class="card__kind">2026</span>
           </div>
@@ -1642,7 +1690,7 @@
 
         <article class="card projrow projrow--fig" data-reveal style="--d: 0ms;">
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.22</span></span>
+            <span class="card__no"><span class="card__no">03.26</span></span>
             <span class="card__kind">Retrieval</span>
             <span class="card__kind">2026</span>
           </div>
@@ -1663,7 +1711,7 @@
 
         <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.23</span></span>
+            <span class="card__no"><span class="card__no">03.27</span></span>
             <span class="card__kind">RAG in production</span>
             <span class="card__kind">Feb 2026</span>
           </div>
@@ -1688,7 +1736,7 @@
         </article>
         <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.24</span></span>
+            <span class="card__no"><span class="card__no">03.28</span></span>
             <span class="card__kind">Grounded search</span>
             <span class="card__kind">2026</span>
           </div>
@@ -1709,7 +1757,7 @@
 
         <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.25</span></span>
+            <span class="card__no"><span class="card__no">03.29</span></span>
             <span class="card__kind">Multimodal</span>
             <span class="card__kind">2026</span>
           </div>
@@ -1729,7 +1777,7 @@
 
         <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.26</span></span>
+            <span class="card__no"><span class="card__no">03.30</span></span>
             <span class="card__kind">Agentic AI</span>
             <span class="card__kind">2026</span>
           </div>
@@ -1749,7 +1797,7 @@
 
         <article class="card projrow projrow--fig" data-reveal style="--d: 70ms;">
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.27</span></span>
+            <span class="card__no"><span class="card__no">03.31</span></span>
             <span class="card__kind">Threat detection</span>
             <span class="card__kind">2026 — present</span>
           </div>
@@ -1765,9 +1813,9 @@
                   <div class="projrow__fig"> <figure class="film__thumb" data-reveal> <button class="video__thumb projrow__video" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/qrdYpUCVebI?autoplay=1&amp;rel=0" data-video-title="red-blue-campaign-sim — the loop, a 24-second demo" aria-label="Play: red-blue-campaign-sim, the loop"><img src="https://i.ytimg.com/vi/qrdYpUCVebI/maxresdefault.jpg" alt="The red team campaign against the blue team detectors, running in the console" width="1440" height="810" loading="lazy" decoding="async"></button><figcaption class="video__cap">The loop · 0:24</figcaption></figure></div>
         </article>
 
-        <article class="card projrow projrow--fig" data-reveal>
+                <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.28</span></span>
+            <span class="card__no"><span class="card__no">03.32</span></span>
             <span class="card__kind">Electro Pi</span>
             <span class="card__kind">Aug 2024</span>
           </div>
@@ -1789,7 +1837,7 @@
         </article>
         <article class="card projrow" data-reveal>
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.29</span></span>
+            <span class="card__no"><span class="card__no">03.33</span></span>
             <span class="card__kind">Electro Pi</span>
             <span class="card__kind">Aug 2024</span>
           </div>
@@ -1809,7 +1857,7 @@
         </article>
         <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.30</span></span>
+            <span class="card__no"><span class="card__no">03.34</span></span>
             <span class="card__kind">Electro Pi</span>
             <span class="card__kind">Jul 2024</span>
           </div>
@@ -1831,7 +1879,7 @@
         </article>
         <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.31</span></span>
+            <span class="card__no"><span class="card__no">03.35</span></span>
             <span class="card__kind">Electro Pi</span>
             <span class="card__kind">Jul 2024</span>
           </div>
@@ -1851,25 +1899,25 @@
             </figcaption>
           </figure></div>
         </article>
-        <article class="card projrow projrow--fig" data-reveal> <div class="card__meta"> <span class="card__no"><span class="card__no">03.32</span></span> <span class="card__kind">Recommenders</span> <span class="card__kind">2026</span> </div> <div class="card__body"> <h3 class="card__title">friend-recommender</h3> <p class="card__desc">Seven recommender models built on the public Last.fm Asia graph and evaluated against each other, with the comparison figures, the tests and a Sources section in the repository. The work started as a reading list and became the implementation it described.</p> <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python &middot; graph recommenders &middot; evaluation</b></div><div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/friend-recommender" rel="noopener" target="_blank">Code <span>&#8599;</span></a></div></div> <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
+        <article class="card projrow projrow--fig" data-reveal> <div class="card__meta"> <span class="card__no"><span class="card__no">03.36</span></span> <span class="card__kind">Recommenders</span> <span class="card__kind">2026</span> </div> <div class="card__body"> <h3 class="card__title">friend-recommender</h3> <p class="card__desc">Seven recommender models built on the public Last.fm Asia graph and evaluated against each other, with the comparison figures, the tests and a Sources section in the repository. The work started as a reading list and became the implementation it described.</p> <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python &middot; graph recommenders &middot; evaluation</b></div><div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/friend-recommender" rel="noopener" target="_blank">Code <span>&#8599;</span></a></div></div> <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
 <div class="spec__head"><span class="mono spec__fig">Fig. 24</span><span class="mono">friend recommender</span></div>
 <button class="spec__btn" type="button" data-cert-full="img/fig-friend-recommender-comparison.png" data-cert-title="Fig. 24 &middot; friend recommender &middot; model comparison" aria-label="Fig. 24, friend recommender, model comparison, opens larger view"><img class="spec__shot" src="img/fig-friend-recommender-comparison.png" alt="Bar chart comparing the models on precision, recall and F1" width="1400" height="467" loading="lazy" decoding="async"></button>
 <figcaption class="spec__cap"><span class="mono">precision, recall and F1, model by model</span></figcaption>
 </figure><figure class="film__thumb tl__film" data-reveal><button class="edu__thumb video__thumb" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/jlmyk9IbHvI?autoplay=1&amp;rel=0" data-video-title="friend-recommender - friend recommendation demo" aria-label="Play: the friend recommendation demo"><img src="https://i.ytimg.com/vi/jlmyk9IbHvI/maxresdefault.jpg" alt="The friend-recommender project running in a terminal: the test suite, a training run, the top 8 suggestions for user 29 and an ALS run" width="1280" height="720" loading="lazy" decoding="async"></button><figcaption class="video__cap">The project running in a terminal &middot; 0:26</figcaption></figure></div> </article>
-        <article class="card projrow projrow--fig" data-reveal> <div class="card__meta"> <span class="card__no"><span class="card__no">03.33</span></span> <span class="card__kind">NLP</span> <span class="card__kind">2023</span> </div> <div class="card__body"> <h3 class="card__title">Bilingual intent chatbot</h3> <p class="card__desc">An intent chatbot that answers in English or Arabic: the sentence becomes a bag of words, a saved Keras model picks the intent, and the reply comes from that intent&#x27;s own list. The live demo runs that trained model in the browser through TensorFlow.js, with no server, and declines a question it cannot place. Ships the trained model, both intent files and a screenshot of a real session, beside four review-sentiment notebooks including a bidirectional LSTM.</p> <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Keras &middot; TensorFlow &middot; NLTK &middot; scikit-learn</b></div><div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/bilingual-intent-chatbot" rel="noopener" target="_blank">Code <span>&#8599;</span></a><span class="livewith"><a class="link" href="https://huggingface.co/spaces/elsayedelmandoh/bilingual-intent-chatbot" target="_blank" rel="noopener">Live demo <span>&#8599;</span></a><span class="card__kind demoin">runs in the page &middot; no server</span></span></div></div> <div class="projrow__fig"> <figure class="film__thumb" data-reveal> <button class="video__thumb projrow__video" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/vHYOBrlYdu8?autoplay=1&amp;rel=0" data-video-title="Bilingual intent chatbot — a 23-second demo" aria-label="Play: the bilingual intent chatbot answering in English and Arabic"><img src="https://i.ytimg.com/vi/vHYOBrlYdu8/maxresdefault.jpg" alt="The bilingual intent chatbot answering an English question and an Arabic one" width="1280" height="720" loading="lazy" decoding="async"></button><figcaption class="video__cap">A real run · 0:23</figcaption></figure></div> </article>
-<article class="card projrow projrow--fig" data-reveal> <div class="card__meta"> <span class="card__no"><span class="card__no">03.34</span></span> <span class="card__kind">Instagram</span> <span class="card__kind">2024</span> </div> <div class="card__body"> <h3 class="card__title">Instagram media scraper</h3> <p class="card__desc">Two routes that pull a post&#x27;s media off Instagram: a single-reel downloader that takes a logged-in session id, and a Selenium flow that opens Instagram, searches a handle or a keyword, scrolls, collects each post&#x27;s URLs and walks its JSON to download images and videos into separate folders. Both need your own session, and both pause between requests because Instagram rate-limits.</p> <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python &middot; Selenium &middot; instascrape &middot; notebooks</b></div><div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/instagram-media-scraper" rel="noopener" target="_blank">Code <span>&#8599;</span></a></div></div> <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
+        <article class="card projrow projrow--fig" data-reveal> <div class="card__meta"> <span class="card__no"><span class="card__no">03.37</span></span> <span class="card__kind">NLP</span> <span class="card__kind">2023</span> </div> <div class="card__body"> <h3 class="card__title">Bilingual intent chatbot</h3> <p class="card__desc">An intent chatbot that answers in English or Arabic: the sentence becomes a bag of words, a saved Keras model picks the intent, and the reply comes from that intent&#x27;s own list. The live demo runs that trained model in the browser through TensorFlow.js, with no server, and declines a question it cannot place. Ships the trained model, both intent files and a screenshot of a real session, beside four review-sentiment notebooks including a bidirectional LSTM.</p> <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Keras &middot; TensorFlow &middot; NLTK &middot; scikit-learn</b></div><div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/bilingual-intent-chatbot" rel="noopener" target="_blank">Code <span>&#8599;</span></a><span class="livewith"><a class="link" href="https://huggingface.co/spaces/elsayedelmandoh/bilingual-intent-chatbot" target="_blank" rel="noopener">Live demo <span>&#8599;</span></a><span class="card__kind demoin">runs in the page &middot; no server</span></span></div></div> <div class="projrow__fig"> <figure class="film__thumb" data-reveal> <button class="video__thumb projrow__video" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/vHYOBrlYdu8?autoplay=1&amp;rel=0" data-video-title="Bilingual intent chatbot — a 23-second demo" aria-label="Play: the bilingual intent chatbot answering in English and Arabic"><img src="https://i.ytimg.com/vi/vHYOBrlYdu8/maxresdefault.jpg" alt="The bilingual intent chatbot answering an English question and an Arabic one" width="1280" height="720" loading="lazy" decoding="async"></button><figcaption class="video__cap">A real run · 0:23</figcaption></figure></div> </article>
+<article class="card projrow projrow--fig" data-reveal> <div class="card__meta"> <span class="card__no"><span class="card__no">03.38</span></span> <span class="card__kind">Instagram</span> <span class="card__kind">2024</span> </div> <div class="card__body"> <h3 class="card__title">Instagram media scraper</h3> <p class="card__desc">Two routes that pull a post&#x27;s media off Instagram: a single-reel downloader that takes a logged-in session id, and a Selenium flow that opens Instagram, searches a handle or a keyword, scrolls, collects each post&#x27;s URLs and walks its JSON to download images and videos into separate folders. Both need your own session, and both pause between requests because Instagram rate-limits.</p> <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python &middot; Selenium &middot; instascrape &middot; notebooks</b></div><div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/instagram-media-scraper" rel="noopener" target="_blank">Code <span>&#8599;</span></a></div></div> <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
 <div class="spec__head"><span class="mono spec__fig">Fig. 22</span><span class="mono">instagram scraper</span></div>
 <button class="spec__btn" type="button" data-cert-full="img/fig-instagram-scraper-cli.png" data-cert-title="Fig. 22 &middot; instagram scraper &middot; a CLI run" aria-label="Fig. 22, instagram scraper, a CLI run, opens larger view"><img class="spec__shot" src="img/fig-instagram-scraper-cli.png" alt="Terminal output of one scraper run" width="1180" height="618" loading="lazy" decoding="async"></button>
 <figcaption class="spec__cap"><span class="mono">one run in the terminal</span></figcaption>
 </figure></div> </article>
-<article class="card projrow projrow--fig" data-reveal> <div class="card__meta"> <span class="card__no"><span class="card__no">03.35</span></span> <span class="card__kind">Computer vision</span> <span class="card__kind">2024</span> </div> <div class="card__body"> <h3 class="card__title">Childcare vision notebooks</h3> <p class="card__desc">Four computer-vision notebooks on watching over a child: activity recognition with a fine-tuned ResNet50 over two classes at 86.59% test accuracy, facial expression, clothing segmentation with a Faster R-CNN and ResNet50 feature similarity, and child and caregiver detection with YOLOv8s at mAP50 0.9899 followed by an EfficientNetB0 classifier over five classes. A browser demo runs the detection half in the page: YOLOv8n for the kids and caregiver classes, with no face detection, emotion or clothing classification.</p> <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>PyTorch &middot; TensorFlow &middot; YOLOv8s &middot; ResNet50 &middot; EfficientNetB0</b></div><div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/childcare-vision-notebooks" rel="noopener" target="_blank">Code <span>&#8599;</span></a><span class="livewith"><a class="link" href="https://huggingface.co/spaces/elsayedelmandoh/childcare-vision-notebooks" target="_blank" rel="noopener">Live demo <span>&#8599;</span></a><span class="card__kind demoin">runs in the page &middot; detection only</span></span></div></div> <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
+<article class="card projrow projrow--fig" data-reveal> <div class="card__meta"> <span class="card__no"><span class="card__no">03.39</span></span> <span class="card__kind">Computer vision</span> <span class="card__kind">2024</span> </div> <div class="card__body"> <h3 class="card__title">Childcare vision notebooks</h3> <p class="card__desc">Four computer-vision notebooks on watching over a child: activity recognition with a fine-tuned ResNet50 over two classes at 86.59% test accuracy, facial expression, clothing segmentation with a Faster R-CNN and ResNet50 feature similarity, and child and caregiver detection with YOLOv8s at mAP50 0.9899 followed by an EfficientNetB0 classifier over five classes. A browser demo runs the detection half in the page: YOLOv8n for the kids and caregiver classes, with no face detection, emotion or clothing classification.</p> <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>PyTorch &middot; TensorFlow &middot; YOLOv8s &middot; ResNet50 &middot; EfficientNetB0</b></div><div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/childcare-vision-notebooks" rel="noopener" target="_blank">Code <span>&#8599;</span></a><span class="livewith"><a class="link" href="https://huggingface.co/spaces/elsayedelmandoh/childcare-vision-notebooks" target="_blank" rel="noopener">Live demo <span>&#8599;</span></a><span class="card__kind demoin">runs in the page &middot; detection only</span></span></div></div> <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
 <div class="spec__head"><span class="mono spec__fig">Fig. 23</span><span class="mono">childcare vision</span></div>
 <button class="spec__btn" type="button" data-cert-full="img/fig-childcare-frames.jpg" data-cert-title="Fig. 23 &middot; childcare vision &middot; sample frames" aria-label="Fig. 23, childcare vision, sample frames, opens larger view"><img class="spec__shot" src="img/fig-childcare-frames.jpg" alt="Four sample frames from the annotated childcare footage" width="1400" height="1069" loading="lazy" decoding="async"></button>
 <figcaption class="spec__cap"><span class="mono">sample frames from the annotated corpus</span></figcaption>
 </figure><figure class="film__thumb tl__film" data-reveal><button class="edu__thumb video__thumb" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/bXycPbI0gMg?autoplay=1&amp;rel=0" data-video-title="childcare-vision-notebooks - demo of the vision notebooks" aria-label="Play: the four entry points running in a terminal"><img src="https://i.ytimg.com/vi/bXycPbI0gMg/maxresdefault.jpg" alt="The four childcare vision entry points running in a terminal with their printed output" width="1280" height="720" loading="lazy" decoding="async"></button><figcaption class="video__cap">The four entry points running in a terminal &middot; 0:23</figcaption></figure></div> </article>
 <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.36</span></span>
+            <span class="card__no"><span class="card__no">03.40</span></span>
             <span class="card__kind">Cyber security</span>
             <span class="card__kind">Jun 2024</span>
           </div>
@@ -1894,7 +1942,7 @@
         </article>
         <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.37</span></span>
+            <span class="card__no"><span class="card__no">03.41</span></span>
             <span class="card__kind">Scraping &middot; SQLite</span>
             <span class="card__kind">Jun 2024</span>
           </div>
@@ -1920,7 +1968,7 @@
 
         <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.38</span></span>
+            <span class="card__no"><span class="card__no">03.42</span></span>
             <span class="card__kind">Electro Pi</span>
             <span class="card__kind">May 2024</span>
           </div>
@@ -1938,7 +1986,7 @@
         </article>
         <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.39</span></span>
+            <span class="card__no"><span class="card__no">03.43</span></span>
             <span class="card__kind">ERU</span>
             <span class="card__kind">May 2024</span>
           </div>
@@ -1954,7 +2002,7 @@
         </article>
         <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.40</span></span>
+            <span class="card__no"><span class="card__no">03.44</span></span>
             <span class="card__kind">Electro Pi</span>
             <span class="card__kind">Nov 2023</span>
           </div>
@@ -1970,7 +2018,7 @@
         </article>
         <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.41</span></span>
+            <span class="card__no"><span class="card__no">03.45</span></span>
             <span class="card__kind">Electro Pi</span>
             <span class="card__kind">Nov 2023</span>
           </div>
@@ -1992,7 +2040,7 @@
         </article>
         <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.42</span></span>
+            <span class="card__no"><span class="card__no">03.46</span></span>
             <span class="card__kind">Code grading</span>
             <span class="card__kind">2023 — 2026</span>
           </div>
@@ -2012,7 +2060,7 @@
 
         <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.43</span></span>
+            <span class="card__no"><span class="card__no">03.47</span></span>
             <span class="card__kind">Text generation</span>
             <span class="card__kind">2023 — 2026</span>
           </div>
@@ -2032,7 +2080,7 @@
 
         <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.44</span></span>
+            <span class="card__no"><span class="card__no">03.48</span></span>
             <span class="card__kind">Document AI</span>
             <span class="card__kind">2023 — 2026</span>
           </div>
@@ -2052,7 +2100,7 @@
 
         <article class="card projrow" data-reveal>
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.45</span></span>
+            <span class="card__no"><span class="card__no">03.49</span></span>
             <span class="card__kind">Dashboards</span>
             <span class="card__kind">2023 — 2026</span>
           </div>
@@ -2074,7 +2122,7 @@
 
         <article class="card projrow" data-reveal>
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.46</span></span>
+            <span class="card__no"><span class="card__no">03.50</span></span>
             <span class="card__kind">Electro Pi</span>
             <span class="card__kind">Oct 2023</span>
           </div>
@@ -2092,7 +2140,7 @@
         </article>
         <article class="card projrow" data-reveal>
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.47</span></span>
+            <span class="card__no"><span class="card__no">03.51</span></span>
             <span class="card__kind">Electro Pi</span>
             <span class="card__kind">Oct 2023</span>
           </div>
@@ -2110,7 +2158,7 @@
         </article>
         <article class="card projrow" data-reveal>
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.48</span></span>
+            <span class="card__no"><span class="card__no">03.52</span></span>
             <span class="card__kind">Electro Pi</span>
             <span class="card__kind">Oct 2023</span>
           </div>
@@ -2128,7 +2176,7 @@
         </article>
         <article class="card projrow" data-reveal>
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.49</span></span>
+            <span class="card__no"><span class="card__no">03.53</span></span>
             <span class="card__kind">AutoML</span>
             <span class="card__kind">2023 — 2026</span>
           </div>
@@ -2150,7 +2198,7 @@
 
         <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.50</span></span>
+            <span class="card__no"><span class="card__no">03.54</span></span>
             <span class="card__kind">Electro Pi</span>
             <span class="card__kind">Aug 2023</span>
           </div>
@@ -2172,7 +2220,7 @@
         </article>
         <article class="card projrow" data-reveal>
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.51</span></span>
+            <span class="card__no"><span class="card__no">03.55</span></span>
             <span class="card__kind">Data analysis</span>
             <span class="card__kind">2023 — 2026</span>
           </div>
@@ -2194,7 +2242,7 @@
 
         <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.52</span></span>
+            <span class="card__no"><span class="card__no">03.56</span></span>
             <span class="card__kind">Intent classification</span>
             <span class="card__kind">Aug 2023</span>
           </div>
@@ -2219,7 +2267,7 @@
         </article>
         <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.53</span></span>
+            <span class="card__no"><span class="card__no">03.57</span></span>
             <span class="card__kind">Electro Pi</span>
             <span class="card__kind">Jul 2023</span>
           </div>
@@ -2247,7 +2295,7 @@
         </article>
         <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.54</span></span>
+            <span class="card__no"><span class="card__no">03.58</span></span>
             <span class="card__kind">Abstractive summarization</span>
             <span class="card__kind">2023</span>
           </div>
@@ -2273,7 +2321,7 @@
 
         <article class="card projrow" data-reveal>
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.55</span></span>
+            <span class="card__no"><span class="card__no">03.59</span></span>
             <span class="card__kind">E-commerce &middot; classifiers</span>
             <span class="card__kind">Jun 2023</span>
           </div>
@@ -2294,7 +2342,7 @@
         </article>
         <article class="card projrow" data-reveal>
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.56</span></span>
+            <span class="card__no"><span class="card__no">03.60</span></span>
             <span class="card__kind">Python game</span>
             <span class="card__kind">May 2023</span>
           </div>
@@ -2308,7 +2356,7 @@
         </article>
         <article class="card projrow" data-reveal>
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.57</span></span>
+            <span class="card__no"><span class="card__no">03.61</span></span>
             <span class="card__kind">ERU</span>
             <span class="card__kind">May 2023</span>
           </div>
@@ -2323,7 +2371,7 @@
         </article>
         <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.58</span></span>
+            <span class="card__no"><span class="card__no">03.62</span></span>
             <span class="card__kind">ERU</span>
             <span class="card__kind">May 2023</span>
           </div>
@@ -2339,7 +2387,7 @@
         </article>
         <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.59</span></span>
+            <span class="card__no"><span class="card__no">03.63</span></span>
             <span class="card__kind">ERU</span>
             <span class="card__kind">Jan 2023</span>
           </div>
@@ -2846,7 +2894,7 @@
         <button class="edu__thumb" type="button" data-cert-full="img/06-ibm-data-engineering-full.jpg" data-cert-title="Introduction to Data Engineering · IBM · Jul 2026" aria-label="Introduction to Data Engineering certificate, IBM, issued 15 July 2026, opens larger view">
             <img src="img/06-ibm-data-engineering-thumb.jpg" alt="Introduction to Data Engineering certificate, IBM, issued 15 July 2026" width="420" height="324" loading="lazy" decoding="async">
           </button></article>
-        <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Jan 2026</p><p class="edu__grade">IBM</p></div>
+        <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Jan 2026</p><p class="edu__grade">IBM<a class="link" href="https://github.com/elsayedelmandoh/python-for-data-science-ai-development" target="_blank" rel="noopener">Repository <span>&#8599;</span></a></p></div>
           
           
           <div>
@@ -2854,7 +2902,7 @@
             <p class="edu__where">IBM</p>
             <p class="edu__note">Python fundamentals, data structures, object-oriented programming, NumPy and Pandas, REST APIs and web scraping.</p>
           
-            <p class="edu__links"><a class="link" href="https://coursera.org/share/2c2d0d170ce1b19a1b294cd81ca62de2" target="_blank" rel="noopener">Certificate verification <span>↗</span></a></p></div>
+            <p class="edu__links"><a class="link" href="https://coursera.org/share/2c2d0d170ce1b19a1b294cd81ca62de2" target="_blank" rel="noopener">Certificate verification <span>↗</span></a><a class="link" href="https://github.com/elsayedelmandoh/python-for-data-science-ai-development" target="_blank" rel="noopener">Repository <span>&#8599;</span></a></p></div>
           
         <button class="edu__thumb" type="button" data-cert-full="img/07-ibm-python-ds-full.jpg" data-cert-title="Python for Data Science, AI &amp; Development · IBM · Jan 2026" aria-label="Python for Data Science, AI &amp; Development certificate, IBM, issued 3 January 2026, opens larger view">
             <img src="img/07-ibm-python-ds-thumb.jpg" alt="Python for Data Science, AI &amp; Development certificate, IBM, issued 3 January 2026" width="420" height="324" loading="lazy" decoding="async">
@@ -2871,7 +2919,7 @@
         <button class="edu__thumb" type="button" data-cert-full="img/08-queens-cybersecurity-full.jpg" data-cert-title="Queen's Cybersecurity Annual Training · Queen's University · Jan 2026" aria-label="Queen's Cybersecurity Annual Training certificate, Queen's University, issued 15 January 2026, opens larger view">
             <img src="img/08-queens-cybersecurity-thumb.jpg" alt="Queen's Cybersecurity Annual Training certificate, Queen's University, issued 15 January 2026" width="297" height="435" loading="lazy" decoding="async">
           </button></article>
-        <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Nov 2025</p><p class="edu__grade">AWS Academy</p></div>
+        <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Nov 2025</p><p class="edu__grade">AWS Academy<a class="link" href="https://github.com/elsayedelmandoh/aws-ml-coding" target="_blank" rel="noopener">Repository <span>&#8599;</span></a></p></div>
           
           
           <div>
@@ -2879,7 +2927,7 @@
             <p class="edu__where">Amazon Web Services</p>
             <p class="edu__note">Selecting and applying AWS machine learning services to business problems.</p>
           
-            <p class="edu__links"><a class="link" href="https://www.credly.com/badges/3b5937e4-f9fb-4c83-8cbb-a07b871986a1/public_url" target="_blank" rel="noopener">Certificate verification <span>↗</span></a></p></div>
+            <p class="edu__links"><a class="link" href="https://www.credly.com/badges/3b5937e4-f9fb-4c83-8cbb-a07b871986a1/public_url" target="_blank" rel="noopener">Certificate verification <span>↗</span></a><a class="link" href="https://github.com/elsayedelmandoh/aws-ml-coding" target="_blank" rel="noopener">Repository <span>&#8599;</span></a></p></div>
           
         <button class="edu__thumb" type="button" data-cert-full="img/09-aws-ml-foundations-full.jpg" data-cert-title="AWS Academy Machine Learning Foundations · Amazon Web Services · Nov 2025" aria-label="AWS Academy Machine Learning Foundations certificate of completion, Amazon Web Services, issued 21 November 2025, opens larger view">
             <img src="img/09-aws-ml-foundations-thumb.jpg" alt="AWS Academy Machine Learning Foundations certificate of completion, Amazon Web Services, issued 21 November 2025" width="420" height="324" loading="lazy" decoding="async">
@@ -2952,7 +3000,7 @@
           <div>
             <h3 class="edu__name">Deep Neural Network</h3>
             <p class="edu__where">Electro Pi</p>
-            <p class="edu__note">Skills: TensorFlow · Deep Learning</p></div>
+            <p class="edu__note">Skills: TensorFlow · Deep Learning</p><p class="edu__links"><a class="link" href="https://github.com/elsayedelmandoh/deep-neural-networks" target="_blank" rel="noopener">Repository <span>&#8599;</span></a></p></div>
         <button class="edu__thumb" type="button" data-cert-full="img/li-16-deep-neural-network-full.jpg" data-cert-title="Deep Neural Network · Electro Pi · Dec 2023" aria-label="Deep Neural Network certificate, Electro Pi, issued December 2023">
             <img src="img/li-16-deep-neural-network-thumb.jpg" alt="Deep Neural Network certificate, Electro Pi, issued December 2023" width="420" height="595" loading="lazy" decoding="async">
           </button></article>
@@ -2960,7 +3008,7 @@
           <div>
             <h3 class="edu__name">Computer Vision</h3>
             <p class="edu__where">Electro Pi</p>
-            <p class="edu__note">Skills: Optical Character Recognition (OCR) · Computer Vision</p></div>
+            <p class="edu__note">Skills: Optical Character Recognition (OCR) · Computer Vision</p><p class="edu__links"><a class="link" href="https://github.com/elsayedelmandoh/computer-vision" target="_blank" rel="noopener">Repository <span>&#8599;</span></a></p></div>
         <button class="edu__thumb" type="button" data-cert-full="img/li-17-computer-vision-full.jpg" data-cert-title="Computer Vision · Electro Pi · Dec 2023" aria-label="Computer Vision certificate, Electro Pi, issued December 2023">
             <img src="img/li-17-computer-vision-thumb.jpg" alt="Computer Vision certificate, Electro Pi, issued December 2023" width="420" height="595" loading="lazy" decoding="async">
           </button></article>
@@ -2968,7 +3016,7 @@
           <div>
             <h3 class="edu__name">Natural Language Processing</h3>
             <p class="edu__where">Electro Pi</p>
-            <p class="edu__note">Skills: NLTK · Gensim</p></div>
+            <p class="edu__note">Skills: NLTK · Gensim</p><p class="edu__links"><a class="link" href="https://github.com/elsayedelmandoh/natural-language-processing" target="_blank" rel="noopener">Repository <span>&#8599;</span></a></p></div>
         <button class="edu__thumb" type="button" data-cert-full="img/li-18-natural-language-processing-full.jpg" data-cert-title="Natural Language Processing · Electro Pi · Nov 2023" aria-label="Natural Language Processing certificate, Electro Pi, issued November 2023">
             <img src="img/li-18-natural-language-processing-thumb.jpg" alt="Natural Language Processing certificate, Electro Pi, issued November 2023" width="420" height="595" loading="lazy" decoding="async">
           </button></article>
@@ -2976,7 +3024,7 @@
           <div>
             <h3 class="edu__name">Artificial Neural Networks</h3>
             <p class="edu__where">Electro Pi</p>
-            <p class="edu__note">Skills: Artificial Neural Networks · Deep Learning</p></div>
+            <p class="edu__note">Skills: Artificial Neural Networks · Deep Learning</p><p class="edu__links"><a class="link" href="https://github.com/elsayedelmandoh/artificial-neural-networks" target="_blank" rel="noopener">Repository <span>&#8599;</span></a></p></div>
         <button class="edu__thumb" type="button" data-cert-full="img/li-19-artificial-neural-networks-full.jpg" data-cert-title="Artificial Neural Networks · Electro Pi · Nov 2023" aria-label="Artificial Neural Networks certificate, Electro Pi, issued November 2023">
             <img src="img/li-19-artificial-neural-networks-thumb.jpg" alt="Artificial Neural Networks certificate, Electro Pi, issued November 2023" width="420" height="595" loading="lazy" decoding="async">
           </button></article>
@@ -2984,7 +3032,7 @@
           <div>
             <h3 class="edu__name">Unsupervised Machine Learning</h3>
             <p class="edu__where">Electro Pi</p>
-            <p class="edu__note">Skills: Unsupervised Learning · Machine Learning</p></div>
+            <p class="edu__note">Skills: Unsupervised Learning · Machine Learning</p><p class="edu__links"><a class="link" href="https://github.com/elsayedelmandoh/unsupervised-machine-learning" target="_blank" rel="noopener">Repository <span>&#8599;</span></a></p></div>
         <button class="edu__thumb" type="button" data-cert-full="img/li-20-unsupervised-machine-learning-full.jpg" data-cert-title="Unsupervised Machine Learning · Electro Pi · Oct 2023" aria-label="Unsupervised Machine Learning certificate, Electro Pi, issued October 2023">
             <img src="img/li-20-unsupervised-machine-learning-thumb.jpg" alt="Unsupervised Machine Learning certificate, Electro Pi, issued October 2023" width="420" height="595" loading="lazy" decoding="async">
           </button></article>
@@ -3001,7 +3049,7 @@
           <div>
             <h3 class="edu__name">Supervised Machine Learning</h3>
             <p class="edu__where">Electro Pi</p>
-            <p class="edu__note">Skills: Supervised Learning · Random Forest</p></div>
+            <p class="edu__note">Skills: Supervised Learning · Random Forest</p><p class="edu__links"><a class="link" href="https://github.com/elsayedelmandoh/supervised-machine-learning" target="_blank" rel="noopener">Repository <span>&#8599;</span></a></p></div>
         <button class="edu__thumb" type="button" data-cert-full="img/li-22-supervised-machine-learning-full.jpg" data-cert-title="Supervised Machine Learning · Electro Pi · Sep 2023" aria-label="Supervised Machine Learning certificate, Electro Pi, issued September 2023">
             <img src="img/li-22-supervised-machine-learning-thumb.jpg" alt="Supervised Machine Learning certificate, Electro Pi, issued September 2023" width="420" height="595" loading="lazy" decoding="async">
           </button></article>
@@ -3027,7 +3075,7 @@
           <div>
             <h3 class="edu__name">Python Master</h3>
             <p class="edu__where">Electro Pi</p>
-            <p class="edu__note">Skills: pandas · Python (Programming Language)</p></div>
+            <p class="edu__note">Skills: pandas · Python (Programming Language)</p><p class="edu__links"><a class="link" href="https://github.com/elsayedelmandoh/python" target="_blank" rel="noopener">Repository <span>&#8599;</span></a></p></div>
         <button class="edu__thumb" type="button" data-cert-full="img/li-25-python-master-full.jpg" data-cert-title="Python Master · Electro Pi · Aug 2023" aria-label="Python Master certificate, Electro Pi, issued August 2023">
             <img src="img/li-25-python-master-thumb.jpg" alt="Python Master certificate, Electro Pi, issued August 2023" width="420" height="595" loading="lazy" decoding="async">
           </button></article>
@@ -3043,7 +3091,7 @@
           <div>
             <h3 class="edu__name">Exploratory Data Analysis</h3>
             <p class="edu__where">Electro Pi</p>
-            <p class="edu__note">Skills: Data Analytics · Exploratory Data Analysis</p></div>
+            <p class="edu__note">Skills: Data Analytics · Exploratory Data Analysis</p><p class="edu__links"><a class="link" href="https://github.com/elsayedelmandoh/explority-data-analysis" target="_blank" rel="noopener">Repository <span>&#8599;</span></a></p></div>
         <button class="edu__thumb" type="button" data-cert-full="img/li-27-exploratory-data-analysis-full.jpg" data-cert-title="Exploratory Data Analysis · Electro Pi · Aug 2023" aria-label="Exploratory Data Analysis certificate, Electro Pi, issued August 2023">
             <img src="img/li-27-exploratory-data-analysis-thumb.jpg" alt="Exploratory Data Analysis certificate, Electro Pi, issued August 2023" width="420" height="595" loading="lazy" decoding="async">
           </button></article>
@@ -3118,11 +3166,11 @@
         <button class="edu__thumb" type="button" data-cert-full="img/li-37-typing-speed-test-full.jpg" data-cert-title="Typing Speed Test · Online Typing · Sep 2022" aria-label="Typing Speed Test certificate, Online Typing, issued September 2022">
             <img src="img/li-37-typing-speed-test-thumb.jpg" alt="Typing Speed Test certificate, Online Typing, issued September 2022" width="420" height="594" loading="lazy" decoding="async">
           </button></article>
-        <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Aug 2022</p><p class="edu__grade">Certified</p></div>
+        <article class="edu__row rows--item" data-reveal><div class="rows__meta"><p class="edu__year">Aug 2022</p><p class="edu__grade">Certified<a class="link" href="https://github.com/elsayedelmandoh/problem-solving-python" target="_blank" rel="noopener">Repository <span>&#8599;</span></a></p></div>
           <div>
             <h3 class="edu__name">Problem Solving using Python</h3>
             <p class="edu__where">Korsatcode</p>
-            <p class="edu__note">Skills: Problem Solving · Python (Programming Language)</p><p class="edu__links"><a class="link" href="https://www.korsatcode.com/student/certificate/5969121440" target="_blank" rel="noopener">Certificate verification <span>↗</span></a></p>
+            <p class="edu__note">Skills: Problem Solving · Python (Programming Language)</p><p class="edu__links"><a class="link" href="https://www.korsatcode.com/student/certificate/5969121440" target="_blank" rel="noopener">Certificate verification <span>↗</span></a><a class="link" href="https://github.com/elsayedelmandoh/problem-solving-python" target="_blank" rel="noopener">Repository <span>&#8599;</span></a></p>
             <p class="edu__note">Credential ID <span class="mono" style="text-transform:none">5969124325</span></p></div>
         <button class="edu__thumb" type="button" data-cert-full="img/li-38-problem-solving-using-python-full.jpg" data-cert-title="Problem Solving using Python · Korsatcode · Aug 2022" aria-label="Problem Solving using Python certificate, Korsatcode, issued August 2022">
             <img src="img/li-38-problem-solving-using-python-thumb.jpg" alt="Problem Solving using Python certificate, Korsatcode, issued August 2022" width="420" height="544" loading="lazy" decoding="async">
