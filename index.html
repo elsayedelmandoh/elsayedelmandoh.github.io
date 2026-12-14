@@ -308,6 +308,17 @@
   #education .edu__thumb, #certificates .edu__thumb, #awards .edu__thumb{display:flex;align-items:center;justify-content:center;align-self:start;width:100%;height:120px !important;padding:6px;overflow:hidden;background:var(--paper);border:1px solid var(--rule);cursor:zoom-in}
   #education .edu__thumb img, #certificates .edu__thumb img, #awards .edu__thumb img{width:auto !important;height:auto !important;max-width:100% !important;max-height:100% !important;object-fit:contain !important}
   @media (max-width:720px){#education .edu__thumb, #certificates .edu__thumb, #awards .edu__thumb{height:96px;padding:4px}}
+  /* The rail mark rides inline on the date line at every width, and this single rule
+     owns its size so no plate can drift from another: 22px tall, width taken from the
+     image's own aspect, with a guard wide enough for the widest wordmark (HackerRank
+     needs 206px at 22px tall, so a 104px cap would squash it). Restored: 67be31d
+     dropped these rules, and every logo went back to its intrinsic size. */
+  .rail-mark__btn{display:inline-block;padding:0;border:0;background:none;cursor:zoom-in;vertical-align:middle;height:22px;margin:0 8px 0 0;line-height:0}
+  .rail-mark__btn .rail-mark{display:block !important;width:auto !important;height:22px !important;max-width:220px !important;object-fit:contain !important;object-position:left center !important;margin:0 !important}
+  /* one exception: the HackerRank wordmark is 9.4:1, so at 22px tall it outruns every
+     other mark on the plate; this keeps it in proportion at the width that balances
+     against the Deloitte mark (~118px) rather than shrinking it out of line */
+  .rail-mark__btn .rail-mark--hr{width:131px !important;max-width:131px !important;height:auto !important}
   /* the Work plate keeps a right-hand media column: text on the left, figures and
      film thumbs in a 280-wide column on the right, one column on a phone */
   .tl__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,280px);gap:clamp(20px,2.6vw,44px);align-items:start}
