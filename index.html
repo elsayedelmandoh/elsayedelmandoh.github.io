@@ -326,6 +326,10 @@
   .tl__film{display:grid;align-items:start;gap:8px;margin:0;min-width:0}
   .tl__film > img{width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--rule)}
   .tl__film .video__cap{margin:0}
+  /* the Electro PI entry closes with its repositories, side by side */
+  .tl__repos{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin-top:16px;padding-top:12px;border-top:1px solid var(--rule)}
+  .tl__repos-label{flex:1 1 100%;margin:0 0 2px;font-family:var(--font-mono);font-size:var(--fs-micro);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+  .tl__repos .link{font-family:var(--font-mono);font-size:var(--fs-micro);white-space:nowrap}
   #work .tl-item > .tl__date{grid-column:1 !important;grid-row:1 !important;margin:0 !important;padding-top:0 !important;}
   #work .tl-item > div{grid-column:1 !important;grid-row:2 !important;}
 
@@ -856,7 +860,7 @@
                   <p class="tl__sublead">After a three-month internship, I started working on real-world AI projects, including:</p>
                   <ul class="tl__points">
                     <li>Built a semantic search pipeline using TF-IDF, LSI and LaBSE embeddings; 87% MAP on movie plot retrieval.</li>
-                    <li>Designed a sentiment analysis system with TF-IDF and Naive Bayes at 94% validation and 91% test accuracy, plus an LSTM at 92% validation and 93% test.</li>
+                    <li>Designed a sentiment analysis system with TF-IDF and Naive Bayes, plus an LSTM.</li>
                     <li>Developed a skin cancer detection model with VGG16, 78% validation accuracy on medical imaging data.</li>
                     <li>Created a device price prediction system with feature selection and a Random Forest, about 93% accuracy.</li>
                     <li>Six internal tools shipped, each with its own card in Projects: code evaluator, analytics dashboard, AutoEDA, AutoML platform, OCR ID reader, AI blog generator.</li>
@@ -878,6 +882,7 @@
                     <li>Developed a Tic Tac Toe game in Python, showcasing logical structuring and interactive gameplay.</li>
                   </ul>
                 </section>
+                <div class="tl__repos"><span class="tl__repos-label">Electro PI repositories</span><a class="link" href="https://github.com/elsayedelmandoh/dashboard-electropi" target="_blank" rel="noopener">dashboard-electropi <span>&#8599;</span></a><a class="link" href="https://github.com/elsayedelmandoh/code-evaluator" target="_blank" rel="noopener">code-evaluator <span>&#8599;</span></a><a class="link" href="https://github.com/elsayedelmandoh/automated-eda" target="_blank" rel="noopener">automated-eda <span>&#8599;</span></a><a class="link" href="https://github.com/elsayedelmandoh/automated-ml" target="_blank" rel="noopener">automated-ml <span>&#8599;</span></a><a class="link" href="https://github.com/elsayedelmandoh/ai-generated-blog-generator" target="_blank" rel="noopener">ai-generated-blog-generator <span>&#8599;</span></a><a class="link" href="https://github.com/elsayedelmandoh/semantic-search-lsi-labse" target="_blank" rel="noopener">semantic-search-lsi-labse <span>&#8599;</span></a><a class="link" href="https://github.com/elsayedelmandoh/skin-cancer-mnist" target="_blank" rel="noopener">skin-cancer-mnist <span>&#8599;</span></a><a class="link" href="https://github.com/elsayedelmandoh/devices-price-classification-system-using-python" target="_blank" rel="noopener">devices-price-classification-system-using-python <span>&#8599;</span></a><a class="link" href="https://github.com/elsayedelmandoh/evaluating-language-models-for-harmful-prompt-detection" target="_blank" rel="noopener">evaluating-language-models-for-harmful-prompt-detection <span>&#8599;</span></a><a class="link" href="https://github.com/elsayedelmandoh/ubuntu-automated-customer-service" target="_blank" rel="noopener">ubuntu-automated-customer-service <span>&#8599;</span></a><a class="link" href="https://github.com/elsayedelmandoh/medical-image-analysis-with-vgg16-resnet-cnn" target="_blank" rel="noopener">medical-image-analysis-with-vgg16-resnet-cnn <span>&#8599;</span></a><a class="link" href="https://github.com/elsayedelmandoh/sentiment-analysis-amazon-reviews-lstm" target="_blank" rel="noopener">sentiment-analysis-amazon-reviews-lstm <span>&#8599;</span></a><a class="link" href="https://github.com/elsayedelmandoh/twitter-disaster-classifier" target="_blank" rel="noopener">twitter-disaster-classifier <span>&#8599;</span></a><a class="link" href="https://github.com/elsayedelmandoh/market-segmentation-neural-networks" target="_blank" rel="noopener">market-segmentation-neural-networks <span>&#8599;</span></a><a class="link" href="https://github.com/elsayedelmandoh/customer-segmentation" target="_blank" rel="noopener">customer-segmentation <span>&#8599;</span></a><a class="link" href="https://github.com/elsayedelmandoh/airbnb-listing-eda" target="_blank" rel="noopener">airbnb-listing-eda <span>&#8599;</span></a><a class="link" href="https://github.com/elsayedelmandoh/tic-tac-toc" target="_blank" rel="noopener">tic-tac-toc <span>&#8599;</span></a></div>
               </div>
               </div>
               <div class="tl__certs">
