@@ -292,6 +292,9 @@
 
   /* ---- work ---- */
   #work .tl-item{grid-template-columns:minmax(0,1fr) !important;column-gap:0 !important;row-gap:6px !important;}
+  /* the Work ledger takes the full plate width, so each entry's own two columns
+     (text left, 280 media right) line up like a project card's */
+  .figrow--single{grid-template-columns:minmax(0,1fr)}
   /* the Work plate keeps a right-hand media column: text on the left, figures and
      film thumbs in a 280-wide column on the right, one column on a phone */
   .tl__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,280px);gap:clamp(20px,2.6vw,44px);align-items:start}
