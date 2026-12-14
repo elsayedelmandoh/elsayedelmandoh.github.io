@@ -298,6 +298,11 @@
   /* the Work ledger takes the full plate width, so each entry's own two columns
      (text left, 280 media right) line up like a project card's */
   .figrow--single{grid-template-columns:minmax(0,1fr)}
+  /* PREVIEW, Projects plate only: a FIG. panel shows as a small thumbnail that opens
+     the full-size image in the existing viewer */
+  #projects .projrow__fig .spec--plate .spec__btn{display:flex;align-items:center;justify-content:center;height:120px;padding:6px;overflow:hidden;background:var(--paper);border:1px solid var(--rule)}
+  #projects .projrow__fig .spec--plate .spec__btn img{width:auto !important;height:auto !important;max-width:100% !important;max-height:100% !important;object-fit:contain !important}
+  #projects .projrow__fig .spec--plate .spec__btn svg{width:auto;height:100%;max-width:100%;max-height:100%}
   /* the Work plate keeps a right-hand media column: text on the left, figures and
      film thumbs in a 280-wide column on the right, one column on a phone */
   .tl__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,280px);gap:clamp(20px,2.6vw,44px);align-items:start}
