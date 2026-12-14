@@ -290,6 +290,9 @@
 
   /* ---- skills ---- */
 
+  /* plate head: the repositories link sits in the right-hand columns of the header grid
+     instead of being squeezed into one auto-placed cell and clipped */
+  #projects .section__head > .section__more{grid-column:10 / -1;justify-self:end;white-space:nowrap}
   /* ---- work ---- */
   #work .tl-item{grid-template-columns:minmax(0,1fr) !important;column-gap:0 !important;row-gap:6px !important;}
   /* the Work ledger takes the full plate width, so each entry's own two columns
@@ -339,6 +342,7 @@
     #projects .projrow__fig .film__thumb figcaption{margin:0 !important;}
     #projects .projrow__fig .film__thumb .video__cap{float:none !important;width:auto !important;max-width:100% !important;display:block !important;text-align:left !important;overflow-wrap:anywhere !important;}
     .tl__grid{grid-template-columns:minmax(0,1fr) !important;gap:16px !important;}
+    #projects .section__head > .section__more{justify-self:start;white-space:normal}
     .tl__media{order:2;}
     #work .film__thumb.tl__film{width:100% !important;}
     #work .film__thumb.tl__film .video__thumb{height:auto !important;aspect-ratio:16/9 !important;}
@@ -991,7 +995,7 @@
         <p class="section__index">
           <span class="section__no">Plate 03: Projects</span>
         </p>
-        <h2 class="section__title display">Sixty-eight project repositories &middot; <span class="mark">sixty on the plate</span>, twenty-four live demos.</h2>
+        <h2 class="section__title display">Things I built, <span class="mark">with the result each one produced</span>.</h2>
         <p class="section__sub">Retrieval, speech and voice, reinforcement learning and applied ML. Each sheet carries its stack and its result, and where a project runs live the link to open it.</p>
         <p class="section__more"><a class="link" href="repos/">All 111 repositories on GitHub ↗</a></p>
       </header>
