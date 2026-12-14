@@ -1560,9 +1560,15 @@
             <p class="card__sub">Passive reconnaissance with the scope guard in front</p>
             <p class="card__desc">The orchestration slice of a multi-agent recon design, built and run: a scope validator that refuses any target outside the declared scope before a query goes out, three passive agents (DNS over HTTPS, certificate transparency logs, RDAP) and a synthesis step that cross-checks the sources against each other. On example.com and python.org it recovered <strong>9 and 26 DNS answers</strong> and <strong>10 and 76 names from certificate logs</strong>, of which 2 of 10 and 49 of 60 checked resolve, with nameservers matching across DNS and RDAP on both targets, in <strong>2.39 seconds</strong>. The proposal is a four-person project; this is the orchestration slice, not the team&rsquo;s whole system.</p>
             <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python standard library &middot; DNS over HTTPS &middot; crt.sh &middot; RDAP &middot; four agents at a time</b></div>
-            <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/passive-recon-orchestrator" rel="noopener" target="_blank">Repository <span>&#8599;</span></a><a class="link" href="https://github.com/elsayedelmandoh/passive-recon-orchestrator/blob/main/docs/demo/recon-demo.mp4" rel="noopener" target="_blank">Video <span>&#8599;</span></a></div>
+            <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/passive-recon-orchestrator" rel="noopener" target="_blank">Repository <span>&#8599;</span></a></div>
           </div>
           <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
+          <figure class="film__thumb" data-reveal>
+            <button class="video__thumb projrow__video" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/dxNBQDBvb-g?autoplay=1&amp;rel=0" data-video-title="passive-recon-orchestrator - passive recon demo" aria-label="Play: passive-recon-orchestrator - passive recon demo">
+              <img src="https://i.ytimg.com/vi/dxNBQDBvb-g/maxresdefault.jpg" alt="The terminal run: dns, subdomains and whois for two targets, then the refusal of an out-of-scope target" width="1280" height="720" loading="lazy" decoding="async">
+            </button>
+            <figcaption class="video__cap">The run, end to end &middot; 0:09</figcaption>
+          </figure>
             <div class="spec__head">
               <span class="mono spec__fig">Fig. 51</span>
               <span class="mono">what the passive sources returned</span>
@@ -1696,9 +1702,15 @@
             <p class="card__sub">A RAG pipeline over ten manufacturer safety data sheets, measured rather than asserted</p>
             <p class="card__desc">Hybrid BM25 and vector retrieval reaches <strong>recall@3 1.00 and MRR 0.96</strong> on 13 questions, Ragas faithfulness and context recall both <strong>1.00</strong>, a <strong>10/10</strong> safety-guard battery, and <strong>3.5 s</strong> per answer, <strong>11.9 s</strong> with input and output guards. It also keeps the failure the evaluation caught: without a product header in each chunk the right section ranked <strong>60th of 282</strong> and answers scored 0.00 faithfulness, and a product-and-section header on every chunk moved it to rank 1 and both scores to 1.00. Runs from a CLI and a web UI, with the notebooks&rsquo; four prompt strategies, a response cache and the Ragas harness.</p>
             <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>LangChain &middot; LangGraph &middot; FAISS &middot; Ragas &middot; Gemini</b></div>
-            <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/rag-in-production-from-prototype-to-deployment" rel="noopener" target="_blank">Repository <span>&#8599;</span></a><a class="link" href="https://github.com/elsayedelmandoh/rag-in-production-from-prototype-to-deployment/blob/main/docs/demo/rag-demo.mp4" rel="noopener" target="_blank">Video <span>&#8599;</span></a></div>
+            <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/rag-in-production-from-prototype-to-deployment" rel="noopener" target="_blank">Repository <span>&#8599;</span></a></div>
           </div>
           <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
+          <figure class="film__thumb" data-reveal>
+            <button class="video__thumb projrow__video" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/AJEN4oLSUgo?autoplay=1&amp;rel=0" data-video-title="rag-in-production - grounded answers with sources" aria-label="Play: rag-in-production - grounded answers with sources">
+              <img src="https://i.ytimg.com/vi/AJEN4oLSUgo/maxresdefault.jpg" alt="The terminal: a question answered with its source sections and the per-stage timings" width="1280" height="720" loading="lazy" decoding="async">
+            </button>
+            <figcaption class="video__cap">The answer and its sources &middot; 0:14</figcaption>
+          </figure>
             <div class="spec__head">
               <span class="mono spec__fig">Fig. 49</span>
               <span class="mono">retrieval by strategy</span>
@@ -1927,9 +1939,15 @@
             <p class="card__sub">Turning Qatar&rsquo;s event calendars into database rows</p>
             <p class="card__desc">A scraper for the Visit Qatar events calendar: <strong>20 event cards parsed into 10 unique records</strong>, each with title, venue and coordinates, start and end date, category and link, written to JSON and to a SQLite events table. The same run checks the four other sites the plan names and finds that one serves its listings in the HTML, one answers 403 to a plain fetch, one redirects to Visit Qatar, and two build their listings in JavaScript.</p>
             <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python standard library &middot; regex parsing &middot; SQLite &middot; matplotlib and ffmpeg for the figure and the demo</b></div>
-            <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/qatar-events-scraper" rel="noopener" target="_blank">Repository <span>&#8599;</span></a><a class="link" href="https://github.com/elsayedelmandoh/qatar-events-scraper/blob/master/docs/demo/events-demo.mp4" rel="noopener" target="_blank">Video <span>&#8599;</span></a></div>
+            <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/qatar-events-scraper" rel="noopener" target="_blank">Repository <span>&#8599;</span></a></div>
           </div>
           <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
+          <figure class="film__thumb" data-reveal>
+            <button class="video__thumb projrow__video" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/gp4wdWBM-IU?autoplay=1&amp;rel=0" data-video-title="qatar-events-scraper - events scraper demo" aria-label="Play: qatar-events-scraper - events scraper demo">
+              <img src="https://i.ytimg.com/vi/gp4wdWBM-IU/maxresdefault.jpg" alt="The terminal: 20 cards parsed into 10 unique events, the four other sites and their status" width="1280" height="720" loading="lazy" decoding="async">
+            </button>
+            <figcaption class="video__cap">One fetch per site &middot; 0:09</figcaption>
+          </figure>
             <div class="spec__head">
               <span class="mono spec__fig">Fig. 50</span>
               <span class="mono">what each site gave up</span>
