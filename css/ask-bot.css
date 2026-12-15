@@ -309,6 +309,16 @@
   margin: 0;
 }
 
+/* The same disclosure in Arabic, shown while the answer on screen is Arabic.
+   It is then the only line in the block, so it reads right to left and aligns
+   right; the tracking is dropped because it breaks the joins in Arabic script. */
+.ask-foot--ar {
+  font-family: var(--font-ar), var(--font-body);
+  letter-spacing: normal;
+  text-transform: none;
+  text-align: right;
+}
+
 /* ── Arabic ──────────────────────────────────────────────── */
 /* Arabic answers stay right-to-left inside an English chrome */
 .ask-bubble--ar { direction: rtl; text-align: right; font-family: var(--font-ar), var(--font-body); }
