@@ -16,7 +16,7 @@
                the model key server-side; on any failure the local
                answer is used instead. The key is never in this file.
 
-   No key, no storage, no cookies. Nothing the visitor types is kept.
+   No key in this file and no cookies. A question is logged, with the answer it was given, so the answers can be improved; nothing else is kept.
    ============================================================ */
 (function () {
   'use strict';
@@ -49,7 +49,7 @@
       unknown: 'I do not cover that here, and I would rather say so than guess. Write to me directly: ',
       emailBtn: 'Write to Elsayed',
       cite: 'Plate',
-      note: 'Site answers are read from this site. General AI answers come from the model. Nothing you type is stored.',
+      note: 'Site answers are read from this site. General AI answers come from the model. Questions may be logged to improve the answers.',
       thinking: 'Reading the site…',
       fallback: 'From my site\'s text.',
       generalNote: 'General background, not from this site',
