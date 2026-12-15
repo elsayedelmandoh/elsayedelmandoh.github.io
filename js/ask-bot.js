@@ -458,6 +458,24 @@
 
   function scrollLog() { ui.log.scrollTop = ui.log.scrollHeight; }
 
+  // The footer disclosure follows the language of the answer on screen. It is
+  // driven by isArabic() on the answer text itself, the same test that sets the
+  // bubble's direction, so the line and the answer cannot disagree. Before any
+  // answer it stays English.
+  function setFoot(ar) {
+    if (!ui.note) return;
+    ui.note.textContent = ar ? T.ar.note : T.en.note;
+    if (ar) {
+      ui.note.setAttribute('dir', 'rtl');
+      ui.note.setAttribute('lang', 'ar');
+      ui.note.classList.add('ask-foot--ar');
+    } else {
+      ui.note.removeAttribute('dir');
+      ui.note.removeAttribute('lang');
+      ui.note.classList.remove('ask-foot--ar');
+    }
+  }
+
   /* ── the reveal ────────────────────────────────────────── */
   // The answer is already computed; this is presentation. Every word goes into
   // the bubble up front and is only hidden, so the bubble takes its final size
@@ -471,6 +489,7 @@
     var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     var b = el('div', 'ask-bubble');
     if (isArabic(text)) { b.setAttribute('dir', 'rtl'); b.classList.add('ask-bubble--ar'); }
+    setFoot(isArabic(text));
     var words = [];
     String(text || '').split('\n\n').forEach(function (para, i) {
       if (i) { b.appendChild(el('br')); b.appendChild(el('br')); }
@@ -514,6 +533,7 @@
     var row = el('div', 'ask-msg ask-msg--' + who);
     var b = el('div', 'ask-bubble');
     if (isArabic(text)) { b.setAttribute('dir', 'rtl'); b.classList.add('ask-bubble--ar'); }
+    if (who === 'bot') setFoot(isArabic(text));
     String(text || '').split('\n\n').forEach(function (para, i) {
       if (i) b.appendChild(el('br'));
       if (i) b.appendChild(el('br'));
