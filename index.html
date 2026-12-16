@@ -245,12 +245,12 @@
 
   /* ---- shared row template: the date/mark line sits above the entry at every width,
      and only the right-hand figure column keeps a column of its own ---- */
-  #projects .card.projrow{display:grid !important;grid-template-columns:minmax(0,1fr) minmax(0,280px) !important;column-gap:clamp(20px,2.6vw,44px) !important;row-gap:6px !important;align-items:start !important;padding:20px 0 !important;border-bottom:1px solid var(--rule) !important;}
-  #projects .card.projrow--fig{grid-template-columns:minmax(0,1fr) minmax(0,280px) !important;}
-  #projects .card.projrow > .card__meta{grid-column:1 !important;grid-row:1 !important;display:flex !important;flex-direction:row !important;flex-wrap:wrap !important;align-items:baseline !important;gap:10px !important;}
-  #projects .card.projrow > .card__body{grid-column:1 !important;grid-row:2 !important;min-width:0 !important;}
-  #projects .card.projrow > .projrow__fig{grid-column:2 !important;grid-row:1 / span 2 !important;align-self:start !important;min-width:0 !important;display:grid !important;gap:12px !important;align-content:start !important;}
-  #projects .card.projrow > .projrow__slot{grid-column:2 !important;grid-row:1 / span 2 !important;align-self:start !important;width:100% !important;aspect-ratio:16/9 !important;}
+  .card.projrow{display:grid !important;grid-template-columns:minmax(0,1fr) minmax(0,var(--card-fig-w)) !important;column-gap:clamp(20px,2.6vw,44px) !important;row-gap:6px !important;align-items:start !important;padding:var(--card-pad) 0 !important;border-bottom:1px solid var(--rule) !important;}
+  .card.projrow--fig{grid-template-columns:minmax(0,1fr) minmax(0,var(--card-fig-w)) !important;}
+  .card.projrow > .card__meta{grid-column:1 !important;grid-row:1 !important;display:flex !important;flex-direction:row !important;flex-wrap:wrap !important;align-items:baseline !important;gap:10px !important;}
+  .card.projrow > .card__body{grid-column:1 !important;grid-row:2 !important;min-width:0 !important;}
+  .card.projrow > .projrow__fig{grid-column:2 !important;grid-row:1 / span 2 !important;align-self:start !important;min-width:0 !important;display:grid !important;gap:12px !important;align-content:start !important;}
+  .card.projrow > .projrow__slot{grid-column:2 !important;grid-row:1 / span 2 !important;align-self:start !important;width:100% !important;aspect-ratio:16/9 !important;}
   #projects .projrow__video{width:100%;display:block;border:1px solid var(--rule);padding:0;background:var(--paper-3);overflow:hidden;}
   #projects .projrow__video img{aspect-ratio:16/9;object-fit:cover;}
   #projects .projrow__video:hover{border-color:var(--gold);}
@@ -259,7 +259,7 @@
      right-hand column. The plates stay small cards: the click-to-enlarge carries the
      reading, so the type, the line height and the padding all come down, and each
      header line stays whole instead of breaking mid-name. */
-  #projects .card.projrow > .projrow__fig--two{grid-column:2 !important;grid-row:1 / span 2 !important;align-self:start !important;min-width:0 !important;display:grid !important;grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:10px !important;align-items:start !important;}
+  .card.projrow > .projrow__fig--two{grid-column:2 !important;grid-row:1 / span 2 !important;align-self:start !important;min-width:0 !important;display:grid !important;grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:10px !important;align-items:start !important;}
   #projects .projrow__fig--two > .projrow__vid{grid-column:1 / -1 !important;margin:0 !important;display:grid !important;gap:6px !important;}
   #projects .projrow__fig--two > .projrow__vid .video__thumb{width:100% !important;aspect-ratio:9 / 16 !important;padding:0 !important;overflow:hidden !important;}
   #projects .projrow__fig--two > .projrow__vid .video__thumb img{width:100% !important;height:100% !important;aspect-ratio:auto !important;object-fit:cover !important;}
@@ -277,17 +277,8 @@
   #projects .projrow__fig--two .spec--plate .spec__btn{height:76px !important;padding:3px !important;}
   @media (max-width:700px){ #projects .card.projrow > .projrow__fig--two{grid-template-columns:minmax(0,1fr) !important;} }
   #projects .projrow__fig .spec--plate{max-width:none !important;width:100% !important;}
-  #projects .card.projrow > .projrow__fig figure{width:100% !important;margin:0 !important;}
-  #projects .card.projrow > .projrow__fig img,#projects .card.projrow > .projrow__fig video{width:100% !important;height:auto !important;display:block !important;}
-  #education .card.projrow{display:grid !important;grid-template-columns:minmax(0,1fr) minmax(0,280px) !important;column-gap:clamp(20px,2.6vw,44px) !important;row-gap:6px !important;align-items:start !important;padding:20px 0 !important;border-bottom:1px solid var(--rule) !important;}
-  #education .card.projrow--fig{grid-template-columns:minmax(0,1fr) minmax(0,280px) !important;}
-  #education .card.projrow > .card__meta{grid-column:1 !important;grid-row:1 !important;display:flex !important;flex-direction:row !important;flex-wrap:wrap !important;align-items:baseline !important;gap:10px !important;}
-  #education .card.projrow > .card__body{grid-column:1 !important;grid-row:2 !important;min-width:0 !important;}
-  #education .card.projrow > .projrow__fig{grid-column:2 !important;grid-row:1 / span 2 !important;align-self:start !important;min-width:0 !important;display:grid !important;gap:12px !important;align-content:start !important;}
-  #education .card.projrow > .projrow__slot{grid-column:2 !important;grid-row:1 / span 2 !important;align-self:start !important;width:100% !important;aspect-ratio:16/9 !important;}
-  #education .card.projrow > .projrow__fig--two{grid-column:2 !important;grid-row:1 / span 2 !important;align-self:start !important;min-width:0 !important;display:grid !important;grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:10px !important;align-items:start !important;}
-  #education .card.projrow > .projrow__fig figure{width:100% !important;margin:0 !important;}
-  #education .card.projrow > .projrow__fig img,#projects .card.projrow > .projrow__fig video{width:100% !important;height:auto !important;display:block !important;}
+  .card.projrow > .projrow__fig figure{width:100% !important;margin:0 !important;}
+  .card.projrow > .projrow__fig img,.card.projrow > .projrow__fig video{width:100% !important;height:auto !important;display:block !important;}
 /* ---- certificates ---- */
   #certificates .edu--certs .edu__row{display:grid !important;grid-template-columns:minmax(0,1fr) 340px !important;column-gap:30px !important;row-gap:6px !important;align-items:start !important;padding:20px 0 !important;}
   #certificates .edu--certs .edu__row > .rows__meta{grid-column:1 !important;grid-row:1 !important;display:flex !important;flex-direction:row !important;flex-wrap:wrap !important;align-items:baseline !important;gap:10px !important;}
@@ -588,111 +579,80 @@
   .bc-wm{top:130px;opacity:.05}
 }
 
-  /* a narrow FIG. panel (the Services column) keeps "Fig." and its number on one line,
-     and the caption truncates instead of pushing the number onto a second line */
-  .spec__fig{white-space:nowrap;flex:0 0 auto}
-  .spec__head > span:last-child{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-/* ---- Education: the CSAI-810 course line on the left, its four course projects in a right column ---- */
-.edu__courseblock { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 380px); gap: clamp(18px, 2vw, 32px); align-items: start; }
-@media (max-width: 1080px) { .edu__courseblock { grid-template-columns: minmax(0, 1fr); } }
-.edu-courses { display: flex; flex-direction: column; gap: 14px; }
-.edu-course__lead {
-  font-family: var(--font-mono); font-size: var(--fs-micro); letter-spacing: .06em;
-  text-transform: uppercase; color: var(--ink-3); margin: 0 0 2px;
+  /* a narrow FIG. panel keeps "Fig." and its number on one line, and the caption truncates
+   rather than pushing the number onto a second line */
+.spec__fig{white-space:nowrap;flex:0 0 auto}
+.spec__head > span:last-child{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* ===================== Education plate =====================
+   Two knobs drive every project card on the page. The projects plate uses the defaults,
+   the education plate sets the smaller pair once, so the same component cannot drift. */
+:root{--card-fig-w:280px;--card-pad:20px}
+#education{--card-fig-w:260px;--card-pad:11px}
+
+/* the degree ledger: MSc block, then the BSc block as a separate degree */
+#education .edu__row + .edu__row{border-top:1px solid var(--rule-2);margin-top:30px;padding-top:26px}
+
+/* a term: heading, its course lines, then its cards, with no rule inside the block */
+.edu__terms{gap:24px}
+.edu__term + .edu__term{border-top:1px solid var(--rule);padding-top:24px}
+.edu__term-date{font-size:1.16rem;font-weight:600;letter-spacing:.12em;color:var(--ink);margin:0 0 8px;align-items:baseline}
+.edu__term-courses{font-size:.7rem;margin-top:2px}
+.edu__line{display:block}
+.edu__repos{display:block;margin:3px 0 6px 1.15em}
+.edu__repos .link{display:inline}
+
+/* the cards inside a term: a step smaller than the term, spaced so a term reads as one block */
+.edu__courseblock{display:block;margin-top:10px}
+.edu__courseblock > .card.projrow + .card.projrow{margin-top:10px}
+.edu__courseblock .card__no,.edu__courseblock .card__kind{font-size:.66rem}
+.edu__courseblock .card__title{font-size:.98rem;line-height:1.2;margin:2px 0}
+.edu__courseblock .card__sub{font-size:.8rem}
+.edu__courseblock .card__desc{font-size:.78rem;line-height:1.55;margin-top:4px}
+.edu__courseblock .card__stack{font-size:.68rem;margin-top:4px}
+.edu__courseblock .card__foot{font-size:.7rem;margin-top:6px}
+.edu__courseblock .spec__head{padding-bottom:6px;margin-bottom:8px;flex-wrap:wrap;row-gap:2px;column-gap:8px}
+.edu__courseblock .spec__head > span:last-child{white-space:normal;overflow:visible;text-overflow:clip;font-size:.625rem;line-height:1.3;text-align:right;overflow-wrap:break-word}
+.edu__courseblock .video__cap,.edu__courseblock .spec__cap{font-size:.625rem}
+.edu__courseblock .spec__btn{display:flex;align-items:center;justify-content:center;height:120px;padding:6px;overflow:hidden;background:var(--paper);border:1px solid var(--rule)}
+.edu__courseblock .spec__btn img{width:auto !important;height:auto !important;max-width:100% !important;max-height:100% !important;object-fit:contain !important}
+
+/* the one education row that carries a scan: right column, level with its text */
+#education .edu__row:has(> .edu__fig){grid-template-columns:minmax(0,1fr) minmax(0,320px) !important;column-gap:clamp(20px,2.6vw,44px) !important;align-items:start !important}
+#education .edu__row:has(> .edu__fig) > .edu__meta,
+#education .edu__row:has(> .edu__fig) > div{grid-column:1 !important;grid-row:auto !important;min-width:0 !important}
+#education .edu__row:has(> .edu__fig) > .edu__fig{grid-column:2 !important;grid-row:1 / span 3 !important;align-self:start !important;justify-self:end !important;width:100% !important;max-width:320px !important;margin-top:20px}
+#education .edu__fig .spec--plate .spec__btn{display:flex;align-items:center;justify-content:center;height:200px;padding:6px;overflow:hidden;background:var(--paper);border:1px solid var(--rule)}
+#education .edu__fig .spec--plate .spec__btn img{width:auto !important;height:auto !important;max-width:100% !important;max-height:100% !important;object-fit:contain !important}
+#education .edu__fig .spec__cap{margin-top:6px;font-size:.66rem}
+
+/* the MinimalLM block: project on the left with a video slot opposite it, papers below */
+#education .edu__card .card{grid-template-columns:minmax(0,1fr) minmax(0,var(--card-fig-w)) !important;column-gap:clamp(20px,2.6vw,44px)}
+#education .edu__card .card__meta{grid-column:1 !important;grid-row:1 !important}
+#education .edu__card .card__body{grid-column:1 !important;grid-row:2 !important;min-width:0}
+#education .edu__card .card__figs{grid-column:2 !important;grid-row:1 / span 2 !important;align-self:start;min-width:0}
+#education .edu__card .card__papers{grid-column:1 / -1 !important;grid-row:3 !important;margin-top:18px}
+#education .edu__card .card__desc{max-width:70ch}
+.card__figs .thesis-video{margin:0}
+.card__figs .thesis-video__slot{height:200px;border:1px solid var(--rule);background:var(--paper)}
+.card__figs .thesis-video .spec__btn{display:flex;align-items:center;justify-content:center;height:200px;padding:6px;overflow:hidden;background:var(--paper);border:1px solid var(--rule)}
+.card__figs .thesis-video .spec__btn img{width:auto !important;height:auto !important;max-width:100% !important;max-height:100% !important;object-fit:contain !important}
+
+/* each paper is its own row: its text on the left, its own first page opposite it */
+.pp-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,var(--card-fig-w));column-gap:clamp(20px,2.6vw,40px);row-gap:10px;align-items:start;padding:20px 0;border-top:1px solid var(--rule)}
+.pp-row:first-of-type{border-top:0;padding-top:6px}
+.pp-row > .pp{min-width:0}
+
+@media (max-width:860px){
+  .edu__term-date{font-size:1.06rem}
+  .edu__courseblock .card__title{font-size:.875rem}
+  .edu__repos{margin-left:0}
+  #education .edu__row:has(> .edu__fig){grid-template-columns:minmax(0,1fr) !important}
+  #education .edu__row:has(> .edu__fig) > .edu__fig{grid-column:1 !important;grid-row:auto !important;justify-self:start !important;max-width:100% !important;margin-top:12px}
+  #education .edu__card .card{grid-template-columns:minmax(0,1fr) !important}
+  #education .edu__card .card__figs{grid-column:1 !important;grid-row:auto !important;margin-top:14px}
+  .pp-row{grid-template-columns:minmax(0,1fr)}
 }
-.edu-course { border: 1px solid var(--rule); background: var(--paper); padding: 14px; }
-.edu-course__head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; border-bottom: 1px solid var(--rule); padding-bottom: 8px; margin-bottom: 8px; }
-.edu-course__title { font-size: 1.02rem; line-height: 1.2; margin: 0; }
-.edu-course__sub { font-size: .86rem; color: var(--ink-2); margin: 0 0 10px; }
-.edu-course__media { margin: 0 0 10px; }
-.edu-course__media .video__thumb,
-.edu-course__media .spec__btn {
-  display: flex; align-items: center; justify-content: center;
-  width: 100%; height: 120px; padding: 6px; overflow: hidden;
-  background: var(--paper); border: 1px solid var(--rule);
-}
-.edu-course__media .video__thumb img,
-.edu-course__media .spec__btn img {
-  width: auto !important; height: auto !important;
-  max-width: 100% !important; max-height: 100% !important; object-fit: contain !important;
-}
-.edu-course__cap { font-family: var(--font-mono); font-size: .72rem; color: var(--ink-2); margin: 6px 0 0; }
-.edu-course__foot { display: flex; flex-wrap: wrap; gap: 14px; align-items: baseline; }
-
-  /* the CSAI-810 course projects are the projects plate's own cards, living in the
-     education plate: the same grid, meta line, stack rows and figure frame */
-  .edu__courseblock{display:block}
-  .edu__courseblock > .card.projrow:first-of-type{border-top:1px solid var(--rule)}
-
-  /* ---- Education hierarchy: a term is the heading, its course lines and its cards read as
-     one block, with no rule inside it; the cards sit a step down in scale from the term ---- */
-  .edu__terms{gap:26px}
-  .edu__term + .edu__term{border-top:1px solid var(--rule);padding-top:24px}
-  .edu__term-date{font-size:1.16rem;font-weight:600;letter-spacing:.12em;color:var(--ink);margin:0 0 8px;align-items:baseline}
-  .edu__term-date::before{content:"";width:12px;height:12px;margin-right:12px;background:var(--gold);display:inline-block;transform:translateY(-1px)}
-  .edu__term-courses{font-size:.7rem;margin-top:2px}
-  #education .edu__courseblock{margin-top:10px}
-  #education .edu__courseblock .card.projrow{padding:14px 0 !important;border-top:0 !important;border-bottom:0 !important;row-gap:4px !important;grid-template-columns:minmax(0,1fr) minmax(0,260px) !important}
-  #education .edu__courseblock .card.projrow--fig{grid-template-columns:minmax(0,1fr) minmax(0,260px) !important}
-  #education .edu__courseblock .card__no,#education .edu__courseblock .card__kind{font-size:.66rem}
-  #education .edu__courseblock .card__title{font-size:.98rem;line-height:1.2;margin:2px 0 2px}
-  #education .edu__courseblock .card__sub{font-size:.8rem}
-  #education .edu__courseblock .card__desc{font-size:.78rem;line-height:1.55;margin-top:4px}
-  #education .edu__courseblock .card__stack{font-size:.68rem;margin-top:4px}
-  #education .edu__courseblock .card__foot{font-size:.7rem;margin-top:6px}
-  #education .edu__courseblock .spec__head{padding-bottom:6px;margin-bottom:8px}
-  /* a figure label in these cards is long and the column is narrow: it wraps to a second
-     line rather than being cut mid-word */
-  #education .edu__courseblock .spec__head{flex-wrap:wrap;row-gap:2px;column-gap:8px}
-  #education .edu__courseblock .spec__head > span:last-child{white-space:normal;overflow:visible;text-overflow:clip;min-width:0;font-size:.625rem;line-height:1.3;text-align:right;word-break:normal;overflow-wrap:break-word}
-  #education .edu__courseblock .spec__fig{font-size:.625rem}
-  #education .edu__courseblock .video__cap,#education .edu__courseblock .spec__cap{font-size:.62rem}
-  @media (max-width:860px){
-    #education .edu__courseblock .card.projrow{grid-template-columns:minmax(0,1fr) !important}
-    .edu__term-date{font-size:1.06rem}
-    #education .edu__courseblock .card__title{font-size:.875rem}
-  }
-
-  /* the one education row that carries a scan puts it in the right column, the way every
-     other plate does, instead of dropping it under the text */
-  #education .edu__row:has(> .edu__fig){grid-template-columns:minmax(0,1fr) minmax(0,320px) !important;column-gap:clamp(20px,2.6vw,44px) !important;align-items:start !important}
-  #education .edu__row:has(> .edu__fig) > .edu__meta,
-  #education .edu__row:has(> .edu__fig) > div{grid-column:1 !important;grid-row:auto !important;min-width:0 !important}
-  #education .edu__row:has(> .edu__fig) > .edu__fig{grid-column:2 !important;grid-row:1 / span 3 !important;align-self:start !important;justify-self:end !important;width:100% !important;max-width:320px !important}
-  #education .edu__fig .edu__thumb{width:100% !important}
-  #education .edu__fig .edu__cert figcaption{font-size:.72rem;line-height:1.5;margin-top:8px}
-  @media (max-width:860px){
-    #education .edu__row:has(> .edu__fig){grid-template-columns:minmax(0,1fr) !important}
-    #education .edu__row:has(> .edu__fig) > .edu__fig{grid-column:1 !important;grid-row:auto !important;justify-self:start !important;max-width:100% !important}
-  }
-
-  /* MinimalLM: the papers keep their PDF links under the description, and each paper's own
-     first page sits in a right column, in the same figure frame as the rest of the page */
-  /* each paper is its own row: the text on the left, that paper's own first page on the
-     right, level with it, with clear space between rows */
-  .pp-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,260px);column-gap:clamp(20px,2.6vw,40px);row-gap:10px;align-items:start;padding:20px 0;border-top:1px solid var(--rule)}
-  .pp-row:first-of-type{border-top:0;padding-top:6px}
-  .pp-row > .pp{min-width:0}
-  @media (max-width:860px){ .pp-row{grid-template-columns:minmax(0,1fr)} }
-  .card__figs .paper-fig{margin:0}
-  .card__figs .spec__head{padding-bottom:6px;margin-bottom:8px;flex-wrap:wrap;row-gap:2px;column-gap:8px}
-  .card__figs .spec__head > span:last-child{white-space:normal;overflow:visible;text-overflow:clip;min-width:0;font-size:.625rem;line-height:1.3;text-align:right}
-  .card__figs .spec__btn{display:flex;align-items:center;justify-content:center;height:210px;padding:6px;overflow:hidden;background:var(--paper);border:1px solid var(--rule)}
-  .card__figs .spec__btn img{width:auto !important;height:auto !important;max-width:100% !important;max-height:100% !important;object-fit:contain !important}
-  .card__figs .spec__cap{margin-top:6px;font-size:.62rem}
-
-  /* the repos under a course name sit on their own line, indented, so a four-repo course
-     never breaks the name away from its list */
-  .edu__line{display:block}
-  .edu__repos{display:block;margin:3px 0 6px 1.15em}
-  .edu__repos .link{display:inline}
-  /* the MSc block and the BSc block are two degrees, not one run of terms */
-  #education .edu__row + .edu__row{border-top:1px solid var(--rule-2);margin-top:30px;padding-top:26px}
-  /* the SU certificate uses the plate frame like every other figure */
-  #education .edu__fig .spec--plate .spec__btn{display:flex;align-items:center;justify-content:center;height:200px;padding:6px;overflow:hidden;background:var(--paper);border:1px solid var(--rule)}
-  #education .edu__fig .spec--plate .spec__btn img{width:auto !important;height:auto !important;max-width:100% !important;max-height:100% !important;object-fit:contain !important}
-  #education .edu__fig .spec__cap{margin-top:6px;font-size:.66rem}
-  #education .edu__fig .spec__head > span:last-child{white-space:nowrap}
 </style>
   <meta name="google-site-verification" content="lFnjbUHuJgO2Vxfbvc7l2zbtALNX0jjyHzfO2mFVH-c" />
 </head>
@@ -1210,7 +1170,7 @@
           </div>
           <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
             <div class="spec__head">
-              <span class="mono spec__fig">Fig. 1</span>
+              
               <span class="mono">halal screening — the demo</span>
             </div>
             <button class="spec__btn" type="button" data-cert-full="img/fig-0350-openhalal-demo.png" data-cert-title="Fig. 1 &middot; OpenHalal &middot; a French ingredient list screened" aria-label="Fig. 1, OpenHalal, a French ingredient list with pork gelatin flagged haram and rum flavouring doubtful, each with its reason, opens larger view"><img class="spec__shot" src="img/fig-0350-openhalal-demo.png" alt="The OpenHalal demo page: a French ingredient list where pork gelatin is flagged haram and rum flavouring doubtful, each with its reason" width="771" height="564" loading="lazy" decoding="async"></button>
@@ -1220,7 +1180,7 @@
             </figcaption>
           </figure><figure class="spec spec--plate" data-reveal>
             <div class="spec__head">
-              <span class="mono spec__fig">Fig. 2</span>
+              
               <span class="mono">the merged pull request</span>
             </div>
             <button class="spec__btn" type="button" data-cert-full="img/oss-64.png" data-cert-title="Fig. 2 &middot; openhalal Pull request #64 &middot; the merged pull request page" aria-label="Fig. 2, the openhalal Pull request #64 page on GitHub showing it merged, opens larger view"><img class="spec__shot" src="img/oss-64.png" alt="The merged pull request #64 on sTUNTOW/openhalal: title Arabic: stop false alarms on contains no pork and alcohol-free, the Merged badge, two commits, the contribution checklist, and the before-and-after table" width="940" height="540" loading="lazy" decoding="async"></button>
@@ -1245,7 +1205,7 @@
           </div>
         <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
             <div class="spec__head">
-              <span class="mono spec__fig">Fig. 3</span>
+              
               <span class="mono">the merged pull request</span>
             </div>
             <button class="spec__btn" type="button" data-cert-full="img/oss-8.png" data-cert-title="Fig. 3 &middot; shamy-arqam Pull request #8 &middot; the merged pull request page" aria-label="Fig. 3, the shamy-arqam Pull request #8 page on GitHub showing it merged, opens larger view"><img class="spec__shot" src="img/oss-8.png" alt="The merged pull request #8 on omarelshamy25x/shamy-arqam: title Add find_digits() and build digit_style() on it, the Merged badge, five commits, and the contributor comment showing a find_digits example and the test result" width="940" height="540" loading="lazy" decoding="async"></button>
@@ -1269,7 +1229,7 @@
           </div>
         <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
             <div class="spec__head">
-              <span class="mono spec__fig">Fig. 4</span>
+              
               <span class="mono">the merged pull request</span>
             </div>
             <button class="spec__btn" type="button" data-cert-full="img/oss-474.png" data-cert-title="Fig. 4 &middot; shamy-arabic-nlp Pull request #474 &middot; the merged pull request page" aria-label="Fig. 4, the shamy-arabic-nlp Pull request #474 page on GitHub showing it merged, opens larger view"><img class="spec__shot" src="img/oss-474.png" alt="The merged pull request #474 on omarelshamy25x/shamy-arabic-nlp: title Spell six everyday Egyptian words with lexicon entries, the Merged badge, three commits, and the contributor comment listing the six word pairs and the test results" width="940" height="540" loading="lazy" decoding="async"></button>
@@ -1279,7 +1239,7 @@
             </figcaption>
           </figure><figure class="spec spec--plate" data-reveal>
             <div class="spec__head">
-              <span class="mono spec__fig">Fig. 5</span>
+              
               <span class="mono">the merged pull request</span>
             </div>
             <button class="spec__btn" type="button" data-cert-full="img/oss-476.png" data-cert-title="Fig. 5 &middot; shamy-arabic-nlp Pull request #476 &middot; the merged pull request page" aria-label="Fig. 5, the shamy-arabic-nlp Pull request #476 page on GitHub showing it merged, opens larger view"><img class="spec__shot" src="img/oss-476.png" alt="The merged pull request #476 on omarelshamy25x/shamy-arabic-nlp: title Spell six everyday words with lexicon entries, the Merged badge, three commits, and the contributor comment with the six word pairs and the test results" width="940" height="540" loading="lazy" decoding="async"></button>
@@ -1305,7 +1265,7 @@
           </div>
         <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
             <div class="spec__head">
-              <span class="mono spec__fig">Fig. 6</span>
+              
               <span class="mono">offered load</span>
             </div>
             <button class="spec__btn" type="button" data-cert-full="img/2-rate-limiter-benchmark.png" data-cert-title="Fig. 6 &middot; Rate Limiter &middot; offered load against the limit" aria-label="Fig. 6, Rate Limiter, offered load against the limit, opens larger view"><img class="spec__shot" src="img/2-rate-limiter-benchmark.png" alt="Measured chart: 300 requests per second offered against a 100 per second limit for ten seconds; policy A, the sliding window, bursts once a second and is refused in between, while policy B, the token bucket, admits a full bucket at the start and then holds flat at 100 per second" width="1600" height="900" loading="lazy" decoding="async"></button>
@@ -1339,7 +1299,7 @@
           </figure>
           <figure class="spec spec--plate" data-reveal>
             <div class="spec__head">
-              <span class="mono spec__fig">Fig. 7</span>
+              
               <span class="mono">tiny-voca — text to audio</span>
             </div>
             <button class="spec__btn spec__btn--svg" type="button" data-svg-full data-svg-title="Fig. 7 &middot; egyptian-tts-tiny-voca &middot; text to audio" aria-label="Fig. 7, egyptian-tts-tiny-voca, text to audio, opens larger view"><svg class="spec__svg" viewBox="0 0 340 296" role="img" aria-label="Diagram: Arabic text with English words inside it goes through the model's front end, CATT diacritization for Arabic and dizione for English, sentence by sentence into the ONNX graph, which returns 24 kHz audio with its timings.">
@@ -1403,7 +1363,7 @@
           </figure>
           <figure class="spec spec--plate spec--widehead" data-reveal>
             <div class="spec__head">
-              <span class="mono spec__fig">Fig. 8</span>
+              
               <span class="mono">dialect-agent — one spoken turn</span>
             </div>
             <button class="spec__btn spec__btn--svg" type="button" data-svg-full data-svg-title="Fig. 8 &middot; egyptian-dialect-agent &middot; one spoken turn" aria-label="Fig. 8, egyptian-dialect-agent, one spoken turn, opens larger view"><svg class="spec__svg" viewBox="0 0 340 296" role="img" aria-label="Diagram: a recorded Egyptian Arabic question goes to faster-whisper on the CPU, the text goes to a Jais-3-7B agent loop that may call one of three local tools, the answer goes to tiny-voca, and a spoken dialect answer comes out; a tool that finds nothing is reported instead of invented.">
@@ -1457,7 +1417,7 @@
           </div>
         <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
             <div class="spec__head">
-              <span class="mono spec__fig">Fig. 9</span>
+              
               <span class="mono">portfolio site — projects plate</span>
             </div>
             <button class="spec__btn" type="button" data-cert-full="img/fig-portfolio-plate.png" data-cert-title="Fig. 9 &middot; portfolio site — projects plate &middot; the Projects plate as it renders at 1280" aria-label="Fig. 9, portfolio site — projects plate, the Projects plate as it renders at 1280, opens larger view"><img class="spec__shot" src="img/fig-portfolio-plate.png" alt="Screenshot of the live portfolio page at 1280: the fixed header, the Projects plate heading, and the first project card with its figure" width="1264" height="800" loading="lazy" decoding="async"></button>
@@ -1482,7 +1442,7 @@
             <div class="card__foot"><a class="link" href="https://elsayedelmandoh-arabic-meeting-interpreter.static.hf.space" target="_blank" rel="noopener">Live demo <span>↗</span></a><a class="link" href="https://github.com/elsayedelmandoh/arabic-meeting-interpreter" target="_blank" rel="noopener">Repository <span>↗</span></a></div>
           </div>
         <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
-<div class="spec__head"><span class="mono spec__fig">Fig. 10</span><span class="mono">Arabic Meeting Interpreter</span></div>
+<div class="spec__head"><span class="mono">Arabic Meeting Interpreter</span></div>
 <button class="spec__btn" type="button" data-cert-full="img/demo-arabic-meeting-interpreter.jpg" data-cert-title="Fig. 10 &middot; Arabic Meeting Interpreter &middot; transcript and translation" aria-label="Fig. 10, Arabic Meeting Interpreter, transcript and translation, opens larger view"><img class="spec__shot" src="img/demo-arabic-meeting-interpreter.jpg" alt="Space preview: the Arabic transcript and the English translation side by side" width="480" height="300" loading="lazy" decoding="async"></button>
 <figcaption class="spec__cap"><span class="mono">the transcript and its translation</span></figcaption>
 </figure></div></article>
@@ -1506,7 +1466,7 @@
           </div>
         <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
             <div class="spec__head">
-              <span class="mono spec__fig">Fig. 11</span>
+              
               <span class="mono">hybrid-rag — query path</span>
             </div>
             <button class="spec__btn spec__btn--svg" type="button" data-svg-full data-svg-title="Fig. 11 &middot; arabic-hybrid-rag &middot; the query path" aria-label="Fig. 11, arabic-hybrid-rag, the query path, opens larger view"><svg class="spec__svg" viewBox="0 0 340 302" role="img" aria-label="Diagram: a query goes to BM25 and dense retrieval, both are fused with RRF, reranked, checked by an abstain gate, then answered by ALLaM-7B in 4-bit with numbered citations; if the corpus is silent the gate returns no answer.">
@@ -1558,7 +1518,7 @@
             </figcaption>
           </figure>
 <figure class="spec spec--plate" data-reveal>
-<div class="spec__head"><span class="mono spec__fig">Fig. 12</span><span class="mono">hybrid-rag &middot; chunk results</span></div>
+<div class="spec__head"><span class="mono">hybrid-rag &middot; chunk results</span></div>
 <button class="spec__btn" type="button" data-cert-full="img/fig-ahr-chunk-results.png" data-cert-title="Fig. 12 &middot; hybrid-rag &middot; chunk results &middot; chunk-level retrieval results" aria-label="Fig. 12, hybrid-rag &middot; chunk results, chunk-level retrieval results, opens larger view"><img class="spec__shot" src="img/fig-ahr-chunk-results.png" alt="Bar chart of the chunk-level retrieval results for four chunk configurations, on two metrics" width="1400" height="747" loading="lazy" decoding="async"></button>
 <figcaption class="spec__cap"><span class="mono">four chunk configurations &middot; two metrics</span></figcaption>
 </figure><figure class="film__thumb tl__film" data-reveal><button class="edu__thumb video__thumb" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/uyyxEDvtzWA?autoplay=1&amp;rel=0" data-video-title="arabic-hybrid-rag - hybrid Arabic RAG demo" aria-label="Play: the ask.py run, retrieval to citations"><img src="https://i.ytimg.com/vi/uyyxEDvtzWA/maxresdefault.jpg" alt="The ask.py CLI run: reranked passages with chunk ids and scores, then the citations line" width="1280" height="720" loading="lazy" decoding="async"></button><figcaption class="video__cap">The ask.py run: retrieval, reranking, the gate and the citations line</figcaption></figure></div></article>
@@ -1576,7 +1536,7 @@
           </div>
           <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
             <div class="spec__head">
-              <span class="mono spec__fig">Fig. 13</span>
+              
               <span class="mono">the merged pull request</span>
             </div>
             <button class="spec__btn" type="button" data-cert-full="img/oss-140.png" data-cert-title="Fig. 13 &middot; ofinTech-Desk Pull request #140 &middot; the merged pull request page" aria-label="Fig. 13, the ofinTech-Desk Pull request #140 page on GitHub showing it merged, opens larger view"><img class="spec__shot" src="img/oss-140.png" alt="The merged pull request #140 on OfinTech/ofinTech-Desk in dark mode: the title fix(knowledge): Arabic is folded once, so a word is found however it was written (#105), a Merged badge, RafMo20D merged 17 commits into OfinTech:main from elsayedelmandoh:fix/105-arabic-keyword-search, and the tab bar reading +508 -13 across 8 files changed" width="940" height="540" loading="lazy" decoding="async"></button>
@@ -1613,7 +1573,7 @@
           </div>
           <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
                       <div class="spec__head">
-              <span class="mono spec__fig">Fig. 14</span>
+              
               <span class="mono">what the passive sources returned</span>
             </div>
             <button class="spec__btn" type="button" data-cert-full="img/fig-0358-recon.png" data-cert-title="Fig. 14 &middot; what the passive sources returned &middot; per target, and the seconds each agent took" aria-label="Fig. 14, what the passive sources returned per target and the seconds each agent took, opens larger view"><img class="spec__shot" src="img/fig-0358-recon.png" alt="Two panels. Left: per target, DNS answers 9 and 26, names in certificate logs 10 and 76, of those resolving 2 and 49. Right: seconds per agent, dns 0.2, subdomain 0.6 and 1.6, whois 0.2 and 0.1." width="1950" height="720" loading="lazy" decoding="async"></button>
@@ -1644,7 +1604,7 @@
             <figcaption class="video__cap">The answer and its sources &middot; 0:14</figcaption>
           </figure>
             <div class="spec__head">
-              <span class="mono spec__fig">Fig. 15</span>
+              
               <span class="mono">retrieval by strategy</span>
             </div>
             <button class="spec__btn" type="button" data-cert-full="img/fig-0353-retrieval-by-strategy.png" data-cert-title="Fig. 15 &middot; retrieval by strategy &middot; recall@1, recall@3, recall@5 and MRR for BM25, vector and hybrid" aria-label="Fig. 15, retrieval by strategy, recall and MRR for BM25, vector and hybrid retrieval, opens larger view"><img class="spec__shot" src="img/fig-0353-retrieval-by-strategy.png" alt="Bar chart of recall@1, recall@3, recall@5 and MRR for BM25, vector and hybrid retrieval on 13 questions" width="1080" height="630" loading="lazy" decoding="async"></button>
@@ -1684,7 +1644,7 @@
             <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Transformer Models, Google Gemini and +8 skills</b></div><div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/evaluating-language-models-for-harmful-prompt-detection" rel="noopener" target="_blank">Repository <span>↗</span></a></div></div>
         <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
             <div class="spec__head">
-              <span class="mono spec__fig">Fig. 16</span>
+              
               <span class="mono">harmful prompt detection</span>
             </div>
             <button class="spec__btn" type="button" data-cert-full="img/fig-harmful-prompt-accuracy.png" data-cert-title="Fig. 16 &middot; harmful prompt detection &middot; model accuracy, Gemini 1.5 Flash 0.62 against Claude 0.52" aria-label="Fig. 16, harmful prompt detection, model accuracy, Gemini 1.5 Flash 0.62 against Claude 0.52, opens larger view"><img class="spec__shot" src="img/fig-harmful-prompt-accuracy.png" alt="Bar chart from the notebook: model accuracy on harmful prompt detection, Gemini 1.5 Flash 0.62 and Claude 0.52" width="1001" height="547" loading="lazy" decoding="async"></button>
@@ -1707,7 +1667,7 @@
             <div class="card__stack"><span>Run</span><span class="lead-dots"></span><b>Ubuntu Dialogue Corpus v2, 48,225 training rows and 1,371 held out &middot; GPT-2 small (124M) with a LoRA adapter, r=8, alpha=16, 442,368 trainable parameters &middot; 749 steps, batch 3, 160-token blocks, one CPU core</b></div>
             <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Retrieval-Augmented Generation (RAG), pandas and +7 skills</b></div><div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/ubuntu-automated-customer-service" rel="noopener" target="_blank">Repository <span>↗</span></a></div></div>
                   <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
-<div class="spec__head"><span class="mono spec__fig">Fig. 17</span><span class="mono">GPT-2 LoRA fine-tune on Ubuntu dialogues</span></div>
+<div class="spec__head"><span class="mono">GPT-2 LoRA fine-tune on Ubuntu dialogues</span></div>
 <button class="spec__btn" type="button" data-cert-full="img/fig-0328-ubuntu-gpt2-loss.png" data-cert-title="Fig. 17 &middot; GPT-2 LoRA fine-tune on Ubuntu dialogues" aria-label="Fig. 17, GPT-2 LoRA fine-tune on Ubuntu dialogues, training and held-out loss over 749 steps, opens larger view"><img class="spec__shot" src="img/fig-0328-ubuntu-gpt2-loss.png" alt="Training loss per step in pale blue, its 25-step mean in dark blue, and held-out loss in red at 24 points, falling from 4.82 to 4.40 nats per token over 749 steps." width="1380" height="540" loading="lazy" decoding="async"></button>
 <figcaption class="spec__cap">
   <span class="mono">held-out loss 4.82 to 4.40 &middot; 749 steps on one CPU core</span>
@@ -1726,7 +1686,7 @@
             <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Fine Tuning, pandas and +10 skills</b></div><div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/skin-cancer-mnist" rel="noopener" target="_blank">Repository <span>↗</span></a></div></div>
         <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
             <div class="spec__head">
-              <span class="mono spec__fig">Fig. 18</span>
+              
               <span class="mono">skin cancer — VGG16</span>
             </div>
             <button class="spec__btn" type="button" data-cert-full="img/fig-skin-cancer-vgg16-accuracy.png" data-cert-title="Fig. 18 &middot; skin cancer — VGG16 &middot; accuracy per epoch, train against validation" aria-label="Fig. 18, skin cancer — VGG16, accuracy per epoch, train against validation, opens larger view"><img class="spec__shot" src="img/fig-skin-cancer-vgg16-accuracy.png" alt="Line chart from the VGG16 notebook: training accuracy rising to about 0.83 and validation accuracy settling around 0.78 across 85 epochs" width="584" height="455" loading="lazy" decoding="async"></button>
@@ -1748,7 +1708,7 @@
             <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Retrieval-Augmented Generation (RAG), Gensim and +8 skills</b></div><div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/semantic-search-lsi-labse" rel="noopener" target="_blank">Repository <span>↗</span></a></div></div>
         <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
             <div class="spec__head">
-              <span class="mono spec__fig">Fig. 19</span>
+              
               <span class="mono">semantic search — a query</span>
             </div>
             <button class="spec__btn" type="button" data-cert-full="img/fig-semantic-search-query.png" data-cert-title="Fig. 19 &middot; semantic search — a query &middot; the query crime and its top 5 films by LSI relevance" aria-label="Fig. 19, semantic search, the query crime and its top 5 films by LSI relevance, opens larger view"><img class="spec__shot" src="img/fig-semantic-search-query.png" alt="Bar chart of the notebook's search results for the query crime: The Pianist 77.42 percent, On the Waterfront 40.82, Psycho 22.67, The Godfather 21.73, Tootsie 19.71" width="1440" height="736" loading="lazy" decoding="async"></button>
@@ -1759,18 +1719,18 @@
           </figure></div>
         </article>
         <article class="card projrow projrow--fig" data-reveal> <div class="card__meta"> <span class="card__no"><span class="card__no">03.28</span></span> <span class="card__kind">Recommenders</span> <span class="card__kind">2026</span> </div> <div class="card__body"> <h3 class="card__title">friend-recommender</h3> <p class="card__desc">Seven recommender models built on the public Last.fm Asia graph and evaluated against each other, with the comparison figures, the tests and a Sources section in the repository. The work started as a reading list and became the implementation it described.</p> <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python &middot; graph recommenders &middot; evaluation</b></div><div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/friend-recommender" rel="noopener" target="_blank">Repository <span>&#8599;</span></a></div></div> <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
-<div class="spec__head"><span class="mono spec__fig">Fig. 20</span><span class="mono">friend recommender</span></div>
+<div class="spec__head"><span class="mono">friend recommender</span></div>
 <button class="spec__btn" type="button" data-cert-full="img/fig-friend-recommender-comparison.png" data-cert-title="Fig. 20 &middot; friend recommender &middot; model comparison" aria-label="Fig. 20, friend recommender, model comparison, opens larger view"><img class="spec__shot" src="img/fig-friend-recommender-comparison.png" alt="Bar chart comparing the models on precision, recall and F1" width="1400" height="467" loading="lazy" decoding="async"></button>
 <figcaption class="spec__cap"><span class="mono">precision, recall and F1, model by model</span></figcaption>
 </figure><figure class="film__thumb tl__film" data-reveal><button class="edu__thumb video__thumb" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/jlmyk9IbHvI?autoplay=1&amp;rel=0" data-video-title="friend-recommender - friend recommendation demo" aria-label="Play: the friend recommendation demo"><img src="https://i.ytimg.com/vi/jlmyk9IbHvI/maxresdefault.jpg" alt="The friend-recommender project running in a terminal: the test suite, a training run, the top 8 suggestions for user 29 and an ALS run" width="1280" height="720" loading="lazy" decoding="async"></button><figcaption class="video__cap">The project running in a terminal &middot; 0:26</figcaption></figure></div> </article>
         <article class="card projrow projrow--fig" data-reveal> <div class="card__meta"> <span class="card__no"><span class="card__no">03.29</span></span> <span class="card__kind">NLP</span> <span class="card__kind">2023</span> </div> <div class="card__body"> <h3 class="card__title">Bilingual intent chatbot</h3> <p class="card__desc">An intent chatbot that answers in English or Arabic: the sentence becomes a bag of words, a saved Keras model picks the intent, and the reply comes from that intent&#x27;s own list. The live demo runs that trained model in the browser through TensorFlow.js, with no server, and declines a question it cannot place. Ships the trained model, both intent files and a screenshot of a real session, beside four review-sentiment notebooks including a bidirectional LSTM.</p> <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Keras &middot; TensorFlow &middot; NLTK &middot; scikit-learn</b></div><div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/bilingual-intent-chatbot" rel="noopener" target="_blank">Repository <span>&#8599;</span></a><span class="livewith"><a class="link" href="https://huggingface.co/spaces/elsayedelmandoh/bilingual-intent-chatbot" target="_blank" rel="noopener">Live demo <span>&#8599;</span></a><span class="card__kind demoin">runs in the page &middot; no server</span></span></div></div> <div class="projrow__fig"> <figure class="film__thumb" data-reveal> <button class="video__thumb projrow__video" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/vHYOBrlYdu8?autoplay=1&amp;rel=0" data-video-title="Bilingual intent chatbot — a 23-second demo" aria-label="Play: the bilingual intent chatbot answering in English and Arabic"><img src="https://i.ytimg.com/vi/vHYOBrlYdu8/maxresdefault.jpg" alt="The bilingual intent chatbot answering an English question and an Arabic one" width="1280" height="720" loading="lazy" decoding="async"></button><figcaption class="video__cap">A real run · 0:23</figcaption></figure></div> </article>
 <article class="card projrow projrow--fig" data-reveal> <div class="card__meta"> <span class="card__no"><span class="card__no">03.30</span></span> <span class="card__kind">Instagram</span> <span class="card__kind">2024</span> </div> <div class="card__body"> <h3 class="card__title">Instagram media scraper</h3> <p class="card__desc">Two routes that pull a post&#x27;s media off Instagram: a single-reel downloader that takes a logged-in session id, and a Selenium flow that opens Instagram, searches a handle or a keyword, scrolls, collects each post&#x27;s URLs and walks its JSON to download images and videos into separate folders. Both need your own session, and both pause between requests because Instagram rate-limits.</p> <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python &middot; Selenium &middot; instascrape &middot; notebooks</b></div><div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/instagram-media-scraper" rel="noopener" target="_blank">Repository <span>&#8599;</span></a></div></div> <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
-<div class="spec__head"><span class="mono spec__fig">Fig. 21</span><span class="mono">instagram scraper</span></div>
+<div class="spec__head"><span class="mono">instagram scraper</span></div>
 <button class="spec__btn" type="button" data-cert-full="img/fig-instagram-scraper-explainer.png" data-cert-title="Fig. 21 &middot; instagram scraper &middot; the two routes" aria-label="Fig. 21, instagram scraper, the two routes and the shared downloader, opens larger view"><img class="spec__shot" src="img/fig-instagram-scraper-explainer.png" alt="The two routes: reel takes one reel URL and a session id, scan drives Chrome over a signed-in profile, and both write into downloads/images and downloads/videos named after the post shortcode" width="1400" height="734" loading="lazy" decoding="async"></button>
 <figcaption class="spec__cap"><span class="mono">the two routes and the shared downloader</span></figcaption>
 </figure></div> </article>
 <article class="card projrow projrow--fig" data-reveal> <div class="card__meta"> <span class="card__no"><span class="card__no">03.31</span></span> <span class="card__kind">Computer vision</span> <span class="card__kind">2024</span> </div> <div class="card__body"> <h3 class="card__title">Childcare vision notebooks</h3> <p class="card__desc">Four computer-vision notebooks on watching over a child: activity recognition with a fine-tuned ResNet50 over two classes at 86.59% test accuracy, facial expression, clothing segmentation with a Faster R-CNN and ResNet50 feature similarity, and child and caregiver detection with YOLOv8s at mAP50 0.9899 followed by an EfficientNetB0 classifier over five classes. A browser demo runs the detection half in the page: YOLOv8n for the kids and caregiver classes, with no face detection, emotion or clothing classification.</p> <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>PyTorch &middot; TensorFlow &middot; YOLOv8s &middot; ResNet50 &middot; EfficientNetB0</b></div><div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/childcare-vision-notebooks" rel="noopener" target="_blank">Repository <span>&#8599;</span></a><span class="livewith"><a class="link" href="https://huggingface.co/spaces/elsayedelmandoh/childcare-vision-notebooks" target="_blank" rel="noopener">Live demo <span>&#8599;</span></a><span class="card__kind demoin">runs in the page &middot; detection only</span></span></div></div> <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
-<div class="spec__head"><span class="mono spec__fig">Fig. 22</span><span class="mono">childcare vision</span></div>
+<div class="spec__head"><span class="mono">childcare vision</span></div>
 <button class="spec__btn" type="button" data-cert-full="img/fig-childcare-frames.jpg" data-cert-title="Fig. 22 &middot; childcare vision &middot; sample frames" aria-label="Fig. 22, childcare vision, sample frames, opens larger view"><img class="spec__shot" src="img/fig-childcare-frames.jpg" alt="Four sample frames from the annotated childcare footage" width="1400" height="1069" loading="lazy" decoding="async"></button>
 <figcaption class="spec__cap"><span class="mono">sample frames from the annotated corpus</span></figcaption>
 </figure><figure class="film__thumb tl__film" data-reveal><button class="edu__thumb video__thumb" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/bXycPbI0gMg?autoplay=1&amp;rel=0" data-video-title="childcare-vision-notebooks - demo of the vision notebooks" aria-label="Play: the four entry points running in a terminal"><img src="https://i.ytimg.com/vi/bXycPbI0gMg/maxresdefault.jpg" alt="The four childcare vision entry points running in a terminal with their printed output" width="1280" height="720" loading="lazy" decoding="async"></button><figcaption class="video__cap">The four entry points running in a terminal &middot; 0:23</figcaption></figure></div> </article>
@@ -1789,7 +1749,7 @@
           </div>
           <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
             <div class="spec__head">
-              <span class="mono spec__fig">Fig. 23</span>
+              
               <span class="mono">DoS detection &mdash; confusion matrix</span>
             </div>
             <button class="spec__btn" type="button" data-cert-full="img/fig-0355-dos-rf-cm.png" data-cert-title="Fig. 23 &middot; DoS detection &middot; the saved Random Forest model&rsquo;s confusion matrix" aria-label="Fig. 23, denial-of-service detection, the saved Random Forest model's confusion matrix, opens larger view"><img class="spec__shot" src="img/fig-0355-dos-rf-cm.png" alt="The confusion matrix of the saved Random Forest model for denial-of-service detection" width="784" height="534" loading="lazy" decoding="async"></button>
@@ -1820,7 +1780,7 @@
             <figcaption class="video__cap">One fetch per site &middot; 0:09</figcaption>
           </figure>
             <div class="spec__head">
-              <span class="mono spec__fig">Fig. 24</span>
+              
               <span class="mono">what each site gave up</span>
             </div>
             <button class="spec__btn" type="button" data-cert-full="img/fig-0357-extraction.png" data-cert-title="Fig. 24 &middot; what each site gave up &middot; unique events recovered per site, and fields filled over the 10 events parsed" aria-label="Fig. 24, what each site gave up, unique events recovered per site and fields filled over the ten events parsed, opens larger view"><img class="spec__shot" src="img/fig-0357-extraction.png" alt="Two panels. Left: unique events recovered from one HTTP fetch per site, Visit Qatar 10, ILoveQatar 403 to a plain fetch, Qatar Calendar the same site as Visit Qatar, Qatar Foundation and Qatar University listings rendered by JavaScript. Right: every field filled for all 10 parsed events, title through longitude at 10 of 10." width="1950" height="690" loading="lazy" decoding="async"></button>
@@ -1842,7 +1802,7 @@
             <p class="card__desc">Developed a device price classification system using a pipeline of StandardScaler, SelectFromModel, and RandomForestClassifier, achieving an accuracy of approximately 93% in predicting device prices.</p>
             <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Fine Tuning, Deep Learning and +10 skills</b></div><div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/devices-price-classification-system-using-python" rel="noopener" target="_blank">Repository <span>↗</span></a></div></div>
                   <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
-<div class="spec__head"><span class="mono spec__fig">Fig. 25</span><span class="mono">Devices Price Classification</span></div>
+<div class="spec__head"><span class="mono">Devices Price Classification</span></div>
 <button class="spec__btn" type="button" data-cert-full="img/fig-0328-devices-price-importance.png" data-cert-title="Fig. 25 &middot; Devices Price Classification &middot; feature importance" aria-label="Fig. 25, Devices Price Classification, feature importance, opens larger view"><img class="spec__shot" src="img/fig-0328-devices-price-importance.png" alt="Bar chart of feature importances from a RandomForest run: ram at about 0.47 dominates, then battery_power at 0.08, px_width and px_height near 0.06, and the remaining features below 0.05" width="1725" height="868" loading="lazy" decoding="async"></button>
 <figcaption class="spec__cap">
   <span class="mono">Feature importance from the repo&rsquo;s RandomForest run on its own train.csv (2,000 devices, 20 features); validation accuracy 0.89 on a 400-row holdout.</span>
@@ -1860,7 +1820,7 @@
             <p class="card__desc">GemiLla is a Streamlit-based project that lets two conversational agents, Gemini and LLaMA, hold interactive discussions. It demonstrates the integration of Google's Gemini and Meta's LLaMA-3 and provides an engaging, flexible conversation interface.</p>
             <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Fine Tuning, Google Gemini and +6 skills</b></div><div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/gemilla" rel="noopener" target="_blank">Repository <span>↗</span></a></div></div>
                   <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
-<div class="spec__head"><span class="mono spec__fig">Fig. 26</span><span class="mono">GemiLla</span></div>
+<div class="spec__head"><span class="mono">GemiLla</span></div>
 <button class="spec__btn" type="button" data-cert-full="img/fig-gemilla-session.png" data-cert-title="Fig. 26 &middot; GemiLla &middot; a session" aria-label="Fig. 26, GemiLla, a session, opens larger view"><img class="spec__shot" src="img/fig-gemilla-session.png" alt="A terminal session with GemiLla answering a prompt" width="1400" height="715" loading="lazy" decoding="async"></button>
 <figcaption class="spec__cap"><span class="mono">one session in the terminal</span></figcaption>
 </figure></div>
@@ -1876,7 +1836,7 @@
             <p class="card__desc">Developed a sentiment analysis model to classify Amazon reviews as positive or negative. Used NLTK for text preprocessing, TF-IDF for feature extraction, and an LSTM model for classification, achieving 99% accuracy on training data and 89% accuracy on test data.</p>
             <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Fine Tuning, pandas and +8 skills</b></div><div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/sentiment-analysis-amazon-reviews-lstm" rel="noopener" target="_blank">Repository <span>↗</span></a></div></div>
                   <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
-<div class="spec__head"><span class="mono spec__fig">Fig. 27</span><span class="mono">Amazon LSTM</span></div>
+<div class="spec__head"><span class="mono">Amazon LSTM</span></div>
 <button class="spec__btn" type="button" data-cert-full="img/fig-amazon-lstm-confusion.png" data-cert-title="Fig. 27 &middot; Amazon LSTM &middot; confusion matrix" aria-label="Fig. 27, Amazon LSTM, confusion matrix, opens larger view"><img class="spec__shot" src="img/fig-amazon-lstm-confusion.png" alt="The 2x2 confusion matrix on the held-out test split, with the count in each cell" width="515" height="432" loading="lazy" decoding="async"></button>
 <figcaption class="spec__cap"><span class="mono">held-out test split &middot; 2x2 matrix</span></figcaption>
 </figure></div>
@@ -1893,7 +1853,7 @@
             <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Fine Tuning, Deep Learning and +7 skills</b></div><div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/medical-image-analysis-with-vgg16-resnet-cnn" rel="noopener" target="_blank">Repository <span>↗</span></a></div></div>
         <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
             <div class="spec__head">
-              <span class="mono spec__fig">Fig. 28</span>
+              
               <span class="mono">medical X-ray — VGG16</span>
             </div>
             <button class="spec__btn" type="button" data-cert-full="img/fig-medical-vgg16-run.png" data-cert-title="Fig. 28 &middot; medical X-ray — VGG16 &middot; accuracy and loss per epoch, train against test" aria-label="Fig. 28, medical X-ray — VGG16, accuracy and loss per epoch, train against test, opens larger view"><img class="spec__shot" src="img/fig-medical-vgg16-run.png" alt="Two charts from the VGG16 run in the notebook: accuracy rising from 0.75 to 0.84 on train while test holds near 0.77, and loss falling from 0.78 to about 0.5" width="1007" height="526" loading="lazy" decoding="async"></button>
@@ -1917,7 +1877,7 @@
             <div class="card__foot"><span class="livewith"><a class="link" href="https://elsayedelmandoh-code-evaluator.hf.space" target="_blank" rel="noopener">Live demo <span>↗</span></a><span class="card__kind demofl">paused</span></span><a class="link" href="https://github.com/elsayedelmandoh/code-evaluator" target="_blank" rel="noopener">Repository <span>↗</span></a></div>
           </div>
                   <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
-<div class="spec__head"><span class="mono spec__fig">Fig. 29</span><span class="mono">code evaluator</span></div>
+<div class="spec__head"><span class="mono">code evaluator</span></div>
 <button class="spec__btn" type="button" data-cert-full="img/fig-code-evaluator-report.png" data-cert-title="Fig. 29 &middot; code evaluator &middot; one report" aria-label="Fig. 29, code evaluator, one report, opens larger view"><img class="spec__shot" src="img/fig-code-evaluator-report.png" alt="The evaluator report for one submission: closeness, modularity, code quality, main concepts and a generation check" width="687" height="885" loading="lazy" decoding="async"></button>
 <figcaption class="spec__cap"><span class="mono">one submission &middot; five assessments</span></figcaption>
 </figure></div>
@@ -1937,7 +1897,7 @@
             <div class="card__foot"><span class="livewith"><a class="link" href="https://elsayedelmandoh-ai-generated-blog-generator.hf.space" target="_blank" rel="noopener">Live demo <span>↗</span></a><span class="card__kind demofl">paused</span></span><a class="link" href="https://github.com/elsayedelmandoh/ai-generated-blog-generator" target="_blank" rel="noopener">Repository <span>↗</span></a></div>
           </div>
                   <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
-<div class="spec__head"><span class="mono spec__fig">Fig. 30</span><span class="mono">blog generator</span></div>
+<div class="spec__head"><span class="mono">blog generator</span></div>
 <button class="spec__btn" type="button" data-cert-full="img/fig-blog-generator-run.png" data-cert-title="Fig. 30 &middot; blog generator &middot; one run" aria-label="Fig. 30, blog generator, one run, opens larger view"><img class="spec__shot" src="img/fig-blog-generator-run.png" alt="The blog generator page: a brief on the left, the generated article and its image on the right" width="722" height="901" loading="lazy" decoding="async"></button>
 <figcaption class="spec__cap"><span class="mono">one run &middot; brief in, article and image out</span></figcaption>
 </figure></div>
@@ -1957,7 +1917,7 @@
             <div class="card__foot"><span class="livewith"><a class="link" href="https://elsayedelmandoh-national-id-card-recognition.hf.space" target="_blank" rel="noopener">Live demo <span>↗</span></a><span class="card__kind demofl">paused</span></span><a class="link" href="https://github.com/elsayedelmandoh/recognition-id-eru" target="_blank" rel="noopener">Repository <span>↗</span></a></div>
           </div>
                   <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
-<div class="spec__head"><span class="mono spec__fig">Fig. 31</span><span class="mono">ID card reader</span></div>
+<div class="spec__head"><span class="mono">ID card reader</span></div>
 <button class="spec__btn" type="button" data-cert-full="img/fig-id-card-reader.png" data-cert-title="Fig. 31 &middot; ID card reader &middot; a sample card read" aria-label="Fig. 31, ID card reader, a sample card read, opens larger view"><img class="spec__shot" src="img/fig-id-card-reader.png" alt="The app after reading a sample ID card: the uploaded card above and the extracted name, university, faculty and code in a table below" width="1174" height="1214" loading="lazy" decoding="async"></button>
 <figcaption class="spec__cap"><span class="mono">a sample card &middot; four fields out</span></figcaption>
 </figure></div>
@@ -1977,7 +1937,7 @@
             <div class="card__foot"><span class="livewith"><a class="link" href="https://elsayedelmandoh-dashboard-electropi.hf.space" target="_blank" rel="noopener">Live demo <span>↗</span></a><span class="card__kind demofl">paused</span></span><a class="link" href="https://github.com/elsayedelmandoh/dashboard-electropi" target="_blank" rel="noopener">Repository <span>↗</span></a></div>
           </div>
                   <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
-<div class="spec__head"><span class="mono spec__fig">Fig. 32</span><span class="mono">ElectroPi dashboard</span></div>
+<div class="spec__head"><span class="mono">ElectroPi dashboard</span></div>
 <button class="spec__btn" type="button" data-cert-full="img/fig-0322-electropi-dashboard.png" data-cert-title="Fig. 32 &middot; ElectroPi dashboard" aria-label="Fig. 32, ElectroPi dashboard, opens larger view"><img class="spec__shot" src="img/fig-0322-electropi-dashboard.png" alt="The ElectroPi dashboard running against the demo database." width="1400" height="1700" loading="lazy" decoding="async"></button>
 <figcaption class="spec__cap">
   <span class="mono">The dashboard running against the demo database the repository ships with. It is not filtered by date.</span>
@@ -1996,7 +1956,7 @@
             <p class="card__desc">Developed a neural network with 4 Dense layers for market segmentation using customer data. The model achieved a mean absolute error of 2.8181 on training data and 2.6434 on test data. It helps businesses tailor marketing strategies to specific customer segments.</p>
             <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Unsupervised Learning, pandas and +8 skills</b></div><div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/market-segmentation-neural-networks" rel="noopener" target="_blank">Repository <span>↗</span></a></div></div>
                   <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
-<div class="spec__head"><span class="mono spec__fig">Fig. 33</span><span class="mono">Market segmentation countries</span></div>
+<div class="spec__head"><span class="mono">Market segmentation countries</span></div>
 <button class="spec__btn" type="button" data-cert-full="img/fig-0338-market-segmentation-countries.png" data-cert-title="Fig. 33 &middot; Market segmentation countries" aria-label="Fig. 33, Market segmentation countries, opens larger view"><img class="spec__shot" src="img/fig-0338-market-segmentation-countries.png" alt="The distribution of countries in the market segmentation dataset." width="955" height="879" loading="lazy" decoding="async"></button>
 <figcaption class="spec__cap">
   <span class="mono">The notebook&rsquo;s country distribution for the market segmentation dataset.</span>
@@ -2014,7 +1974,7 @@
             <p class="card__desc">Developed a sentiment analysis pipeline to classify disaster tweets. Used NLTK for preprocessing and tuned the TF-IDF vectorizer and Naive Bayes classifier with RandomizedSearchCV, achieving 85% accuracy. Also trained an LSTM model, achieving 85% accuracy.</p>
             <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Fine Tuning, NLTK and +15 skills</b></div><div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/twitter-disaster-classifier" rel="noopener" target="_blank">Repository <span>↗</span></a></div></div>
                   <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
-<div class="spec__head"><span class="mono spec__fig">Fig. 34</span><span class="mono">Disaster tweets, Naive Bayes confusion matrix</span></div>
+<div class="spec__head"><span class="mono">Disaster tweets, Naive Bayes confusion matrix</span></div>
 <button class="spec__btn" type="button" data-cert-full="img/fig-0346-disaster-tweets-nb-confusion.png" data-cert-title="Fig. 34 &middot; Disaster tweets, Naive Bayes confusion matrix" aria-label="Fig. 34, Disaster tweets, Naive Bayes confusion matrix, opens larger view"><img class="spec__shot" src="img/fig-0346-disaster-tweets-nb-confusion.png" alt="Confusion matrix for the tuned TF-IDF and Naive Bayes pipeline on the validation split." width="769" height="659" loading="lazy" decoding="async"></button>
 <figcaption class="spec__cap">
   <span class="mono">The notebook&rsquo;s Naive Bayes confusion matrix on the validation split: 700 and 787 correct, 157 and 93 wrong.</span>
@@ -2032,7 +1992,7 @@
             <p class="card__desc">Developed a K-means clustering model for customer segmentation and personalization in an e-commerce context. Used PCA for dimensionality reduction and WCSS for cluster validation, identifying three customer groups with similar preferences and behaviors.</p>
             <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Unsupervised Learning, pandas and +9 skills</b></div><div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/customer-segmentation" rel="noopener" target="_blank">Repository <span>↗</span></a></div></div>
                   <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
-<div class="spec__head"><span class="mono spec__fig">Fig. 35</span><span class="mono">Customer segmentation elbow</span></div>
+<div class="spec__head"><span class="mono">Customer segmentation elbow</span></div>
 <button class="spec__btn" type="button" data-cert-full="img/fig-0336-customer-segmentation-elbow.png" data-cert-title="Fig. 35 &middot; Customer segmentation elbow" aria-label="Fig. 35, Customer segmentation elbow, opens larger view"><img class="spec__shot" src="img/fig-0336-customer-segmentation-elbow.png" alt="The elbow plot of within-cluster sum of squares against the number of clusters." width="905" height="721" loading="lazy" decoding="async"></button>
 <figcaption class="spec__cap">
   <span class="mono">The elbow plot from the notebook&rsquo;s run: within-cluster sum of squares against the number of clusters.</span>
@@ -2053,7 +2013,7 @@
             <div class="card__foot"><span class="livewith"><a class="link" href="https://elsayedelmandoh-automated-ml.hf.space" target="_blank" rel="noopener">Live demo <span>↗</span></a><span class="card__kind demofl">paused</span></span><a class="link" href="https://github.com/elsayedelmandoh/automated-ml" target="_blank" rel="noopener">Repository <span>↗</span></a></div>
           </div>
                   <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
-<div class="spec__head"><span class="mono spec__fig">Fig. 36</span><span class="mono">Automated ML comparison</span></div>
+<div class="spec__head"><span class="mono">Automated ML comparison</span></div>
 <button class="spec__btn" type="button" data-cert-full="img/fig-0317-automated-ml.png" data-cert-title="Fig. 36 &middot; Automated ML comparison" aria-label="Fig. 36, Automated ML comparison, opens larger view"><img class="spec__shot" src="img/fig-0317-automated-ml.png" alt="The automated machine learning app at its comparison step." width="1900" height="1500" loading="lazy" decoding="async"></button>
 <figcaption class="spec__cap">
   <span class="mono">The comparison step of the automated machine-learning app, not a result. The last column of the table is clipped at the edge of the panel, and it is left as it was captured.</span>
@@ -2073,7 +2033,7 @@
             <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Data Visualization, Data Analytics and +11 skills</b></div><div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/airbnb-listing-eda" rel="noopener" target="_blank">Repository <span>↗</span></a></div></div>
         <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
             <div class="spec__head">
-              <span class="mono spec__fig">Fig. 37</span>
+              
               <span class="mono">airbnb — room types</span>
             </div>
             <button class="spec__btn" type="button" data-cert-full="img/fig-airbnb-room-types.png" data-cert-title="Fig. 37 &middot; airbnb listings &middot; room types across the listings" aria-label="Fig. 37, airbnb listings, room types across the listings, opens larger view"><img class="spec__shot" src="img/fig-airbnb-room-types.png" alt="Bar chart from the notebook: 5,783 entire home or apartment listings, 1,726 private rooms, 56 hotel rooms and 43 shared rooms" width="580" height="455" loading="lazy" decoding="async"></button>
@@ -2097,7 +2057,7 @@
             <div class="card__foot"><span class="livewith"><a class="link" href="https://elsayedelmandoh-automated-eda.hf.space" target="_blank" rel="noopener">Live demo <span>↗</span></a><span class="card__kind demofl">paused</span></span><a class="link" href="https://github.com/elsayedelmandoh/automated-eda" target="_blank" rel="noopener">Repository <span>↗</span></a></div>
           </div>
                   <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
-<div class="spec__head"><span class="mono spec__fig">Fig. 38</span><span class="mono">Automated EDA on Titanic</span></div>
+<div class="spec__head"><span class="mono">Automated EDA on Titanic</span></div>
 <button class="spec__btn" type="button" data-cert-full="img/fig-0316-automated-eda.png" data-cert-title="Fig. 38 &middot; Automated EDA on Titanic" aria-label="Fig. 38, Automated EDA on Titanic, opens larger view"><img class="spec__shot" src="img/fig-0316-automated-eda.png" alt="The automated EDA app running on the Titanic dataset." width="1400" height="3600" loading="lazy" decoding="async"></button>
 <figcaption class="spec__cap">
   <span class="mono">The app running on the Titanic dataset, in the state the repository holds it. The screenshot shows the interface, not a result it produced.</span>
@@ -2116,7 +2076,7 @@
             <p class="card__desc">Developed a Tic Tac Toe game where players enter their moves on a 3x3 board. The objective is to align three symbols in a row, horizontally, vertically, or diagonally.</p><div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python &middot; command line</b></div><div class="card__foot"><a class="link" href="https://elsayedelmandoh-tic-tac-toe.static.hf.space" target="_blank" rel="noopener">Live demo <span>↗</span></a><a class="link" href="https://github.com/elsayedelmandoh/tic-tac-toc" rel="noopener" target="_blank">Repository <span>↗</span></a></div></div>
         <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
             <div class="spec__head">
-              <span class="mono spec__fig">Fig. 39</span>
+              
               <span class="mono">tic tac toe — one game</span>
             </div>
             <button class="spec__btn" type="button" data-cert-full="img/fig-tic-tac-toe-run.png" data-cert-title="Fig. 39 &middot; tic tac toe &middot; one game played in the terminal" aria-label="Fig. 39, tic tac toe, one game played in the terminal, opens larger view"><img class="spec__shot" src="img/fig-tic-tac-toe-run.png" alt="Terminal transcript of the notebook's own game: X takes 1, O takes 4, X takes 2, O takes 5, X takes 3 and wins on the top row" width="1293" height="1754" loading="lazy" decoding="async"></button>
@@ -2126,7 +2086,7 @@
             </figcaption>
           </figure>
 <figure class="spec spec--plate" data-reveal>
-<div class="spec__head"><span class="mono spec__fig">Fig. 40</span><span class="mono">Tic Tac Toe, the demo</span></div>
+<div class="spec__head"><span class="mono">Tic Tac Toe, the demo</span></div>
 <button class="spec__btn" type="button" data-cert-full="img/fig-0340-tic-tac-toe-demo.png" data-cert-title="Fig. 40 &middot; Tic Tac Toe, the demo" aria-label="Fig. 40, Tic Tac Toe, the demo, opens larger view"><img class="spec__shot" src="img/fig-0340-tic-tac-toe-demo.png" alt="The demo page: a game in progress with X on the top row, the status reading that X wins, and the series panel reporting 576 X wins, 303 O wins and 121 ties over 1000 games at seed 7." width="1280" height="950" loading="lazy" decoding="async"></button>
 <figcaption class="spec__cap">
   <span class="mono">The demo page in a browser: a game played to a win on the top row, and the series of 1000 random games with its counts, the same numbers the Python engine in the repo reports for seed 7.</span>
@@ -2148,7 +2108,7 @@
             <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/brazilian-e-commerce" rel="noopener" target="_blank">Repository <span>&#8599;</span></a></div>
           </div>
                   <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
-<div class="spec__head"><span class="mono spec__fig">Fig. 41</span><span class="mono">Brazilian orders, correlation heatmap</span></div>
+<div class="spec__head"><span class="mono">Brazilian orders, correlation heatmap</span></div>
 <button class="spec__btn" type="button" data-cert-full="img/fig-0354-brazil-ecommerce-review-score-heatmap.png" data-cert-title="Fig. 41 &middot; Brazilian orders, correlation heatmap" aria-label="Fig. 41, Brazilian orders, correlation heatmap, opens larger view"><img class="spec__shot" src="img/fig-0354-brazil-ecommerce-review-score-heatmap.png" alt="Correlation heatmap of the order table, including review score, shipping and arrival days." width="932" height="686" loading="lazy" decoding="async"></button>
 <figcaption class="spec__cap">
   <span class="mono">The notebook&rsquo;s correlation heatmap: review score against arrival days &minus;0.20 and shipping days &minus;0.16, shipping against arrival 0.89.</span>
@@ -2195,7 +2155,7 @@
             <p class="card__desc">Developed a CNN model using TensorFlow to recognize alphanumeric characters, with 98% accuracy on both training and test datasets.</p>
             <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Deep Learning, TensorFlow and +3 skills</b></div><div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/ocr-cnn" rel="noopener" target="_blank">Repository <span>↗</span></a></div></div>
                   <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
-<div class="spec__head"><span class="mono spec__fig">Fig. 42</span><span class="mono">OCR</span></div>
+<div class="spec__head"><span class="mono">OCR</span></div>
 <button class="spec__btn" type="button" data-cert-full="img/fig-ocr-output.png" data-cert-title="Fig. 42 &middot; OCR &middot; recognised text" aria-label="Fig. 42, OCR, recognised text, opens larger view"><img class="spec__shot" src="img/fig-ocr-output.png" alt="The text the OCR model returned for one scanned page" width="816" height="146" loading="lazy" decoding="async"></button>
 <figcaption class="spec__cap"><span class="mono">one page in &middot; text out</span></figcaption>
 </figure></div>
@@ -2211,12 +2171,12 @@
             <p class="card__desc">Developed a small car controlled through a Wi-Fi application using a NodeMCU ESP8266. The system includes an L298N motor driver, gear motors, robot wheels, a battery holder, jumper wires, and Li-ion batteries.</p>
             <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Reinforcement Learning, Computer Vision and +1 skill</b></div><div class="card__foot"><a class="link" href="https://elsayedelmandoh-esp8266-wifi-rover.static.hf.space" target="_blank" rel="noopener">Live demo <span>↗</span></a><a class="link" href="https://github.com/elsayedelmandoh/esp8266-wifi-rover" rel="noopener" target="_blank">Repository <span>↗</span></a></div></div>
                   <div class="projrow__fig projrow__fig--two"><figure class="film__thumb projrow__vid" data-reveal><button class="video__thumb projrow__video" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/qmXan4YmgC8?autoplay=1&amp;rel=0" data-video-title="ESP8266 Wi-Fi Rover (demo)" data-video-portrait="1" aria-label="Play: ESP8266 Wi-Fi Rover demo"><img src="img/proj-esp8266-wifi-rover-poster-portrait.jpg" alt="The rover on a tiled floor: the blue chassis, the two yellow gear-motor wheels, the red battery pack and the jumper wires" width="480" height="853" loading="lazy" decoding="async"></button><figcaption class="video__cap">The car driving &middot; 0:15</figcaption></figure><figure class="spec spec--plate" data-reveal>
-<div class="spec__head"><span class="mono spec__fig">Fig. 43</span><span class="mono">ESP8266 Wi-Fi Rover</span></div>
+<div class="spec__head"><span class="mono">ESP8266 Wi-Fi Rover</span></div>
 <button class="spec__btn" type="button" data-cert-full="img/fig-small-car-wiring.jpg" data-cert-title="Fig. 43 &middot; ESP8266 Wi-Fi Rover &middot; the wiring" aria-label="Fig. 43, ESP8266 Wi-Fi Rover, the wiring, opens larger view"><img class="spec__shot" src="img/fig-small-car-wiring.jpg" alt="The wiring diagram: Raspberry Pi, camera, motor driver, sensors and battery" width="1400" height="1030" loading="lazy" decoding="async"></button>
 <figcaption class="spec__cap"><span class="mono">the wiring, from the repo diagram</span></figcaption>
 </figure>
 <figure class="spec spec--plate" data-reveal>
-<div class="spec__head"><span class="mono spec__fig">Fig. 44</span><span class="mono">ESP8266 Wi-Fi Rover, the replay</span></div>
+<div class="spec__head"><span class="mono">ESP8266 Wi-Fi Rover, the replay</span></div>
 <button class="spec__btn" type="button" data-cert-full="img/fig-0343-small-car-demo.png" data-cert-title="Fig. 44 &middot; ESP8266 Wi-Fi Rover, the replay" aria-label="Fig. 44, ESP8266 Wi-Fi Rover, the replay, opens larger view"><img class="spec__shot" src="img/fig-0343-small-car-demo.png" alt="The replay page: the integrated path on the canvas, the nine command buttons, the hold time and speed level controls, and the readout giving the pose, the PWM values and the distance travelled." width="1280" height="950" loading="lazy" decoding="async"></button>
 <figcaption class="spec__cap">
   <span class="mono">The replay page after its nine-command preset route: the path the commands produce on the canvas, and the readout beside it with the pose, the PWM values and the speed level.</span>
@@ -2313,7 +2273,7 @@
             <p class="edu__links"><a class="link" href="https://github.com/elsayedelmandoh/python-crash-course" target="_blank" rel="noopener">Repository <span>↗</span></a></p>
           </div>
           <div class="svcrow__fig"><figure class="spec spec--plate" data-reveal>
-<div class="spec__head"><span class="mono spec__fig">Fig. 45</span><span class="mono">Python Crash Course</span></div>
+<div class="spec__head"><span class="mono">Python Crash Course</span></div>
 <button class="spec__btn" type="button" data-cert-full="img/fig-python-crash-course-loop.png" data-cert-title="Fig. 45 &middot; Python Crash Course &middot; a chapter 4 loop and what it printed" aria-label="Fig. 45, Python Crash Course, a chapter 4 loop and what it printed, opens larger view"><img class="spec__shot" src="img/fig-python-crash-course-loop.png" alt="The notebook cell from ch4_working_with_lists_full: a skills list and a for loop that prints each skill, with the ten printed lines under it" width="1130" height="246" loading="lazy" decoding="async"></button>
 <figcaption class="spec__cap"><span class="mono">chapter 4: the loop, and the ten lines it printed</span></figcaption>
 </figure></div>
@@ -2325,7 +2285,7 @@
             <p class="svc__gig-desc">Sample page from a CV written and reviewed for an Egyptian special education graduate moving to the UAE for teaching work: experience reworked around inclusive classroom support and individual education plans, summary rewritten for the target role, formatted to pass ATS screening. The client's details are removed.</p>
           </div>
           <div class="svcrow__fig"><figure class="spec spec--plate" data-reveal>
-<div class="spec__head"><span class="mono spec__fig">Fig. 46</span><span class="mono">The CV sample</span></div>
+<div class="spec__head"><span class="mono">The CV sample</span></div>
 <button class="spec__btn" type="button" data-cert-full="img/fig-cv-uae-sample.jpg" data-cert-title="Fig. 46 &middot; CV writing &middot; the sample page, client details removed" aria-label="Fig. 46, CV writing, page one of the CV, opens larger view"><img class="spec__shot" src="img/fig-cv-uae-sample.jpg" alt="The sample CV page: the name and contact lines redacted, the title Special Education Teacher, the summary, and the experience with dates and bullets" width="2256" height="1270" loading="lazy" decoding="async"></button>
 <figcaption class="spec__cap"><span class="mono">the sample page, client details removed</span></figcaption>
 </figure></div>
@@ -2337,7 +2297,7 @@
             <p class="svc__gig-desc">Sample page from a Chinese-to-Arabic business document translation, parties anonymised. Chinese commercial paperwork translated into Arabic for an Egyptian businessman closing a deal with Chinese partners.</p>
           </div>
           <div class="svcrow__fig"><figure class="spec spec--plate" data-reveal>
-<div class="spec__head"><span class="mono spec__fig">Fig. 47</span><span class="mono">The translation sample</span></div>
+<div class="spec__head"><span class="mono">The translation sample</span></div>
 <button class="spec__btn" type="button" data-cert-full="img/fig-translation-sample.jpg" data-cert-title="Fig. 47 &middot; Chinese to Arabic &middot; the contract excerpt, both sides" aria-label="Fig. 47, Chinese to Arabic, the contract excerpt in both languages, opens larger view"><img class="spec__shot" src="img/fig-translation-sample.jpg" alt="Two pages side by side: the Chinese supply-contract excerpt on the left and its Arabic version on the right, with the parties described generically" width="2256" height="1270" loading="lazy" decoding="async"></button>
 <figcaption class="spec__cap"><span class="mono">the contract excerpt, Chinese left, Arabic right, parties anonymised</span></figcaption>
 </figure></div>
@@ -2396,7 +2356,7 @@
                       <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/cloud-conversational-chatbot" target="_blank" rel="noopener">Repository <span>↗</span></a></div>
                       </div>
                       <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
-                      <div class="spec__head"><span class="mono spec__fig">Fig. 48</span><span class="mono">cloud chatbot</span></div>
+                      <div class="spec__head"><span class="mono">cloud chatbot</span></div>
                       <button class="spec__btn" type="button" data-cert-full="img/fig-cloud-chatbot-architecture.jpg" data-cert-title="Fig. 48 &middot; cloud chatbot &middot; the architecture" aria-label="Fig. 48, cloud chatbot, the architecture, opens larger view"><img class="spec__shot" src="img/fig-cloud-chatbot-architecture.jpg" alt="The project architecture diagram: the AWS deployment, its security groups and the chatbot pipeline" width="1027" height="561" loading="lazy" decoding="async"></button>
                       <figcaption class="spec__cap"><span class="mono">the deployment, from the repo diagram</span></figcaption>
                       </figure></div>
@@ -2422,7 +2382,7 @@
                       <figcaption class="video__cap">Recorded walkthrough · problem, data, model and a reproducible build</figcaption>
                       </figure>
                       <figure class="spec spec--plate" data-reveal>
-                      <div class="spec__head"><span class="mono spec__fig">Fig. 49</span><span class="mono">Sentiment Sleuth</span></div>
+                      <div class="spec__head"><span class="mono">Sentiment Sleuth</span></div>
                       <button class="spec__btn" type="button" data-cert-full="img/demo-sentiment-sleuth.jpg" data-cert-title="Fig. 49 &middot; Sentiment Sleuth &middot; a review in, the verdict out" aria-label="Fig. 49, Sentiment Sleuth, a review in, the verdict out, opens larger view"><img class="spec__shot" src="img/demo-sentiment-sleuth.jpg" alt="Space preview: an Amazon review in, the verdict and its confidence out" width="480" height="300" loading="lazy" decoding="async"></button>
                       <figcaption class="spec__cap"><span class="mono">a review in, the verdict and its confidence out</span></figcaption>
                       </figure></div></article>
@@ -2442,7 +2402,7 @@
                       <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/ensemble-learning-for-predicting-bike-availability-risk-in-toronto" target="_blank" rel="noopener">Repository <span>↗</span></a></div>
                       </div>
                       <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
-                      <div class="spec__head"><span class="mono spec__fig">Fig. 50</span><span class="mono">Toronto bike availability risk</span></div>
+                      <div class="spec__head"><span class="mono">Toronto bike availability risk</span></div>
                       <button class="spec__btn" type="button" data-cert-full="img/fig-0324-bike-target-classes.png" data-cert-title="Fig. 50 &middot; Toronto bike availability risk &middot; target classes across 998,787 station-hours" aria-label="Fig. 50, Toronto bike availability risk, the three target classes across 998,787 station-hours and their share by hour of day, opens larger view"><img class="spec__shot" src="img/fig-0324-bike-target-classes.png" alt="Two panels. Left: the three target classes across 998,787 station-hours, available 580,955 (58.2%), risk 376,998 (37.7%), empty warning 40,834 (4.1%). Right: each class's share through the day, available falling to about 45% at 08:00 and rising to about 66% by 23:00, risk peaking near 08:00 and the empty warning peaking at 08:00 at about 11%." width="2363" height="899" loading="lazy" decoding="async"></button>
                       <figcaption class="spec__cap">
                       <span class="mono">The notebook&rsquo;s three target classes across 998,787 Toronto station-hours, and how each class&rsquo;s share moves through the day. Drawn from the dataset the notebook itself produces - Bike Share Toronto trips for July to September 2024 from Toronto Open Data, joined with Environment Canada hourly weather for Toronto City Centre - because the notebook contains no plotting code of its own.</span>
@@ -2484,7 +2444,7 @@
                       <div class="card__foot"><span class="livewith"><a class="link" href="https://elsayedelmandoh-gemini-3-web-search.hf.space" target="_blank" rel="noopener">Live demo <span>↗</span></a><span class="card__kind demofl">paused</span></span><a class="link" href="https://github.com/elsayedelmandoh/web-search" target="_blank" rel="noopener">Repository <span>↗</span></a></div>
                       </div>
                       <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
-                      <div class="spec__head"><span class="mono spec__fig">Fig. 51</span><span class="mono">web search</span></div>
+                      <div class="spec__head"><span class="mono">web search</span></div>
                       <button class="spec__btn" type="button" data-cert-full="img/fig-websearch-run.png" data-cert-title="Fig. 51 &middot; web search &middot; a run" aria-label="Fig. 51, web search, a run, opens larger view"><img class="spec__shot" src="img/fig-websearch-run.png" alt="Screenshot of the search app answering a question with its web sources" width="1400" height="753" loading="lazy" decoding="async"></button>
                       <figcaption class="spec__cap"><span class="mono">one run &middot; the answer with its sources</span></figcaption>
                       </figure></div>
@@ -2504,7 +2464,7 @@
                       <div class="card__foot"><span class="livewith"><a class="link" href="https://elsayedelmandoh-multimodal-chatbot.hf.space" target="_blank" rel="noopener">Live demo <span>↗</span></a><span class="card__kind demofl">paused</span></span><a class="link" href="https://github.com/elsayedelmandoh/multimodal-chatbot" target="_blank" rel="noopener">Repository <span>↗</span></a></div>
                       </div>
                       <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
-                      <div class="spec__head"><span class="mono spec__fig">Fig. 52</span><span class="mono">Multimodal Chatbot</span></div>
+                      <div class="spec__head"><span class="mono">Multimodal Chatbot</span></div>
                       <button class="spec__btn" type="button" data-cert-full="img/demo-multimodal-chatbot.jpg" data-cert-title="Fig. 52 &middot; Multimodal Chatbot &middot; an image and a question" aria-label="Fig. 52, Multimodal Chatbot, an image and a question, opens larger view"><img class="spec__shot" src="img/demo-multimodal-chatbot.jpg" alt="Space preview: an image and a question in the same conversation" width="480" height="300" loading="lazy" decoding="async"></button>
                       <figcaption class="spec__cap"><span class="mono">an image and a question in one conversation</span></figcaption>
                       </figure></div></article>
@@ -2523,7 +2483,7 @@
                       <div class="card__foot"><span class="livewith"><a class="link" href="https://elsayedelmandoh-instructor-for-agentic-ai.hf.space" target="_blank" rel="noopener">Live demo <span>↗</span></a><span class="card__kind demofl">paused</span></span><a class="link" href="https://github.com/elsayedelmandoh/instructor-for-agentic-ai" target="_blank" rel="noopener">Repository <span>↗</span></a></div>
                       </div>
                       <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
-                      <div class="spec__head"><span class="mono spec__fig">Fig. 53</span><span class="mono">Instructor for Agentic AI</span></div>
+                      <div class="spec__head"><span class="mono">Instructor for Agentic AI</span></div>
                       <button class="spec__btn" type="button" data-cert-full="img/demo-instructor-agentic-ai.jpg" data-cert-title="Fig. 53 &middot; Instructor for Agentic AI &middot; a lesson and its question" aria-label="Fig. 53, Instructor for Agentic AI, a lesson and its question, opens larger view"><img class="spec__shot" src="img/demo-instructor-agentic-ai.jpg" alt="Space preview: a lesson and its question in the Gradio chat" width="480" height="300" loading="lazy" decoding="async"></button>
                       <figcaption class="spec__cap"><span class="mono">a lesson and its question</span></figcaption>
                       </figure></div></article>
@@ -2550,7 +2510,7 @@
                       <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/atari-rl-benchmarking" target="_blank" rel="noopener">Repository <span>↗</span></a></div>
                       </div>
                       <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
-                      <div class="spec__head"><span class="mono spec__fig">Fig. 54</span><span class="mono">atari-rl-benchmarking</span></div>
+                      <div class="spec__head"><span class="mono">atari-rl-benchmarking</span></div>
                       <button class="spec__btn" type="button" data-cert-full="img/fig-atari-mean-reward.png" data-cert-title="Fig. 54 &middot; atari-rl-benchmarking &middot; final evaluation reward" aria-label="Fig. 54, atari-rl-benchmarking, final evaluation reward, opens larger view"><img class="spec__shot" src="img/fig-atari-mean-reward.png" alt="Bar chart of the mean final evaluation reward for each algorithm on Breakout, Pong and Space Invaders" width="1400" height="771" loading="lazy" decoding="async"></button>
                       <figcaption class="spec__cap"><span class="mono">three games &middot; three algorithms &middot; final evaluation reward</span></figcaption>
                       </figure></div>
@@ -2566,7 +2526,7 @@
                       <p class="card__desc">CISC-867 Deep Learning course project. Speech emotion recognition (SER) on RAVDESS using a lightweight 1D CNN on log-mel spectrograms, compared against a classical MFCC + SVM baseline. Optimized for CPU inference and cross-speaker generalization.</p>
                       <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Emotion Recognition, Deep Learning and +7 skills</b></div><div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/lightweight-speech-emotion-recognition-on-open-datasets" rel="noopener" target="_blank">Repository <span>↗</span></a></div></div>
                       <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
-                      <div class="spec__head"><span class="mono spec__fig">Fig. 55</span><span class="mono">speech emotion</span></div>
+                      <div class="spec__head"><span class="mono">speech emotion</span></div>
                       <button class="spec__btn" type="button" data-cert-full="img/fig-speech-emotion-labels.png" data-cert-title="Fig. 55 &middot; speech emotion &middot; label distribution" aria-label="Fig. 55, speech emotion, label distribution, opens larger view"><img class="spec__shot" src="img/fig-speech-emotion-labels.png" alt="Bar chart of the emotion labels and how many examples each one has" width="1189" height="588" loading="lazy" decoding="async"></button>
                       <figcaption class="spec__cap"><span class="mono">the dataset own label counts</span></figcaption>
                       </figure></div>
@@ -2594,11 +2554,21 @@
             <div class="card__stack"><span>Result</span><span class="lead-dots"></span><b>25–35% fewer output tokens on 3 open models, audited against matched-length truncation</b></div>
             <div class="card__stack"><span>Support</span><span class="lead-dots"></span><b>Deloitte-sponsored</b></div>
             <div class="card__foot"><span class="card__badge">Thesis · Queen's University</span><span class="card__badge">Private repository</span></div>
-            <div class="card__papers">
+            </div>
+          
+        <aside class="card__figs">
+          <!-- the MinimalLM demo video slot: filled when the YouTube link arrives -->
+          <figure class="spec spec--plate thesis-video">
+            <div class="spec__head"><span class="mono">Demo video</span></div>
+            <div class="thesis-video__slot"></div>
+            <figcaption class="spec__cap"><span class="mono">the project demo</span></figcaption>
+          </figure>
+        </aside>
+        <div class="card__papers">
               <p class="card__papers-label">Papers <a class="pp__link" href="https://orcid.org/0009-0005-7783-6441" target="_blank" rel="noopener">ORCID ↗</a></p>
               <div class="pp-row"><div class="pp">
                 <p class="pp__title">Beyond Truncation: When Can LLMs Safely Omit Generated Text?</p>
-                <p class="pp__meta">Accepted · ACLing 2026 &middot; 6 Nov 2026 &middot; cs.CL · Computation and Language &middot; 8 pages · 3 figures · 2 tables</p>
+                <p class="pp__meta">Accepted · ACLing 2026 &middot; 6 Nov 2026 &middot; cs.CL · Computation and Language</p>
                 
                 
                 
@@ -2606,15 +2576,15 @@
                 <p class="pp__note">The method tests what shortening actually saves: an entropy-gated logits processor cut 25.5–34.9% of tokens, but a proof and a decision-level audit show its output is always a prefix of the unmodified answer, so the saving is truncation. Its successor withholds a span only when an entailment model licenses it by the text already shown, and beats matched-length truncation on three model families, though reading 936 of those elisions on 670 public prompts shows that 59% harm the answer.</p>
                 <p class="pp__links"><a class="pp__link" href="Files/Paper02_Beyond_Truncation.pdf" target="_blank" rel="noopener">PDF ↗</a></p>
               </div><figure class="spec spec--plate paper-fig">
-            <div class="spec__head"><span class="mono spec__fig">Fig. 56</span><span class="mono">Beyond Truncation</span></div>
+            <div class="spec__head"><span class="mono">Beyond Truncation</span></div>
             <a class="spec__btn paper-fig__open" href="Files/Paper02_Beyond_Truncation.pdf" target="_blank" rel="noopener" aria-label="Open the PDF: First page of Beyond Truncation: When Can LLMs Safely Omit Generated Text?">
               <img class="spec__shot" src="img/paper-beyond-truncation-p1.jpg" alt="First page of Beyond Truncation: When Can LLMs Safely Omit Generated Text?" width="720" height="1018" loading="lazy" decoding="async">
             </a>
-            <figcaption class="spec__cap"><span class="mono">first page &middot; opens the PDF</span></figcaption>
+            <figcaption class="spec__cap"><span class="mono">first page &middot; 8 pages · 3 figures · 2 tables &middot; opens the PDF</span></figcaption>
           </figure></div>
               <div class="pp-row"><div class="pp">
                 <p class="pp__title">Say Less, Mean Better: Training-Free Verbosity Control for Language Models</p>
-                <p class="pp__meta">Preprint · arXiv &middot; 3 Nov 2026 &middot; cs.CL · Computation and Language &middot; 16 pages · 11 figures</p>
+                <p class="pp__meta">Preprint · arXiv &middot; 3 Nov 2026 &middot; cs.CL · Computation and Language</p>
                 
                 
                 
@@ -2622,29 +2592,28 @@
                 <p class="pp__note">The method is training-free verbosity control: an uncertainty-aware, length-dependent stop-token adjustment decides when generation could end, and a structural completeness check decides whether stopping there is safe, with no parameter changes and no auxiliary model. Across three open-source models and 330 questions it cut generated tokens by 47.6%, at an average quality score of 8.04/10 against 8.42/10 for the unmodified models and 6.46/10 for length-matched truncation.</p>
                 <p class="pp__links"><a class="pp__link" href="Files/Paper01_Say_Less_Mean_Better.pdf" target="_blank" rel="noopener">PDF ↗</a></p>
               </div><figure class="spec spec--plate paper-fig">
-            <div class="spec__head"><span class="mono spec__fig">Fig. 57</span><span class="mono">Say Less, Mean Better</span></div>
+            <div class="spec__head"><span class="mono">Say Less, Mean Better</span></div>
             <a class="spec__btn paper-fig__open" href="Files/Paper01_Say_Less_Mean_Better.pdf" target="_blank" rel="noopener" aria-label="Open the PDF: First page of Say Less, Mean Better: Training-Free Verbosity Control for Language Models">
               <img class="spec__shot" src="img/paper-say-less-mean-better-p1.jpg" alt="First page of Say Less, Mean Better: Training-Free Verbosity Control for Language Models" width="720" height="1018" loading="lazy" decoding="async">
             </a>
-            <figcaption class="spec__cap"><span class="mono">first page &middot; opens the PDF</span></figcaption>
+            <figcaption class="spec__cap"><span class="mono">first page &middot; 16 pages · 11 figures &middot; opens the PDF</span></figcaption>
           </figure></div>
               <div class="pp-row"><div class="pp">
                 <p class="pp__title">Say Fewer, Mean Better: Decoding-Time Verbosity Control for Human–AI Communicative Alignment</p>
-                <p class="pp__meta">Submitted · LUHME 2026 &middot; 16 Jul 2026 &middot; 10 pages</p>
+                <p class="pp__meta">Submitted · LUHME 2026 &middot; 16 Jul 2026</p>
                 
                 
                 <p class="pp__authors">Mahmoud Alyosify, Eman R. Ahmed, <b>Elsayed Elmandoua</b>, Mirna Imbabi, Rahatara Ferdousi</p>
                 <p class="pp__note">Written for LUHME 2026, the language-understanding workshop at EMNLP 2026, the method is training-free decoding: length-aware end-of-sequence encouragement, plus lexical and semantic redundancy penalties modulated by model uncertainty, with no retraining. On the primary model it cut lexical repetition 11% while holding semantic content (BERTScore-F1 0.982).</p>
                 <p class="pp__links"><a class="pp__link" href="Files/Paper00_LUHME_2026.pdf" target="_blank" rel="noopener">PDF ↗</a><a class="pp__link" href="https://2026.emnlp.org/" target="_blank" rel="noopener">EMNLP 2026 ↗</a></p>
               </div><figure class="spec spec--plate paper-fig">
-            <div class="spec__head"><span class="mono spec__fig">Fig. 58</span><span class="mono">Say Fewer, Mean Better</span></div>
+            <div class="spec__head"><span class="mono">Say Fewer, Mean Better</span></div>
             <a class="spec__btn paper-fig__open" href="Files/Paper00_LUHME_2026.pdf" target="_blank" rel="noopener" aria-label="Open the PDF: First page of Say Fewer, Mean Better: Decoding-Time Verbosity Control for Human-AI Communicative Alignment">
               <img class="spec__shot" src="img/paper-say-fewer-mean-better-p1.jpg" alt="First page of Say Fewer, Mean Better: Decoding-Time Verbosity Control for Human-AI Communicative Alignment" width="720" height="1018" loading="lazy" decoding="async">
             </a>
-            <figcaption class="spec__cap"><span class="mono">first page &middot; opens the PDF</span></figcaption>
+            <figcaption class="spec__cap"><span class="mono">first page &middot; 10 pages &middot; opens the PDF</span></figcaption>
           </figure></div>
-            </div>
-          </div>
+      </div>
         </article>
           </div>
                 </div>
@@ -2830,7 +2799,7 @@
             <p class="edu__note">Competed with Academic LinkedUp, the academic recruitment platform: architecture, the AI matching engine and the user flow.</p>
             </div>
           
-        <aside class="edu__fig"><figure class="spec spec--plate"><div class="spec__head"><span class="mono spec__fig">Fig. 59</span><span class="mono">SU Real Life</span></div><button class="spec__btn" type="button" data-cert-full="img/13-su-real-life-2024-full.jpg" data-cert-title="Fig. 59 &middot; certificate of participation &middot; SU Real Life Competition &middot; Apr 2024" aria-label="Fig. 59, certificate of participation, SU Real Life Competition 2024, opens larger view">
+        <aside class="edu__fig"><figure class="spec spec--plate"><div class="spec__head"><span class="mono">SU Real Life</span></div><button class="spec__btn" type="button" data-cert-full="img/13-su-real-life-2024-full.jpg" data-cert-title="Fig. 59 &middot; certificate of participation &middot; SU Real Life Competition &middot; Apr 2024" aria-label="Fig. 59, certificate of participation, SU Real Life Competition 2024, opens larger view">
             <img class="spec__shot" src="img/13-su-real-life-2024-thumb.jpg" alt="Certificate of participation awarded to Elsayed Elmandoh for the SU Real Life Competition 2024" width="420" height="282" loading="lazy" decoding="async">
           </button><figcaption class="spec__cap"><span class="mono">Certificate of participation, SU Real Life Competition 2024. Signed by Mariam Taha, Dr. Salah El Haggar and Ahmed Yasser.</span></figcaption>
             </figure></aside></article>
