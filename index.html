@@ -651,6 +651,19 @@
     #education .edu__courseblock .card.projrow{grid-template-columns:minmax(0,1fr) !important}
     .edu__term-date{font-size:.92rem}
   }
+
+  /* the one education row that carries a scan puts it in the right column, the way every
+     other plate does, instead of dropping it under the text */
+  #education .edu__row:has(> .edu__fig){grid-template-columns:minmax(0,1fr) minmax(0,320px) !important;column-gap:clamp(20px,2.6vw,44px) !important;align-items:start !important}
+  #education .edu__row:has(> .edu__fig) > .edu__meta,
+  #education .edu__row:has(> .edu__fig) > div{grid-column:1 !important;grid-row:auto !important;min-width:0 !important}
+  #education .edu__row:has(> .edu__fig) > .edu__fig{grid-column:2 !important;grid-row:1 / span 3 !important;align-self:start !important;justify-self:end !important;width:100% !important;max-width:320px !important}
+  #education .edu__fig .edu__thumb{width:100% !important}
+  #education .edu__fig .edu__cert figcaption{font-size:.72rem;line-height:1.5;margin-top:8px}
+  @media (max-width:860px){
+    #education .edu__row:has(> .edu__fig){grid-template-columns:minmax(0,1fr) !important}
+    #education .edu__row:has(> .edu__fig) > .edu__fig{grid-column:1 !important;grid-row:auto !important;justify-self:start !important;max-width:100% !important}
+  }
 </style>
   <meta name="google-site-verification" content="lFnjbUHuJgO2Vxfbvc7l2zbtALNX0jjyHzfO2mFVH-c" />
 </head>
