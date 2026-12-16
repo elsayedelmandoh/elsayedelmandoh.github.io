@@ -255,15 +255,19 @@
   #projects .projrow__video img{aspect-ratio:16/9;object-fit:cover;}
   #projects .projrow__video:hover{border-color:var(--gold);}
   #services .svc__head-line{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
-  /* ESP8266 Wi-Fi Rover: the two plates leave the narrow right-hand column and take a
-     full-width row under the card's text, half each, so both captions read; on a phone
-     they stack. */
-  /* the card that carries the full-width plate row runs one column, so its text is not
-     left half-width beside an empty second column */
-  #projects .card.projrow--stacked{grid-template-columns:minmax(0,1fr) !important;}
-  #projects .card.projrow > .projrow__fig--two{grid-column:1 / -1 !important;grid-row:3 !important;grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:14px 18px !important;align-items:start !important;margin-top:12px !important;}
-  #projects .card.projrow > .projrow__fig--two .spec--plate .spec__btn{height:auto !important;padding:0 !important;}
-  #projects .card.projrow > .projrow__fig--two .spec--plate .spec__btn img{width:100% !important;height:auto !important;max-height:none !important;object-fit:contain !important;}
+  /* ESP8266 Wi-Fi Rover: the demo video, then the two plates side by side in the
+     right-hand column. The plates stay small cards: the click-to-enlarge carries the
+     reading, so the type, the line height and the padding all come down, and each
+     header line stays whole instead of breaking mid-name. */
+  #projects .card.projrow > .projrow__fig--two{grid-column:2 !important;grid-row:1 / span 2 !important;align-self:start !important;min-width:0 !important;display:grid !important;grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:10px !important;align-items:start !important;}
+  #projects .projrow__fig--two > .projrow__vid{grid-column:1 / -1 !important;margin:0 !important;display:grid !important;gap:6px !important;}
+  #projects .projrow__fig--two .spec--plate{padding:6px 6px 5px !important;box-shadow:none !important;}
+  #projects .projrow__fig--two .spec--plate::before,#projects .projrow__fig--two .spec--plate::after{width:6px !important;height:6px !important;}
+  #projects .projrow__fig--two .spec__head{display:block !important;padding-bottom:5px !important;margin-bottom:6px !important;}
+  #projects .projrow__fig--two .spec__head > span{display:block !important;font-size:9px !important;line-height:1.25 !important;letter-spacing:.03em !important;word-break:keep-all !important;}
+  #projects .projrow__fig--two .spec__cap{margin-top:5px !important;padding-top:5px !important;}
+  #projects .projrow__fig--two .spec__cap .mono{font-size:8.5px !important;line-height:1.3 !important;letter-spacing:.01em !important;}
+  #projects .projrow__fig--two .spec--plate .spec__btn{height:76px !important;padding:3px !important;}
   @media (max-width:700px){ #projects .card.projrow > .projrow__fig--two{grid-template-columns:minmax(0,1fr) !important;} }
   #projects .projrow__fig .spec--plate{max-width:none !important;width:100% !important;}
   #projects .card.projrow > .projrow__fig figure{width:100% !important;margin:0 !important;}
@@ -372,6 +376,7 @@
     /* phone: a card that carries a figure keeps it, full width beneath the text,
        instead of being forced into the desktop's second column */
     #projects .card.projrow > .projrow__fig{grid-column:1 !important;grid-row:auto !important;max-width:100% !important;margin-top:12px !important;}
+    #projects .card.projrow > .projrow__fig--two{grid-column:1 !important;grid-row:auto !important;}
     /* phone: a video thumb and its caption stack, so the caption is not squeezed
        into the gap beside a full-width poster and pushed past the right edge */
     #projects .projrow__fig .film__thumb{display:grid !important;grid-template-columns:minmax(0,1fr) !important;gap:8px !important;align-items:start !important;}
@@ -2232,7 +2237,7 @@
 <figcaption class="spec__cap"><span class="mono">one page in &middot; text out</span></figcaption>
 </figure></div>
         </article>
-        <article class="card projrow projrow--fig projrow--stacked" data-reveal>
+        <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
             <span class="card__no"><span class="card__no">03.53</span></span>
             <span class="card__kind">ERU</span>
@@ -2242,7 +2247,7 @@
             <h3 class="card__title">ESP8266 Wi-Fi Rover</h3>
             <p class="card__desc">Developed a small car controlled through a Wi-Fi application using a NodeMCU ESP8266. The system includes an L298N motor driver, gear motors, robot wheels, a battery holder, jumper wires, and Li-ion batteries.</p>
             <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Reinforcement Learning, Computer Vision and +1 skill</b></div><div class="card__foot"><a class="link" href="https://elsayedelmandoh-esp8266-wifi-rover.static.hf.space" target="_blank" rel="noopener">Live demo <span>↗</span></a><a class="link" href="https://github.com/elsayedelmandoh/esp8266-wifi-rover" rel="noopener" target="_blank">Repository <span>↗</span></a></div></div>
-                  <div class="projrow__fig projrow__fig--two"><figure class="spec spec--plate" data-reveal>
+                  <div class="projrow__fig projrow__fig--two"><figure class="film__thumb projrow__vid" data-reveal><button class="video__thumb projrow__video" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/qmXan4YmgC8?autoplay=1&amp;rel=0" data-video-title="ESP8266 Wi-Fi Rover (demo)" aria-label="Play: ESP8266 Wi-Fi Rover demo"><img src="img/proj-esp8266-wifi-rover-poster.jpg" alt="The rover on a tiled floor: the blue chassis, the two yellow gear-motor wheels, the red battery pack and the jumper wires" width="800" height="450" loading="lazy" decoding="async"></button><figcaption class="video__cap">The car driving &middot; 0:15</figcaption></figure><figure class="spec spec--plate" data-reveal>
 <div class="spec__head"><span class="mono spec__fig">Fig. 20</span><span class="mono">ESP8266 Wi-Fi Rover</span></div>
 <button class="spec__btn" type="button" data-cert-full="img/fig-small-car-wiring.jpg" data-cert-title="Fig. 20 &middot; ESP8266 Wi-Fi Rover &middot; the wiring" aria-label="Fig. 20, ESP8266 Wi-Fi Rover, the wiring, opens larger view"><img class="spec__shot" src="img/fig-small-car-wiring.jpg" alt="The wiring diagram: Raspberry Pi, camera, motor driver, sensors and battery" width="1400" height="1030" loading="lazy" decoding="async"></button>
 <figcaption class="spec__cap"><span class="mono">the wiring, from the repo diagram</span></figcaption>
