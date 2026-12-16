@@ -604,7 +604,7 @@
 
 /* the cards inside a term: a step smaller than the term, spaced so a term reads as one block */
 .edu__courseblock{display:block;margin-top:10px}
-.edu__courseblock > .card.projrow + .card.projrow{margin-top:10px}
+.edu__courseblock .card.projrow + .card.projrow{margin-top:10px}
 .edu__courseblock .card__no,.edu__courseblock .card__kind{font-size:.66rem}
 .edu__courseblock .card__title{font-size:.98rem;line-height:1.2;margin:2px 0}
 .edu__courseblock .card__sub{font-size:.8rem}
@@ -621,7 +621,7 @@
 #education .edu__row:has(> .edu__fig){grid-template-columns:minmax(0,1fr) minmax(0,320px) !important;column-gap:clamp(20px,2.6vw,44px) !important;align-items:start !important}
 #education .edu__row:has(> .edu__fig) > .edu__meta,
 #education .edu__row:has(> .edu__fig) > div{grid-column:1 !important;grid-row:auto !important;min-width:0 !important}
-#education .edu__row:has(> .edu__fig) > .edu__fig{grid-column:2 !important;grid-row:1 / span 3 !important;align-self:start !important;justify-self:end !important;width:100% !important;max-width:320px !important;margin-top:20px}
+#education .edu__row:has(> .edu__fig) > .edu__fig{grid-column:2 !important;grid-row:1 / span 3 !important;align-self:start !important;justify-self:end !important;width:100% !important;max-width:320px !important;margin-top:0}
 #education .edu__fig .spec--plate .spec__btn{display:flex;align-items:center;justify-content:center;height:200px;padding:6px;overflow:hidden;background:var(--paper);border:1px solid var(--rule)}
 #education .edu__fig .spec--plate .spec__btn img{width:auto !important;height:auto !important;max-width:100% !important;max-height:100% !important;object-fit:contain !important}
 #education .edu__fig .spec__cap{margin-top:6px;font-size:.66rem}
@@ -632,7 +632,7 @@
 #education .edu__card .card__body{grid-column:1 !important;grid-row:2 !important;min-width:0}
 #education .edu__card .card__figs{grid-column:2 !important;grid-row:1 / span 2 !important;align-self:start;min-width:0}
 #education .edu__card .card__papers{grid-column:1 / -1 !important;grid-row:3 !important;margin-top:18px}
-#education .edu__card .card__desc{max-width:70ch}
+#education .edu__card .card__desc{max-width:530px}
 .card__figs .thesis-video{margin:0}
 .card__figs .thesis-video__slot{height:200px;border:1px solid var(--rule);background:var(--paper)}
 .card__figs .thesis-video .spec__btn{display:flex;align-items:center;justify-content:center;height:200px;padding:6px;overflow:hidden;background:var(--paper);border:1px solid var(--rule)}
