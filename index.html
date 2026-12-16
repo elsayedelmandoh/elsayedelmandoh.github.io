@@ -279,6 +279,15 @@
   #projects .projrow__fig .spec--plate{max-width:none !important;width:100% !important;}
   #projects .card.projrow > .projrow__fig figure{width:100% !important;margin:0 !important;}
   #projects .card.projrow > .projrow__fig img,#projects .card.projrow > .projrow__fig video{width:100% !important;height:auto !important;display:block !important;}
+  #education .card.projrow{display:grid !important;grid-template-columns:minmax(0,1fr) minmax(0,280px) !important;column-gap:clamp(20px,2.6vw,44px) !important;row-gap:6px !important;align-items:start !important;padding:20px 0 !important;border-bottom:1px solid var(--rule) !important;}
+  #education .card.projrow--fig{grid-template-columns:minmax(0,1fr) minmax(0,280px) !important;}
+  #education .card.projrow > .card__meta{grid-column:1 !important;grid-row:1 !important;display:flex !important;flex-direction:row !important;flex-wrap:wrap !important;align-items:baseline !important;gap:10px !important;}
+  #education .card.projrow > .card__body{grid-column:1 !important;grid-row:2 !important;min-width:0 !important;}
+  #education .card.projrow > .projrow__fig{grid-column:2 !important;grid-row:1 / span 2 !important;align-self:start !important;min-width:0 !important;display:grid !important;gap:12px !important;align-content:start !important;}
+  #education .card.projrow > .projrow__slot{grid-column:2 !important;grid-row:1 / span 2 !important;align-self:start !important;width:100% !important;aspect-ratio:16/9 !important;}
+  #education .card.projrow > .projrow__fig--two{grid-column:2 !important;grid-row:1 / span 2 !important;align-self:start !important;min-width:0 !important;display:grid !important;grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:10px !important;align-items:start !important;}
+  #education .card.projrow > .projrow__fig figure{width:100% !important;margin:0 !important;}
+  #education .card.projrow > .projrow__fig img,#projects .card.projrow > .projrow__fig video{width:100% !important;height:auto !important;display:block !important;}
 /* ---- certificates ---- */
   #certificates .edu--certs .edu__row{display:grid !important;grid-template-columns:minmax(0,1fr) 340px !important;column-gap:30px !important;row-gap:6px !important;align-items:start !important;padding:20px 0 !important;}
   #certificates .edu--certs .edu__row > .rows__meta{grid-column:1 !important;grid-row:1 !important;display:flex !important;flex-direction:row !important;flex-wrap:wrap !important;align-items:baseline !important;gap:10px !important;}
@@ -583,14 +592,10 @@
 .edu-course__cap { font-family: var(--font-mono); font-size: .72rem; color: var(--ink-2); margin: 6px 0 0; }
 .edu-course__foot { display: flex; flex-wrap: wrap; gap: 14px; align-items: baseline; }
 
-  /* the four course cards keep every word, link and figure they had; inside the narrow
-     right column they stack (meta, text, media) instead of sitting side by side */
-  .edu__courseblock{grid-template-columns:minmax(0,1fr) minmax(0,470px)}
-  .edu-courses .card.projrow{display:block;border:1px solid var(--rule);padding:14px;margin:0}
-  .edu-courses .card.projrow > .card__meta{display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;margin-bottom:6px}
-  .edu-courses .card.projrow > .card__body{display:block}
-  .edu-courses .projrow__fig{margin-top:12px}
-  @media (max-width:1080px){.edu__courseblock{grid-template-columns:minmax(0,1fr)}}
+  /* the CSAI-810 course projects are the projects plate's own cards, living in the
+     education plate: the same grid, meta line, stack rows and figure frame */
+  .edu__courseblock{display:block}
+  .edu__courseblock > .card.projrow:first-of-type{border-top:1px solid var(--rule)}
 </style>
   <meta name="google-site-verification" content="lFnjbUHuJgO2Vxfbvc7l2zbtALNX0jjyHzfO2mFVH-c" />
 </head>
@@ -2382,8 +2387,7 @@
 </p>
                   <div class="edu__courseblock">
                     <p class="edu__term-courses" style="margin:0"><span class="edu__line"><span class="edu__course">CSAI-810 Topics in Artificial Intelligence</span> <span class="edu__paren">(course projects &#8594;)</span></span></p>
-                                <aside class="edu-courses">
-                      <p class="edu-course__lead">CSAI-810 course projects &middot; four builds</p>
+                                <div class="edu-courses">
                       <article class="card projrow projrow--fig" data-reveal style="--d: 0ms;">
                       <div class="card__meta">
                       <span class="card__no"><span class="card__no">03.18</span></span>
@@ -2462,7 +2466,7 @@
                       <button class="spec__btn" type="button" data-cert-full="img/demo-instructor-agentic-ai.jpg" data-cert-title="Fig. 06 &middot; Instructor for Agentic AI &middot; a lesson and its question" aria-label="Fig. 06, Instructor for Agentic AI, a lesson and its question, opens larger view"><img class="spec__shot" src="img/demo-instructor-agentic-ai.jpg" alt="Space preview: a lesson and its question in the Gradio chat" width="480" height="300" loading="lazy" decoding="async"></button>
                       <figcaption class="spec__cap"><span class="mono">a lesson and its question</span></figcaption>
                       </figure></div></article>
-                    </aside>
+                    </div>
                   </div>
                 </div>
                 <div class="edu__term">
