@@ -1351,6 +1351,11 @@ html.is-prologue body { background-image: none; }
   display: block; width: min(100%, calc(78vh * 16 / 9)); aspect-ratio: 16 / 9; height: auto;
   max-height: 78vh; border: 0; background: #000;
 }
+/* a demo shot on a phone is vertical: the player takes the clip's own shape, because a
+   16:9 box makes the embedded player crop the frame instead of showing all of it */
+.certview__video--portrait iframe {
+  aspect-ratio: 9 / 16; width: auto; height: 78vh; max-width: 100%; max-height: 78vh;
+}
 
 /* ── Portrait plate ──────────────────────────────────────── */
 .portrait {
