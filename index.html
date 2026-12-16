@@ -631,6 +631,9 @@
 #education .edu__card .card__meta{grid-column:1 !important;grid-row:1 !important}
 #education .edu__card .card__body{grid-column:1 !important;grid-row:2 !important;min-width:0}
 #education .edu__card .card__figs{grid-column:2 !important;grid-row:1 / span 2 !important;align-self:start;min-width:0}
+/* until the MinimalLM demo video exists, that block runs full width with no empty frame */
+#education .edu__card .card:has(.thesis-video__slot:empty){grid-template-columns:minmax(0,1fr) !important}
+#education .edu__card .card:has(.thesis-video__slot:empty) .card__figs{display:none !important}
 #education .edu__card .card__papers{grid-column:1 / -1 !important;grid-row:3 !important;margin-top:18px}
 #education .edu__card .card__desc{max-width:530px}
 .card__figs .thesis-video{margin:0}
@@ -653,6 +656,12 @@
   #education .edu__card .card__figs{grid-column:1 !important;grid-row:auto !important;margin-top:14px}
   .pp-row{grid-template-columns:minmax(0,1fr)}
 }
+
+
+  /* the cover fills its frame at its own aspect: same left and right edges as the video
+     figure above it, no letterboxing */
+  .card__figs .cover-btn{display:block;width:100%;height:auto;padding:0;border:1px solid var(--rule);overflow:hidden;background:var(--paper);cursor:zoom-in}
+  .card__figs .cover-btn img{display:block;width:100% !important;height:auto !important;max-width:none !important;max-height:none !important;object-fit:cover !important}
 </style>
   <meta name="google-site-verification" content="lFnjbUHuJgO2Vxfbvc7l2zbtALNX0jjyHzfO2mFVH-c" />
 </head>
@@ -2799,10 +2808,11 @@
             </button>
             <figcaption class="spec__cap"><span class="mono">project demo &middot; 0:46</span></figcaption>
           </figure>
+        
           <figure class="spec spec--plate">
             <div class="spec__head"><span class="mono">Graduation book</span></div>
-            <button class="spec__btn" type="button" data-cert-full="img/academic-linkup-cover.jpg" data-cert-title="the graduation book cover &middot; Academic Linkup &middot; 2024" aria-label="The graduation book cover, opens larger view">
-              <img class="spec__shot" src="img/academic-linkup-cover.jpg" alt="The graduation book cover: Egyptian Russian University, Faculty of Artificial Intelligence, Academic Linkup, Revolutionizing Education in Egypt" width="647" height="800" loading="lazy" decoding="async">
+            <button class="spec__btn cover-btn" type="button" data-cert-full="img/academic-linkup-cover.jpg" data-cert-title="the graduation book cover &middot; Academic Linkup &middot; 2024" aria-label="The graduation book cover, opens larger view">
+              <img class="spec__shot" src="img/academic-linkup-cover.jpg" alt="The graduation book cover: Egyptian Russian University, Faculty of Artificial Intelligence, Academic Linkup, Revolutionizing Education in Egypt" width="720" height="980" loading="lazy" decoding="async">
             </button>
             <figcaption class="spec__cap"><span class="mono">the graduation book cover &middot; 2024</span></figcaption>
           </figure>
