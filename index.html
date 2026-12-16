@@ -551,6 +551,37 @@
   .bc-tag--top{position:static;margin:0;padding:26px 22px 0;order:-1}
   .bc-wm{top:130px;opacity:.05}
 }
+
+  /* a narrow FIG. panel (the Services column) keeps "Fig." and its number on one line,
+     and the caption truncates instead of pushing the number onto a second line */
+  .spec__fig{white-space:nowrap;flex:0 0 auto}
+  .spec__head > span:last-child{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+/* ---- Education: the CSAI-810 course line on the left, its four course projects in a right column ---- */
+.edu__courseblock { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 380px); gap: clamp(18px, 2vw, 32px); align-items: start; }
+@media (max-width: 1080px) { .edu__courseblock { grid-template-columns: minmax(0, 1fr); } }
+.edu-courses { display: flex; flex-direction: column; gap: 14px; }
+.edu-course__lead {
+  font-family: var(--font-mono); font-size: var(--fs-micro); letter-spacing: .06em;
+  text-transform: uppercase; color: var(--ink-3); margin: 0 0 2px;
+}
+.edu-course { border: 1px solid var(--rule); background: var(--paper); padding: 14px; }
+.edu-course__head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; border-bottom: 1px solid var(--rule); padding-bottom: 8px; margin-bottom: 8px; }
+.edu-course__title { font-size: 1.02rem; line-height: 1.2; margin: 0; }
+.edu-course__sub { font-size: .86rem; color: var(--ink-2); margin: 0 0 10px; }
+.edu-course__media { margin: 0 0 10px; }
+.edu-course__media .video__thumb,
+.edu-course__media .spec__btn {
+  display: flex; align-items: center; justify-content: center;
+  width: 100%; height: 120px; padding: 6px; overflow: hidden;
+  background: var(--paper); border: 1px solid var(--rule);
+}
+.edu-course__media .video__thumb img,
+.edu-course__media .spec__btn img {
+  width: auto !important; height: auto !important;
+  max-width: 100% !important; max-height: 100% !important; object-fit: contain !important;
+}
+.edu-course__cap { font-family: var(--font-mono); font-size: .72rem; color: var(--ink-2); margin: 6px 0 0; }
+.edu-course__foot { display: flex; flex-wrap: wrap; gap: 14px; align-items: baseline; }
 </style>
   <meta name="google-site-verification" content="lFnjbUHuJgO2Vxfbvc7l2zbtALNX0jjyHzfO2mFVH-c" />
 </head>
@@ -2421,7 +2452,67 @@
                   <p class="edu__term-courses"><span class="edu__line"><span class="edu__course">CISC-839 Topics in Information Systems</span> <span class="edu__paren">(</span><a class="link" href="https://github.com/elsayedelmandoh/cisc839-assignment-1" target="_blank" rel="noopener">cisc839-assignment-1 <span>↗</span></a>, <a class="link" href="https://github.com/elsayedelmandoh/cisc839-assignment-2" target="_blank" rel="noopener">cisc839-assignment-2 <span>↗</span></a>, <a class="link" href="https://github.com/elsayedelmandoh/cisc839-assignment-3" target="_blank" rel="noopener">cisc839-assignment-3 <span>↗</span></a><span class="edu__paren">)</span></span>
                     <span class="edu__line"><span class="edu__course">CISC-886 Cloud Computing</span> <span class="edu__paren">(</span><a class="link" href="https://github.com/elsayedelmandoh/lab8-cicd" target="_blank" rel="noopener">lab8-cicd <span>↗</span></a>, <a class="link" href="https://github.com/elsayedelmandoh/cloud-conversational-chatbot" target="_blank" rel="noopener">cloud-conversational-chatbot <span>↗</span></a><span class="edu__paren">)</span></span>
                     <span class="edu__line"><span class="edu__course">CSAI-801 Artificial Intelligence and Machine Learning</span> <span class="edu__paren">(</span><a class="link" href="https://github.com/elsayedelmandoh/sentiment-sleuth" target="_blank" rel="noopener">sentiment-sleuth <span>↗</span></a>, <a class="link" href="https://github.com/elsayedelmandoh/ensemble-learning-for-predicting-bike-availability-risk-in-toronto" target="_blank" rel="noopener">ensemble-learning-for-predicting-bike-availability-risk-in-toronto <span>↗</span></a><span class="edu__paren">)</span></span>
-                    <span class="edu__line"><span class="edu__course">CSAI-810 Topics in Artificial Intelligence</span> </span></p>
+</p>
+                  <div class="edu__courseblock">
+                    <p class="edu__term-courses" style="margin:0"><span class="edu__line"><span class="edu__course">CSAI-810 Topics in Artificial Intelligence</span> <span class="edu__paren">(course projects &#8594;)</span></span></p>
+                                <aside class="edu-courses">
+                      <p class="edu-course__lead">CSAI-810 course projects &middot; four builds</p>
+
+                      <article class="edu-course">
+                        <div class="edu-course__head">
+                          <h3 class="edu-course__title">RUSS</h3>
+                          <span class="card__kind">Course RAG tutor</span>
+                        </div>
+                        <p class="edu-course__sub">An offline RAG tutor for course material</p>
+                        <figure class="edu-course__media">
+                          <button class="video__thumb" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/mqHl5ZlkXpo?autoplay=1&amp;rel=0" data-video-title="Recorded demo · a course PDF in, an answer with page-level citations" aria-label="Play: Recorded demo - RUSS">
+                            <img src="https://github.com/user-attachments/assets/33daa933-1499-48bd-b319-57756d3d611c" alt="The RUSS recorded demo" width="1280" height="618" loading="lazy" decoding="async">
+                          </button>
+                          <figcaption class="edu-course__cap">Recorded demo &middot; a course PDF in, an answer with page-level citations</figcaption>
+                        </figure>
+                        <div class="edu-course__foot"><a class="link" href="https://github.com/elsayedelmandoh/russ-rag-based-tutor-for-specific-subjects-genai-queens" target="_blank" rel="noopener">Repository <span>&#8599;</span></a></div>
+                      </article>
+
+                      <article class="edu-course">
+                        <div class="edu-course__head">
+                          <h3 class="edu-course__title">Gemini 3 Web Search</h3>
+                          <span class="card__kind">Grounded search</span>
+                        </div>
+                        <p class="edu-course__sub">Gemini answering, with Google Search behind it</p>
+                        <figure class="edu-course__media">
+                          <button class="spec__btn" type="button" data-cert-full="img/fig-websearch-run.png" data-cert-title="Fig. 11 &middot; web search &middot; a run" aria-label="Fig. 11, web search, a run, opens larger view"><img class="spec__shot" src="img/fig-websearch-run.png" alt="Screenshot of the search app answering a question with its web sources" width="1400" height="753" loading="lazy" decoding="async"></button>
+                          <figcaption class="edu-course__cap">Fig. 11 &middot; one run, the answer with its sources</figcaption>
+                        </figure>
+                        <div class="edu-course__foot"><a class="link" href="https://github.com/elsayedelmandoh/web-search" target="_blank" rel="noopener">Repository <span>&#8599;</span></a><a class="link" href="https://elsayedelmandoh-gemini-3-web-search.hf.space" target="_blank" rel="noopener">Live demo <span>&#8599;</span></a></div>
+                      </article>
+
+                      <article class="edu-course">
+                        <div class="edu-course__head">
+                          <h3 class="edu-course__title">Multimodal Chatbot</h3>
+                          <span class="card__kind">Multimodal</span>
+                        </div>
+                        <p class="edu-course__sub">Text and images in the same conversation</p>
+                        <figure class="edu-course__media">
+                          <button class="spec__btn" type="button" data-cert-full="img/demo-multimodal-chatbot.jpg" data-cert-title="Fig. 05 &middot; Multimodal Chatbot &middot; an image and a question" aria-label="Fig. 05, Multimodal Chatbot, an image and a question, opens larger view"><img class="spec__shot" src="img/demo-multimodal-chatbot.jpg" alt="Space preview: an image and a question in the same conversation" width="480" height="300" loading="lazy" decoding="async"></button>
+                          <figcaption class="edu-course__cap">Fig. 05 &middot; an image and a question in one conversation</figcaption>
+                        </figure>
+                        <div class="edu-course__foot"><a class="link" href="https://github.com/elsayedelmandoh/multimodal-chatbot" target="_blank" rel="noopener">Repository <span>&#8599;</span></a><a class="link" href="https://elsayedelmandoh-multimodal-chatbot.hf.space" target="_blank" rel="noopener">Live demo <span>&#8599;</span></a></div>
+                      </article>
+
+                      <article class="edu-course">
+                        <div class="edu-course__head">
+                          <h3 class="edu-course__title">Instructor for Agentic AI</h3>
+                          <span class="card__kind">Agentic AI</span>
+                        </div>
+                        <p class="edu-course__sub">A Groq-hosted chat app built as an instructor</p>
+                        <figure class="edu-course__media">
+                          <button class="spec__btn" type="button" data-cert-full="img/demo-instructor-agentic-ai.jpg" data-cert-title="Fig. 06 &middot; Instructor for Agentic AI &middot; a lesson and its question" aria-label="Fig. 06, Instructor for Agentic AI, a lesson and its question, opens larger view"><img class="spec__shot" src="img/demo-instructor-agentic-ai.jpg" alt="Space preview: a lesson and its question in the Gradio chat" width="480" height="300" loading="lazy" decoding="async"></button>
+                          <figcaption class="edu-course__cap">Fig. 06 &middot; a lesson and its question</figcaption>
+                        </figure>
+                        <div class="edu-course__foot"><a class="link" href="https://github.com/elsayedelmandoh/instructor-for-agentic-ai" target="_blank" rel="noopener">Repository <span>&#8599;</span></a><a class="link" href="https://elsayedelmandoh-instructor-for-agentic-ai.hf.space" target="_blank" rel="noopener">Live demo <span>&#8599;</span></a></div>
+                      </article>
+                                </aside>
+                  </div>
                 </div>
                 <div class="edu__term">
                   <p class="edu__term-date">Summer 2026 <span class="edu__grade">Semester GPA 3.50/4.30</span></p>
@@ -2678,8 +2769,8 @@
           </article>
         
         </div>
-    
         </div>
+
       </div>
     </div>
   </section>
