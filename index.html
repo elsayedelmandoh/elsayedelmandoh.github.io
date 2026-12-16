@@ -623,6 +623,30 @@
      education plate: the same grid, meta line, stack rows and figure frame */
   .edu__courseblock{display:block}
   .edu__courseblock > .card.projrow:first-of-type{border-top:1px solid var(--rule)}
+
+  /* ---- Education hierarchy: a term is the heading, its course lines and its cards read as
+     one block, with no rule inside it; the cards sit a step down in scale from the term ---- */
+  .edu__terms{gap:26px}
+  .edu__term + .edu__term{border-top:1px solid var(--rule);padding-top:24px}
+  .edu__term-date{font-size:1rem;font-weight:600;letter-spacing:.1em;color:var(--ink);margin:0 0 6px;align-items:baseline}
+  .edu__term-date::before{content:"";width:10px;height:10px;margin-right:10px;background:var(--gold);display:inline-block;transform:translateY(-1px)}
+  .edu__term-courses{font-size:.7rem;margin-top:2px}
+  #education .edu__courseblock{margin-top:10px}
+  #education .edu__courseblock .card.projrow{padding:14px 0 !important;border-top:0 !important;border-bottom:0 !important;row-gap:4px !important;grid-template-columns:minmax(0,1fr) minmax(0,240px) !important}
+  #education .edu__courseblock .card.projrow--fig{grid-template-columns:minmax(0,1fr) minmax(0,240px) !important}
+  #education .edu__courseblock .card__no,#education .edu__courseblock .card__kind{font-size:.62rem}
+  #education .edu__courseblock .card__title{font-size:.98rem;line-height:1.2;margin:2px 0 2px}
+  #education .edu__courseblock .card__sub{font-size:.8rem}
+  #education .edu__courseblock .card__desc{font-size:.78rem;line-height:1.55;margin-top:4px}
+  #education .edu__courseblock .card__stack{font-size:.68rem;margin-top:4px}
+  #education .edu__courseblock .card__foot{font-size:.7rem;margin-top:6px}
+  #education .edu__courseblock .spec__head{padding-bottom:6px;margin-bottom:8px}
+  #education .edu__courseblock .spec__fig{font-size:.62rem}
+  #education .edu__courseblock .video__cap,#education .edu__courseblock .spec__cap{font-size:.62rem}
+  @media (max-width:860px){
+    #education .edu__courseblock .card.projrow{grid-template-columns:minmax(0,1fr) !important}
+    .edu__term-date{font-size:.92rem}
+  }
 </style>
   <meta name="google-site-verification" content="lFnjbUHuJgO2Vxfbvc7l2zbtALNX0jjyHzfO2mFVH-c" />
 </head>
