@@ -664,6 +664,24 @@
     #education .edu__row:has(> .edu__fig){grid-template-columns:minmax(0,1fr) !important}
     #education .edu__row:has(> .edu__fig) > .edu__fig{grid-column:1 !important;grid-row:auto !important;justify-self:start !important;max-width:100% !important}
   }
+
+  /* MinimalLM: the papers keep their PDF links under the description, and each paper's own
+     first page sits in a right column, in the same figure frame as the rest of the page */
+  @media (min-width:861px){
+    #education .edu__card .card{grid-template-columns:minmax(0,1fr) minmax(0,320px) !important}
+    #education .edu__card .card__meta{grid-column:1 !important;grid-row:1 !important}
+    #education .edu__card .card__body{grid-column:1 !important;grid-row:2 !important;min-width:0}
+    #education .edu__card .card__figs{grid-column:2 !important;grid-row:1 / span 2 !important;align-self:start;display:grid;gap:18px;min-width:0}
+  }
+  @media (max-width:860px){
+    #education .edu__card .card__figs{display:grid;gap:14px;margin-top:14px}
+  }
+  .card__figs .paper-fig{margin:0}
+  .card__figs .spec__head{padding-bottom:6px;margin-bottom:8px;flex-wrap:wrap;row-gap:2px;column-gap:8px}
+  .card__figs .spec__head > span:last-child{white-space:normal;overflow:visible;text-overflow:clip;min-width:0;font-size:.6rem;line-height:1.3;text-align:right}
+  .card__figs .spec__btn{display:flex;align-items:center;justify-content:center;height:210px;padding:6px;overflow:hidden;background:var(--paper);border:1px solid var(--rule)}
+  .card__figs .spec__btn img{width:auto !important;height:auto !important;max-width:100% !important;max-height:100% !important;object-fit:contain !important}
+  .card__figs .spec__cap{margin-top:6px;font-size:.62rem}
 </style>
   <meta name="google-site-verification" content="lFnjbUHuJgO2Vxfbvc7l2zbtALNX0jjyHzfO2mFVH-c" />
 </head>
@@ -2596,7 +2614,30 @@
             <div class="card__stack"><span>Support</span><span class="lead-dots"></span><b>Deloitte-sponsored</b></div>
             <div class="card__foot"><span class="card__badge">Thesis · Queen's University</span><span class="card__badge">Private repository</span></div>
           </div>
-        </article>
+        
+        <aside class="card__figs">
+          <figure class="spec spec--plate paper-fig">
+            <div class="spec__head"><span class="mono spec__fig">Fig. 59</span><span class="mono">Beyond Truncation</span></div>
+            <a class="spec__btn paper-fig__open" href="Files/Paper02_Beyond_Truncation.pdf" target="_blank" rel="noopener" aria-label="Open the PDF: First page of Beyond Truncation: When Can LLMs Safely Omit Generated Text?">
+              <img class="spec__shot" src="img/paper-beyond-truncation-p1.jpg" alt="First page of Beyond Truncation: When Can LLMs Safely Omit Generated Text?" width="720" height="1018" loading="lazy" decoding="async">
+            </a>
+            <figcaption class="spec__cap"><span class="mono">first page &middot; opens the PDF</span></figcaption>
+          </figure>
+          <figure class="spec spec--plate paper-fig">
+            <div class="spec__head"><span class="mono spec__fig">Fig. 60</span><span class="mono">Say Less, Mean Better</span></div>
+            <a class="spec__btn paper-fig__open" href="Files/Paper01_Say_Less_Mean_Better.pdf" target="_blank" rel="noopener" aria-label="Open the PDF: First page of Say Less, Mean Better: Training-Free Verbosity Control for Language Models">
+              <img class="spec__shot" src="img/paper-say-less-mean-better-p1.jpg" alt="First page of Say Less, Mean Better: Training-Free Verbosity Control for Language Models" width="720" height="1018" loading="lazy" decoding="async">
+            </a>
+            <figcaption class="spec__cap"><span class="mono">first page &middot; opens the PDF</span></figcaption>
+          </figure>
+          <figure class="spec spec--plate paper-fig">
+            <div class="spec__head"><span class="mono spec__fig">Fig. 61</span><span class="mono">Say Fewer, Mean Better</span></div>
+            <a class="spec__btn paper-fig__open" href="Files/Paper00_LUHME_2026.pdf" target="_blank" rel="noopener" aria-label="Open the PDF: First page of Say Fewer, Mean Better: Decoding-Time Verbosity Control for Human-AI Communicative Alignment">
+              <img class="spec__shot" src="img/paper-say-fewer-mean-better-p1.jpg" alt="First page of Say Fewer, Mean Better: Decoding-Time Verbosity Control for Human-AI Communicative Alignment" width="720" height="1018" loading="lazy" decoding="async">
+            </a>
+            <figcaption class="spec__cap"><span class="mono">first page &middot; opens the PDF</span></figcaption>
+          </figure>
+        </aside></article>
           </div>
                 </div>
               </div>
