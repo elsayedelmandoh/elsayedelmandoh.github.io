@@ -13,6 +13,19 @@
 
   var DEFAULT_COUNT = 5;
 
+  /* Hiding a card is an inline declaration on purpose. Each plate sets its
+     own layout on its cards with a specific selector and !important (a
+     certificate row is a grid, a project row is a grid), and those outrank
+     the single-class .is-folded rule in the stylesheet — which is why the
+     control used to flip its label while nothing moved. An inline
+     !important is the one declaration a plate's rules cannot outrank, and
+     removing it hands the card back to its plate. */
+  function fold(el, on) {
+    el.classList.toggle('is-folded', on);
+    if (on) el.style.setProperty('display', 'none', 'important');
+    else el.style.removeProperty('display');
+  }
+
   function build(list) {
     var setting = list.getAttribute('data-show-more');
     if (setting === 'off') return null;
@@ -43,21 +56,25 @@
         : 'Show ' + folded.length + ' more <span class="btn__arrow" aria-hidden="true">↓</span>';
     }
 
-    folded.forEach(function (el) { el.classList.add('is-folded'); });
+    folded.forEach(function (el) { fold(el, true); });
     paint(false);
 
     button.addEventListener('click', function () {
       var open = button.getAttribute('aria-expanded') === 'true';
       folded.forEach(function (el) {
-        if (open) {
-          el.classList.add('is-folded');
-        } else {
-          el.classList.remove('is-folded');
-          // cards below the fold never met the reveal observer
-          if (el.hasAttribute('data-reveal')) el.classList.add('is-in');
-        }
+        fold(el, !open);
+        // cards below the fold never met the reveal observer
+        if (!open && el.hasAttribute('data-reveal')) el.classList.add('is-in');
       });
       paint(!open);
+      // Collapsing takes the cards away from above the control, which can
+      // leave it off screen; bring it back when that happens.
+      if (open) {
+        var box = control.getBoundingClientRect();
+        if (box.bottom < 0 || box.top > window.innerHeight) {
+          control.scrollIntoView({ block: 'center', behavior: 'auto' });
+        }
+      }
       // the button keeps focus through a keyboard toggle, so no ring is forced
       // onto a pointer click by calling focus() here
     });
