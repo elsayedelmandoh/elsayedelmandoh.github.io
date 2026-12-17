@@ -631,9 +631,6 @@
 #education .edu__card .card__meta{grid-column:1 !important;grid-row:1 !important}
 #education .edu__card .card__body{grid-column:1 !important;grid-row:2 !important;min-width:0}
 #education .edu__card .card__figs{grid-column:2 !important;grid-row:1 / span 2 !important;align-self:start;min-width:0}
-/* until the MinimalLM demo video exists, that block runs full width with no empty frame */
-#education .edu__card .card:has(.thesis-video__slot:empty){grid-template-columns:minmax(0,1fr) !important}
-#education .edu__card .card:has(.thesis-video__slot:empty) .card__figs{display:none !important}
 #education .edu__card .card__papers{grid-column:1 / -1 !important;grid-row:3 !important;margin-top:18px}
 #education .edu__card .card__desc{max-width:530px}
 .card__figs .thesis-video{margin:0}
@@ -2569,8 +2566,10 @@
           <!-- the MinimalLM demo video slot: filled when the YouTube link arrives -->
           <figure class="spec spec--plate thesis-video">
             <div class="spec__head"><span class="mono">Demo video</span></div>
-            <div class="thesis-video__slot"></div>
-            <figcaption class="spec__cap"><span class="mono">the project demo</span></figcaption>
+            <button class="spec__btn video__thumb" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/Vsu6M_Ky8T4?autoplay=1&amp;rel=0" data-video-title="MinimalLM - project demo" aria-label="Play: MinimalLM project demo">
+              <img class="spec__shot" src="https://i.ytimg.com/vi/Vsu6M_Ky8T4/maxresdefault.jpg" alt="The demo: MinimalLM running in a terminal" width="1280" height="720" loading="lazy" decoding="async">
+            </button>
+            <figcaption class="spec__cap"><span class="mono">project demo &middot; 4:59</span></figcaption>
           </figure>
         </aside>
         <div class="card__papers">
@@ -2800,6 +2799,13 @@
       
           
         <aside class="card__figs">
+          <figure class="spec spec--plate thesis-video">
+            <div class="spec__head"><span class="mono">Demo video</span></div>
+            <button class="spec__btn video__thumb" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/CE8SqDYuTys?autoplay=1&amp;rel=0" data-video-title="Academic Linkup - full walkthrough" aria-label="Play: Academic Linkup full walkthrough">
+              <img class="spec__shot" src="https://i.ytimg.com/vi/CE8SqDYuTys/maxresdefault.jpg" alt="The demo: the running Academic Linkup app" width="1280" height="720" loading="lazy" decoding="async">
+            </button>
+            <figcaption class="spec__cap"><span class="mono">project demo &middot; 0:50</span></figcaption>
+          </figure>
           <figure class="spec spec--plate">
             <div class="spec__head"><span class="mono">Graduation book</span></div>
             <button class="spec__btn cover-btn" type="button" data-cert-full="img/academic-linkup-cover.jpg" data-cert-title="the graduation book cover &middot; Academic Linkup &middot; 2024" aria-label="The graduation book cover, opens larger view">
