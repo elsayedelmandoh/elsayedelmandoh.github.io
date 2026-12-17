@@ -62,7 +62,7 @@
     button.addEventListener('click', function () {
       var open = button.getAttribute('aria-expanded') === 'true';
       folded.forEach(function (el) {
-        fold(el, !open);
+        fold(el, open);
         // cards below the fold never met the reveal observer
         if (!open && el.hasAttribute('data-reveal')) el.classList.add('is-in');
       });
