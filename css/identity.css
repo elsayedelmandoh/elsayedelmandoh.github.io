@@ -571,6 +571,14 @@ html.is-prologue body { background-image: none; }
 .hero__blurb--role { margin-bottom: 2px; }
 .hero__blurb--degree { color: var(--ink-2); margin-bottom: var(--s3); }
 .hero__blurb strong { color: var(--ink); font-weight: 600; }
+/* The hero summary under the title: one step above body text, in the body
+   face and the same measure. It is not a lead and must not read like one. */
+.hero__main > .hero__blurb {
+  font-size: 1.12rem;
+  font-weight: 500;
+  line-height: 1.62;
+  color: var(--ink);
+}
 .hero__meta { margin-bottom: var(--s6); }
 .hero__actions { display: flex; flex-wrap: wrap; gap: var(--s3); }
 
