@@ -329,6 +329,9 @@
      bordered box that still opens larger, instead of the scan at full width */
   #education .edu__thumb, #certificates .edu__thumb, #awards .edu__thumb{display:flex;align-items:center;justify-content:center;align-self:start;width:100%;height:120px !important;padding:6px;overflow:hidden;background:var(--paper);border:1px solid var(--rule);cursor:zoom-in}
   #education .edu__thumb img, #certificates .edu__thumb img, #awards .edu__thumb img{width:auto !important;height:auto !important;max-width:100% !important;max-height:100% !important;object-fit:contain !important}
+  /* a wide plate figure: the box hugs the image instead of the 120px thumb box */
+  #awards .edu__thumb.edu__thumb--wide{width:100% !important;height:auto !important;padding:0 !important;display:block !important;align-self:start !important;overflow:visible !important}
+  #awards .edu__thumb.edu__thumb--wide img{width:100% !important;height:auto !important;max-height:none !important;display:block !important}
   @media (max-width:720px){#education .edu__thumb, #certificates .edu__thumb, #awards .edu__thumb{height:96px;padding:4px}}
   /* The rail mark rides inline on the date line at every width, and this single rule
      owns its size so no plate can drift from another: 22px tall, width taken from the
