@@ -374,6 +374,17 @@
   #work .film__thumb.tl__film .video__thumb{width:100% !important;height:158px !important;padding:0 !important;overflow:hidden !important;}
   #work .film__thumb.tl__film .video__thumb img{width:100% !important;height:100% !important;object-fit:contain !important;}
   #work .film__thumb.tl__film .video__cap{margin:0 !important;text-align:left !important;}
+  #work .tl__facts{margin:6px 0 0;padding:0;list-style:none;display:grid;gap:3px;font-family:var(--font-mono,monospace);font-size:9.5px;line-height:1.5;letter-spacing:.02em;color:var(--ink-3,#9A9284);}
+  #work .tl__facts li{position:relative;padding-left:9px;}
+  #work .tl__facts li::before{content:"\00b7";position:absolute;left:0;color:var(--gold,#C9A227);}
+  #work .tl__colhead{margin:11px 0 4px;font-family:var(--font-mono,monospace);font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold,#C9A227);}
+  #work .tl__colinks{margin:0;padding:0;list-style:none;display:grid;gap:3px;font-family:var(--font-mono,monospace);font-size:9.5px;line-height:1.45;}
+  #work .tl__colinks .link{font-family:inherit;font-size:9.5px;letter-spacing:.02em;line-height:1.45;}
+  #work .tl__thumb{display:block;margin:2px 0 6px;border:1px solid var(--rule);background:var(--paper-3);overflow:hidden;}
+  #work .tl__thumb img{width:100%;height:auto;display:block;}
+  #work .tl__thumb:hover{border-color:var(--gold,#C9A227);}
+  #work .tl__thumb:focus-visible{outline:2px solid var(--gold,#C9A227);outline-offset:2px;}
+
   @media(max-width:860px){
     #projects .card.projrow,#projects .card.projrow--fig,.demorow,
     #certificates .edu--certs .edu__row,#education .edu__row,#work .tl-item{grid-template-columns:1fr !important;row-gap:10px !important;}
@@ -1059,7 +1070,37 @@
                 </section>
               </div>
               </div>
-              <div class="tl__slot" aria-hidden="true"></div>
+              <div class="tl__certs">
+<figure class="spec spec--plate" data-reveal>
+<div class="spec__head"><span class="mono">The classroom</span></div>
+<ul class="tl__facts">
+<li>200 students &middot; 8 classes</li>
+<li>Years 5&ndash;8 and Grades 7&ndash;10, American and British curricula</li>
+<li>25 in the Code Club, 5 teams</li>
+<li>3 tracks in the school championship: Scratch, Python, AI</li>
+</ul>
+<p class="tl__colhead">What I built</p>
+<ul class="tl__colinks">
+<li><a class="link" href="https://github.com/elsayedelmandoh/imssg-head-of-artificial-intelligence/blob/main/Competitions/code%20challenge%20championship/AI%20Track%20Rules%202025.pdf" target="_blank" rel="noopener">AI track rules <span>&#8599;</span></a></li>
+<li><a class="link" href="https://github.com/elsayedelmandoh/imssg-head-of-artificial-intelligence/blob/main/Competitions/code%20challenge%20championship/Python%20Track%20Rules%202025.pdf" target="_blank" rel="noopener">Python track rules <span>&#8599;</span></a></li>
+<li><a class="link" href="https://github.com/elsayedelmandoh/imssg-head-of-artificial-intelligence/blob/main/Competitions/code%20challenge%20championship/KidCoder%20Track%20Rules%202025.pdf" target="_blank" rel="noopener">KidCoder track rules <span>&#8599;</span></a></li>
+<li><a class="link" href="https://github.com/elsayedelmandoh/imssg-head-of-artificial-intelligence/blob/main/Competitions/code%20challenge%20championship/General%20Rules%202025.pdf" target="_blank" rel="noopener">General rules <span>&#8599;</span></a></li>
+<li><a class="link" href="https://github.com/elsayedelmandoh/imssg-head-of-artificial-intelligence/tree/main/Projects/game0" target="_blank" rel="noopener">game0, the first build <span>&#8599;</span></a></li>
+<li><a class="link" href="https://github.com/elsayedelmandoh/imssg-head-of-artificial-intelligence/tree/main/Projects/game1" target="_blank" rel="noopener">game1, bombs and power-ups <span>&#8599;</span></a></li>
+<li><a class="link" href="https://github.com/elsayedelmandoh/imssg-head-of-artificial-intelligence/tree/main/Projects/game2" target="_blank" rel="noopener">game2, rebuilt with classes <span>&#8599;</span></a></li>
+<li><a class="link" href="https://github.com/elsayedelmandoh/imssg-head-of-artificial-intelligence/blob/main/Projects/teams_uno_game.ipynb" target="_blank" rel="noopener">the class notebook <span>&#8599;</span></a></li>
+</ul>
+<p class="tl__colhead">What they made</p>
+<a class="tl__thumb" href="Files/Code_Club_Conserve_Our_Water.pdf" target="_blank" rel="noopener" aria-label="Opens Team4's Conserve our water deck as a PDF, in a new tab"><img src="img/fig-code-club-conserve-our-water.jpg" alt="The cover slide of Team4's deck: a pixel-art water level with the title Conserve our water and a Let's play button" width="1400" height="788" loading="lazy" decoding="async"></a>
+<ul class="tl__colinks">
+<li><a class="link" href="Files/Code_Club_Conserve_Our_Water.pdf">Team4 &middot; Conserve our water <span>&#8599;</span></a></li>
+<li><a class="link" href="Files/Code_Club_Akinater.pdf">Team1 &middot; Akinater <span>&#8599;</span></a></li>
+<li><a class="link" href="Files/Code_Club_The_Unknown_Heros.pdf">The Unknown Heros <span>&#8599;</span></a></li>
+<li><a class="link" href="Files/Code_Club_Water_Saver.pdf">Hala Madrid &middot; Water saver <span>&#8599;</span></a></li>
+<li><a class="link" href="Files/Code_Club_Scratch_Teaching_Deck.pdf">Scratch Projects, the teaching deck <span>&#8599;</span></a></li>
+</ul>
+</figure>
+</div>
             </div>
           </article>
           <article class="tl-item is-on tl-item--film" data-reveal>
