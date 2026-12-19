@@ -32,9 +32,9 @@
    "plate": "Plate 01: Biography",
    "anchor": "biography",
    "title": "How I got here.",
-   "text": "After graduating I spent two years at Electro PI shipping production ML systems — harmful-prompt detection, a customer-service chatbot, a code-quality evaluator, medical imaging and a zero-code AutoML platform. In January 2026 I started an MSc in Artificial Intelligence and Data Science at Queen's University in Canada, through the Digilians program of the Egyptian Military Academy and MCIT, selected from 40K+ applicants, and finished it in December 2026 with a CGPA of 4.03 / 4.30. My thesis, MinimalLM, is about making a language model answer in fewer tokens without retraining it: it cut output tokens 47.6%, 488 to 255 an answer, on Mistral-7B, Llama-3.1-8B and Qwen2.5-3B, with a judge score of 8.04/10 against 8.42/10 and no answer cut off. Deloitte sponsored the work.",
+   "text": "After graduating I spent two years at Electro PI shipping production ML systems — harmful-prompt detection, a customer-service chatbot, a code-quality evaluator, medical imaging and a zero-code AutoML platform. In January 2026 I started an MSc in Artificial Intelligence and Data Science at Queen's University in Canada, through the Digilians program of the Egyptian Military Academy and MCIT, selected from 40K+ applicants, and finished it in December 2026 with a CGPA of 4.03 / 4.30. My thesis, MinimalLM, is about making a language model answer in fewer tokens without retraining it: a decoding controller cut output tokens 25–35% on Mistral-7B, Llama-3.1-8B and Qwen2.5-3B, but my own audit showed the gain was learned early stopping, so I rebuilt it as entailment-licensed sentence elision, which then beat matched-length truncation. Deloitte sponsored the work.",
    "kind": "text",
-   "ar": "بعد التخرج قضيت سنتين في Electro PI بسلّم أنظمة ML في الإنتاج — كشف البرومبتات الضارة، شات بوت لخدمة العملاء، مقيّم لجودة الكود، تصوير طبي، ومنصة AutoML من غير كود. في يناير 2026 بدأت ماجستير الذكاء الاصطناعي وعلوم البيانات في جامعة كوينز بكندا، من خلال برنامج Digilians بتاع الأكاديمية العسكرية المصرية ووزارة الاتصالات، متختار من أكثر من 40 ألف متقدم، وخلّصته ديسمبر 2026 بـ CGPA 4.03 / 4.30. رسالتي MinimalLM عن إني أخلي الموديل يجاوب بتوكنز أقل من غير ما أدرّبه تاني: متحكّم في فك التشفير قلّل التوكنز الناتجة 47.6% على Mistral-7B وLlama-3.1-8B وQwen2.5-3B. الشغل برعاية Deloitte."
+   "ar": "بعد التخرج قضيت سنتين في Electro PI بسلّم أنظمة ML في الإنتاج — كشف البرومبتات الضارة، شات بوت لخدمة العملاء، مقيّم لجودة الكود، تصوير طبي، ومنصة AutoML من غير كود. في يناير 2026 بدأت ماجستير الذكاء الاصطناعي وعلوم البيانات في جامعة كوينز بكندا، من خلال برنامج Digilians بتاع الأكاديمية العسكرية المصرية ووزارة الاتصالات، متختار من أكثر من 40 ألف متقدم، وخلّصته ديسمبر 2026 بـ CGPA 4.03 / 4.30. رسالتي MinimalLM عن إني أخلي الموديل يجاوب بتوكنز أقل من غير ما أدرّبه تاني: متحكّم في فك التشفير قلّل التوكنز الناتجة 25–35% على Mistral-7B وLlama-3.1-8B وQwen2.5-3B، لكن مراجعتي أنا بيّنت إن المكسب كان توقف مبكر متعلّم، فأعدت بناءه كحذف جمل مرخّص بالاستلزام، وده بعدها تغلّب على القطع المتساوي في الطول. الشغل برعاية Deloitte."
   },
   {
    "plate": "Plate 01: Biography",
@@ -80,9 +80,9 @@
    "plate": "Plate 02: Work",
    "anchor": "work",
    "title": "LLM Engineer, Deloitte (Aug 2026 — Sep 2026)",
-   "text": "Deloitte-sponsored research at Queen's University on LLM efficiency. I designed MinimalLM, a training-free LogitsProcessor that reduces output tokens while preserving quality, measured with ROUGE, BERTScore and SQuAD. The thesis cut output tokens 47.6%, 488 to 255 an answer, on Mistral-7B, Llama-3.1-8B and Qwen2.5-3B, with a judge score of 8.04/10 against 8.42/10 and no answer cut off. I worked with Deloitte mentors on bridging academic NLP with enterprise AI deployment. Private repository.",
+   "text": "Deloitte-sponsored research at Queen's University on LLM efficiency. I designed MinimalLM, a training-free LogitsProcessor that reduces output tokens while preserving quality, measured with ROUGE, BERTScore and SQuAD. The thesis work behind it cut output tokens 25–35% on Mistral-7B, Llama-3.1-8B and Qwen2.5-3B. My own audit showed the gain was learned early stopping, so I rebuilt it as entailment-licensed sentence elision, which beat matched-length truncation. I worked with Deloitte mentors on bridging academic NLP with enterprise AI deployment. Private repository.",
    "kind": "role",
-   "ar": "بحث برعاية Deloitte في جامعة كوينز عن كفاءة الموديلات. صممت MinimalLM، LogitsProcessor من غير تدريب بيقلّل التوكنز الناتجة مع الحفاظ على الجودة، متقيّم بـ ROUGE وBERTScore وSQuAD. شغل الرسالة اللي وراه قلّل التوكنز الناتجة 47.6% على Mistral-7B وLlama-3.1-8B وQwen2.5-3B. اشتغلت مع مرشدين من Deloitte على وصل NLP الأكاديمي بنشر الذكاء الاصطناعي في المؤسسات. ريبو خاص."
+   "ar": "بحث برعاية Deloitte في جامعة كوينز عن كفاءة الموديلات. صممت MinimalLM، LogitsProcessor من غير تدريب بيقلّل التوكنز الناتجة مع الحفاظ على الجودة، متقيّم بـ ROUGE وBERTScore وSQuAD. شغل الرسالة اللي وراه قلّل التوكنز الناتجة 25–35% على Mistral-7B وLlama-3.1-8B وQwen2.5-3B. مراجعتي أنا بيّنت إن المكسب كان توقف مبكر متعلّم، فأعدت بناءه كحذف جمل مرخّص بالاستلزام، وده تغلّب على القطع المتساوي في الطول. اشتغلت مع مرشدين من Deloitte على وصل NLP الأكاديمي بنشر الذكاء الاصطناعي في المؤسسات. ريبو خاص."
   },
   {
    "plate": "Plate 02: Work",
@@ -119,7 +119,7 @@
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "arabic-hybrid-rag (03.1)",
+   "title": "arabic-hybrid-rag (03.9)",
    "text": "I built this to answer questions over your own documents, in Arabic or English: BM25 and bge-m3 fused with RRF, a bge reranker, an abstain threshold, then ALLaM-7B in 4-bit answering with numbered citations, over 32 documents (415 chunks). A Colab notebook runs the whole stack on a free T4. The abstain threshold is the point. Retrieval, generation, result.",
    "kind": "project",
    "ar": "بنيت ده عشان يجاوب على أسئلة من مستنداتك، بالعربي أو الإنجليزي: BM25 وbge-m3 مدموجين بـ RRF، ثم إعادة ترتيب بـ bge، ثم عتبة امتناع، ثم ALLaM-7B بـ 4-bit بيجاوب مع مصادر مرقّمة، على 32 مستند (415 قطعة). نوتبوك Colab بيشغّل الستاك كله على T4 مجاني. عتبة الامتناع هي الفكرة. الاسترجاع، التوليد، النتيجة."
@@ -127,7 +127,7 @@
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "Rate Limiter (03.2)",
+   "title": "Rate Limiter (03.4)",
    "text": "Thread-safe API rate limiting in Python. Two strategies behind one interface: a sliding window per client and endpoint, and a token bucket with time-based refill. The check, the counter update and the statistics share one lock, so concurrent requests cannot corrupt state, and the clock is monotonic so limits survive wall-clock changes. I shipped it with an aiohttp server, a demo client, and tests for the policy edge cases, client isolation and concurrency. Stack, score.",
    "kind": "project",
    "ar": "تحديد معدّل لطلبات الـ API في Python بشكل thread-safe. استراتيجيتين ورا واجهة واحدة: نافذة منزلقة لكل عميل وendpoint، وtoken bucket بيتعبّى بالوقت. الفحص وتحديث العدّاد والإحصاءات بيتشاركوا قفل واحد، فالطلبات المتزامنة مش بتفسد الحالة، والساعة monotonic فالحدود بتصمد لتغيير ساعة الجهاز. سلّمته مع سيرفر aiohttp وعميل تجريبي واختبارات لحالات الحدود وعزل العملاء والتزامن. الستاك، النتيجة."
@@ -135,7 +135,7 @@
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "egyptian-dialect-agent (03.3)",
+   "title": "egyptian-dialect-agent (03.6)",
    "text": "A fully local voice agent for Egyptian Arabic. faster-whisper hears the question, a Jais-3-7B agent loop with three local tools answers, and tiny-voca speaks it back, all on a CPU with no API key and no network at inference time. Twenty Egyptian prompts, from proverb and Arabizi to a sum that needs a calculator, are scored by a deterministic string rubric rather than a judge model. Jais-3-7B scores 59.2% on two CPU cores. Evaluation, tools, spoken turn.",
    "kind": "project",
    "ar": "وكيل صوتي محلي بالكامل للهجة المصرية. faster-whisper بيسمع السؤال، ولوب وكيل Jais-3-7B بتلات أدوات محلية بيجاوب، وtiny-voca بيرد الصوت، كله على CPU من غير API key ومن غير نت وقت التشغيل. عشرين برومبت مصري، من الأمثال والأرابيزي لحساب محتاج آلة حاسبة، بيتقيّموا بـ rubric نصي حتمي مش موديل حَكَم. Jais-3-7B بيجيب 59.2% على نواتين CPU. التقييم، الأدوات، دورة الكلام."
@@ -143,7 +143,7 @@
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "egyptian-tts-tiny-voca (03.4)",
+   "title": "egyptian-tts-tiny-voca (03.5)",
    "text": "Arabic text to speech on the CPU, with English words inside the sentence. A 4.54M-parameter Arabic voice, male and female at 24 kHz, run through ONNX Runtime with no PyTorch import and about 18 MB of weights, offline after the first download. Text goes through the model's own front end one sentence at a time, so the first audio of a four-sentence paragraph arrives in 0.27 s. Measured on one virtual core: 5.5x to 15x real time for a new sentence. Speed, voices.",
    "kind": "project",
    "ar": "تحويل نص عربي لكلام على الـ CPU، مع كلمات إنجليزية جوه الجملة. صوت عربي بـ 4.54 مليون بارامتر، رجالي ونسائي بـ 24 كيلوهرتز، شغال على ONNX Runtime من غير استيراد PyTorch وحوالي 18 ميجا أوزان، أوفلاين بعد أول تحميل. النص بيعدي على الـ front end بتاع الموديل جملة جملة، فأول صوت في فقرة من أربع جمل بيوصل في 0.27 ثانية. مقيس على نواة افتراضية واحدة: من 5.5 لـ 15 ضعف الزمن الحقيقي للجملة الجديدة. السرعة، الأصوات."
@@ -151,7 +151,7 @@
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "SpaceEye GeoAI (03.5)",
+   "title": "SpaceEye GeoAI",
    "text": "Who the inspection committee visits first, out of 600+ projects. I built this in the ACUD AI and Data internship with DigiLians. ACUD's chairman, Eng. Khaled Abbas, said in a public TV interview that the capital has more than 500 developers and more than 600 projects, a field review every 3 months, and no more than 7-8% of developers late. A committee cannot visit everything. So the system screens the 12 coded compounds of district R7 using free public satellite data (Dynamic World, Open Buildings, Esri Wayback) and published developer statements. Three clocks (K2, K3, K6) are read each quarter, and the worst signal sets the priority level, with no weights. Output.",
    "kind": "project",
    "ar": "مين لجنة التفتيش تزوره الأول، من أكتر من 600 مشروع. بنيت ده في تدريب الذكاء الاصطناعي والبيانات في ACUD مع DigiLians. رئيس ACUD، م. خالد عباس، قال في مقابلة تلفزيونية إن العاصمة فيها أكتر من 500 مطوّر وأكتر من 600 مشروع، ومراجعة ميدانية كل 3 شهور، ومش أكتر من 7-8% من المطورين متأخرين. اللجنة مش قادرة تزور كل حاجة. فالنظام بيفرز 12 مجمع مرقّم في حي R7 ببيانات أقمار عامة مجانية (Dynamic World وOpen Buildings وEsri Wayback) وبيانات المطورين المنشورة. تلات ساعات (K2 وK3 وK6) بتتقري كل ربع، وأسوأ إشارة هي اللي بتحدد مستوى الأولوية، من غير أوزان. المخرجات."
@@ -159,7 +159,7 @@
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "RUSS (03.6)",
+   "title": "RUSS",
    "text": "An offline RAG tutor for course material. Queen's course PDFs indexed into Chroma with Hugging Face embeddings; answers come back with citations, and a local model keeps everything inside the university's data-privacy boundary. Private by requirement, not by preference.",
    "kind": "project",
    "ar": "مدرّس RAG أوفلاين لمادة دراسية. PDFs كورس كوينز مفهرسة في Chroma بـ embeddings من Hugging Face؛ الإجابات بترجع مع مصادرها، وموديل محلي بيخلي كل حاجة جوه حدود خصوصية بيانات الجامعة. خاص بالشرط، مش بالتفضيل."
@@ -167,7 +167,7 @@
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "Atari RL benchmarking (03.7)",
+   "title": "Atari RL benchmarking",
    "text": "DQN, PPO and a custom DiscreteSAC, from pixels. Three algorithms on Pong, Breakout and Space Invaders with a reproducible pipeline, CSV tracking, TensorBoard logs and MP4 playback of every run, built so a result can be re-run rather than remembered.",
    "kind": "project",
    "ar": "DQN وPPO وDiscreteSAC من عندي، من البكسلات. تلات خوارزميات على Pong وBreakout وSpace Invaders بخط قابل لإعادة التشغيل، وتتبّع CSV، ولوجات TensorBoard، وفيديو MP4 لكل تشغيل، مبني عشان النتيجة تتعاد مش تتفتكر."
@@ -175,7 +175,7 @@
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "Sentiment Sleuth (03.8)",
+   "title": "Sentiment Sleuth",
    "text": "How far classic ML goes on a production task: SGD with TF-IDF reaching 0.8903 accuracy and 0.8902 F1.",
    "kind": "project",
    "ar": "التعلّم الآلي الكلاسيكي بيوصل لفين في مهمة إنتاج: SGD مع TF-IDF وصل لدقة 0.8903 وF1 0.8902."
@@ -183,7 +183,7 @@
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "Horus (03.9)",
+   "title": "Horus (03.11)",
    "text": "A red team that simulates attacks, a blue team that detects them. An AI threat-detection system I built as two opposing halves. The blue team reads Arabic and English text, profiles accounts, runs graph-theory detection over the account network and covers DFIR forensics. The red team runs attack modules, a C2 orchestrator, containment, and a feedback loop that carries each round into the next. Blue team, red team.",
    "kind": "project",
    "ar": "فريق أحمر بيحاكي الهجمات، وفريق أزرق بيكشفها. نظام كشف تهديدات بالذكاء الاصطناعي بنيته على نصين متقابلين. الفريق الأزرق بيقرأ نص عربي وإنجليزي، ويعمل بروفايلات للحسابات، ويشغّل كشف بنظرية الجراف على شبكة الحسابات، وبيغطي تحقيقات DFIR. الفريق الأحمر بيشغّل موديولات هجوم، ومنسّق C2، واحتواء، ولوب تغذية راجعة بينقل كل جولة لللي بعدها. الفريق الأزرق، الفريق الأحمر."
@@ -191,7 +191,7 @@
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "Gemini 3 Web Search (03.10)",
+   "title": "Gemini 3 Web Search",
    "text": "Gemini answering, with Google Search behind it. A Gradio chat app that combines Google Search with Gemini to produce grounded, contextual answers. Web search is a checkbox you can turn off, and the model is a dropdown: gemini-2.5-flash, gemini-2.5-pro, and the two Gemini 3 previews. Models.",
    "kind": "project",
    "ar": "Gemini بيجاوب، وجوجل سيرش وراه. تطبيق شات بـ Gradio بيدمج Google Search مع Gemini عشان يطلع إجابات مسنودة بالسياق. البحث على الويب checkbox تقدر تقفله، والموديل dropdown: gemini-2.5-flash وgemini-2.5-pro ونسختين Gemini 3 التجريبيتين. الموديلات."
@@ -199,7 +199,7 @@
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "Multimodal Chatbot (03.11)",
+   "title": "Multimodal Chatbot",
    "text": "Text and images in the same conversation. I built a Gradio chat app that accepts text and image input together. An uploaded picture is read for composition, objects and context, and the answer is written against what the image shows. Same model dropdown as the search app: gemini-2.5-flash, gemini-2.5-pro and the Gemini 3 previews. Inputs.",
    "kind": "project",
    "ar": "نص وصور في نفس المحادثة. بنيت تطبيق شات بـ Gradio بيقبل نص وصورة مع بعض. الصورة المرفوعة بتتقري من ناحية التكوين والأجسام والسياق، والإجابة بتتكتب على أساس اللي الصورة بتبينه. نفس قائمة الموديلات بتاعة تطبيق البحث: gemini-2.5-flash وgemini-2.5-pro ونسختين Gemini 3 التجريبيتين. المدخلات."
@@ -207,7 +207,7 @@
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "Instructor for Agentic AI (03.12)",
+   "title": "Instructor for Agentic AI",
    "text": "A Groq-hosted chat app built as an instructor. I built it as a Gradio chat app on the Groq API, framed as an instructor for agentic AI. Model, temperature and max tokens are exposed as controls, so a session can be tuned while you talk to it. Controls.",
    "kind": "project",
    "ar": "تطبيق شات على Groq، مبني كإنه مدرّب. بنيته كتطبيق Gradio على Groq API، في شكل مدرّب للـ agentic AI. الموديل والـ temperature والـ max tokens مكشوفين كأدوات تحكم، فتقدر تظبط الجلسة وأنت بتتكلم معاه. أدوات التحكم."
@@ -215,7 +215,7 @@
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "Automated EDA (03.13)",
+   "title": "Automated EDA (03.37)",
    "text": "Upload a dataset, get the whole exploratory pass. I built a Streamlit app that runs the whole exploratory-analysis lifecycle on an uploaded dataset.",
    "kind": "project",
    "ar": "ارفع داتاست وطلع التحليل الاستكشافي كله. بنيت تطبيق Streamlit بيشغّل دورة تحليل استكشافي كاملة على داتاست مرفوعة."
@@ -223,7 +223,7 @@
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "Automated ML (03.14)",
+   "title": "Automated ML (03.35)",
    "text": "The ML lifecycle end to end, without writing code. I built a Streamlit app that optimises the ML lifecycle end to end, from data ingest to model export, for non-technical users.",
    "kind": "project",
    "ar": "دورة حياة التعلّم الآلي من الأول للآخر، من غير كود. بنيت تطبيق Streamlit بيحسّن دورة حياة ML كاملة، من إدخال البيانات لتصدير الموديل، لمستخدمين غير تقنيين."
@@ -231,7 +231,7 @@
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "Code Evaluator (03.15)",
+   "title": "Code Evaluator (03.28)",
    "text": "A solution graded against the task it answers. I built a Streamlit app that grades a code solution against a task description.",
    "kind": "project",
    "ar": "حل بيتقيّم على أساس المهمة اللي بيجاوبها. بنيت تطبيق Streamlit بيقيّم حل كود على أساس وصف المهمة."
@@ -239,7 +239,7 @@
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "AI Blog Generator (03.16)",
+   "title": "AI Blog Generator (03.29)",
    "text": "A prompt in, a blog post out. I built a Streamlit app that writes a blog post from a prompt using open models on Hugging Face.",
    "kind": "project",
    "ar": "برومبت يدخل، وبوست بلوج يطلع. بنيت تطبيق Streamlit بيكتب بوست من برومبت بموديلات مفتوحة على Hugging Face."
@@ -247,7 +247,7 @@
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "Arabic Meeting Interpreter (03.17)",
+   "title": "Arabic Meeting Interpreter (03.8)",
    "text": "An Arabic meeting interpreted in the page. I built a browser tool that interprets an Arabic meeting in the page, with no install.",
    "kind": "project",
    "ar": "اجتماع بالعربي بيترجم جوه الصفحة. بنيت أداة في المتصفح بتفسّر اجتماع عربي جوه الصفحة، من غير تثبيت."
@@ -255,7 +255,7 @@
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "National ID Recognition (03.18)",
+   "title": "National ID Recognition (03.30)",
    "text": "An Egyptian ID card read from a photo. I built a Streamlit app that reads an Egyptian national ID card from a photo and extracts its fields.",
    "kind": "project",
    "ar": "بطاقة رقم قومي مصرية بتتقري من صورة. بنيت تطبيق Streamlit بيقرأ بطاقة رقم قومي من صورة ويستخرج حقولها."
@@ -263,7 +263,7 @@
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "ElectroPi Dashboard (03.19)",
+   "title": "ElectroPi Dashboard (03.31)",
    "text": "An organisation's data, visualised and interrogated. I built a Streamlit dashboard for visualising and analysing an organisation's data.",
    "kind": "project",
    "ar": "بيانات مؤسسة، مرسومة ومحلّلة. بنيت داشبورد Streamlit لعرض وتحليل بيانات مؤسسة."
@@ -271,7 +271,7 @@
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "Portfolio Site (03.20)",
+   "title": "Portfolio Site (03.7)",
    "text": "The page you are reading, drawn from scratch. One hand-written HTML page of twelve plates, a stylesheet and a script, no framework or build step, served from GitHub Pages.",
    "kind": "project",
    "ar": "الصفحة اللي بتقراها دي، مكتوبة من الصفر. صفحة HTML واحدة مكتوبة بإيدي فيها اتناشر لوحة، وستايل شيت وسكريبت، من غير framework ولا build step، شغالة من GitHub Pages."
@@ -279,7 +279,7 @@
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "Toronto bike availability risk (03.21)",
+   "title": "Toronto bike availability risk",
    "text": "One hour ahead: will the station you are walking to be usable? Three classes, available, at risk and empty, on Toronto Bike Share trip records joined with Environment Canada hourly weather for July to September 2024. Trips under 60 seconds are dropped, times floored to the hour, and the net flow per station-hour shifted an hour to become the lag feature. This was a group proposal (group 27): the ensemble models are the intended experiments, and the notebook prepares the data and encodes the target. Nothing is trained yet, so there is no metric to quote. Data, status.",
    "kind": "project",
    "ar": "قبلها بساعة: المحطة اللي ماشي عليها هتكون شغالة؟ تلات فئات: متاحة، في خطر، وفاضية، على سجلات رحلات Toronto Bike Share مدمجة مع طقس Environment Canada كل ساعة من يوليو لسبتمبر 2024. الرحلات أقل من 60 ثانية بتتشال، والوقت بيتقرّب للساعة، وصافي التدفق لكل محطة-ساعة بيتزحزح ساعة عشان يبقى الـ lag feature. ده كان مقترح جروب (جروب 27): موديلات الـ ensemble هي التجارب المقصودة، والنوتبوك بيجهّز البيانات ويشفّر الهدف. لسه مفيش تدريب، فمفيش مقياس أذكره. البيانات، الحالة."
@@ -287,7 +287,7 @@
   {
    "plate": "Plate 03: Projects",
    "anchor": "projects",
-   "title": "Cloud-based conversational chatbot (03.22)",
+   "title": "Cloud-based conversational chatbot",
    "text": "A self-hosted coding assistant, fine-tuned and served on AWS. TinyLlama 1.1B fine-tuned with 4-bit QLoRA on Python, JavaScript and Go from The Stack, preprocessed with Spark on EMR, then served by Ollama behind Open WebUI on EC2 inside a VPC. The bill was the constraint. Model, cost.",
    "kind": "project",
    "ar": "مساعد كود مستضاف عندي، متدرّب ومخدوم على AWS. TinyLlama 1.1B متدرّب بـ 4-bit QLoRA على Python وJavaScript وGo من The Stack، متجهّز بـ Spark على EMR، وبعدين بيتخدم بـ Ollama ورا Open WebUI على EC2 جوه VPC. الفاتورة كانت القيد. الموديل، التكلفة."
@@ -376,9 +376,9 @@
    "plate": "Plate 06: Education",
    "anchor": "education",
    "title": "Two degrees, one direction.",
-   "text": "2026 MSc Artificial Intelligence and Data Science, Excellent with Honors, CGPA 4.03 / 4.30, Queen's University, Kingston, Canada. My thesis is MinimalLM, verbosity-aware decoding for LLMs, supervised by Dr. Rahatara Ferdousi, sponsored by Deloitte, and built with a Deloitte mentor to fit enterprise AI deployment. A training-free LogitsProcessor cut output tokens 47.6%, 488 to 255 an answer, on Mistral-7B, Llama-3.1-8B and Qwen2.5-3B, with a judge score of 8.04/10 against 8.42/10 and no answer cut off.",
+   "text": "2026 MSc Artificial Intelligence and Data Science, Excellent with Honors, CGPA 4.03 / 4.30, Queen's University, Kingston, Canada. My thesis is MinimalLM, verbosity-aware decoding for LLMs, supervised by Dr. Rahatara Ferdousi, sponsored by Deloitte, and built with a Deloitte mentor to fit enterprise AI deployment. A training-free LogitsProcessor cut output tokens 25–35% on Mistral-7B, Llama-3.1-8B and Qwen2.5-3B inside pre-registered BERTScore margins. The audit showed it was learned early stopping, so I moved the work to an entailment-licensed sentence-elision method that beats matched-length truncation.",
    "kind": "text",
-   "ar": "2026 ماجستير الذكاء الاصطناعي وعلوم البيانات، امتياز مع مرتبة الشرف، CGPA 4.03 / 4.30، جامعة كوينز، كينغستون، كندا. رسالتي MinimalLM، فك تشفير واعي بالإطالة للـ LLMs، بإشراف د. رهاتارا فردوسي، ورعاية Deloitte، ومبنية مع مرشد من Deloitte عشان تتماشى مع نشر الذكاء الاصطناعي في المؤسسات. LogitsProcessor من غير تدريب قلّل التوكنز الناتجة 47.6% على Mistral-7B وLlama-3.1-8B وQwen2.5-3B جوه هوامش BERTScore مسجّلة مقدماً."
+   "ar": "2026 ماجستير الذكاء الاصطناعي وعلوم البيانات، امتياز مع مرتبة الشرف، CGPA 4.03 / 4.30، جامعة كوينز، كينغستون، كندا. رسالتي MinimalLM، فك تشفير واعي بالإطالة للـ LLMs، بإشراف د. رهاتارا فردوسي، ورعاية Deloitte، ومبنية مع مرشد من Deloitte عشان تتماشى مع نشر الذكاء الاصطناعي في المؤسسات. LogitsProcessor من غير تدريب قلّل التوكنز الناتجة 25–35% على Mistral-7B وLlama-3.1-8B وQwen2.5-3B جوه هوامش BERTScore مسجّلة مقدماً. المراجعة بيّنت إنه كان توقف مبكر متعلّم، فنقلت الشغل لطريقة حذف جمل مرخّص بالاستلزام بتتغلّب على القطع المتساوي في الطول."
   },
   {
    "plate": "Plate 06: Education",
@@ -400,9 +400,9 @@
    "plate": "Plate 06: Education",
    "anchor": "education",
    "title": "Two degrees, one direction.",
-   "text": "Say Less, Mean Better: Training-Free Verbosity Control for Language Models. Mahmoud Alyosify, Mirna Imbabi, Elsayed Elmandoua, Eman Elkhamisi, Rahatara Ferdousi. Beyond Truncation: When Can LLMs Safely Omit Generated Text? Mahmoud Alyosify, Mirna Imbabi, Elsayed Elmandoua, Eman Elkhamisi, Rahatara Ferdousi. Stack: PyTorch, Hugging Face, custom decoding. Result: 47.6% fewer output tokens, 488 to 255 an answer, judge 8.04/10 against 8.42/10, no answer cut off. Support: a Deloitte-sponsored thesis at Queen's University. Private repository.",
+   "text": "Say Less, Mean Better: Training-Free Verbosity Control for Language Models. Mahmoud Alyosify, Mirna Imbabi, Elsayed Elmandoua, Eman Elkhamisi, Rahatara Ferdousi. Beyond Truncation: When Can LLMs Safely Omit Generated Text? Mahmoud Alyosify, Mirna Imbabi, Elsayed Elmandoua, Eman Elkhamisi, Rahatara Ferdousi. Stack: PyTorch, Hugging Face, custom decoding. Result: 25–35% fewer output tokens on 3 open models, audited against matched-length truncation. Support: a Deloitte-sponsored thesis at Queen's University. Private repository.",
    "kind": "text",
-   "ar": "Say Less, Mean Better: Training-Free Verbosity Control for Language Models. محمود اليوسفي، ميرنا إمبابي، السيد المندوه، إيمان الخميسي، رهاتارا فردوسي. Beyond Truncation: When Can LLMs Safely Omit Generated Text? محمود اليوسفي، ميرنا إمبابي، السيد المندوه، إيمان الخميسي، رهاتارا فردوسي. الستاك: PyTorch وHugging Face وفك تشفير مخصص. النتيجة: أقل بـ 47.6% توكنز على 3 موديلات مفتوحة. الدعم: رسالة برعاية Deloitte في جامعة كوينز. ريبو خاص."
+   "ar": "Say Less, Mean Better: Training-Free Verbosity Control for Language Models. محمود اليوسفي، ميرنا إمبابي، السيد المندوه، إيمان الخميسي، رهاتارا فردوسي. Beyond Truncation: When Can LLMs Safely Omit Generated Text? محمود اليوسفي، ميرنا إمبابي، السيد المندوه، إيمان الخميسي، رهاتارا فردوسي. الستاك: PyTorch وHugging Face وفك تشفير مخصص. النتيجة: أقل بـ 25–35% توكنز على 3 موديلات مفتوحة، متدقّقة مقابل القطع المتساوي في الطول. الدعم: رسالة برعاية Deloitte في جامعة كوينز. ريبو خاص."
   },
   {
    "plate": "Plate 06: Education",
@@ -1776,8 +1776,8 @@
     "Plate 02: Work",
     "Plate 06: Education"
    ],
-   "en": "As an LLM Engineer at Deloitte (Aug – Sep 2026) I did Deloitte-sponsored research at Queen's University on LLM efficiency. MinimalLM, my thesis, is a training-free LogitsProcessor that cuts output tokens while keeping quality, measured with ROUGE, BERTScore and SQuAD: 47.6% fewer output tokens, 488 to 255 an answer, on Mistral-7B, Llama-3.1-8B and Qwen2.5-3B, judge 8.04/10 against 8.42/10, no answer cut off. Dr. Rahatara Ferdousi supervised it and Deloitte sponsored it.",
-   "ar": "كمهندس LLM في Deloitte (أغسطس – سبتمبر 2026) عملت بحث برعاية Deloitte في جامعة كوينز عن كفاءة الموديلات. MinimalLM، رسالة الماجستير بتاعتي، LogitsProcessor من غير تدريب بيقلّل التوكنز الناتجة مع الحفاظ على الجودة (ROUGE وBERTScore وSQuAD): أقل بـ 47.6% توكنز على Mistral-7B وLlama-3.1-8B وQwen2.5-3B. بإشراف د. رهاتارا فردوسي ورعاية Deloitte."
+   "en": "As an LLM Engineer at Deloitte (Aug – Sep 2026) I did Deloitte-sponsored research at Queen's University on LLM efficiency. MinimalLM, my thesis, is a training-free LogitsProcessor that cuts output tokens while keeping quality, measured with ROUGE, BERTScore and SQuAD: 25–35% fewer output tokens on Mistral-7B, Llama-3.1-8B and Qwen2.5-3B. My own audit showed the gain was learned early stopping, so I rebuilt it as entailment-licensed sentence elision. Dr. Rahatara Ferdousi supervised it and Deloitte sponsored it.",
+   "ar": "كمهندس LLM في Deloitte (أغسطس – سبتمبر 2026) عملت بحث برعاية Deloitte في جامعة كوينز عن كفاءة الموديلات. MinimalLM، رسالة الماجستير بتاعتي، LogitsProcessor من غير تدريب بيقلّل التوكنز الناتجة مع الحفاظ على الجودة (ROUGE وBERTScore وSQuAD): أقل بـ 25–35% توكنز على Mistral-7B وLlama-3.1-8B وQwen2.5-3B. مراجعتي أنا بيّنت إن المكسب كان توقف مبكر متعلّم، فأعدت بناءه كحذف جمل مرخّص بالاستلزام. بإشراف د. رهاتارا فردوسي ورعاية Deloitte."
   },
   {
    "id": "bsc",
