@@ -1587,4 +1587,9 @@ html.is-prologue body { background-image: none; }
 .edu__fig-grid > .edu__thumb,
 .edu__fig-grid > .edu__cert { max-width: none !important; width: 100% !important; margin-top: 0 !important; }
 .edu__fig-grid > .edu__cert figcaption { max-width: none !important; }
+
+/* A wide plate figure: the box hugs the image, keeps its aspect ratio, and
+   spans the column so it lines up with the figures above it. */
+#awards .edu__thumb--wide { width: 100% !important; height: auto !important; padding: 0 !important; display: block !important; align-self: start !important; overflow: visible !important; }
+#awards .edu__thumb--wide img { width: 100% !important; height: auto !important; max-height: none !important; display: block !important; }
 @media (max-width: 700px) { .edu__fig-grid { grid-template-columns: minmax(0, 1fr); } }
