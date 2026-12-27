@@ -250,6 +250,8 @@
   .card.projrow > .card__meta{grid-column:1 !important;grid-row:1 !important;display:flex !important;flex-direction:row !important;flex-wrap:wrap !important;align-items:baseline !important;gap:10px !important;}
   .card.projrow > .card__body{grid-column:1 !important;grid-row:2 !important;min-width:0 !important;}
   .card.projrow > .projrow__fig{grid-column:2 !important;grid-row:1 / span 2 !important;align-self:start !important;min-width:0 !important;display:grid !important;gap:12px !important;align-content:start !important;}
+  .card.projrow > .projrow__fig{grid-template-columns:minmax(0,1fr) !important;}
+  .card.projrow > .projrow__fig > *{min-width:0 !important;max-width:100% !important;}
   .card.projrow > .projrow__slot{grid-column:2 !important;grid-row:1 / span 2 !important;align-self:start !important;width:100% !important;aspect-ratio:16/9 !important;}
   #projects .projrow__video{width:100%;display:block;border:1px solid var(--rule);padding:0;background:var(--paper-3);overflow:hidden;}
   #projects .projrow__video img{aspect-ratio:16/9;object-fit:cover;}
