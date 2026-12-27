@@ -2209,6 +2209,34 @@
 </figcaption>
 </figure></div>
         </article>
+        <article class="card projrow projrow--fig" data-reveal>
+          <div class="card__meta">
+            <span class="card__no"><span class="card__no">03.44</span></span>
+            <span class="card__kind">ERU</span>
+            <span class="card__kind">Fall 2022</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Dandy-Walker image processing</h3>
+            <p class="card__sub">Denoise, deblur, enhance and segment brain MRI, with every step measured</p>
+            <p class="card__desc">The CS303 reports on Dandy-Walker malformation, rebuilt as a Python pipeline: median, Gaussian and bilateral denoising, Wiener deconvolution, unsharp and Laplacian sharpening, histogram equalization, CLAHE, percentile stretching, gamma correction and gray-level slicing, then Otsu and multi-level Otsu segmentation with Sobel edges. Every step is scored against the clean slice it came from, on 60 public T1-weighted brain-MRI slices across three degradations, 1,800 scored runs in all. A 3&times;3 median recovers 27.54 dB on the noisy slices against 25.39 dB unprocessed, Wiener deconvolution 27.65 dB on the blurred ones against 25.30 dB, and CLAHE lifts entropy from 4.85 to 6.85 bits on the low-light set while fidelity drops from 16.29 to 15.20 dB, which is the trade the two metric families are there to show. Image processing on public data only, with no diagnostic claim.</p>
+            <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python &middot; NumPy &middot; SciPy &middot; scikit-image &middot; Matplotlib &middot; pytest</b></div>
+            <div class="card__stack"><span>Measured</span><span class="lead-dots"></span><b>60 public slices &middot; 3 degradations &middot; 9 settings &middot; 25 tests</b></div>
+            <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/dandy-walker-image-processing" rel="noopener" target="_blank">Repository <span>&#8599;</span></a><a class="link" href="https://github.com/elsayedelmandoh/dandy-walker-image-processing/blob/main/docs/results/metrics.md" rel="noopener" target="_blank">Every measured number <span>&#8599;</span></a></div>
+          </div>
+          <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
+            <div class="spec__head"><span class="mono">noisy slice, four ways</span></div>
+            <button class="spec__btn" type="button" data-cert-full="img/fig-0363-dwip-methods.png" data-cert-title="Fig. 61 &middot; Dandy-Walker image processing &middot; the noisy slice and four ways of cleaning it" aria-label="Fig. 61, the noisy slice, then the median filter, the bilateral filter, CLAHE and the full pipeline applied to it, opens larger view"><img class="spec__shot" src="img/fig-0363-dwip-methods.png" alt="Five panels of the same slice: noisy, after a 3x3 median filter, after a bilateral filter, after CLAHE and after the full pipeline" width="2000" height="415" loading="lazy" decoding="async"></button>
+            <figcaption class="spec__cap"><span class="mono">median removes the grain</span><span class="mono">CLAHE amplifies it</span></figcaption>
+          </figure><figure class="spec spec--plate" data-reveal>
+            <div class="spec__head"><span class="mono">the public case image</span></div>
+            <button class="spec__btn" type="button" data-cert-full="img/fig-0362-dwip-case.png" data-cert-title="Fig. 62 &middot; Dandy-Walker image processing &middot; the case image enhanced and segmented" aria-label="Fig. 62, a sagittal T2 MRI of a Dandy-Walker variant, with CLAHE, the full pipeline, the Otsu mask outline, three intensity bands and a gray-level slice, opens larger view"><img class="spec__shot" src="img/fig-0362-dwip-case.png" alt="Six panels of the same sagittal MRI: original, CLAHE, full pipeline, the Otsu mask drawn as an outline, three intensity bands, and a gray-level slice between 0.45 and 0.90" width="1520" height="992" loading="lazy" decoding="async"></button>
+            <figcaption class="spec__cap"><span class="mono">entropy 7.15 to 7.69 bits</span><span class="mono">bands split at 0.34 and 0.70</span></figcaption>
+          </figure><figure class="spec spec--plate" data-reveal>
+            <div class="spec__head"><span class="mono">PSNR, per degradation</span></div>
+            <button class="spec__btn" type="button" data-cert-full="img/fig-0361-dwip-psnr.png" data-cert-title="Fig. 63 &middot; Dandy-Walker image processing &middot; PSNR of every method, per degradation" aria-label="Fig. 63, PSNR of every method against the clean slice for the noise, blur and low-light degradations, opens larger view"><img class="spec__shot" src="img/fig-0361-dwip-psnr.png" alt="Grouped bar chart: PSNR against the clean slice for nine settings under Gaussian noise, Gaussian blur and low light, with the unprocessed degraded image as the reference bar" width="1600" height="544" loading="lazy" decoding="async"></button>
+            <figcaption class="spec__cap"><span class="mono">1,800 scored runs</span><span class="mono">9 settings, 3 degradations</span></figcaption>
+          </figure></div>
+        </article>
         
 
 
@@ -2779,7 +2807,7 @@
                   <span class="edu__dot">·</span>
                   <span class="edu__course">CS302 Computer Architecture and Organization</span> <span class="edu__paren">(</span><a class="link" href="https://github.com/elsayedelmandoh/traffic-lights" target="_blank" rel="noopener">Traffic lights <span>↗</span></a><span class="edu__paren">)</span>
                   <span class="edu__dot">·</span>
-                  <span class="edu__course">CS303 Image Processing</span> <span class="edu__paren">(</span><a class="link" href="https://github.com/elsayedelmandoh/attendance-management-system" target="_blank" rel="noopener">Attendance management system <span>↗</span></a>, <a class="link" href="https://github.com/elsayedelmandoh/dany-walker" target="_blank" rel="noopener">Dandy-Walker image processing report <span>↗</span></a>, <a class="link" href="https://github.com/elsayedelmandoh/face-recognition-attendance-system" target="_blank" rel="noopener">Face-recognition attendance notebook <span>↗</span></a><span class="edu__paren">)</span>
+                  <span class="edu__course">CS303 Image Processing</span> <span class="edu__paren">(</span><a class="link" href="https://github.com/elsayedelmandoh/attendance-management-system" target="_blank" rel="noopener">Attendance management system <span>↗</span></a>, <a class="link" href="https://github.com/elsayedelmandoh/dandy-walker-image-processing" target="_blank" rel="noopener">Dandy-Walker image processing pipeline <span>↗</span></a>, <a class="link" href="https://github.com/elsayedelmandoh/face-recognition-attendance-system" target="_blank" rel="noopener">Face-recognition attendance notebook <span>↗</span></a><span class="edu__paren">)</span>
                   <span class="edu__dot">·</span>
                   <span class="edu__course">CS309 Embedded Systems</span> <span class="edu__paren">(</span><a class="link" href="https://github.com/elsayedelmandoh/arduino-menu" target="_blank" rel="noopener">Arduino menu <span>↗</span></a>, <a class="link" href="https://github.com/elsayedelmandoh/esp8266-wifi-rover" target="_blank" rel="noopener">Wi-Fi controlled car on NodeMCU ESP8266 <span>↗</span></a><span class="edu__paren">)</span>
                   <span class="edu__dot">·</span>
