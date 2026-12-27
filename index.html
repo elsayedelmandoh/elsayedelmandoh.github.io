@@ -1801,26 +1801,25 @@
 </figure><figure class="film__thumb tl__film" data-reveal><button class="edu__thumb video__thumb" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/bXycPbI0gMg?autoplay=1&amp;rel=0" data-video-title="childcare-vision-notebooks - demo of the vision notebooks" aria-label="Play: the four entry points running in a terminal"><img src="https://i.ytimg.com/vi/bXycPbI0gMg/maxresdefault.jpg" alt="The four childcare vision entry points running in a terminal with their printed output" width="1280" height="720" loading="lazy" decoding="async"></button><figcaption class="video__cap">The four entry points running in a terminal &middot; 0:23</figcaption></figure></div> </article>
 <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
-            <span class="card__no"><span class="card__no">03.23</span></span>
+            <span class="card__no">03.23</span>
             <span class="card__kind">Cyber security</span>
             <span class="card__kind">Jun 2024</span>
           </div>
           <div class="card__body">
-            <h3 class="card__title">Denial-of-service detection with PyCaret</h3>
-            <p class="card__sub">Model selection automated, the traffic dataset encrypted with Fernet</p>
-            <p class="card__desc">Detecting and classifying denial-of-service attacks from network-traffic features, with PyCaret running model selection, creation, tuning and evaluation, and the dataset encrypted and decrypted with Fernet so the sensitive traffic data is not held in the clear. The notebook, the two saved models (a Random Forest and a Decision Tree) and their confusion matrices and feature-importance charts are all in the repository.</p>
-            <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>PyCaret &middot; scikit-learn &middot; Fernet &middot; Jupyter</b></div>
-            <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/detection-of-denial-of-service" rel="noopener" target="_blank">Repository <span>&#8599;</span></a><a class="link" href="https://www.kaggle.com/code/elsayedelmandoh/detecting-dos-traffic-in-sdn-flow-records" target="_blank" rel="noopener">Kaggle <span>↗</span></a></div>
+            <h3 class="card__title">SDN DoS detection</h3>
+            <p class="card__sub">Four classifiers on OpenFlow flow statistics, measured on splits that hold out hosts and time</p>
+            <p class="card__desc">A denial-of-service detector for software-defined networks: 17 flow counters per record, four classifiers, and the same pipeline run again on NSL-KDD. Random forest on a random 80/20 split reaches F1 1.0000; on flows from hosts it never saw, F1 0.9749; on the last 20% of the capture, 0.8742. A scoring CLI handles 163,593 flows a second, and an HTTP service exposes the model to a controller.</p>
+            <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>scikit-learn &middot; pandas &middot; matplotlib &middot; Fernet</b></div>
+            <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/sdn-dos-detection" rel="noopener" target="_blank">Repository <span>&#8599;</span></a><a class="link" href="https://www.kaggle.com/code/elsayedelmandoh/detecting-dos-traffic-in-sdn-flow-records" target="_blank" rel="noopener">Kaggle <span>&#8599;</span></a></div>
           </div>
           <div class="projrow__fig"><figure class="spec spec--plate" data-reveal>
             <div class="spec__head">
-              
-              <span class="mono">DoS detection &mdash; confusion matrix</span>
+              <span class="mono">SDN DoS detection &mdash; F1 and recall on four splits</span>
             </div>
-            <button class="spec__btn" type="button" data-cert-full="img/fig-0355-dos-rf-cm.png" data-cert-title="Fig. 23 &middot; DoS detection &middot; the saved Random Forest model&rsquo;s confusion matrix" aria-label="Fig. 23, denial-of-service detection, the saved Random Forest model's confusion matrix, opens larger view"><img class="spec__shot" src="img/fig-0355-dos-rf-cm.png" alt="The confusion matrix of the saved Random Forest model for denial-of-service detection" width="784" height="534" loading="lazy" decoding="async"></button>
+            <button class="spec__btn" type="button" data-cert-full="img/fig-sdn-dos-splits.png" data-cert-title="Fig. 23 &middot; SDN DoS detection &middot; random forest F1 and recall on four evaluation splits" aria-label="Fig. 23, SDN DoS detection, random forest F1 and recall on four evaluation splits, opens larger view"><img class="spec__shot" src="img/fig-sdn-dos-splits.png" alt="Bar chart of random forest F1 and recall on four SDN evaluation splits" width="1069" height="529" loading="lazy" decoding="async"></button>
             <figcaption class="spec__cap">
-              <span class="mono">the saved Random Forest model</span>
-              <span class="mono">confusion matrix, from the repo</span>
+              <span class="mono">random forest, four splits</span>
+              <span class="mono">F1 and recall, from the repo</span>
             </figcaption>
           </figure></div>
         </article>
