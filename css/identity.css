@@ -663,6 +663,10 @@ html.is-prologue body { background-image: none; }
   text-transform: uppercase;
   color: var(--ink-3);
 }
+.ledger__l.ledger__l--tight { font-size: 10.5px; letter-spacing: 0.05em; }
+@media (max-width: 1279px) {
+  .ledger__l.ledger__l--tight { font-size: 9px; letter-spacing: 0.04em; }
+}
 
 /* five cells: on narrow sheets the last one spans both columns */
 @media (max-width: 860px) {
