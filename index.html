@@ -2745,7 +2745,7 @@
                   <span class="edu__dot">·</span>
                   <span class="edu__course">HM002 English language 2</span>
                   <span class="edu__dot">·</span>
-                  <span class="edu__course">IS202 System analysis and design</span> <span class="edu__paren">(</span><a class="link" href="https://github.com/elsayedelmandoh/pharmacy" target="_blank" rel="noopener">Pharmacy system analysis diagrams <span>↗</span></a><span class="edu__paren">)</span>
+                  <span class="edu__course">IS202 System analysis and design</span> <span class="edu__paren">(</span><a class="link" href="https://github.com/elsayedelmandoh/pharmacy-management-system" target="_blank" rel="noopener">pharmacy-management-system <span>↗</span></a><span class="edu__paren">)</span>
                   <span class="edu__dot">·</span>
                   <span class="edu__course">MTH102 Linear Algebra</span>
                   <span class="edu__dot">·</span>
@@ -2979,6 +2979,32 @@
               <span class="mono">F1 and recall, from the repo</span>
             </figcaption>
           </figure></div>
+        </article>
+
+                  <article class="card projrow projrow--fig" data-reveal>
+          <div class="card__meta">
+            <span class="card__no">05.14</span>
+            <span class="card__kind">ERU &middot; Semester 3</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Pharmacy management system</h3>
+            <p class="card__sub">Orders, a batch shelf that knows every expiry date, invoices, payments and the day's report, built from the system analysis.</p>
+            <p class="card__desc">The IS202 analysis became working software: a batch shelf where every unit carries its own expiry date, an allocation rule that decides which batch leaves first, invoices and payments against each order, and the day's report at close. The demo is a command-line session served by the standard library, so there is no hosted demo and no demo video to point at.</p>
+            <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python &middot; SQLite &middot; http.server &middot; pytest &middot; Matplotlib</b></div>
+            <div class="card__stack"><span>Simulation</span><span class="lead-dots"></span><b>4,905 orders over 90 simulated days &middot; EGP 2,326,910 taken at a 28.0% gross margin</b></div>
+            <div class="card__stack"><span>Expiry</span><span class="lead-dots"></span><b>FEFO writes off 61.4% less stock than FIFO on the same demand, 545 units against 1,539</b></div>
+            <div class="card__stack"><span>Speed</span><span class="lead-dots"></span><b>An order placed, paid and handed over in 3.5 ms at the median &middot; 78 tests</b></div>
+            <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/pharmacy-management-system" target="_blank" rel="noopener">Repository <span>&#8599;</span></a></div>
+          </div>
+          <div class="projrow__fig">
+            <figure class="spec spec--plate" data-reveal>
+              <div class="spec__head"><span class="mono">expiry waste</span></div>
+              <button class="spec__btn cover-btn" type="button" data-cert-full="img/fig-pharmacy-expiry-waste.png" data-cert-title="Pharmacy management system &middot; expiry waste by allocation rule" aria-label="Units written off at expiry and the cost of the write-off, FEFO against FIFO on the same demand and the same stock, opens larger view">
+                <img class="spec__shot" src="img/fig-pharmacy-expiry-waste.png" alt="Two panels on the same demand and stock: units written off at expiry, 545 under FEFO against 1,539 under FIFO, and the cost of the write-off, EGP 52,400 against EGP 135,680" width="1440" height="544" loading="lazy" decoding="async">
+              </button>
+              <figcaption class="spec__cap"><span class="mono">FEFO 545 units</span><span class="mono">FIFO 1,539 units</span></figcaption>
+            </figure>
+          </div>
         </article>
         
         </div>
