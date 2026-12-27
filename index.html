@@ -3772,6 +3772,31 @@
 <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/laser-targeting-robot" target="_blank" rel="noopener">Repository <span>&#8599;</span></a></div>
 </div>
 <aside class="edu__fig"><figure class="film__thumb tl__film"><button class="edu__thumb video__thumb" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/ZG_ixdqtt_M?autoplay=1&amp;rel=0" data-video-title="laser-targeting-robot - object detection" aria-label="Play: R07 pipeline stage 2, object detection"><img src="https://i.ytimg.com/vi/ZG_ixdqtt_M/maxresdefault.jpg" alt="The pipeline stage 2 run: object-detection boxes over a public test clip, people, bicycles and a stop sign" width="1280" height="720" loading="lazy" decoding="async"></button><figcaption class="video__cap">Pipeline stage 2 &middot; object detection over a public test clip</figcaption></figure></aside></article>
+
+<article class="card projrow projrow--fig" data-reveal>
+  <div class="card__meta">
+    <span class="card__kind">Simulation</span>
+    <span class="card__kind">Feb 2023</span>
+  </div>
+  <div class="card__body">
+    <h3 class="card__title">laser-targeting-robot</h3>
+    <p class="card__sub">Closed-loop simulation of an AI-guided laser targeting system: synthetic sensor, detection, tracking and beam pointing, scored against ground truth.</p>
+    <p class="card__desc">This is a simulation and only a simulation. The R07 hardware was never built and no design materials existed, so what runs is the loop itself: a synthetic sensor feeds a detector, a Kalman filter tracks the target, and a simulated servo points the beam, with every shot scored against the ground truth the simulation already knows. There is no hosted demo and no new video; the stage-2 clip in the entry above is the one that exists.</p>
+    <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python &middot; NumPy &middot; SciPy &middot; Matplotlib &middot; Kalman filter &middot; servo control simulation</b></div>
+    <div class="card__stack"><span>Hits</span><span class="lead-dots"></span><b>93% of shots land on a target at 10 m/s and 78% at 20 m/s, against 0% without lead prediction</b></div>
+    <div class="card__stack"><span>Beam</span><span class="lead-dots"></span><b>Error settles at 0.40 mrad &middot; 28 tests</b></div>
+    <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/laser-targeting-robot" target="_blank" rel="noopener">Repository <span>&#8599;</span></a></div>
+  </div>
+  <div class="projrow__fig">
+    <figure class="spec spec--plate" data-reveal>
+      <div class="spec__head"><span class="mono">lead prediction</span></div>
+      <button class="spec__btn cover-btn" type="button" data-cert-full="img/fig-laser-speed.png" data-cert-title="laser-targeting-robot &middot; share of shots on target by target speed" aria-label="Share of shots that land on target against target speed at 400 metres, with lead through the loop delay against aiming at the filtered position, opens larger view">
+        <img class="spec__shot" src="img/fig-laser-speed.png" alt="Two curves of the share of shots that land on target against target speed from 0 to 20 metres per second at 400 metres: leading through the loop delay holds about 0.93 up to 10 metres per second and 0.78 at 20, while aiming at the filtered position falls from 0.93 to 0.5 and then to zero" width="829" height="529" loading="lazy" decoding="async">
+      </button>
+      <figcaption class="spec__cap"><span class="mono">with lead 93% / 78%</span><span class="mono">without lead 0%</span></figcaption>
+    </figure>
+  </div>
+</article>
         <article class="edu__row" data-reveal style="--d: 70ms;"><div class="edu__meta"><p class="edu__year">Feb 2021</p><p class="edu__grade">Participation</p></div>
           
           
