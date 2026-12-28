@@ -146,7 +146,8 @@
 .hobby--langs .hobby__name { min-width: 0; }
 /* one language per line, its level at the right edge of the cell, the note under its name */
 .hobby--langs > .hobby__langs { grid-column: 1 / -1; min-width: 0; list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 8px; }
-.hobby--langs > .hobby__langs > li { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 12px; row-gap: 2px; }
+.hobby--langs > .hobby__langs > li { display: grid; grid-template-columns: auto 1fr auto; align-items: baseline; column-gap: 10px; row-gap: 2px; }
+.hobby--langs .hobby__langs .lead-dots { height: 1px; align-self: center; background-image: radial-gradient(circle, var(--rule-2) 0.9px, transparent 1px); background-size: 6px 1px; background-repeat: repeat-x; background-position: 0 60%; }
 .hobby--langs .langrow__text { flex: 1 1 auto; min-width: 0; font-size: var(--fs-sm); color: var(--ink); }
 .hobby--langs .langrow__text b { font-weight: 500; }
 .hobby--langs .hobby__aside { display: block; margin-top: 2px; font-family: var(--font-mono); font-size: var(--fs-micro); font-style: normal; letter-spacing: 0.02em; line-height: 1.5; color: var(--ink-3); }
@@ -4043,9 +4044,9 @@
           <span class="hobby__no">12</span>
           <h3 class="hobby__name">Languages</h3>
           <ul class="hobby__langs">
-            <li><span class="langrow__text"><b>Arabic</b></span><span class="langrow__lvl">Native</span></li>
-            <li><span class="langrow__text"><b>English</b></span><span class="langrow__lvl">Professional</span></li>
-            <li><span class="langrow__text"><b>Russian</b> <em class="hobby__aside">(Russian 1 and 2 at the Egyptian Russian University, A+ in both)</em></span><span class="langrow__lvl">Basics</span></li>
+            <li><span class="langrow__text"><b>Arabic</b></span><span class="lead-dots" aria-hidden="true"></span><span class="langrow__lvl">Native</span></li>
+            <li><span class="langrow__text"><b>English</b></span><span class="lead-dots" aria-hidden="true"></span><span class="langrow__lvl">Professional</span></li>
+            <li><span class="langrow__text"><b>Russian</b> <em class="hobby__aside">(Russian 1 and 2 at the Egyptian Russian University, A+ in both)</em></span><span class="lead-dots" aria-hidden="true"></span><span class="langrow__lvl">Basics</span></li>
           </ul>
         </li>
       </ul>
