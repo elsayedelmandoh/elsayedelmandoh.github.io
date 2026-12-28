@@ -262,6 +262,8 @@
   .card.projrow > .projrow__fig{grid-column:2 !important;grid-row:1 / span 2 !important;align-self:start !important;min-width:0 !important;display:grid !important;gap:12px !important;align-content:start !important;}
   .card.projrow > .projrow__fig{grid-template-columns:minmax(0,1fr) !important;}
   .card.projrow > .projrow__fig > *{min-width:0 !important;max-width:100% !important;}
+  /* a course card with no figure of its own runs the full width */
+  #education .card.projrow:not(:has(.projrow__fig)){grid-template-columns:minmax(0,1fr) !important;}
   .card.projrow > .projrow__slot{grid-column:2 !important;grid-row:1 / span 2 !important;align-self:start !important;width:100% !important;aspect-ratio:16/9 !important;}
   #projects .projrow__video{width:100%;display:block;border:1px solid var(--rule);padding:0;background:var(--paper-3);overflow:hidden;}
   #projects .projrow__video img{aspect-ratio:16/9;object-fit:cover;}
@@ -2406,15 +2408,63 @@
               <div class="edu__terms">
                 <div class="edu__term">
                   <p class="edu__term-date">Winter 2026 <span class="edu__grade">Semester GPA 4.30/4.30</span></p>
-                  <p class="edu__term-courses"><span class="edu__line"><span class="edu__course">CISC-839 Topics in Information Systems</span> <span class="edu__repos"><span class="edu__paren">(</span><a class="link" href="https://github.com/elsayedelmandoh/cisc839-review-effort-agentic-vs-human-prs" target="_blank" rel="noopener">Review effort: agentic vs human PRs <span>↗</span></a>, <a class="link" href="https://github.com/elsayedelmandoh/cisc839-merge-time-of-agentic-pull-requests" target="_blank" rel="noopener">Merge time of agentic PRs <span>↗</span></a>, <a class="link" href="https://github.com/elsayedelmandoh/cisc839-review-effort-clustering-and-classification" target="_blank" rel="noopener">Review-effort clustering and classification <span>↗</span></a><span class="edu__paren">)</span></span></span>
+                  <p class="edu__term-courses"><span class="edu__line"><span class="edu__course">CISC-839 Topics in Information Systems</span> <span class="edu__repos"><span class="edu__paren">(</span>three cards below: <a class="link" href="#card-05-1">05.1 review effort</a>, <a class="link" href="#card-05-2">05.2 merge time</a>, <a class="link" href="#card-05-3">05.3 effort clusters</a><span class="edu__paren">)</span></span></span>
                     <span class="edu__line"><span class="edu__course">CISC-886 Cloud Computing</span> <span class="edu__repos"><span class="edu__paren">(</span><a class="link" href="https://github.com/elsayedelmandoh/cisc886-lab8-cicd" target="_blank" rel="noopener">CI/CD tasks API <span>↗</span></a>, <a class="link" href="https://github.com/elsayedelmandoh/cisc886-cloud-conversational-chatbot" target="_blank" rel="noopener">Cloud-based conversational chatbot <span>↗</span></a><span class="edu__paren">)</span></span></span>
                     <span class="edu__line"><span class="edu__course">CSAI-801 Artificial Intelligence and Machine Learning</span> <span class="edu__repos"><span class="edu__paren">(</span><a class="link" href="https://github.com/elsayedelmandoh/csai801-sentiment-sleuth" target="_blank" rel="noopener">Sentiment Sleuth <span>↗</span></a>, <a class="link" href="https://github.com/elsayedelmandoh/csai801-bike-availability-ensembles" target="_blank" rel="noopener">Toronto bike availability risk <span>↗</span></a><span class="edu__paren">)</span></span></span>
                     <span class="edu__line"><span class="edu__course">CSAI-810 Topics in Artificial Intelligence</span> <span class="edu__repos"><span class="edu__paren">(</span><a class="link" href="https://github.com/elsayedelmandoh/csai810-russ-rag-tutor" target="_blank" rel="noopener">RUSS <span>↗</span></a>, <a class="link" href="https://github.com/elsayedelmandoh/csai810-grounded-web-search" target="_blank" rel="noopener">Gemini 3 Web Search <span>↗</span></a>, <a class="link" href="https://github.com/elsayedelmandoh/csai810-multimodal-chatbot" target="_blank" rel="noopener">Multimodal Chatbot <span>↗</span></a>, <a class="link" href="https://github.com/elsayedelmandoh/csai810-instructor-for-agentic-ai" target="_blank" rel="noopener">Instructor for Agentic AI <span>↗</span></a><span class="edu__paren">)</span></span></span></p>
                   <div class="edu__courseblock">
                     <div class="edu-courses">
-                      <article class="card projrow projrow--fig" data-reveal>
+                      <article class="card projrow" id="card-05-1" data-reveal>
                       <div class="card__meta">
             <span class="card__no">05.1</span>
+                      <span class="card__kind">Review effort</span>
+                      <span class="card__kind">Feb 2026</span>
+                      </div>
+                      <div class="card__body">
+                      <h3 class="card__title">Review effort: agentic vs human pull requests</h3>
+                      <p class="card__sub">27,640 merged PRs, five staged analyses, one documented limitation</p>
+                      <p class="card__desc">Do AI-authored pull requests cost a reviewer more effort than human ones? The analysis takes 27,640 merged PRs from the AIDev-pop dataset (MSR'26 mining challenge) through RQ refinement, EDA, Mann-Whitney U with Cliff's delta and Bonferroni correction, OLS regression, and a GenAI-augmented reanalysis. <strong>Agentic PRs merge significantly faster overall</strong> (p &lt; 0.001, Cliff's delta -0.581), with Copilot the one exception, costing more effort on all three measures; adding task-type controls lifts R-squared from 0.142 to 0.156. Human review data is structurally absent in AIDev, and the report documents the fillna(0) bias that follows instead of hiding it.</p>
+                      <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python · pandas · statsmodels · Jupyter</b></div>
+                      <div class="card__stack"><span>Result</span><span class="lead-dots"></span><b>Agentic PRs merge faster (Cliff's delta -0.581, p &lt; 0.001); Copilot the exception; R-squared 0.142 to 0.156 with task-type controls</b></div>
+                      
+                      <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/cisc839-review-effort-agentic-vs-human-prs" target="_blank" rel="noopener">Repository <span>↗</span></a><a class="link" href="https://www.kaggle.com/code/elsayedelmandoh/review-effort-agentic-vs-human-prs" target="_blank" rel="noopener">Kaggle <span>↗</span></a><a class="link" href="https://forge.coreweave.com/wandb/elsayedelmandoh7/review-effort-agentic-vs-human-prs" target="_blank" rel="noopener">W&amp;B <span>↗</span></a></div>
+                      </div>
+                      </article>
+                      <article class="card projrow" id="card-05-2" data-reveal>
+                      <div class="card__meta">
+            <span class="card__no">05.2</span>
+                      <span class="card__kind">Merge time</span>
+                      <span class="card__kind">Feb 2026</span>
+                      </div>
+                      <div class="card__body">
+                      <h3 class="card__title">Merge time of agentic pull requests</h3>
+                      <p class="card__sub">A log-linear model, then a survival design, on the same 27,640 PRs</p>
+                      <p class="card__desc">Regression and survival analysis on the AIDev dataset: 27,640 pull requests, 81.6% AI-authored and 18.4% human. The model is OLS on log merge time with HC3 robust standard errors, VIF collinearity checks, a Breusch-Pagan test and robustness checks on the interaction term; a survival design follows, with Kaplan-Meier curves and Cox proportional hazards, then a GenAI-augmented reanalysis with every prompt logged. <strong>AI-authored PRs merge 79.5% faster</strong> (95% CI -81.1% to -77.7%).</p>
+                      <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python · statsmodels · Kaplan-Meier · Cox proportional hazards · Jupyter</b></div>
+                      <div class="card__stack"><span>Result</span><span class="lead-dots"></span><b>R-squared 0.167, agent coefficient -1.5829 (robust SE 0.0415), a 79.5% faster merge (95% CI -81.1% to -77.7%)</b></div>
+                      
+                      <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/cisc839-merge-time-of-agentic-pull-requests" target="_blank" rel="noopener">Repository <span>↗</span></a><a class="link" href="https://www.kaggle.com/code/elsayedelmandoh/agentic-pr-merge-time-regression-survival" target="_blank" rel="noopener">Kaggle <span>↗</span></a></div>
+                      </div>
+                      </article>
+                      <article class="card projrow" id="card-05-3" data-reveal>
+                      <div class="card__meta">
+            <span class="card__no">05.3</span>
+                      <span class="card__kind">Effort clusters</span>
+                      <span class="card__kind">Feb 2026</span>
+                      </div>
+                      <div class="card__body">
+                      <h3 class="card__title">Review-effort clusters and a PR-description classifier</h3>
+                      <p class="card__sub">K-means finds the effort profiles, TF-IDF predicts them from the text</p>
+                      <p class="card__desc">Five effort dimensions are engineered from the dataset: time to merge, formal reviews, review comments, unique reviewers, and churn per review cycle. K-means with k=4 is chosen over GMM and DBSCAN for zero-inflated data and read against the domain; a TF-IDF representation with bigrams then feeds a class-weighted logistic regression that predicts the effort group from the PR description alone, against a 5-45% class imbalance. The AI prompt log is kept as a spreadsheet, one row per assisted decision.</p>
+                      <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python · scikit-learn · K-means · TF-IDF · logistic regression · Jupyter</b></div>
+                      <div class="card__stack"><span>Result</span><span class="lead-dots"></span><b>Silhouette 0.395 at k=4, four effort profiles; macro-F1 0.597 on the four-class text classifier</b></div>
+                      
+                      <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/cisc839-review-effort-clustering-and-classification" target="_blank" rel="noopener">Repository <span>↗</span></a><a class="link" href="https://www.kaggle.com/code/elsayedelmandoh/review-effort-clustering-and-classification" target="_blank" rel="noopener">Kaggle <span>↗</span></a><a class="link" href="https://forge.coreweave.com/wandb/elsayedelmandoh7/review-effort-clustering-and-classification" target="_blank" rel="noopener">W&amp;B <span>↗</span></a></div>
+                      </div>
+                      </article>
+                      <article class="card projrow projrow--fig" data-reveal>
+                      <div class="card__meta">
+            <span class="card__no">05.4</span>
                       <span class="card__kind">Cloud ML</span>
                       <span class="card__kind">Apr 2026</span>
                       </div>
@@ -2435,7 +2485,7 @@
                       </article>
                       <article class="card projrow projrow--fig" data-reveal style="--d: 0ms;">
                       <div class="card__meta">
-            <span class="card__no">05.2</span>
+            <span class="card__no">05.5</span>
                       <span class="card__kind">Classic ML</span>
                       <span class="card__kind">Feb 2026</span>
                       </div>
@@ -2460,7 +2510,7 @@
                       </figure></div></article>
                       <article class="card projrow projrow--fig" data-reveal>
                       <div class="card__meta">
-            <span class="card__no">05.3</span>
+            <span class="card__no">05.6</span>
                       <span class="card__kind">Applied ML</span>
                       <span class="card__kind">Feb 2026</span>
                       </div>
@@ -2483,7 +2533,7 @@
                       </article>
                       <article class="card projrow projrow--fig" data-reveal style="--d: 0ms;">
                       <div class="card__meta">
-            <span class="card__no">05.4</span>
+            <span class="card__no">05.7</span>
                       <span class="card__kind">Retrieval</span>
                       <span class="card__kind">Feb 2026</span>
                       </div>
@@ -2503,7 +2553,7 @@
                       </figure></div></article>
                       <article class="card projrow projrow--fig" data-reveal>
                       <div class="card__meta">
-            <span class="card__no">05.5</span>
+            <span class="card__no">05.8</span>
                       <span class="card__kind">Grounded search</span>
                       <span class="card__kind">Feb 2026</span>
                       </div>
@@ -2523,7 +2573,7 @@
                       </article>
                       <article class="card projrow projrow--fig" data-reveal>
                       <div class="card__meta">
-            <span class="card__no">05.6</span>
+            <span class="card__no">05.9</span>
                       <span class="card__kind">Multimodal</span>
                       <span class="card__kind">Feb 2026</span>
                       </div>
@@ -2542,7 +2592,7 @@
                       </figure></div></article>
                       <article class="card projrow projrow--fig" data-reveal>
                       <div class="card__meta">
-            <span class="card__no">05.7</span>
+            <span class="card__no">05.10</span>
                       <span class="card__kind">Agentic AI</span>
                       <span class="card__kind">Feb 2026</span>
                       </div>
@@ -2570,7 +2620,7 @@
                     <div class="edu-courses">
                       <article class="card projrow projrow--fig" data-reveal style="--d: 70ms;">
                       <div class="card__meta">
-            <span class="card__no">05.8</span>
+            <span class="card__no">05.11</span>
                       <span class="card__kind">Reinforcement learning</span>
                       <span class="card__kind">May 2026</span>
                       </div>
@@ -2589,7 +2639,7 @@
                       </article>
                       <article class="card projrow projrow--fig" data-reveal>
                       <div class="card__meta">
-            <span class="card__no">05.9</span>
+            <span class="card__no">05.12</span>
                       <span class="card__kind">Queen's University</span>
                       <span class="card__kind">Jun 2026</span>
                       </div>
@@ -2612,7 +2662,7 @@
                   <div class="edu__card">
   <article class="card" data-reveal>
           <div class="card__meta">
-            <span class="card__no">05.10</span>
+            <span class="card__no">05.13</span>
             <span class="card__kind">MSc thesis</span>
             <span class="card__kind">2026</span>
           </div>
@@ -2862,7 +2912,7 @@
                   <div class="edu__card">
   <article class="card" data-reveal>
           <div class="card__meta">
-            <span class="card__no">05.11</span>
+            <span class="card__no">05.14</span>
             <span class="card__kind">Graduation project</span>
             <span class="card__kind">2023 — 2024</span>
           </div>
@@ -2911,7 +2961,7 @@
                 <div class="edu-courses">
                   <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
-            <span class="card__no">05.12</span>
+            <span class="card__no">05.15</span>
             <span class="card__kind">Conversational AI</span>
             <span class="card__kind">Dec 2026</span>
           </div>
@@ -2971,7 +3021,7 @@
           </article>
 <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
-            <span class="card__no">05.13</span>
+            <span class="card__no">05.16</span>
             <span class="card__kind">Cyber security</span>
             <span class="card__kind">Jun 2024</span>
           </div>
@@ -2996,7 +3046,7 @@
 
                   <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
-            <span class="card__no">05.14</span>
+            <span class="card__no">05.17</span>
             <span class="card__kind">ERU &middot; Semester 3</span>
           </div>
           <div class="card__body">
