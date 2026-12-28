@@ -2800,6 +2800,7 @@
                 <p class="edu__grade">Very Good with Honors · CGPA 3.17 / 4.00</p>
               </div>
               <p class="edu__where">Egyptian Russian University</p>
+              <p class="edu__note">Faculty of Artificial Intelligence at the Egyptian Russian University: nine terms from Fall 2020 to Spring 2024, and a graduation project graded A+.</p>
               <div class="edu__terms">
                 <div class="edu__term">
                   <p class="edu__term-date">Fall 2020 <span class="edu__grade">Semester GPA 2.57</span></p>
@@ -2828,6 +2829,36 @@
                   <span class="edu__course">MTH102 Linear Algebra</span>
                   <span class="edu__dot">·</span>
                   <span class="edu__course">MTH104 Probability and statistics 1</span></p>
+                
+                  <div class="edu__courseblock">
+                    <div class="edu-courses">
+<article class="card projrow projrow--fig" data-reveal>
+          <div class="card__meta">
+            <span class="card__no">05.17</span>
+            <span class="card__kind">ERU &middot; Semester 3</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Pharmacy management system</h3>
+            <p class="card__sub">Orders, a batch shelf that knows every expiry date, invoices, payments and the day's report, built from the system analysis.</p>
+            <p class="card__desc">The IS202 analysis became working software: a batch shelf where every unit carries its own expiry date, an allocation rule that decides which batch leaves first, invoices and payments against each order, and the day's report at close. The demo is a command-line session served by the standard library, so there is no hosted demo and no demo video to point at.</p>
+            <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python &middot; SQLite &middot; http.server &middot; pytest &middot; Matplotlib</b></div>
+            <div class="card__stack"><span>Simulation</span><span class="lead-dots"></span><b>4,905 orders over 90 simulated days &middot; EGP 2,326,910 taken at a 28.0% gross margin</b></div>
+            <div class="card__stack"><span>Expiry</span><span class="lead-dots"></span><b>FEFO writes off 61.4% less stock than FIFO on the same demand, 545 units against 1,539</b></div>
+            <div class="card__stack"><span>Speed</span><span class="lead-dots"></span><b>An order placed, paid and handed over in 3.5 ms at the median &middot; 78 tests</b></div>
+            <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/pharmacy-management-system" target="_blank" rel="noopener">Repository <span>&#8599;</span></a></div>
+          </div>
+          <div class="projrow__fig">
+            <figure class="spec spec--plate" data-reveal>
+              <div class="spec__head"><span class="mono">expiry waste</span></div>
+              <button class="spec__btn cover-btn" type="button" data-cert-full="img/fig-pharmacy-expiry-waste.png" data-cert-title="Pharmacy management system &middot; expiry waste by allocation rule" aria-label="Units written off at expiry and the cost of the write-off, FEFO against FIFO on the same demand and the same stock, opens larger view">
+                <img class="spec__shot" src="img/fig-pharmacy-expiry-waste.png" alt="Two panels on the same demand and stock: units written off at expiry, 545 under FEFO against 1,539 under FIFO, and the cost of the write-off, EGP 52,400 against EGP 135,680" width="1440" height="544" loading="lazy" decoding="async">
+              </button>
+              <figcaption class="spec__cap"><span class="mono">FEFO 545 units</span><span class="mono">FIFO 1,539 units</span></figcaption>
+            </figure>
+          </div>
+        </article>
+                    </div>
+                  </div>
                 </div>
                 <div class="edu__term">
                   <p class="edu__term-date">Fall 2021 <span class="edu__grade">Semester GPA 3.41</span></p>
@@ -2892,6 +2923,49 @@
                   <span class="edu__course">CS202 Signal and System</span>
                   <span class="edu__dot">·</span>
                   <span class="edu__course">DS307 Cloud Computing</span></p>
+                
+                  <div class="edu__courseblock">
+                    <div class="edu-courses">
+<article class="card projrow projrow--fig" data-reveal>
+          <div class="card__meta">
+            <span class="card__no">05.15</span>
+            <span class="card__kind">Conversational AI</span>
+            <span class="card__kind">Dec 2026</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">personal-assistant-chatbot</h3>
+            <p class="card__sub">A Siri-style personal assistant that runs offline on a CPU</p>
+            <p class="card__desc">Twenty-four intents, a rule-based parser for dates and people, and a dialogue manager that either acts or asks for the one detail it is missing: reminders, calendar events written to a real <code>.ics</code>, message drafts, notes, unit conversion and arithmetic, with no API key and no network call. On 135 held-out sentences the classifier reaches <strong>82.2% accuracy and 0.818 macro F1</strong>, and at its confidence floor it answers 81.5% of requests with 90.9% accuracy on the answers it gives. The parser is the reliable half: <strong>37 of 37</strong> labelled slot cases resolve correctly, and <strong>24 of 24</strong> scripted conversations pass every check, including the two-turn and overlap-confirmation paths.</p>
+            <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python &middot; scikit-learn &middot; TF-IDF &middot; logistic regression &middot; iCalendar &middot; pytest</b></div>
+            <div class="card__stack"><span>Intents</span><span class="lead-dots"></span><b>82.2% held-out accuracy &middot; 0.818 macro F1 &middot; 24 intents</b></div>
+            <div class="card__stack"><span>Conversations</span><span class="lead-dots"></span><b>24/24 scripted dialogues &middot; 66 tests</b></div>
+            <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/personal-assistant-chatbot" target="_blank" rel="noopener">Repository <span>&#8599;</span></a></div>
+          </div>
+        <div class="projrow__fig">
+          <figure class="spec spec--plate" data-reveal>
+            <div class="spec__head">
+              <span class="mono">the confidence floor &mdash; measured</span>
+            </div>
+            <button class="spec__btn" type="button" data-cert-full="img/fig-personal-assistant-threshold.png" data-cert-title="Fig. 64 &middot; personal-assistant-chatbot &middot; what the confidence threshold costs and buys" aria-label="Fig. 64, personal-assistant-chatbot, what the confidence threshold costs and buys, opens larger view"><img class="spec__shot" src="img/fig-personal-assistant-threshold.png" alt="Two curves against the confidence floor: the share of requests answered falls from 93% at 0.20 to 13% at 0.90 while the accuracy of the answers given rises from 86% to 100%, with the shipped floor at 0.30 marked at 81.5% answered and 90.9% correct" width="1428" height="781" loading="lazy" decoding="async"></button>
+            <figcaption class="spec__cap">
+              <span class="mono">0.30 shipped &middot; held out</span>
+              <span class="mono">81.5% answered</span>
+            </figcaption>
+          </figure>
+          <figure class="spec spec--plate" data-reveal>
+            <div class="spec__head">
+              <span class="mono">intent accuracy &mdash; held out</span>
+            </div>
+            <button class="spec__btn" type="button" data-cert-full="img/fig-personal-assistant-intents.png" data-cert-title="Fig. 65 &middot; personal-assistant-chatbot &middot; F1 per intent" aria-label="Fig. 65, personal-assistant-chatbot, F1 per intent, opens larger view"><img class="spec__shot" src="img/fig-personal-assistant-intents.png" alt="A bar chart of F1 per intent on the held-out split: 82.2% accuracy across 24 intents, with list_drafts lowest at 0.40 and four intents at 1.00" width="1292" height="890" loading="lazy" decoding="async"></button>
+            <figcaption class="spec__cap">
+              <span class="mono">135 held-out sentences</span>
+              <span class="mono">0.818 macro F1</span>
+            </figcaption>
+          </figure>
+        </div>
+        </article>
+                    </div>
+                  </div>
                 </div>
                 <div class="edu__term">
                   <p class="edu__term-date">Summer 2023 <span class="edu__grade">Semester GPA 4.00</span></p>
@@ -2924,8 +2998,9 @@
                   <span class="edu__course">AI407 Graduation Project 2</span>
                   <span class="edu__dot">·</span>
                   <span class="edu__course">AI415 Selected Topic in AI (1)</span></p>
+                
                   <div class="edu__card">
-  <article class="card" data-reveal>
+<article class="card" data-reveal>
           <div class="card__meta">
             <span class="card__no">05.14</span>
             <span class="card__kind">Graduation project</span>
@@ -2972,49 +3047,13 @@
           </figure>
         </aside>
       
-              <div class="edu__courseblock">
-                <div class="edu-courses">
-                  <article class="card projrow projrow--fig" data-reveal>
-          <div class="card__meta">
-            <span class="card__no">05.15</span>
-            <span class="card__kind">Conversational AI</span>
-            <span class="card__kind">Dec 2026</span>
-          </div>
-          <div class="card__body">
-            <h3 class="card__title">personal-assistant-chatbot</h3>
-            <p class="card__sub">A Siri-style personal assistant that runs offline on a CPU</p>
-            <p class="card__desc">Twenty-four intents, a rule-based parser for dates and people, and a dialogue manager that either acts or asks for the one detail it is missing: reminders, calendar events written to a real <code>.ics</code>, message drafts, notes, unit conversion and arithmetic, with no API key and no network call. On 135 held-out sentences the classifier reaches <strong>82.2% accuracy and 0.818 macro F1</strong>, and at its confidence floor it answers 81.5% of requests with 90.9% accuracy on the answers it gives. The parser is the reliable half: <strong>37 of 37</strong> labelled slot cases resolve correctly, and <strong>24 of 24</strong> scripted conversations pass every check, including the two-turn and overlap-confirmation paths.</p>
-            <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python &middot; scikit-learn &middot; TF-IDF &middot; logistic regression &middot; iCalendar &middot; pytest</b></div>
-            <div class="card__stack"><span>Intents</span><span class="lead-dots"></span><b>82.2% held-out accuracy &middot; 0.818 macro F1 &middot; 24 intents</b></div>
-            <div class="card__stack"><span>Conversations</span><span class="lead-dots"></span><b>24/24 scripted dialogues &middot; 66 tests</b></div>
-            <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/personal-assistant-chatbot" target="_blank" rel="noopener">Repository <span>&#8599;</span></a></div>
-          </div>
-        <div class="projrow__fig">
-          <figure class="spec spec--plate" data-reveal>
-            <div class="spec__head">
-              <span class="mono">the confidence floor &mdash; measured</span>
-            </div>
-            <button class="spec__btn" type="button" data-cert-full="img/fig-personal-assistant-threshold.png" data-cert-title="Fig. 64 &middot; personal-assistant-chatbot &middot; what the confidence threshold costs and buys" aria-label="Fig. 64, personal-assistant-chatbot, what the confidence threshold costs and buys, opens larger view"><img class="spec__shot" src="img/fig-personal-assistant-threshold.png" alt="Two curves against the confidence floor: the share of requests answered falls from 93% at 0.20 to 13% at 0.90 while the accuracy of the answers given rises from 86% to 100%, with the shipped floor at 0.30 marked at 81.5% answered and 90.9% correct" width="1428" height="781" loading="lazy" decoding="async"></button>
-            <figcaption class="spec__cap">
-              <span class="mono">0.30 shipped &middot; held out</span>
-              <span class="mono">81.5% answered</span>
-            </figcaption>
-          </figure>
-          <figure class="spec spec--plate" data-reveal>
-            <div class="spec__head">
-              <span class="mono">intent accuracy &mdash; held out</span>
-            </div>
-            <button class="spec__btn" type="button" data-cert-full="img/fig-personal-assistant-intents.png" data-cert-title="Fig. 65 &middot; personal-assistant-chatbot &middot; F1 per intent" aria-label="Fig. 65, personal-assistant-chatbot, F1 per intent, opens larger view"><img class="spec__shot" src="img/fig-personal-assistant-intents.png" alt="A bar chart of F1 per intent on the held-out split: 82.2% accuracy across 24 intents, with list_drafts lowest at 0.40 and four intents at 1.00" width="1292" height="890" loading="lazy" decoding="async"></button>
-            <figcaption class="spec__cap">
-              <span class="mono">135 held-out sentences</span>
-              <span class="mono">0.818 macro F1</span>
-            </figcaption>
-          </figure>
-        </div>
-        </article>
+              
+            </article>
+                  </div>
                 </div>
               </div>
-            </article>
+            </div>
+          </article>
 
         <article class="edu__row edu__row--under-grad" data-reveal style="--d: 0ms;"><div class="edu__meta"><p class="edu__year">Apr 2024</p><p class="edu__grade">Linkup</p></div>
           
@@ -3029,11 +3068,7 @@
             <img class="spec__shot" src="img/13-su-real-life-2024-thumb.jpg" alt="Certificate of participation awarded to Elsayed Elmandoh for the SU Real Life Competition 2024" width="420" height="282" loading="lazy" decoding="async">
           </button><figcaption class="spec__cap"><span class="mono">Certificate of participation, SU Real Life Competition 2024. Signed by Mariam Taha, Dr. Salah El Haggar and Ahmed Yasser.</span></figcaption>
             </figure></aside></article>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </article>
+
 <article class="card projrow projrow--fig" data-reveal>
           <div class="card__meta">
             <span class="card__no">05.16</span>
@@ -3059,31 +3094,6 @@
           </figure></div>
         </article>
 
-                  <article class="card projrow projrow--fig" data-reveal>
-          <div class="card__meta">
-            <span class="card__no">05.17</span>
-            <span class="card__kind">ERU &middot; Semester 3</span>
-          </div>
-          <div class="card__body">
-            <h3 class="card__title">Pharmacy management system</h3>
-            <p class="card__sub">Orders, a batch shelf that knows every expiry date, invoices, payments and the day's report, built from the system analysis.</p>
-            <p class="card__desc">The IS202 analysis became working software: a batch shelf where every unit carries its own expiry date, an allocation rule that decides which batch leaves first, invoices and payments against each order, and the day's report at close. The demo is a command-line session served by the standard library, so there is no hosted demo and no demo video to point at.</p>
-            <div class="card__stack"><span>Stack</span><span class="lead-dots"></span><b>Python &middot; SQLite &middot; http.server &middot; pytest &middot; Matplotlib</b></div>
-            <div class="card__stack"><span>Simulation</span><span class="lead-dots"></span><b>4,905 orders over 90 simulated days &middot; EGP 2,326,910 taken at a 28.0% gross margin</b></div>
-            <div class="card__stack"><span>Expiry</span><span class="lead-dots"></span><b>FEFO writes off 61.4% less stock than FIFO on the same demand, 545 units against 1,539</b></div>
-            <div class="card__stack"><span>Speed</span><span class="lead-dots"></span><b>An order placed, paid and handed over in 3.5 ms at the median &middot; 78 tests</b></div>
-            <div class="card__foot"><a class="link" href="https://github.com/elsayedelmandoh/pharmacy-management-system" target="_blank" rel="noopener">Repository <span>&#8599;</span></a></div>
-          </div>
-          <div class="projrow__fig">
-            <figure class="spec spec--plate" data-reveal>
-              <div class="spec__head"><span class="mono">expiry waste</span></div>
-              <button class="spec__btn cover-btn" type="button" data-cert-full="img/fig-pharmacy-expiry-waste.png" data-cert-title="Pharmacy management system &middot; expiry waste by allocation rule" aria-label="Units written off at expiry and the cost of the write-off, FEFO against FIFO on the same demand and the same stock, opens larger view">
-                <img class="spec__shot" src="img/fig-pharmacy-expiry-waste.png" alt="Two panels on the same demand and stock: units written off at expiry, 545 under FEFO against 1,539 under FIFO, and the cost of the write-off, EGP 52,400 against EGP 135,680" width="1440" height="544" loading="lazy" decoding="async">
-              </button>
-              <figcaption class="spec__cap"><span class="mono">FEFO 545 units</span><span class="mono">FIFO 1,539 units</span></figcaption>
-            </figure>
-          </div>
-        </article>
         
         </div>
         </div>
