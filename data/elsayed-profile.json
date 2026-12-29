@@ -787,7 +787,7 @@
     "academic background"
    ],
    "plates": [
-    "Plate 06: Education"
+    "Plate 05: Education"
    ],
    "en": "Two degrees, both in this field. An MSc in Artificial Intelligence and Data Science at Queen's University in Kingston, Canada, finished in 2026 with Excellent with Honors. Before that a BSc at the Egyptian Russian University, Very Good with Honors. I came into the MSc on the DigiLians scholarship, selected from more than 40,000 applicants.",
    "ar": "شهادتين، الاتنين في نفس المجال. ماجستير في الذكاء الاصطناعي وعلوم البيانات من جامعة كوينز في كينجستون بكندا، خلصته 2026 بامتياز مع مرتبة الشرف. وقبله بكالوريوس من الجامعة الروسية المصرية بجيد جدًا مع مرتبة الشرف. دخلت الماجستير بمنحة DigiLians، واتاخترت من أكتر من 40 ألف متقدم."
@@ -816,7 +816,7 @@
     "الرسالة بتاعتك عن ايه"
    ],
    "plates": [
-    "Plate 06: Education"
+    "Plate 05: Education"
    ],
    "en": "MinimalLM: making a language model say the same thing in fewer tokens without touching its weights. It's a training-free LogitsProcessor that pushes the model to drop words it doesn't need, and I measured it with ROUGE, BERTScore and SQuAD to check the quality held. Supervised by Dr. Rahatara Ferdousi and sponsored by Deloitte, with a Deloitte mentor so it fit an enterprise setting.",
    "ar": "MinimalLM: إن الموديل يقول نفس الكلام بتوكنات أقل من غير ما نلمس أوزانه. هو LogitsProcessor من غير تدريب بيخلي الموديل يسيب الكلمات اللي مش محتاجها، وقسته بـ ROUGE وBERTScore وSQuAD عشان أتأكد إن الجودة ثابتة. بإشراف د. رهاتارا فردوسي وبرعاية Deloitte، ومعايا منتور من الشركة عشان الشغل يناسب بيئة الشركات."
@@ -843,7 +843,7 @@
     "what did you publish"
    ],
    "plates": [
-    "Plate 06: Education"
+    "Plate 05: Education"
    ],
    "en": "Two papers, both with the same team: \"Say Less, Mean Better: Training-Free Verbosity Control for Language Models\" and \"Beyond Truncation: When Can LLMs Safely Omit Generated Text?\". Both with Mahmoud Alyosify, Mirna Imbabi, Eman Elkhamisi and Dr. Rahatara Ferdousi. The second went to the third workshop on Language Understanding in the Human-Machine Era at EMNLP 2026 in Budapest.",
    "ar": "ورقتين، الاتنين مع نفس الفريق: \"Say Less, Mean Better: Training-Free Verbosity Control for Language Models\" و\"Beyond Truncation: When Can LLMs Safely Omit Generated Text?\". مع محمود اليوسفي وميرنا إمبابي وإيمان الخميسي ود. رهاتارا فردوسي. التانية اتقدمت للورشة التالتة لـ Language Understanding in the Human-Machine Era في EMNLP 2026 في بودابست."
@@ -919,7 +919,7 @@
     "what city are you in"
    ],
    "plates": [
-    "Plate 12: Contact"
+    "Plate 10: Contact"
    ],
    "en": "10th of Ramadan City, Egypt. The site says open to remote, hybrid or onsite work and relocation, and the rest of that conversation is better by email: elsayedelmandoh7@gmail.com.",
    "ar": "مدينة العاشر من رمضان في مصر. الموقع بيقول متاح للعمل عن بعد أو الهجين أو الحضوري، ومنفتح على الانتقال، وباقي الكلام في الموضوع ده أحسن على الإيميل: elsayedelmandoh7@gmail.com."
@@ -951,7 +951,7 @@
     "أكتر مشروع فخور بيه"
    ],
    "plates": [
-    "Plate 03: Projects"
+    "Plate 03: Things I built"
    ],
    "en": "arabic-hybrid-rag: it answers questions over your own documents in Arabic or English. BM25 and bge-m3 fused with RRF, a bge reranker, an abstain threshold, then ALLaM-7B in 4-bit answering with numbered citations, over 32 documents and 415 chunks. It runs end to end on a free T4, with Recall@5 and MRR both at 0.875 and abstention at 1.000.",
    "ar": "arabic-hybrid-rag: بيجاوب على أسئلة من مستنداتك بالعربي أو الإنجليزي. BM25 وbge-m3 مدموجين بـ RRF، وبعدهم إعادة ترتيب بـ bge، وعتبة امتناع، وبعدهم ALLaM-7B بـ 4-bit بيجاوب مع مصادر مرقّمة، على 32 مستند و415 قطعة. بيشتغل من الأول للآخر على T4 مجاني، وRecall@5 وMRR الاتنين 0.875، والامتناع 1.000."
@@ -970,7 +970,7 @@
     "have you built anything with voice"
    ],
    "plates": [
-    "Plate 03: Projects"
+    "Plate 03: Things I built"
    ],
    "en": "Two things. egyptian-dialect-agent is a fully local voice agent for Egyptian Arabic: faster-whisper hears the question, a Jais-3-7B agent loop with three local tools answers, and tiny-voca speaks it back, all on a CPU with no API key and no network at inference time. egyptian-tts-tiny-voca is the voice itself: a 4.54M-parameter Arabic model, male and female at 24 kHz, about 18 MB of weights on ONNX Runtime.",
    "ar": "حاجتين. egyptian-dialect-agent وكيل صوتي محلي بالكامل للعربي المصري: faster-whisper بيسمع السؤال، ولوب وكيل بـ Jais-3-7B مع تلات أدوات محلية بيجاوب، وtiny-voca بيرجع يقولها، كله على CPU من غير مفتاح API ومن غير إنترنت وقت التشغيل. وegyptian-tts-tiny-voca هو الصوت نفسه: موديل عربي بـ 4.54 مليون بارامتر، صوت رجالي ونسائي على 24 كيلوهرتز، حوالي 18 ميجا أوزان على ONNX Runtime."
@@ -993,7 +993,7 @@
     "سبيس اي"
    ],
    "plates": [
-    "Plate 03: Projects"
+    "Plate 03: Things I built"
    ],
    "en": "Who the inspection committee visits first, out of more than 600 projects. I built it in the ACUD internship: inspection priority for 12 coded compounds from free satellite data, with a dashboard behind it. The point was to rank with open data instead of paid imagery.",
    "ar": "مين لجنة التفتيش تزوره الأول، من أكتر من 600 مشروع. بنيته في تدريب العاصمة الإدارية: أولوية تفتيش لـ 12 كومباوند مرمّز من صور أقمار مجانية، وراه داشبورد. الفكرة إن الترتيب يتم ببيانات مفتوحة بدل صور مدفوعة."
@@ -1012,7 +1012,7 @@
     "تعلم معزز"
    ],
    "plates": [
-    "Plate 03: Projects"
+    "Plate 03: Things I built"
    ],
    "en": "Atari RL benchmarking: DQN, PPO and a custom DiscreteSAC from pixels, on Pong, Breakout and Space Invaders. A reproducible pipeline with CSV tracking, TensorBoard logs and an MP4 of every run, built so a result can be re-run rather than trusted.",
    "ar": "Atari RL benchmarking: DQN وPPO وDiscreteSAC مخصص، من البكسلات، على Pong وBreakout وSpace Invaders. خط إنتاج قابل للتكرار مع تسجيل CSV ولوجز TensorBoard وفيديو MP4 لكل تشغيل، مبني عشان النتيجة تتعاد مش تتاخد على الثقة."
@@ -1028,7 +1028,7 @@
     "هورس"
    ],
    "plates": [
-    "Plate 03: Projects"
+    "Plate 03: Things I built"
    ],
    "en": "An AI threat-detection system built as two opposing halves: a red team that simulates attacks and a blue team that detects them. The blue team reads Arabic and English text, profiles accounts, and runs graph-theory detection over the account network.",
    "ar": "نظام كشف تهديدات بالذكاء الاصطناعي مبني على نصين متقابلين: فريق أحمر بيحاكي الهجمات وفريق أزرق بيكتشفها. الفريق الأزرق بيقرأ نص عربي وإنجليزي، ويعمل بروفايلات للحسابات، ويشغّل كشف بنظرية الجراف على شبكة الحسابات."
@@ -1045,7 +1045,7 @@
     "راس"
    ],
    "plates": [
-    "Plate 03: Projects"
+    "Plate 03: Things I built"
    ],
    "en": "An offline RAG tutor for course material: Queen's course PDFs indexed into Chroma with Hugging Face embeddings, answers coming back with citations, and a local model so everything stays inside the university's data-privacy boundary.",
    "ar": "مدرّس RAG أوفلاين على مواد الكورسات: PDFs كورسات كوينز مفهرسة في Chroma بـ embeddings من Hugging Face، والإجابات بترجع مع مصادر، وموديل محلي عشان كل حاجة تفضل جوه حدود خصوصية بيانات الجامعة."
@@ -1066,7 +1066,7 @@
     "نشرت على السحابة"
    ],
    "plates": [
-    "Plate 03: Projects"
+    "Plate 03: Things I built"
    ],
    "en": "Yes. The cloud-based conversational chatbot is TinyLlama 1.1B fine-tuned with 4-bit QLoRA on Python, JavaScript and Go, preprocessed with Spark on EMR, then served by Ollama behind Open WebUI on EC2. And this site is a hand-written HTML page on GitHub Pages, no framework and no build step.",
    "ar": "أيوه. الـ cloud-based conversational chatbot هو TinyLlama 1.1B متدرّب بـ 4-bit QLoRA على Python وJavaScript وGo، ومتجهز بـ Spark على EMR، وبيتقدم بـ Ollama ورا Open WebUI على EC2. والموقع ده صفحة HTML مكتوبة بإيدي على GitHub Pages، من غير framework ومن غير build step."
@@ -1086,10 +1086,10 @@
     "الكود بتاعك فين"
    ],
    "plates": [
-    "Plate 03: Projects"
+    "Plate 03: Things I built"
    ],
-   "en": "GitHub, and there are fifty-five projects there with fifteen live demos. Twenty-two of them are on the site's Projects plate with the stack and the result each one carries, and the rest are on the GitHub profile.",
-   "ar": "على GitHub، وفيه خمسة وخمسين مشروع وخمستاشر ديمو شغال. اتنين وعشرين منهم على لوحة المشاريع في الموقع، وكل واحد معاه الـ stack والنتيجة، والباقي على بروفايل GitHub."
+   "en": "GitHub, and there are ninety-seven projects built there. Forty-three of them are on the site's Things I built plate with the stack and the result each one carries, sixteen of them with a live demo, and the rest are on the GitHub profile.",
+   "ar": "على GitHub، وفيه سبعة وتسعين مشروع. ثلاثة وأربعين منهم على لوحة «الأشياء اللي بنيتها» في الموقع، وكل واحد معاه الـ stack والنتيجة، وستاشر فيهم بديمو شغال، والباقي على بروفايل GitHub."
   },
   {
    "id": "skills",
@@ -1115,7 +1115,7 @@
     "بتشتغل بايه"
    ],
    "plates": [
-    "Plate 05: Skills"
+    "Plate 03: Things I built"
    ],
    "en": "Four groups, forty-three instruments. Retrieval, LLM systems and NLP is the deepest: hybrid retrieval, reranking, LangChain, LangGraph agents, evaluation. Modelling covers machine learning, deep learning, CNNs, computer vision, DQN, PPO and SAC. Data and delivery is Python, DuckDB, Pandas, FastAPI, Streamlit, Docker, AWS and vector stores.",
    "ar": "أربع مجموعات، وتلاتة وأربعين أداة. الاسترجاع وأنظمة الـ LLM والـ NLP هو الأعمق: استرجاع هجين، وإعادة ترتيب، وLangChain، ووكلاء LangGraph، وتقييم. والمودلينج فيه تعلّم آلة وتعلّم عميق وCNNs ورؤية حاسوبية وDQN وPPO وSAC. والبيانات والتسليم: Python وDuckDB وPandas وFastAPI وStreamlit وDocker وAWS ومخازن المتجهات."
@@ -1135,7 +1135,7 @@
     "بتشتغل على LLMs وRAG"
    ],
    "plates": [
-    "Plate 05: Skills"
+    "Plate 03: Things I built"
    ],
    "en": "That's where most of the research and production work lives. Hybrid retrieval, reranking, abstain thresholds, evaluation with Recall@k and faithfulness, and the Arabic side of it, which is where the open models are weakest. LangChain and LangGraph for orchestration.",
    "ar": "ده مكان أغلب البحث والشغل الحقيقي. استرجاع هجين، وإعادة ترتيب، وعتبات امتناع، وتقييم بـ Recall@k والأمانة للدليل، والجانب العربي اللي الموديلات المفتوحة أضعف حاجة فيه. وLangChain وLangGraph للتنسيق."
@@ -1153,7 +1153,7 @@
     "كمبيوتر فيجن"
    ],
    "plates": [
-    "Plate 05: Skills"
+    "Plate 03: Things I built"
    ],
    "en": "Yes, on the modelling side: CNNs, computer vision, DQN, PPO and SAC, with Optuna for tuning. The Atari benchmark and the medical imaging work are the clearest examples, and the Egyptian ID reader is a small production-shaped one.",
    "ar": "أيوه، في جانب المودلينج: CNNs ورؤية حاسوبية وDQN وPPO وSAC، ومعاهم Optuna للضبط. الـ Atari benchmark وشغل الأشعة أوضح أمثلة، وقارئ الرقم القومي المصري مثال صغير قريب من الشغل الحقيقي."
@@ -1171,7 +1171,7 @@
     "هندسة البيانات"
    ],
    "plates": [
-    "Plate 05: Skills"
+    "Plate 02: Work"
    ],
    "en": "Python, SQL and DuckDB for the heavy local work, Pandas for the rest, Spark on EMR when it has to scale, and S3 for storage. At ACUD I cleaned and integrated IoT and GIS feeds with documented quality checks and PII masking under Law 151/2020, and built a KPI pipeline with variance and root-cause analysis.",
    "ar": "Python وSQL وDuckDB للشغل التقيل محليًا، وPandas للباقي، وSpark على EMR لما يحتاج يكبر، وS3 للتخزين. في العاصمة الإدارية نظّفت ودمجت بيانات IoT وGIS بفحوصات جودة موثّقة وإخفاء بيانات شخصية حسب القانون 151/2020، وبنت خط مؤشرات بتحليل فروق وأسباب جذرية."
@@ -1200,7 +1200,7 @@
     "your language skills"
    ],
    "plates": [
-    "Plate 05: Skills"
+    "Plate 05: Education"
    ],
    "en": "Native Arabic, professional English, and basics in Russian from Russian 1 and 2 at the Egyptian Russian University, where I got an A+ in both.",
    "ar": "عربي أصلي، وإنجليزي احترافي، وأساسيات روسي من Russian 1 و2 في الجامعة الروسية المصرية، وجبت فيهم A+."
@@ -1217,7 +1217,7 @@
     "لانج تشين"
    ],
    "plates": [
-    "Plate 05: Skills"
+    "Plate 03: Things I built"
    ],
    "en": "Yes, both, mainly for orchestration rather than as a framework to hide behind: LangChain for the retrieval and tool plumbing, LangGraph when the flow needs state and branches. The agent work is written so the tool contracts, stopping conditions and trace are explicit.",
    "ar": "أيوه الاتنين، أساسًا للتنسيق مش عشان الـ framework يخبّي الشغل: LangChain لخطوط الاسترجاع والأدوات، وLangGraph لما التدفق يحتاج حالة وتفرعات. وشغل الوكلاء مكتوب بحيث عقود الأدوات وشروط التوقف والـ trace تكون واضحة."
@@ -1235,7 +1235,7 @@
     "شهادة aws"
    ],
    "plates": [
-    "Plate 07: Certificates"
+    "Plate 06: Certificates"
    ],
    "en": "AWS Certified Cloud Practitioner, certified in September 2026 and valid to September 2029. Before that the AWS Academy Machine Learning Foundations and Cloud Foundations courses, both in November 2025. The badges are on Credly.",
    "ar": "AWS Certified Cloud Practitioner، معتمد من سبتمبر 2026 وساري لسبتمبر 2029. وقبله كورسي AWS Academy Machine Learning Foundations وCloud Foundations في نوفمبر 2025. الشهادات على Credly."
@@ -1402,7 +1402,7 @@
     "ابدأ مشروع معاك ازاي"
    ],
    "plates": [
-    "Plate 12: Contact"
+    "Plate 10: Contact"
    ],
    "en": "Send the brief by email: elsayedelmandoh7@gmail.com. I don't agree scope, price or dates on this site, so the email is where that conversation starts.",
    "ar": "ابعت التفاصيل على الإيميل: elsayedelmandoh7@gmail.com. أنا مش بتفق على نطاق أو سعر أو مواعيد على الموقع، فالكلام ده يبدأ على الإيميل."
@@ -1422,7 +1422,7 @@
     "وظيفة فُل تايم"
    ],
    "plates": [
-    "Plate 12: Contact"
+    "Plate 10: Contact"
    ],
    "en": "That's a conversation for email rather than a chat window: elsayedelmandoh7@gmail.com. I don't confirm or rule out a role on the site.",
    "ar": "الكلام في ده على الإيميل مش في الشات: elsayedelmandoh7@gmail.com. مش بأكد ولا بأستبعد أي دور على الموقع."
@@ -1430,7 +1430,7 @@
   {
    "id": "available",
    "plates": [
-    "Plate 12: Contact"
+    "Plate 10: Contact"
    ],
    "phrases": [
     "are you available",
@@ -1458,7 +1458,7 @@
   {
    "id": "money",
    "plates": [
-    "Plate 12: Contact"
+    "Plate 10: Contact"
    ],
    "phrases": [
     "day rate",
@@ -1522,7 +1522,7 @@
     "ممكن تنتقل"
    ],
    "plates": [
-    "Plate 12: Contact"
+    "Plate 10: Contact"
    ],
    "en": "The site says open to remote, hybrid or onsite work and relocation, and that's as far as it goes here. The specifics belong in an email: elsayedelmandoh7@gmail.com.",
    "ar": "الموقع بيقول متاح للعمل عن بعد أو الهجين أو الحضوري، ومنفتح على الانتقال، وده آخر الكلام هنا. التفاصيل على الإيميل: elsayedelmandoh7@gmail.com."
@@ -1539,7 +1539,7 @@
     "مكالمة"
    ],
    "plates": [
-    "Plate 12: Contact"
+    "Plate 10: Contact"
    ],
    "en": "Not through the site. Mail me at elsayedelmandoh7@gmail.com and we'll arrange it there.",
    "ar": "مش من الموقع. ابعتلي على elsayedelmandoh7@gmail.com وهنرتبها هناك."
@@ -1557,7 +1557,7 @@
     "do you take contracts"
    ],
    "plates": [
-    "Plate 12: Contact"
+    "Plate 10: Contact"
    ],
    "en": "I don't confirm availability or dates in a chat. Send me a note at elsayedelmandoh7@gmail.com and I'll answer there.",
    "ar": "مش بأكد إتاحة أو مواعيد في الشات. ابعتلي على elsayedelmandoh7@gmail.com وهرد هناك."
@@ -1576,7 +1576,7 @@
     "where is your cv"
    ],
    "plates": [
-    "Plate 12: Contact"
+    "Plate 10: Contact"
    ],
    "en": "Yes: CV PDF, CV with photo PDF, and an Arabic CV PDF, all on the Contact plate next to the business card.",
    "ar": "أيوه: CV PDF، وCV بصورة PDF، وCV عربي PDF، كلهم على لوحة التواصل جنب الكارت الشخصي."
@@ -1774,10 +1774,10 @@
    ],
    "plates": [
     "Plate 02: Work",
-    "Plate 06: Education"
+    "Plate 05: Education"
    ],
-   "en": "As an LLM Engineer at Deloitte (Aug – Sep 2026) I did Deloitte-sponsored research at Queen's University on LLM efficiency. MinimalLM, my thesis, is a training-free LogitsProcessor that cuts output tokens while keeping quality, measured with ROUGE, BERTScore and SQuAD: 25–35% fewer output tokens on Mistral-7B, Llama-3.1-8B and Qwen2.5-3B. My own audit showed the gain was learned early stopping, so I rebuilt it as entailment-licensed sentence elision. Dr. Rahatara Ferdousi supervised it and Deloitte sponsored it.",
-   "ar": "كمهندس LLM في Deloitte (أغسطس – سبتمبر 2026) عملت بحث برعاية Deloitte في جامعة كوينز عن كفاءة الموديلات. MinimalLM، رسالة الماجستير بتاعتي، LogitsProcessor من غير تدريب بيقلّل التوكنز الناتجة مع الحفاظ على الجودة (ROUGE وBERTScore وSQuAD): أقل بـ 25–35% توكنز على Mistral-7B وLlama-3.1-8B وQwen2.5-3B. مراجعتي أنا بيّنت إن المكسب كان توقف مبكر متعلّم، فأعدت بناءه كحذف جمل مرخّص بالاستلزام. بإشراف د. رهاتارا فردوسي ورعاية Deloitte."
+   "en": "As an LLM Engineer at Deloitte (Aug – Sep 2026) I did Deloitte-sponsored research at Queen's University on LLM efficiency. MinimalLM, my thesis, is a training-free LogitsProcessor that cuts output tokens while keeping quality: 47.6% fewer output tokens (488 to 255 per answer), a judge score of 8.04/10 against 8.42/10, and 0.0% of answers cut off. It works by entailment-licensed sentence elision. Dr. Rahatara Ferdousi supervised it and Deloitte sponsored it.",
+   "ar": "كمهندس LLM في Deloitte (أغسطس – سبتمبر 2026) عملت بحث برعاية Deloitte في جامعة كوينز عن كفاءة الموديلات. MinimalLM، رسالة الماجستير بتاعتي، LogitsProcessor من غير تدريب بيقلّل التوكنز الناتجة مع الحفاظ على الجودة: أقل بـ 47.6% توكنز (من 488 لـ 255 في الإجابة)، وتقييم الحكم 8.04/10 مقابل 8.42/10، و0.0% من الإجابات مقطوعة. الطريقة حذف جمل مرخّص بالاستلزام. بإشراف د. رهاتارا فردوسي ورعاية Deloitte."
   },
   {
    "id": "bsc",
@@ -1798,7 +1798,7 @@
     "undergraduate degree"
    ],
    "plates": [
-    "Plate 06: Education"
+    "Plate 05: Education"
    ],
    "en": "My BSc is in Artificial Intelligence at the Egyptian Russian University, 2020–2024, Very Good with Honors, CGPA 3.17 / 4.00. My graduation project LinkedUp was an academic networking platform for the Egyptian education sector, connecting students, teachers and universities with relevant opportunities through a cosine-similarity recommendation system, built with Python, Django and REST APIs in a team of five. It was graded Excellent.",
    "ar": "البكالوريوس بتاعي في الذكاء الاصطناعي في الجامعة المصرية الروسية، 2020–2024، جيد جداً مع مرتبة الشرف، CGPA 3.17 / 4.00. مشروع التخرج LinkedUp منصة تواصل أكاديمي لقطاع التعليم في مصر، بتربط الطلبة والمدرسين والجامعات بفرص مناسبة عن طريق نظام توصية بالتشابه الجيبي، مبني بـ Python وDjango وREST APIs في فريق من خمسة. اتقيّم بامتياز."
@@ -1826,10 +1826,10 @@
     "featured projects"
    ],
    "plates": [
-    "Plate 03: Projects"
+    "Plate 03: Things I built"
    ],
-   "en": "Twenty-one featured projects, fifty-five in all, fifteen live demos. Among them: arabic-hybrid-rag (bilingual QA over your own documents with citations and an abstain gate), egyptian-dialect-agent (a fully local Egyptian Arabic voice agent on a CPU), egyptian-tts-tiny-voca (a 4.54M-parameter Arabic voice), SpaceEye GeoAI (inspection priority for 600+ projects from free satellite data), RUSS (an offline RAG tutor for course material), Atari RL benchmarking (DQN, PPO and a custom DiscreteSAC), Sentiment Sleuth, Horus (AI threat detection as red team against blue team) and the page you are reading.",
-   "ar": "21 مشروع مميز، 55 في الإجمالي، و15 عرض حي. منهم: arabic-hybrid-rag (أسئلة وأجوبة على مستنداتك بالعربي والإنجليزي مع مصادر وبوابة امتناع)، egyptian-dialect-agent (وكيل صوتي باللهجة المصرية شغال محلياً على CPU)، egyptian-tts-tiny-voca (صوت عربي بـ 4.54 مليون بارامتر)، SpaceEye GeoAI (أولوية تفتيش لأكثر من 600 مشروع من بيانات أقمار مجانية)، RUSS (مدرّس RAG أوفلاين لمادة دراسية)، Atari RL (DQN وPPO وDiscreteSAC)، Sentiment Sleuth، Horus (كشف تهديدات بالذكاء الاصطناعي)، والصفحة اللي بتقراها دي."
+   "en": "Ninety-seven projects built, forty-three of them on the site, sixteen with a live demo. Among them: arabic-hybrid-rag (bilingual QA over your own documents with citations and an abstain gate), egyptian-dialect-agent (a fully local Egyptian Arabic voice agent on a CPU), egyptian-tts-tiny-voca (a 4.54M-parameter Arabic voice), SpaceEye GeoAI (inspection priority for 600+ projects from free satellite data), RUSS (an offline RAG tutor for course material), Atari RL benchmarking (DQN, PPO and a custom DiscreteSAC), Sentiment Sleuth, Horus (AI threat detection as red team against blue team) and the page you are reading.",
+   "ar": "97 مشروع، 43 منهم على الموقع، و16 فيهم عرض حي. منهم: arabic-hybrid-rag (أسئلة وأجوبة على مستنداتك بالعربي والإنجليزي مع مصادر وبوابة امتناع)، egyptian-dialect-agent (وكيل صوتي باللهجة المصرية شغال محلياً على CPU)، egyptian-tts-tiny-voca (صوت عربي بـ 4.54 مليون بارامتر)، SpaceEye GeoAI (أولوية تفتيش لأكثر من 600 مشروع من بيانات أقمار مجانية)، RUSS (مدرّس RAG أوفلاين لمادة دراسية)، Atari RL (DQN وPPO وDiscreteSAC)، Sentiment Sleuth، Horus (كشف تهديدات بالذكاء الاصطناعي)، والصفحة اللي بتقراها دي."
   },
   {
    "id": "awards",
@@ -1850,7 +1850,7 @@
     "عندك جايزة"
    ],
    "plates": [
-    "Plate 09: Awards"
+    "Plate 07: Awards"
    ],
    "en": "Competitions, and what came out of them: the HackerRank Orchestrate 24-hour agent hackathon (Dec 2026), the NASA Space Apps Challenge with a public SPHEREx blink tool at Zewail City (Nov 2026), a LUHME 2026 paper submission at the EMNLP 2026 workshop in Budapest (Jul 2026), top participants at the Egyptian Startup Olympics (Jul 2024), LinkedUp at the SU Real Life Competition at AUC (Apr 2024), Medgenius at the 16th UGRF healthcare AI competition (Aug 2023), Sela at the lablab MENA e-health hackathon (Aug 2023), and three entries at ITC-EGYPT 2023, including Detect Terrorists at 0.738 mAP50.",
    "ar": "مسابقات ونتايجها: هاكاثون HackerRank Orchestrate لمدة 24 ساعة (ديسمبر 2026)، تحدّي NASA Space Apps بأداة SPHEREx عامة في مدينة زويل (نوفمبر 2026)، ورقة LUHME 2026 في ورشة EMNLP 2026 في بودابست (يوليو 2026)، من أفضل المشاركين في أولمبياد الشركات الناشئة المصري (يوليو 2024)، LinkedUp في مسابقة SU Real Life بالجامعة الأمريكية (أبريل 2024)، Medgenius في مسابقة UGRF للذكاء الاصطناعي الصحي (أغسطس 2023)، Sela في هاكاثون الصحة الإلكترونية lablab MENA (أغسطس 2023)، وثلاث مشاركات في ITC-EGYPT 2023 منها Detect Terrorists بـ 0.738 mAP50."
@@ -1870,10 +1870,10 @@
     "شهاداتك"
    ],
    "plates": [
-    "Plate 07: Certificates"
+    "Plate 06: Certificates"
    ],
-   "en": "Fifty-plus certificates, with the badges also on Credly. Among them: AWS Certified Cloud Practitioner (Sep 2026, valid to Sep 2029), the Machine Learning Specialization from Stanford Online and DeepLearning.AI (Oct 2026), Introduction to Data Engineering (Jul 2026), Python for Data Science, AI & Development (Jan 2026), AWS Academy Machine Learning Foundations (Nov 2025), AWS Academy Cloud Foundations (Nov 2025) and AI Career Essentials from ALX Africa (May 2024).",
-   "ar": "أكثر من 50 شهادة، والشارات كذلك على Credly. منها: AWS Certified Cloud Practitioner (سبتمبر 2026، سارية لسبتمبر 2029)، تخصص تعلّم الآلة من Stanford Online وDeepLearning.AI (أكتوبر 2026)، مقدمة في هندسة البيانات (يوليو 2026)، Python لعلوم البيانات والذكاء الاصطناعي (يناير 2026)، AWS Academy Machine Learning Foundations (نوفمبر 2025)، AWS Academy Cloud Foundations (نوفمبر 2025)، وAI Career Essentials من ALX Africa (مايو 2024)."
+   "en": "Fifty-two certificates, with the badges also on Credly. Among them: AWS Certified Cloud Practitioner (Sep 2026, valid to Sep 2029), the Machine Learning Specialization from Stanford Online and DeepLearning.AI (Oct 2026), Introduction to Data Engineering (Jul 2026), Python for Data Science, AI & Development (Jan 2026), AWS Academy Machine Learning Foundations (Nov 2025), AWS Academy Cloud Foundations (Nov 2025) and AI Career Essentials from ALX Africa (May 2024).",
+   "ar": "52 شهادة، والشارات كذلك على Credly. منها: AWS Certified Cloud Practitioner (سبتمبر 2026، سارية لسبتمبر 2029)، تخصص تعلّم الآلة من Stanford Online وDeepLearning.AI (أكتوبر 2026)، مقدمة في هندسة البيانات (يوليو 2026)، Python لعلوم البيانات والذكاء الاصطناعي (يناير 2026)، AWS Academy Machine Learning Foundations (نوفمبر 2025)، AWS Academy Cloud Foundations (نوفمبر 2025)، وAI Career Essentials من ALX Africa (مايو 2024)."
   },
   {
    "id": "contact",
@@ -1907,7 +1907,7 @@
     "ازاي اوصلك"
    ],
    "plates": [
-    "Plate 12: Contact"
+    "Plate 10: Contact"
    ],
    "en": "Email me at elsayedelmandoh7@gmail.com, or call +20 106 789 3405. My LinkedIn is linkedin.com/in/elsayed-elmandoh-b5849a1b8 and my GitHub is github.com/elsayedelmandoh. My CV is a PDF on this site in three versions: standard, with photo, and Arabic. The contact section also has my business card and a direct email link.",
    "ar": "الإيميل بتاعي: elsayedelmandoh7@gmail.com، والتليفون: +20 106 789 3405. لينكدإن: linkedin.com/in/elsayed-elmandoh-b5849a1b8 وجيت هاب: github.com/elsayedelmandoh. السيرة الذاتية PDF على الموقع بثلاث نسخ: عادية، وبصورة، وبالعربي. قسم التواصل فيه كذلك الكارت الشخصي ولينك إيميل مباشر."
@@ -1953,7 +1953,7 @@
     "متاح للشغل"
    ],
    "plates": [
-    "Plate 12: Contact",
+    "Plate 10: Contact",
     "Plate 01: Biography"
    ],
    "en": "I'm available for AI and NLP engineering roles, remote, hybrid or onsite, in Egypt or abroad. I don't discuss rates, notice period or a start date on this site: mail me at elsayedelmandoh7@gmail.com and we'll settle those there.",
@@ -1987,7 +1987,7 @@
     "بتعمل ايه في وقتك"
    ],
    "plates": [
-    "Plate 10: Hobbies"
+    "Plate 09: Hobbies"
    ],
    "en": "Chess since 2014 (I follow Magnus Carlsen), the gym since 2017, CrossFit since 2022, karate since 2010, reading since 2020. Football: Al Ahly since 2009, Real Madrid since 2013, Manchester United since 2015. Music: \"Perfect (Acoustic)\" by Ed Sheeran. Films: Mission: Impossible, Terminator, Black Widow, Ghosted. Series: Avatar: The Last Airbender, Special Ops: Lioness, The Queen's Gambit. Books on my shelf include Atomic Habits, Hands-On Machine Learning with Scikit-Learn and PyTorch, and 48 Laws of Power.",
    "ar": "شطرنج من 2014 (بتايع ماجنوس كارلسن)، جيم من 2017، كروس فيت من 2022، كاراتيه من 2010، وقراءة من 2020. الكورة: الأهلي من 2009، ريال مدريد من 2013، مانشستر يونايتد من 2015. الموسيقى: \"Perfect (Acoustic)\" لإد شيران. أفلام: Mission: Impossible وTerminator وBlack Widow وGhosted. مسلسلات: Avatar: The Last Airbender وSpecial Ops: Lioness وThe Queen's Gambit. من الكتب: Atomic Habits وHands-On Machine Learning with Scikit-Learn and PyTorch و48 Laws of Power."
@@ -2006,7 +2006,7 @@
     "what do others say about you"
    ],
    "plates": [
-    "Plate 11: Recommendations"
+    "Plate 08: Recommendations"
    ],
    "en": "There's one recommendation on the site, left on LinkedIn and quoted as written. Menna Hamed, a freelance data analyst and data analytics and visualization expert, tech instructor and mentor at Udacity and freelancing coach at EYouth, wrote it on December 28, 2025 as my teacher: \"He is a proactive and interactive student with a strong willingness to learn. He consistently engaged in discussions, showed initiative, and demonstrated genuine curiosity. I highly recommend him.\"",
    "ar": "في توصية واحدة على الموقع، مكتوبة على لينكدإن ومنقولة زي ما هي. منة حامد، محللة بيانات مستقلة وخبيرة تحليل وبيان مرئي ومدرّبة في Udacity ومدربة في EYouth، كتبتها في 28 ديسمبر 2025 بصفتها مدرّستي: \"He is a proactive and interactive student with a strong willingness to learn. He consistently engaged in discussions, showed initiative, and demonstrated genuine curiosity. I highly recommend him.\""
@@ -2033,10 +2033,10 @@
    "plates": [
     "Plate 01: Biography",
     "Plate 02: Work",
-    "Plate 03: Projects"
+    "Plate 03: Things I built"
    ],
-   "en": "Two years shipping production ML at Electro PI, an MSc in AI and Data Science from Queen's finished with a 4.03 / 4.30 CGPA, a Deloitte-sponsored thesis on LLM efficiency with two preprints behind it, bilingual retrieval work in Arabic and English, and more than 230 students taught. My projects carry their numbers rather than adjectives: recall, MRR, abstention, mAP, tokens saved. If you want a specific claim checked, ask about that project and I'll answer from its plate.",
-   "ar": "سنتين تسليم أنظمة ML في الإنتاج في Electro PI، وماجستير ذكاء اصطناعي وعلوم بيانات من كوينز بـ CGPA 4.03 / 4.30، ورسالة برعاية Deloitte عن كفاءة الموديلات ومعاها نسختين، وشغل استرجاع ثنائي اللغة عربي وإنجليزي، وأكثر من 230 طالب درّستهم. مشاريعي معاها أرقام مش أوصاف: recall وMRR ونسبة امتناع وmAP وتوكنز موفّرة. لو عايز تتحقق من ادعاء معين، اسأل عن المشروع وهجاوبك من صفحته."
+   "en": "Two years shipping production ML at Electro PI, an MSc in AI and Data Science from Queen's finished with a 4.03 / 4.30 CGPA, a Deloitte-sponsored thesis on LLM efficiency with two preprints behind it, bilingual retrieval work in Arabic and English, and 230 students taught. My projects carry their numbers rather than adjectives: recall, MRR, abstention, mAP, tokens saved. If you want a specific claim checked, ask about that project and I'll answer from its plate.",
+   "ar": "سنتين تسليم أنظمة ML في الإنتاج في Electro PI، وماجستير ذكاء اصطناعي وعلوم بيانات من كوينز بـ CGPA 4.03 / 4.30، ورسالة برعاية Deloitte عن كفاءة الموديلات ومعاها نسختين، وشغل استرجاع ثنائي اللغة عربي وإنجليزي، و230 طالب درّستهم. مشاريعي معاها أرقام مش أوصاف: recall وMRR ونسبة امتناع وmAP وتوكنز موفّرة. لو عايز تتحقق من ادعاء معين، اسأل عن المشروع وهجاوبك من صفحته."
   },
   {
    "id": "bot",
@@ -2059,8 +2059,8 @@
     "الاسيستنت"
    ],
    "plates": [],
-   "en": "This is the assistant on my site. It answers in my voice, from the twelve plates here, and from general AI knowledge when the question is about the field rather than about me. When it doesn't know something it says so instead of guessing, and nothing you type is stored.",
-   "ar": "ده المساعد على موقعي. بيجاوب بصوتي، من الاتناشر لوحة اللي هنا، ومن معرفة عامة عن الذكاء الاصطناعي لما السؤال يكون عن المجال مش عني. ولما ميعرفش حاجة بيقول كده بدل ما يخمّن، واللي بتكتبه مش بيتخزن."
+   "en": "This is the assistant on my site. It answers in my voice, from the eleven plates here, and from general AI knowledge when the question is about the field rather than about me. When it doesn't know something it says so instead of guessing, and nothing you type is stored.",
+   "ar": "ده المساعد على موقعي. بيجاوب بصوتي، من الإحداشر لوحة اللي هنا، ومن معرفة عامة عن الذكاء الاصطناعي لما السؤال يكون عن المجال مش عني. ولما ميعرفش حاجة بيقول كده بدل ما يخمّن، واللي بتكتبه مش بيتخزن."
   },
   {
    "id": "cloud",
@@ -2085,8 +2085,8 @@
     "خبرتك في الكلاود"
    ],
    "plates": [
-    "Plate 05: Skills",
-    "Plate 07: Certificates",
+    "Plate 03: Things I built",
+    "Plate 06: Certificates",
     "Plate 04: Services"
    ],
    "en": "On the delivery side the site lists Python, DuckDB, Pandas, FastAPI, Streamlit, Docker, AWS EC2, EMR and S3, ChromaDB, FAISS, MySQL and Linux. My certificates include AWS Certified Cloud Practitioner (Sep 2026, valid to Sep 2029), AWS Academy Machine Learning Foundations and AWS Academy Cloud Foundations (both Nov 2025). I've also shipped on Cloudflare Workers with D1, for the home-visit booking bot, and I took Deloitte's sessions on ETL/ELT pipelines for GenAI and the MLOps lifecycle.",
@@ -2139,6 +2139,18 @@
    ],
    "en": "Yes. Two built examples: a RAG chatbot for a beauty e-commerce store that answers in Arabic from the store's own content, and a booking bot for a home-visit nursing business that replies, books, reminds and escalates emergencies. On the property side, SpaceEye-GeoAI screens 12 coded New Capital compounds from public satellite data, with a dashboard and a hybrid RAG chatbot over its own data. Same engine every time: it answers only from the business's own data and hands off to a human when it should.",
    "ar": "أيوه. فيه مثالين اتعملوا: شات بوت RAG لمتجر تجميل بيجاوب بالعربي من محتوى المتجر نفسه، وبوت حجز لبيزنس تمريض منزلي بيردّ ويحجز ويفكّر ويصعّد الحالات الطارئة. وفي العقارات، SpaceEye-GeoAI بيفرز ١٢ كومباوند في العاصمة الإدارية من بيانات أقمار صناعية عامة، وفيه داشبورد وشات بوت RAG على بياناته. نفس المحرك كل مرة: بيجاوب من بيانات البيزنس بس، وبيحوّل لإنسان لما يلزم."
+  },
+  {
+   "id": "who-have-you-worked-with",
+   "phrases": [
+    "Who have you worked with?",
+    "who have you worked with?"
+   ],
+   "plates": [
+    "Plate 02: Work"
+   ],
+   "en": "I've worked with Electro Pi as a machine learning engineer and intern, ACUD as a data science trainee, Digilians as an artificial intelligence engineer, Huawei ICT Academy as an AI instructor, Deloitte as an LLM engineer, and head of AI at International Modern School (Sayed Galal).",
+   "ar": "اشتغلت مع Electro Pi كمهندس تعلّم آلة ومتدرب، وACUD كمتدرّب في علم البيانات، وDigilians كمهندس ذكاء اصطناعي، وHuawei ICT Academy كمدرّب ذكاء اصطناعي، وDeloitte كمهندس LLM، ورئيس الذكاء الاصطناعي في International Modern School (Sayed Galal)."
   }
  ]
 }
