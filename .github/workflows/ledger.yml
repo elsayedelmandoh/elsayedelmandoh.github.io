@@ -20,7 +20,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      # Two figures are fixed by his decision on 2026-12-29 and must not be "corrected":
+      #   deep-ml 46   the count in deep-ml/INDEX.md, his source of record. The platform
+      #                API reports 43; that difference is known and deliberate.
+      #   hackerrank 108  set by hand from the solved list. No cookie, no session secret,
+      #                nothing stored, so this run never reads it and never overwrites it.
       - name: Read the platforms and rewrite every surface from one ledger
-        env:
-          HACKERRANK_COOKIE: ${{ secrets.HACKERRANK_COOKIE }}
         run: python3 scripts/sync-ledger.py --push

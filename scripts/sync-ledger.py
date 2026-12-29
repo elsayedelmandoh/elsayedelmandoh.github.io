@@ -14,10 +14,19 @@ The profile card (elsayedelmandoh/elsayedelmandoh, today.py) reads the published
 ledger.json, so it follows without a second fetcher and without a token that can
 write into another repository.
 
-Sources, and what each one can prove without a session:
-  leetcode    public GraphQL, no sign-in            -> 123
-  deep-ml     api.deep-ml.com/user/<uid>, no sign-in -> 34 problems + 3 labs + 3 math + 3 intuition
-  hackerrank  needs the account's session cookie     -> 108 with HACKERRANK_COOKIE, else PINNED
+Sources, and what each one can prove:
+  leetcode    public GraphQL, read every run                 -> 123
+  deep-ml     api.deep-ml.com/user/<uid>, read every run      -> 43 by the platform's own lists
+  hackerrank  not readable from outside the account           -> 108, set by hand, never overwritten
+
+Two figures are deliberate and must not be "fixed":
+  deep-ml 46  the count in deep-ml/INDEX.md, his source of record. The platform
+              reports 43 (34 problems + 3 labs + 3 math + 3 intuition); the ledger
+              keeps 46 because the repository index is what he stands behind.
+  hackerrank 108  read once from the solved list inside the account. There is no
+              cookie, no session secret and nothing stored, so the automation does
+              not read it and does not overwrite it.
+He decided both on 2026-12-29; see POLICY below.
 
 Usage:
   python3 scripts/sync-ledger.py                 # dry run, prints what would change
@@ -46,12 +55,16 @@ HACKERRANK_USER = "elsayedelmandoh7"
 DEEPM_UID = "u4AHY6TYheUTK9Xx8jjklFerg533"
 PROFILE_REPO = ("elsayedelmandoh", "elsayedelmandoh")
 
-# What the published figure shows today. A pinned platform is still read on every
-# run: the run log carries the live value beside the pinned one, so drift is
-# visible without a permission prompt. Empty the pin and the live value is used.
-PINNED = {
-    "hackerrank": 108,   # the solved list, readable only from inside the account
-    "deepml": 46,        # the repository's Deep-ML file count; the platform API says 43
+# Fixed by his decision, 2026-12-29. These are not "stale" and not an error:
+# the ledger publishes what he stands behind, and the run log says why.
+#   deepml 46    deep-ml/INDEX.md is the source of record. The platform's own API
+#                reports 43 (34 problems + 3 labs + 3 math + 3 intuition); the
+#                difference is known and deliberate, so do not "correct" it.
+#   hackerrank   set by hand from the solved list inside the account. No cookie,
+#                no session secret, nothing stored: never read, never overwritten.
+FIXED = {
+    "hackerrank": 108,
+    "deepml": 46,
 }
 
 # Static figures, kept here so the ledger is complete in one file.
@@ -94,26 +107,12 @@ def deepml():
 
 
 def hackerrank():
-    """The solved total needs the account's session; the badges are the public proxy."""
-    cookie = os.environ.get("HACKERRANK_COOKIE", "").strip()
-    badges = {}
-    try:
-        raw = http(f"https://www.hackerrank.com/rest/hackers/{HACKERRANK_USER}/badges",
-                   headers={"User-Agent": "Mozilla/5.0"})
-        badges = {b["badge_type"]: b.get("solved", 0) for b in json.loads(raw).get("models", [])}
-    except Exception as exc:  # noqa: BLE001
-        print(f"  hackerrank badges unreadable: {exc}", file=sys.stderr)
-    out = {"badge_total": sum(badges.values()), "badges": badges, "session": False}
-    if cookie:
-        try:
-            raw = http("https://www.hackerrank.com/rest/contests/master/challenges"
-                       "?limit=1&offset=0&filters%5Bstatus%5D=solved",
-                       headers={"User-Agent": "Mozilla/5.0", "Cookie": cookie})
-            out["total"] = json.loads(raw)["total"]
-            out["session"] = True
-        except Exception as exc:  # noqa: BLE001
-            print(f"  hackerrank session read failed: {exc}", file=sys.stderr)
-    return out
+    """Not read: the solved total is only visible inside the account, and nothing is stored.
+
+    He set 108 by hand from the solved list and asked that it stay that way, so this
+    function reports the fixed figure and never touches the network.
+    """
+    return {"total": FIXED["hackerrank"], "read": False}
 
 
 def profile_index():
@@ -203,14 +202,16 @@ def build_ledger():
 
     problems = {}
     problems["leetcode"] = lc["all"]
-    problems["hackerrank"] = PINNED["hackerrank"] if PINNED.get("hackerrank") is not None else hr.get("total", 0)
-    problems["deepml"] = PINNED["deepml"] if PINNED.get("deepml") is not None else dm["total"]
+    problems["hackerrank"] = FIXED["hackerrank"]
+    problems["deepml"] = FIXED["deepml"]
     problems["total"] = problems["leetcode"] + problems["hackerrank"] + problems["deepml"]
 
-    if PINNED.get("hackerrank") is not None and hr.get("session") and hr.get("total") != PINNED["hackerrank"]:
-        print(f"  DRIFT hackerrank: live {hr['total']} vs pinned {PINNED['hackerrank']}")
-    if PINNED.get("deepml") is not None and dm["total"] != PINNED["deepml"]:
-        print(f"  DRIFT deepml: live {dm['total']} ({dm}) vs pinned {PINNED['deepml']}")
+    print(f"  hackerrank: {FIXED['hackerrank']}, set by hand, not read (no session is stored)")
+    if dm["total"] != FIXED["deepml"]:
+        print(f"  deep-ml: the platform reports {dm['total']} "
+              f"({dm['problems']} problems + {dm['labs']} labs + {dm['math']} math + {dm['intuition']} intuition); "
+              f"the ledger keeps {FIXED['deepml']} from deep-ml/INDEX.md, his source of record. "
+              "Known and deliberate: do not change it.")
 
     now = datetime.now(timezone.utc)
     years = (now - STARTED_WORK).days / 365.25
@@ -220,16 +221,24 @@ def build_ledger():
         "problems": problems,
         "problems_detail": {
             "leetcode": {k: v for k, v in lc.items()},
-            "deepml": dm,
-            "hackerrank": {"session": hr.get("session", False), "badge_total": hr.get("badge_total", 0),
-                           "pinned": PINNED.get("hackerrank") is not None},
+            "deepml": {**dm, "published": FIXED["deepml"],
+                       "why": "deep-ml/INDEX.md is the source of record; the platform API reports its own lists"},
+            "hackerrank": {"published": FIXED["hackerrank"], "read": False,
+                           "why": "set by hand from the solved list inside the account; no session is stored"},
         },
         "projects": idx,
         "repositories": {"public": gh.get("public_repos")},
         "students": {"total": sum(STUDENTS.values()), **STUDENTS},
         "certificates": CERTIFICATES,
         "years": {"total": int(years), "display": "2+"},
-        "pinned": {k: v for k, v in PINNED.items() if v is not None},
+        "fixed": dict(FIXED),
+        "policy": {
+            "decided": "2026-12-29, by Elsayed",
+            "deepml": "46 stands: it is the count in deep-ml/INDEX.md. The platform API says 43; "
+                      "the difference is deliberate and must not be corrected.",
+            "hackerrank": "108 stands: set by hand from the solved list. No cookie, no session secret, "
+                          "nothing stored; the automation never reads or overwrites it.",
+        },
     }
 
 
