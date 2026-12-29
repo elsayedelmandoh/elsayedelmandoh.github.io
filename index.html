@@ -155,7 +155,7 @@
 .hobby__books { grid-column: 1 / -1; list-style: none; margin: 8px 0 0; padding: 0; columns: 2; column-gap: var(--gutter); }
 .hobby__books li { font-size: var(--fs-xs); color: var(--ink-3); line-height: 1.55; padding-bottom: 2px; break-inside: avoid; }
 .hobby__books li.hobby__book--wide { column-span: all; }
-@media (max-width: 720px) { .hobby__books { columns: 1; } }
+@media (max-width: 720px) { .hobby__books { columns: 1; } .hobby__books--one{columns:1} .hobby__books .hobby__since{margin-left:6px} }
 
   .edu__links--grouped { display: block; max-width: 62ch; }
   .edu__links--grouped .mono { display: block; }
@@ -3972,78 +3972,84 @@
         <h2 class="section__title display">The rest of the <span class="mark">week</span>.</h2>
       </header>
 
-      <ul class="hobbies" data-reveal style="--d: 0ms;" data-show-more="5"><li class="hobby">
-          <span class="hobby__no">01</span>
-          <h3 class="hobby__name">Al Ahly <span class="hobby__since">2009</span></h3>
-          <p class="hobby__note"></p>
-        </li>
-        <li class="hobby">
-          <span class="hobby__no">02</span>
-          <h3 class="hobby__name">Karate <span class="hobby__since">2010</span></h3>
-          <p class="hobby__note"></p>
-        </li>
-        <li class="hobby">
-          <span class="hobby__no">03</span>
-          <h3 class="hobby__name">Real Madrid <span class="hobby__since">2013</span></h3>
-          <p class="hobby__note"></p>
-        </li>
-        <li class="hobby">
-          <span class="hobby__no">04</span>
-          <h3 class="hobby__name">Chess <span class="hobby__since">2014</span></h3>
-          <p class="hobby__note">Magnus Carlsen</p>
-        </li>
-        <li class="hobby">
-          <span class="hobby__no">05</span>
-          <h3 class="hobby__name">Manchester United <span class="hobby__since">2015</span></h3>
-          <p class="hobby__note"></p>
-        </li>
-        <li class="hobby">
-          <span class="hobby__no">06</span>
-          <h3 class="hobby__name">Gym <span class="hobby__since">2016</span></h3>
-          <p class="hobby__note"></p>
-        </li>
-        <li class="hobby">
-          <span class="hobby__no">07</span>
-          <h3 class="hobby__name">CrossFit <span class="hobby__since">2022</span></h3>
-          <p class="hobby__note"></p>
-        </li>
-        <li class="hobby">
-          <span class="hobby__no">08</span>
-          <h3 class="hobby__name">Music</h3>
-          <p class="hobby__note">Perfect (Acoustic) · Ed Sheeran</p>
-        </li>
-        <li class="hobby hobby--wide">
-          <span class="hobby__no">09</span>
-          <h3 class="hobby__name">Reading</h3>
-          <ul class="hobby__books"><li>Hands-On Machine Learning with Scikit-Learn and PyTorch &mdash; Aurélien Géron</li><li>Grokking Deep Learning &mdash; Andrew W. Trask</li><li>Python Crash Course &mdash; Eric Matthes</li><li>The Psychology of Money &mdash; Morgan Housel</li><li>Rich Dad Poor Dad &mdash; Robert T. Kiyosaki</li><li>Atomic Habits &mdash; James Clear</li><li>The 5 AM Club &mdash; Robin Sharma</li><li>The First 20 Hours &mdash; Josh Kaufman</li><li>The 48 Laws of Power &mdash; Robert Greene</li><li>The Scorpion: Omar Suleiman, Director of General Intelligence &mdash; Mohamed El-Baz</li></ul>
-        </li>
-        <li class="hobby hobby--wide">
-          <span class="hobby__no">10</span>
-          <h3 class="hobby__name">Movies</h3>
-          <p class="hobby__note">Mission: Impossible</p>
-          <p class="hobby__note">Terminator</p>
-          <p class="hobby__note">Black Widow (2021)</p>
-          <p class="hobby__note">Ghosted (2023)</p>
-        </li>
-        <li class="hobby hobby--wide">
-          <span class="hobby__no">11</span>
-          <h3 class="hobby__name">TV shows</h3>
-          <p class="hobby__note">CIA</p>
-          <p class="hobby__note">FBI</p>
-          <p class="hobby__note">Avatar: The Last Airbender</p>
-          <p class="hobby__note">Special Ops: Lioness</p>
-          <p class="hobby__note">The Queen's Gambit</p>
-        </li>
-        <li class="hobby hobby--wide hobby--langs">
-          <span class="hobby__no">12</span>
-          <h3 class="hobby__name">Languages</h3>
-          <ul class="hobby__langs">
-            <li><span class="langrow__text"><b>Arabic</b></span><span class="lead-dots" aria-hidden="true"></span><span class="langrow__lvl">Native</span></li>
-            <li><span class="langrow__text"><b>English</b></span><span class="lead-dots" aria-hidden="true"></span><span class="langrow__lvl">Professional</span></li>
-            <li><span class="langrow__text"><b>Russian</b> <em class="hobby__aside">(Russian 1 and 2 at the Egyptian Russian University, A+ in both)</em></span><span class="lead-dots" aria-hidden="true"></span><span class="langrow__lvl">Basics</span></li>
-          </ul>
-        </li>
-      </ul>
+      <ul class="hobbies" data-reveal style="--d: 0ms;" data-show-more="7">
+
+          <li class="hobby">
+            <span class="hobby__no">01</span>
+            <h3 class="hobby__name">Football <span class="hobby__since">2009</span></h3>
+            <ul class="hobby__books hobby__books--one">
+              <li>Al Ahly</li>
+              <li>Real Madrid <span class="hobby__since">2013</span></li>
+              <li>Manchester United <span class="hobby__since">2015</span></li>
+            </ul>
+          </li>
+
+          <li class="hobby">
+            <span class="hobby__no">02</span>
+            <h3 class="hobby__name">Sport</h3>
+            <ul class="hobby__books hobby__books--one">
+              <li>Karate <span class="hobby__since">2010</span></li>
+              <li>Gym <span class="hobby__since">2016</span></li>
+              <li>CrossFit <span class="hobby__since">2022</span></li>
+            </ul>
+          </li>
+
+          <li class="hobby">
+            <span class="hobby__no">03</span>
+            <h3 class="hobby__name">Chess <span class="hobby__since">2014</span></h3>
+            <p class="hobby__note">Magnus Carlsen</p>
+          </li>
+
+          <li class="hobby hobby--wide">
+            <span class="hobby__no">04</span>
+            <h3 class="hobby__name">Films &amp; Series</h3>
+            <ul class="hobby__books">
+              <li>Mission: Impossible</li>
+              <li>Terminator</li>
+              <li>Black Widow <span class="hobby__since">2021</span></li>
+              <li>Ghosted <span class="hobby__since">2023</span></li>
+              <li>CIA</li>
+              <li>FBI</li>
+              <li>Avatar: The Last Airbender</li>
+              <li>Special Ops: Lioness</li>
+              <li>The Queen's Gambit</li>
+            </ul>
+          </li>
+
+          <li class="hobby">
+            <span class="hobby__no">05</span>
+            <h3 class="hobby__name">Music</h3>
+            <p class="hobby__note">Perfect (Acoustic) &middot; Ed Sheeran</p>
+          </li>
+
+          <li class="hobby hobby--wide">
+            <span class="hobby__no">06</span>
+            <h3 class="hobby__name">Reading</h3>
+            <ul class="hobby__books">
+              <li>Hands-On Machine Learning with Scikit-Learn and PyTorch &mdash; Aur&eacute;lien G&eacute;ron</li>
+              <li>Grokking Deep Learning &mdash; Andrew W. Trask</li>
+              <li>Python Crash Course &mdash; Eric Matthes</li>
+              <li>The Psychology of Money &mdash; Morgan Housel</li>
+              <li>Rich Dad Poor Dad &mdash; Robert T. Kiyosaki</li>
+              <li>Atomic Habits &mdash; James Clear</li>
+              <li>The 5 AM Club &mdash; Robin Sharma</li>
+              <li>The First 20 Hours &mdash; Josh Kaufman</li>
+              <li>The 48 Laws of Power &mdash; Robert Greene</li>
+              <li>The Scorpion: Omar Suleiman, Director of General Intelligence &mdash; Mohamed El-Baz</li>
+            </ul>
+          </li>
+
+          <li class="hobby hobby--wide hobby--langs">
+            <span class="hobby__no">07</span>
+            <h3 class="hobby__name">Languages</h3>
+            <ul class="hobby__langs">
+              <li><span class="langrow__text"><b>Arabic</b></span><span class="lead-dots" aria-hidden="true"></span><span class="langrow__lvl">Native</span></li>
+              <li><span class="langrow__text"><b>English</b></span><span class="lead-dots" aria-hidden="true"></span><span class="langrow__lvl">Professional</span></li>
+              <li><span class="langrow__text"><b>Russian</b> <em class="hobby__aside">(Russian 1 and 2 at the Egyptian Russian University, A+ in both)</em></span><span class="lead-dots" aria-hidden="true"></span><span class="langrow__lvl">Basics</span></li>
+            </ul>
+          </li>
+
+        </ul>
     </div>
   </section>
 
