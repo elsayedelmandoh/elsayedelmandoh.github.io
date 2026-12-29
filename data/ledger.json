@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:55:58+00:00",
+  "generated_at": "2026-12-29T21:57:39+00:00",
   "problems": {
     "leetcode": 123,
     "hackerrank": 108,
@@ -25,7 +25,22 @@
     "hackerrank": {
       "published": 108,
       "read": false,
-      "why": "set by hand from the solved list inside the account; no session is stored"
+      "why": "set by hand from the solved list inside the account; no session is stored",
+      "badge_total": 89,
+      "badges": {
+        "problem-solving": 26,
+        "cpp": 0,
+        "java": 0,
+        "python": 60,
+        "30-days-of-code": 0,
+        "10-days-of-javascript": 0,
+        "10-days-of-statistics": 3,
+        "sql": 0,
+        "c": 0,
+        "ruby": 0
+      },
+      "repo_files": 109,
+      "alarm": "badge_total and repo_files are public proxies, recorded each run; a move in either means the hand-set figure needs a look"
     }
   },
   "projects": {
