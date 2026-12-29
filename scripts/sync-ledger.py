@@ -15,18 +15,22 @@ ledger.json, so it follows without a second fetcher and without a token that can
 write into another repository.
 
 Sources, and what each one can prove:
-  leetcode    public GraphQL, read every run                 -> 123
-  deep-ml     api.deep-ml.com/user/<uid>, read every run      -> 43 by the platform's own lists
-  hackerrank  not readable from outside the account           -> 108, set by hand, never overwritten
+  leetcode    public GraphQL, read every run                  -> 123
+  deep-ml     api.deep-ml.com/user/<uid>, read every run       -> 43 by the platform's own lists
+  hackerrank  deep-ml/INDEX.md, the solution index, read every run
+              -> distinct challenge slugs under hackerrank/, never the file count:
+                 a problem solved in two languages is one problem
 
-Two figures are deliberate and must not be "fixed":
-  deep-ml 46  the count in deep-ml/INDEX.md, his source of record. The platform
-              reports 43 (34 problems + 3 labs + 3 math + 3 intuition); the ledger
-              keeps 46 because the repository index is what he stands behind.
-  hackerrank 108  read once from the solved list inside the account. There is no
-              cookie, no session secret and nothing stored, so the automation does
-              not read it and does not overwrite it.
-He decided both on 2026-12-29; see POLICY below.
+Two rules he set on 2026-12-29:
+  deep-ml 46  stands as published: it is the count in deep-ml/INDEX.md, his source
+              of record. The platform API reports 43 (34 problems + 3 labs + 3 math
+              + 3 intuition); the difference is known and deliberate.
+  hackerrank  counts distinct challenge slugs from deep-ml/INDEX.md, not files:
+              109 files minus the one problem kept in two languages (Simple Array
+              Sum, C++ and Python) is 108, the published figure. No session, no
+              cookie, nothing stored. The raw file count stays as the sanity check,
+              and the alarm fires when the two drift apart by more than that one
+              known duplicate.
 
 Usage:
   python3 scripts/sync-ledger.py                 # dry run, prints what would change
@@ -54,6 +58,7 @@ LEETCODE_USER = "elsayedelmandoh7"
 HACKERRANK_USER = "elsayedelmandoh7"
 DEEPM_UID = "u4AHY6TYheUTK9Xx8jjklFerg533"
 DEEPM_REPO = "elsayedelmandoh/deep-ml"
+INDEX_URL = f"https://raw.githubusercontent.com/{DEEPM_REPO}/main/INDEX.md"
 PROFILE_REPO = ("elsayedelmandoh", "elsayedelmandoh")
 
 # Fixed by his decision, 2026-12-29. These are not "stale" and not an error:
@@ -61,12 +66,15 @@ PROFILE_REPO = ("elsayedelmandoh", "elsayedelmandoh")
 #   deepml 46    deep-ml/INDEX.md is the source of record. The platform's own API
 #                reports 43 (34 problems + 3 labs + 3 math + 3 intuition); the
 #                difference is known and deliberate, so do not "correct" it.
-#   hackerrank   set by hand from the solved list inside the account. No cookie,
-#                no session secret, nothing stored: never read, never overwritten.
+#   hackerrank   counted from deep-ml/INDEX.md as distinct challenge slugs (see
+#                hackerrank() below). No cookie, no session, nothing stored.
 FIXED = {
-    "hackerrank": 108,
     "deepml": 46,
 }
+
+# The one problem kept in two languages: Simple Array Sum, in C++ and in Python.
+# Any other gap between the file count and the slug count is news, and the alarm says so.
+KNOWN_DUPLICATES = {"simple-array-sum": 2}
 
 # Static figures, kept here so the ledger is complete in one file.
 STUDENTS = {"imssg": 200, "huawei": 30}
@@ -108,20 +116,30 @@ def deepml():
 
 
 def hackerrank():
-    """Not read directly: the solved total is only visible inside the account.
+    """Distinct challenge slugs under hackerrank/, read from deep-ml/INDEX.md.
 
-    He set 108 by hand from the solved list and asked that nothing be stored, so the
-    total is never fetched and never overwritten. Two public signals stand in as a
-    drift alarm, both unauthenticated:
+    A problem solved in two languages is one problem, so the published count is
+    distinct slugs and never the file count. He decided this on 2026-12-29:
+    109 files minus Simple Array Sum kept in C++ and Python is 108, which is what
+    the platform's solved list says, so the index is the source and no session,
+    cookie or secret is needed.
 
-      badges   the per-domain totals on /rest/hackers/<user>/badges (sums to 89 today;
-               they cover only some tracks, so this is not the solved total)
-      files    the solution files under hackerrank/ in the problem-solving repository
-               (109 today, one more than the solved count)
-
-    Both are recorded in the ledger every run. When either moves, the committed diff
-    and the run log say so, and the hand-set 108 gets a look.
+    The file count is kept as the sanity check: a genuine new problem adds a file
+    and a slug together and the published number moves. The alarm fires when the
+    file count and the slug count drift apart by more than the known duplicate,
+    and when the public badge totals move.
     """
+    slugs, files = {}, 0
+    try:
+        text = http(INDEX_URL)
+        for m in re.finditer(r"\[[^\]]+\]\((hackerrank/[^)]+)\)", text):
+            path = m.group(1)
+            slug = path.rsplit("/", 1)[-1].rsplit(".", 1)[0]
+            slugs.setdefault(slug, []).append(path)
+            files += 1
+    except Exception as exc:  # noqa: BLE001
+        print(f"  hackerrank index unreadable: {exc}", file=sys.stderr)
+
     badges = {}
     try:
         raw = http(f"https://www.hackerrank.com/rest/hackers/{HACKERRANK_USER}/badges",
@@ -129,16 +147,13 @@ def hackerrank():
         badges = {b["badge_type"]: b.get("solved", 0) for b in json.loads(raw).get("models", [])}
     except Exception as exc:  # noqa: BLE001
         print(f"  hackerrank badges unreadable: {exc}", file=sys.stderr)
-    files = None
-    try:
-        raw = http(f"https://api.github.com/repos/{DEEPM_REPO}/git/trees/main?recursive=1",
-                   headers={"User-Agent": "Mozilla/5.0", "Accept": "application/vnd.github+json"})
-        files = sum(1 for t in json.loads(raw).get("tree", [])
-                    if t.get("type") == "blob" and t["path"].startswith("hackerrank/"))
-    except Exception as exc:  # noqa: BLE001
-        print(f"  hackerrank file count unreadable: {exc}", file=sys.stderr)
-    return {"total": FIXED["hackerrank"], "read": False,
-            "badge_total": sum(badges.values()), "badges": badges, "repo_files": files}
+
+    distinct = len(slugs)
+    twice = {slug: paths for slug, paths in slugs.items() if len(paths) > 1}
+    unexpected = {slug: paths for slug, paths in twice.items() if KNOWN_DUPLICATES.get(slug) != len(paths)}
+    return {"total": distinct, "read": True, "files": files, "duplicates": files - distinct,
+            "twice": twice, "unexpected": unexpected,
+            "badge_total": sum(badges.values()), "badges": badges}
 
 
 def profile_index():
@@ -228,19 +243,30 @@ def build_ledger():
 
     problems = {}
     problems["leetcode"] = lc["all"]
-    problems["hackerrank"] = FIXED["hackerrank"]
+    problems["hackerrank"] = hr["total"]
     problems["deepml"] = FIXED["deepml"]
     problems["total"] = problems["leetcode"] + problems["hackerrank"] + problems["deepml"]
 
-    print(f"  hackerrank: {FIXED['hackerrank']}, set by hand, not read (no session is stored); "
-          f"public signals: badges {hr['badge_total']}, repo files {hr['repo_files']}")
+    print(f"  hackerrank: {hr['total']} distinct slugs from INDEX.md, {hr['files']} files "
+          f"({hr['duplicates']} kept twice); public badges {hr['badge_total']}")
+    if hr["unexpected"]:
+        print(f"  ALARM hackerrank: unexpected duplicate files {sorted(hr['unexpected'])}; "
+              "the slug count may be undercounting solved problems")
+    expected_extra = sum(len(paths) - 1 for paths in KNOWN_DUPLICATES.values())
+    if hr["total"] == 0:
+        print("  ALARM hackerrank: no slugs read from INDEX.md, the index may have moved")
+    elif hr["files"] - hr["total"] != expected_extra:
+        print(f"  ALARM hackerrank: {hr['files']} files against {hr['total']} slugs, "
+              f"{hr['files'] - hr['total']} extra; only {expected_extra} is known")
     if LEDGER.exists():
         try:
             prev = (json.loads(LEDGER.read_text(encoding="utf-8")).get("problems_detail") or {}).get("hackerrank") or {}
-            for key, label in (("badge_total", "badge total"), ("repo_files", "solution files")):
-                if prev.get(key) is not None and prev.get(key) != hr.get(key):
-                    print(f"  ALARM hackerrank: {label} {prev.get(key)} -> {hr.get(key)}; "
-                          f"the hand-set {FIXED['hackerrank']} may need a look")
+            if prev.get("badge_total") is not None and prev.get("badge_total") != hr.get("badge_total"):
+                print(f"  ALARM hackerrank: badge total {prev.get('badge_total')} -> {hr.get('badge_total')}; "
+                      "check the solved list")
+            if prev.get("published") is not None and prev.get("published") != hr["total"]:
+                print(f"  hackerrank: solved count moved {prev.get('published')} -> {hr['total']} "
+                      "(a new problem landed, publishing it)")
         except Exception:
             pass
     if dm["total"] != FIXED["deepml"]:
@@ -259,12 +285,14 @@ def build_ledger():
             "leetcode": {k: v for k, v in lc.items()},
             "deepml": {**dm, "published": FIXED["deepml"],
                        "why": "deep-ml/INDEX.md is the source of record; the platform API reports its own lists"},
-            "hackerrank": {"published": FIXED["hackerrank"], "read": False,
-                           "why": "set by hand from the solved list inside the account; no session is stored",
+            "hackerrank": {"published": hr["total"], "read": True,
+                           "source": "deep-ml/INDEX.md, distinct challenge slugs under hackerrank/",
+                           "why": "a problem solved in two languages is one problem; no session is stored",
+                           "files": hr["files"], "duplicates": hr["duplicates"],
+                           "twice": {k: v for k, v in hr["twice"].items()},
                            "badge_total": hr["badge_total"], "badges": hr["badges"],
-                           "repo_files": hr["repo_files"],
-                           "alarm": "badge_total and repo_files are public proxies, recorded each run; "
-                                    "a move in either means the hand-set figure needs a look"},
+                           "alarm": "fires when the file count and the slug count drift apart by more "
+                                    "than the known duplicate, or when the badge totals move"},
         },
         "projects": idx,
         "repositories": {"public": gh.get("public_repos")},
@@ -276,8 +304,9 @@ def build_ledger():
             "decided": "2026-12-29, by Elsayed",
             "deepml": "46 stands: it is the count in deep-ml/INDEX.md. The platform API says 43; "
                       "the difference is deliberate and must not be corrected.",
-            "hackerrank": "108 stands: set by hand from the solved list. No cookie, no session secret, "
-                          "nothing stored; the automation never reads or overwrites it.",
+            "hackerrank": "counted from deep-ml/INDEX.md as distinct challenge slugs, never files: "
+                          "109 files minus Simple Array Sum kept in C++ and Python is 108. No cookie, "
+                          "no session secret, nothing stored.",
         },
     }
 
