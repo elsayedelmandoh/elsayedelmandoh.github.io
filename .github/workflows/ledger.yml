@@ -1,0 +1,26 @@
+name: ledger
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ledger
+  cancel-in-progress: false
+
+jobs:
+  ledger:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Read the platforms and rewrite every surface from one ledger
+        env:
+          HACKERRANK_COOKIE: ${{ secrets.HACKERRANK_COOKIE }}
+        run: python3 scripts/sync-ledger.py --push
