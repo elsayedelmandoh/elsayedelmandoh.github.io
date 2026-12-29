@@ -252,7 +252,7 @@ def build_ledger():
     if hr["unexpected"]:
         print(f"  ALARM hackerrank: unexpected duplicate files {sorted(hr['unexpected'])}; "
               "the slug count may be undercounting solved problems")
-    expected_extra = sum(len(paths) - 1 for paths in KNOWN_DUPLICATES.values())
+    expected_extra = sum(count - 1 for count in KNOWN_DUPLICATES.values())
     if hr["total"] == 0:
         print("  ALARM hackerrank: no slugs read from INDEX.md, the index may have moved")
     elif hr["files"] - hr["total"] != expected_extra:
