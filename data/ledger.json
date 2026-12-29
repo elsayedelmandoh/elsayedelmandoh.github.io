@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:28:52+00:00",
+  "generated_at": "2026-12-29T21:55:58+00:00",
   "problems": {
     "leetcode": 123,
     "hackerrank": 108,
@@ -18,12 +18,14 @@
       "labs": 3,
       "math": 3,
       "intuition": 3,
-      "total": 43
+      "total": 43,
+      "published": 46,
+      "why": "deep-ml/INDEX.md is the source of record; the platform API reports its own lists"
     },
     "hackerrank": {
-      "session": false,
-      "badge_total": 89,
-      "pinned": true
+      "published": 108,
+      "read": false,
+      "why": "set by hand from the solved list inside the account; no session is stored"
     }
   },
   "projects": {
@@ -44,8 +46,13 @@
     "total": 2,
     "display": "2+"
   },
-  "pinned": {
+  "fixed": {
     "hackerrank": 108,
     "deepml": 46
+  },
+  "policy": {
+    "decided": "2026-12-29, by Elsayed",
+    "deepml": "46 stands: it is the count in deep-ml/INDEX.md. The platform API says 43; the difference is deliberate and must not be corrected.",
+    "hackerrank": "108 stands: set by hand from the solved list. No cookie, no session secret, nothing stored; the automation never reads or overwrites it."
   }
 }
