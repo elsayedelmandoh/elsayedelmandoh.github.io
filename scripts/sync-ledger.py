@@ -225,10 +225,7 @@ def build_ledger():
                            "pinned": PINNED.get("hackerrank") is not None},
         },
         "projects": idx,
-        "repositories": {
-            "public": gh.get("public_repos"),
-            "forks": gh.get("forks"),
-        },
+        "repositories": {"public": gh.get("public_repos")},
         "students": {"total": sum(STUDENTS.values()), **STUDENTS},
         "certificates": CERTIFICATES,
         "years": {"total": int(years), "display": "2+"},
