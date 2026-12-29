@@ -53,6 +53,7 @@ BOT = ROOT / "js" / "ask-bot.js"
 LEETCODE_USER = "elsayedelmandoh7"
 HACKERRANK_USER = "elsayedelmandoh7"
 DEEPM_UID = "u4AHY6TYheUTK9Xx8jjklFerg533"
+DEEPM_REPO = "elsayedelmandoh/deep-ml"
 PROFILE_REPO = ("elsayedelmandoh", "elsayedelmandoh")
 
 # Fixed by his decision, 2026-12-29. These are not "stale" and not an error:
@@ -107,12 +108,37 @@ def deepml():
 
 
 def hackerrank():
-    """Not read: the solved total is only visible inside the account, and nothing is stored.
+    """Not read directly: the solved total is only visible inside the account.
 
-    He set 108 by hand from the solved list and asked that it stay that way, so this
-    function reports the fixed figure and never touches the network.
+    He set 108 by hand from the solved list and asked that nothing be stored, so the
+    total is never fetched and never overwritten. Two public signals stand in as a
+    drift alarm, both unauthenticated:
+
+      badges   the per-domain totals on /rest/hackers/<user>/badges (sums to 89 today;
+               they cover only some tracks, so this is not the solved total)
+      files    the solution files under hackerrank/ in the problem-solving repository
+               (109 today, one more than the solved count)
+
+    Both are recorded in the ledger every run. When either moves, the committed diff
+    and the run log say so, and the hand-set 108 gets a look.
     """
-    return {"total": FIXED["hackerrank"], "read": False}
+    badges = {}
+    try:
+        raw = http(f"https://www.hackerrank.com/rest/hackers/{HACKERRANK_USER}/badges",
+                   headers={"User-Agent": "Mozilla/5.0"})
+        badges = {b["badge_type"]: b.get("solved", 0) for b in json.loads(raw).get("models", [])}
+    except Exception as exc:  # noqa: BLE001
+        print(f"  hackerrank badges unreadable: {exc}", file=sys.stderr)
+    files = None
+    try:
+        raw = http(f"https://api.github.com/repos/{DEEPM_REPO}/git/trees/main?recursive=1",
+                   headers={"User-Agent": "Mozilla/5.0", "Accept": "application/vnd.github+json"})
+        files = sum(1 for t in json.loads(raw).get("tree", [])
+                    if t.get("type") == "blob" and t["path"].startswith("hackerrank/"))
+    except Exception as exc:  # noqa: BLE001
+        print(f"  hackerrank file count unreadable: {exc}", file=sys.stderr)
+    return {"total": FIXED["hackerrank"], "read": False,
+            "badge_total": sum(badges.values()), "badges": badges, "repo_files": files}
 
 
 def profile_index():
@@ -206,7 +232,17 @@ def build_ledger():
     problems["deepml"] = FIXED["deepml"]
     problems["total"] = problems["leetcode"] + problems["hackerrank"] + problems["deepml"]
 
-    print(f"  hackerrank: {FIXED['hackerrank']}, set by hand, not read (no session is stored)")
+    print(f"  hackerrank: {FIXED['hackerrank']}, set by hand, not read (no session is stored); "
+          f"public signals: badges {hr['badge_total']}, repo files {hr['repo_files']}")
+    if LEDGER.exists():
+        try:
+            prev = (json.loads(LEDGER.read_text(encoding="utf-8")).get("problems_detail") or {}).get("hackerrank") or {}
+            for key, label in (("badge_total", "badge total"), ("repo_files", "solution files")):
+                if prev.get(key) is not None and prev.get(key) != hr.get(key):
+                    print(f"  ALARM hackerrank: {label} {prev.get(key)} -> {hr.get(key)}; "
+                          f"the hand-set {FIXED['hackerrank']} may need a look")
+        except Exception:
+            pass
     if dm["total"] != FIXED["deepml"]:
         print(f"  deep-ml: the platform reports {dm['total']} "
               f"({dm['problems']} problems + {dm['labs']} labs + {dm['math']} math + {dm['intuition']} intuition); "
@@ -224,7 +260,11 @@ def build_ledger():
             "deepml": {**dm, "published": FIXED["deepml"],
                        "why": "deep-ml/INDEX.md is the source of record; the platform API reports its own lists"},
             "hackerrank": {"published": FIXED["hackerrank"], "read": False,
-                           "why": "set by hand from the solved list inside the account; no session is stored"},
+                           "why": "set by hand from the solved list inside the account; no session is stored",
+                           "badge_total": hr["badge_total"], "badges": hr["badges"],
+                           "repo_files": hr["repo_files"],
+                           "alarm": "badge_total and repo_files are public proxies, recorded each run; "
+                                    "a move in either means the hand-set figure needs a look"},
         },
         "projects": idx,
         "repositories": {"public": gh.get("public_repos")},
