@@ -64,6 +64,29 @@ def load_tab(path):
     rows = raw["values"] if isinstance(raw, dict) and "values" in raw else raw
     if not isinstance(rows, list):
         fail("the tab file does not hold a 2D array of cells")
+    return rows_from_grid(rows)
+
+
+def load_md(path):
+    """Read answers.md (the vault record) into the same row shape as a tab.
+
+    answers.md is a markdown table with the same columns the sheet carried, so
+    the grid is rebuilt from its pipe rows and handed to the same reader.
+    """
+    grid = []
+    for line in open(path, encoding="utf-8").read().splitlines():
+        if not line.startswith("| "):
+            continue
+        cells = [c.strip() for c in line.strip("|").split("|")]
+        if set("".join(cells)) <= set("-: "):
+            continue
+        grid.append(cells)
+    if not grid:
+        fail("answers.md has no table rows")
+    return rows_from_grid(grid)
+
+
+def rows_from_grid(rows):
     hdr = None
     for i, row in enumerate(rows):
         cells = [norm(c).lower() for c in row]
@@ -179,7 +202,7 @@ def plates_from_source(source):
 
 # ------------------------------------------------------------ merge and diff
 
-def build(tab, prof):
+def build(tab, prof, previous_rows=None, keep_phrases=False):
     pending = [r for r in tab if r["en"] == ""]
     tab = [r for r in tab if r["en"] != ""]
     answers = prof["answers"]
@@ -205,6 +228,25 @@ def build(tab, prof):
             fail("tab row %d (%r) matches %d entries in the file word for word; cannot pick one"
                  % (row["num"], row["question"], len(cand)))
 
+    # A row whose own text changed still has a home: the entry that carried the
+    # previous text of the same numbered row in the previous copy of the record.
+    if previous_rows:
+        prev_en = {r["num"]: norm(r["en"]) for r in previous_rows if r.get("en")}
+        for r, row in enumerate(tab):
+            if match[r] is not None:
+                continue
+            want = prev_en.get(row["num"])
+            if not want:
+                continue
+            cand = [i for i, e in enumerate(answers)
+                    if i not in used and norm(e.get("en", "")) == want]
+            if len(cand) == 1:
+                match[r] = cand[0]
+                used[cand[0]] = r
+            elif len(cand) > 1:
+                fail("tab row %d (%r) matches %d entries by its previous text; cannot pick one"
+                     % (row["num"], row["question"], len(cand)))
+
     if all(m is None for m in match) and len(tab) == len(answers):
         for r in range(len(tab)):
             match[r] = r
@@ -226,6 +268,19 @@ def build(tab, prof):
         elif len(cand) > 1:
             fail("tab row %d (%r) matches %d entries by phrase; cannot pick one"
                  % (row["num"], row["question"], len(cand)))
+
+    # Last resort: a leftover row whose question carries a leftover entry's id as
+    # a word is that entry (for example "What did you do at Deloitte?" -> deloitte).
+    for r in [r for r in range(len(tab)) if match[r] is None]:
+        words = set(slug(tab[r]["question"]).split("-"))
+        cand = [i for i in range(len(answers)) if i not in used
+                and (answers[i].get("id") or "").replace("-", "") in
+                {w.replace("-", "") for w in words}]
+        if len(cand) == 1:
+            match[r] = cand[0]
+            used[cand[0]] = r
+            print("matched row %d (%r) to entry %r by its question"
+                  % (tab[r]["num"], tab[r]["question"][:50], answers[cand[0]].get("id")))
 
     orphans = [answers[i] for i in range(len(answers)) if i not in used]
     if orphans:
@@ -268,12 +323,18 @@ def build(tab, prof):
             entry["ar"] = row["ar"]
             # A filled Phrases cell is authoritative for that row. An empty one leaves the
             # entry's phrases exactly as they are, so the existing corpus never re-routes.
-            if split_phrases(row.get("phrases", "")):
+            if not keep_phrases and split_phrases(row.get("phrases", "")):
                 want = row_phrases(row)
                 if want != sorted(old.get("phrases") or []):
                     entry["phrases"] = want
+            # The plates a row points at move when the site renumbers them, so a
+            # non-empty source always wins; an empty one never wipes the entry.
+            want_plates = plates_from_source(row["source"])
+            if want_plates and want_plates != list(old.get("plates") or []):
+                entry["plates"] = want_plates
             if (norm(old.get("en")) != row["en"] or norm(old.get("ar")) != row["ar"]
-                    or entry.get("phrases") != old.get("phrases")):
+                    or entry.get("phrases") != old.get("phrases")
+                    or entry.get("plates") != old.get("plates")):
                 changed.append((old, entry))
             if match[r] != r:
                 reordered.append((old.get("id"), match[r], r))
@@ -306,6 +367,8 @@ def print_diff(tab, file_count, added, changed, reordered, same_order, pending):
         if norm(old.get("ar")) != norm(new.get("ar")):
             print("  ar: %s" % norm(old.get("ar"))[:160])
             print("   -> %s" % norm(new.get("ar"))[:160])
+        if old.get("plates") != new.get("plates"):
+            print("  plates: %r -> %r" % (old.get("plates"), new.get("plates")))
         if old.get("phrases") != new.get("phrases"):
             was, now = set(old.get("phrases") or []), set(new.get("phrases") or [])
             print("  phrases: %d -> %d" % (len(was), len(now)))
@@ -439,19 +502,32 @@ def verify_deployed(local_answers, want_version=None, timeout=240):
 
 def main():
     ap = argparse.ArgumentParser(description="Sync the BOT Q&A tab into data/elsayed-profile.json")
-    ap.add_argument("--tab", required=True, help="JSON from `tools google-sheets read-range --json`")
+    ap.add_argument("--tab", help="JSON from `tools google-sheets read-range --json`")
+    ap.add_argument("--md", help="answers.md, the source of record (markdown table)")
+    ap.add_argument("--previous-md", help="the answers.md from before the edit, used to match rows whose text changed")
     ap.add_argument("--push", action="store_true", help="write, commit, push to main and verify (default: dry run)")
     ap.add_argument("--no-verify", action="store_true", help="skip the deployed-site check")
+    ap.add_argument("--keep-phrases", action="store_true",
+                    help="never rewrite an existing entry's phrases (answers.md keeps a shorter copy)")
     ap.add_argument("--token-file", help="file holding the GitHub token for the push (or set GITHUB_TOKEN)")
     ap.add_argument("--verify-timeout", type=int, default=240)
     args = ap.parse_args()
 
-    tab = load_tab(args.tab)
+    if not args.tab and not args.md:
+        fail("pass --md answers.md (the source of record) or --tab <sheet json>")
+    if args.md:
+        tab = load_md(args.md)
+        source_name = "answers.md"
+    else:
+        tab = load_tab(args.tab)
+        source_name = "the tab"
+    previous_rows = load_md(args.previous_md) if args.previous_md else None
     original_text = open(PROFILE, encoding="utf-8").read()
     prof = json.loads(original_text)
     print("file answers: %d" % len(prof["answers"]))
 
-    new_answers, added, changed, reordered, same_order, pending = build(tab, prof)
+    new_answers, added, changed, reordered, same_order, pending = build(
+        tab, prof, previous_rows, keep_phrases=args.keep_phrases)
     print_diff(tab, len(prof["answers"]), added, changed, reordered, same_order, pending)
 
     nothing = not added and not changed and same_order
@@ -475,7 +551,7 @@ def main():
     write_profile(new_answers, original_text)
     old_v, new_v = bump_version()
     print("\nwrote data/elsayed-profile.json (%d answers), bumped profileUrl ?v=%d -> ?v=%d" % (len(new_answers), old_v, new_v))
-    sha = commit_and_push("BOT Q&A: sync %d answers from the tab" % len(new_answers), args.token_file)
+    sha = commit_and_push("BOT Q&A: sync %d answers from %s" % (len(new_answers), source_name), args.token_file)
     print("pushed to main at %s" % sha)
     if not args.no_verify:
         ok = verify_deployed(new_answers, new_v, args.verify_timeout)
