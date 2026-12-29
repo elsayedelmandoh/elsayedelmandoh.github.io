@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:24:23+00:00",
+  "generated_at": "2026-12-29T21:28:52+00:00",
   "problems": {
     "leetcode": 123,
     "hackerrank": 108,
@@ -32,8 +32,7 @@
     "total": 98
   },
   "repositories": {
-    "public": 110,
-    "with_forks": 110
+    "public": 110
   },
   "students": {
     "total": 230,
