@@ -1117,8 +1117,8 @@
    "plates": [
     "Plate 03: Things I built"
    ],
-   "en": "Four groups, forty-three instruments. Retrieval, LLM systems and NLP is the deepest: hybrid retrieval, reranking, LangChain, LangGraph agents, evaluation. Modelling covers machine learning, deep learning, CNNs, computer vision, DQN, PPO and SAC. Data and delivery is Python, DuckDB, Pandas, FastAPI, Streamlit, Docker, AWS and vector stores.",
-   "ar": "أربع مجموعات، وتلاتة وأربعين أداة. الاسترجاع وأنظمة الـ LLM والـ NLP هو الأعمق: استرجاع هجين، وإعادة ترتيب، وLangChain، ووكلاء LangGraph، وتقييم. والمودلينج فيه تعلّم آلة وتعلّم عميق وCNNs ورؤية حاسوبية وDQN وPPO وSAC. والبيانات والتسليم: Python وDuckDB وPandas وFastAPI وStreamlit وDocker وAWS ومخازن المتجهات."
+   "en": "Four groups, forty-three of them on the site. Retrieval, LLM systems and NLP is the deepest: hybrid retrieval, reranking, LangChain, LangGraph agents, evaluation. Modelling covers machine learning, deep learning, CNNs, computer vision, DQN, PPO and SAC. Data and delivery is Python, DuckDB, Pandas, FastAPI, Streamlit, Docker, AWS and vector stores.",
+   "ar": "أربع مجموعات، وتلاتة وأربعين منهم على الموقع. الاسترجاع وأنظمة الـ LLM والـ NLP هو الأعمق: استرجاع هجين، وإعادة ترتيب، وLangChain، ووكلاء LangGraph، وتقييم. والمودلينج فيه تعلّم آلة وتعلّم عميق وCNNs ورؤية حاسوبية وDQN وPPO وSAC. والبيانات والتسليم: Python وDuckDB وPandas وFastAPI وStreamlit وDocker وAWS ومخازن المتجهات."
   },
   {
    "id": "qa-llmrag",
