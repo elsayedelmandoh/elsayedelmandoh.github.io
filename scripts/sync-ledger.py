@@ -227,7 +227,7 @@ def build_ledger():
         "projects": idx,
         "repositories": {
             "public": gh.get("public_repos"),
-            "with_forks": gh.get("public_repos"),
+            "forks": gh.get("forks"),
         },
         "students": {"total": sum(STUDENTS.values()), **STUDENTS},
         "certificates": CERTIFICATES,
@@ -318,7 +318,15 @@ def main():
     bot_after = bump_corpus_version(bot_before) if corpus_after != corpus_before else bot_before
 
     ledger_text = json.dumps(ledger, indent=2, ensure_ascii=False) + "\n"
-    ledger_changed = (not LEDGER.exists()) or LEDGER.read_text(encoding="utf-8") != ledger_text
+    ledger_changed = True
+    if LEDGER.exists():
+        try:
+            old = json.loads(LEDGER.read_text(encoding="utf-8"))
+            new_cmp = {k: v for k, v in ledger.items() if k != "generated_at"}
+            old_cmp = {k: v for k, v in old.items() if k != "generated_at"}
+            ledger_changed = old_cmp != new_cmp
+        except Exception:
+            ledger_changed = True
 
     changed = []
     if ledger_changed:
