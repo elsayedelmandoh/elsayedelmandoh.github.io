@@ -891,12 +891,14 @@
    "id": "qa-now",
    "phrases": [
     "What are you doing now?",
-    "what are you doing now",
+    "What do you work on?",
+    "current job",
     "current role",
+    "doing now",
+    "what are you doing now",
+    "what are you doing now?",
     "where do you work now",
     "بتشتغل في إيه دلوقتي؟",
-    "doing now",
-    "current job",
     "دلوقتي"
    ],
    "plates": [
@@ -1094,25 +1096,34 @@
   {
    "id": "skills",
    "phrases": [
-    "skills",
-    "stack",
-    "technologies",
-    "tech stack",
-    "what can he do",
-    "expertise",
-    "tools does he use",
-    "مهارات",
-    "مهارته",
-    "المهارات",
-    "تكنولوجي",
-    "أدوات",
     "What's your stack?",
-    "الـ stack بتاعك إيه؟",
-    "your stack",
-    "tools you use",
+    "expertise",
+    "skills",
     "skills and tools",
+    "stack",
+    "tech stack",
+    "technologies",
+    "tools does he use",
+    "tools you use",
+    "what can he do",
     "what tools do you use",
-    "بتشتغل بايه"
+    "what's your stack?",
+    "your stack",
+    "أدوات",
+    "إيه الأدوات اللي بتستخدمها",
+    "إيه التقنيات اللي بتشتغل بيها",
+    "إيه الـ tools اللي بتشتغل بيها",
+    "إيه الـstack بتاعك",
+    "التقنيات اللي بتعرفها",
+    "الستاك بتاعك إيه",
+    "الـ stack بتاعك إيه؟",
+    "المهارات",
+    "بتستخدم إيه",
+    "بتشتغل بإيه",
+    "بتشتغل بايه",
+    "تكنولوجي",
+    "مهارات",
+    "مهارته"
    ],
    "plates": [
     "Plate 03: Things I built"
@@ -1291,12 +1302,13 @@
    "id": "qa-booking",
    "phrases": [
     "Can you build a booking bot for a small business?",
-    "booking bot",
     "appointment bot",
     "automation for a small business",
-    "تقدر تبني بوت حجز لبيزنس صغير؟",
     "booking automation",
-    "بوت حجز"
+    "booking bot",
+    "can you build a booking bot for a small business?",
+    "بوت حجز",
+    "تقدر تبني بوت حجز لبيزنس صغير؟"
    ],
    "plates": [
     "Plate 04: Services"
@@ -1353,13 +1365,14 @@
    "id": "qa-writing",
    "phrases": [
     "Do you write and translate?",
-    "translation",
-    "translate chinese",
     "cv writing",
-    "write my cv",
-    "بتكتب وتترجم؟",
+    "do you write and translate?",
+    "translate chinese",
+    "translation",
     "write and translate",
-    "بتترجم"
+    "write my cv",
+    "بتترجم",
+    "بتكتب وتترجم؟"
    ],
    "plates": [
     "Plate 04: Services"
@@ -2132,7 +2145,10 @@
    "id": "do-you-build-bots-for-real-estate-online",
    "phrases": [
     "Do you build bots for real estate, online stores and e-commerce?",
-    "do you build bots for real estate, online stores and e-commerce?"
+    "do you build bots for real estate, online stores and e-commerce?",
+    "عندك بوت للعقارات؟",
+    "عندك حاجة للمتاجر الأونلاين؟",
+    "عندك شات بوت للمتاجر الإلكترونية؟"
    ],
    "plates": [
     "Plate 04: Services"
