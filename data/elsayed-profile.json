@@ -1088,8 +1088,8 @@
    "plates": [
     "Plate 03: Things I built"
    ],
-   "en": "GitHub, and there are ninety-seven projects built there. Forty-three of them are on the site's Things I built plate with the stack and the result each one carries, sixteen of them with a live demo, and the rest are on the GitHub profile.",
-   "ar": "على GitHub، وفيه سبعة وتسعين مشروع. ثلاثة وأربعين منهم على لوحة «الأشياء اللي بنيتها» في الموقع، وكل واحد معاه الـ stack والنتيجة، وستاشر فيهم بديمو شغال، والباقي على بروفايل GitHub."
+   "en": "GitHub, and ninety-seven projects are built so far. Forty-three of them are on the site's Things I built plate with the stack and the result each one carries, sixteen of them with a live demo, and the rest are on the GitHub profile.",
+   "ar": "على GitHub، وسبعة وتسعين مشروع مبني لحد دلوقتي. ثلاثة وأربعين منهم على لوحة «الأشياء اللي بنيتها» في الموقع، وكل واحد معاه الـ stack والنتيجة، وستاشر فيهم بديمو شغال، والباقي على بروفايل GitHub."
   },
   {
    "id": "skills",
@@ -2173,7 +2173,7 @@
     "Plate 00: The Engineer"
    ],
    "en": "Two hundred and seventy-seven, across three platforms: 123 on LeetCode, 108 on HackerRank and 46 on Deep-ML. The solutions live in the problem-solving repository, and the running total comes from the index there.",
-   "ar": "مية سبعة وسبعين مسألة على تلات منصات: 123 على LeetCode، و108 على HackerRank، و46 على Deep-ML. الحلول في ريبو حل المشاكل، والرقم بيتحدّث من الـindex اللي جواه."
+   "ar": "ميتين سبعة وسبعين مسألة على تلات منصات: 123 على LeetCode، و108 على HackerRank، و46 على Deep-ML. الحلول في ريبو حل المشاكل، والرقم بيتحدّث من الـindex اللي جواه."
   }
  ]
 }
