@@ -369,7 +369,7 @@
   .tl__media{display:grid;gap:12px;align-content:start;min-width:0}
   .tl__film{display:grid;align-items:start;gap:8px;margin:0;min-width:0}
   .tl__film > img{width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--rule)}
-  .tl__film .video__cap{margin:0}
+  .tl__film .video__cap{margin:0} /* the Work plate right-hand column also carries certificate and dashboard thumbs; without a rule of their own they shrink to about 96x72 and read as an empty box */ .tl__certs{display:grid;gap:10px;align-content:start;min-width:0} .tl__certs .edu__thumb{display:flex;align-items:center;justify-content:center;width:100%;height:auto;max-height:220px;padding:6px;overflow:hidden;background:var(--paper);border:1px solid var(--rule);cursor:zoom-in} .tl__certs .edu__thumb img{display:block;width:auto;height:auto;max-width:100%;max-height:208px;object-fit:contain} .tl__certs .edu__thumb--wide{height:auto;max-height:none;padding:0;display:block} .tl__certs .edu__thumb--wide img{width:100%;max-height:none} .tl__certs .edu__cert figcaption{margin:0}
   /* the Electro PI entry closes with its repositories, side by side */
   .tl__repos{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin-top:16px}
   .tl__repos-label{flex:1 1 100%;margin:0 0 2px;font-family:var(--font-mono);font-size:var(--fs-micro);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
@@ -2518,7 +2518,7 @@
                       </div>
                       <div class="projrow__fig"><figure class="film__thumb tl__film">
                       <button class="edu__thumb video__thumb" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/3sK3hZ6b6Qo?autoplay=1&amp;rel=0" data-video-title="Recorded walkthrough · problem, data, model and a reproducible build" aria-label="Play: Recorded walkthrough - Sentiment Sleuth">
-                      <img src="https://github.com/user-attachments/assets/4737c5f6-65e0-42c2-a779-dde2d5911891" alt="The Sentiment Sleuth recorded walkthrough" width="1280" height="720" loading="lazy" decoding="async">
+                      <img src="img/video-sentiment-sleuth.jpg" alt="The Sentiment Sleuth recorded walkthrough" width="1280" height="720" loading="lazy" decoding="async">
                       </button>
                       <figcaption class="video__cap">Recorded walkthrough · problem, data, model and a reproducible build</figcaption>
                       </figure>
@@ -2566,7 +2566,7 @@
                       </div>
                       <div class="projrow__fig"><figure class="film__thumb tl__film">
                       <button class="edu__thumb video__thumb" type="button" data-video-embed="https://www.youtube-nocookie.com/embed/mqHl5ZlkXpo?autoplay=1&amp;rel=0" data-video-title="Recorded demo · a course PDF in, an answer with page-level citations" aria-label="Play: Recorded demo - RUSS">
-                      <img src="https://github.com/user-attachments/assets/33daa933-1499-48bd-b319-57756d3d611c" alt="The RUSS recorded demo" width="1280" height="618" loading="lazy" decoding="async">
+                      <img src="img/video-russ-demo.jpg" alt="The RUSS recorded demo" width="1280" height="618" loading="lazy" decoding="async">
                       </button>
                       <figcaption class="video__cap">Recorded demo · a course PDF in, an answer with page-level citations</figcaption>
                       </figure></div></article>
@@ -3999,7 +3999,7 @@
         </li>
         <li class="hobby">
           <span class="hobby__no">06</span>
-          <h3 class="hobby__name">Gym <span class="hobby__since">2017</span></h3>
+          <h3 class="hobby__name">Gym <span class="hobby__since">2016</span></h3>
           <p class="hobby__note"></p>
         </li>
         <li class="hobby">
@@ -4015,28 +4015,7 @@
         <li class="hobby hobby--wide">
           <span class="hobby__no">09</span>
           <h3 class="hobby__name">Reading <span class="hobby__since">2020</span></h3>
-          <ul class="hobby__books">
-            <li>Rich Dad Poor Dad — Robert T. Kiyosaki</li>
-            <li>Atomic Habits — James Clear</li>
-            <li class="hobby__book--wide">The Scorpion: Omar Suleiman, Director of General Intelligence — Mohamed El-Baz</li>
-            <li>48 Laws of Power — Robert Greene</li>
-            <li>Hands-On Machine Learning with Scikit-Learn and PyTorch — Aurélien Géron</li>
-            <li>Grokking Machine Learning — Luis G. Serrano</li>
-            <li>Grokking Deep Learning — Andrew W. Trask</li>
-            <li>Python Crash Course — Eric Matthes</li>
-            <li>Think Python — Allen B. Downey</li>
-            <li>The 7 Habits of Highly Effective People — Stephen R. Covey</li>
-            <li>The First 20 Hours — Josh Kaufman</li>
-            <li>The Psychology of Money — Morgan Housel</li>
-            <li>The 5 AM Club — Robin Sharma</li>
-            <li>Effortless — Greg McKeown</li>
-            <li>How to Change — Katy Milkman</li>
-            <li>Love Your Life, Not Theirs — Rachel Cruze</li>
-            <li>The Mind Managers — Herbert I. Schiller</li>
-            <li>The Talent Code — Daniel Coyle</li>
-            <li>The Miracle Morning — Hal Elrod</li>
-            <li>The Subtle Art of Not Giving a F*ck — Mark Manson</li>
-          </ul>
+          <ul class="hobby__books"><li>Hands-On Machine Learning with Scikit-Learn and PyTorch &mdash; Aurélien Géron</li><li>Grokking Deep Learning &mdash; Andrew W. Trask</li><li>The Psychology of Money &mdash; Morgan Housel</li><li>Atomic Habits &mdash; James Clear</li></ul>
         </li>
         <li class="hobby hobby--wide">
           <span class="hobby__no">10</span>
