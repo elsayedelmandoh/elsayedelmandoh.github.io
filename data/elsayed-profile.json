@@ -2151,6 +2151,29 @@
    ],
    "en": "I've worked with Electro Pi as a machine learning engineer and intern, ACUD as a data science trainee, Digilians as an artificial intelligence engineer, Huawei ICT Academy as an AI instructor, Deloitte as an LLM engineer, and head of AI at International Modern School (Sayed Galal).",
    "ar": "اشتغلت مع Electro Pi كمهندس تعلّم آلة ومتدرب، وACUD كمتدرّب في علم البيانات، وDigilians كمهندس ذكاء اصطناعي، وHuawei ICT Academy كمدرّب ذكاء اصطناعي، وDeloitte كمهندس LLM، ورئيس الذكاء الاصطناعي في International Modern School (Sayed Galal)."
+  },
+  {
+   "id": "how-many-problems-have-you-solved",
+   "phrases": [
+    "277 problems",
+    "How many problems have you solved?",
+    "deep-ml problems",
+    "how many hackerrank problems",
+    "how many leetcode problems",
+    "how many problems",
+    "how many problems have you solved",
+    "how many problems have you solved?",
+    "problems solved",
+    "solved problems",
+    "حليت كام مسألة",
+    "عدد المسائل المحلولة",
+    "كام مسألة حليت"
+   ],
+   "plates": [
+    "Plate 00: The Engineer"
+   ],
+   "en": "Two hundred and seventy-seven, across three platforms: 123 on LeetCode, 108 on HackerRank and 46 on Deep-ML. The solutions live in the problem-solving repository, and the running total comes from the index there.",
+   "ar": "مية سبعة وسبعين مسألة على تلات منصات: 123 على LeetCode، و108 على HackerRank، و46 على Deep-ML. الحلول في ريبو حل المشاكل، والرقم بيتحدّث من الـindex اللي جواه."
   }
  ]
 }
