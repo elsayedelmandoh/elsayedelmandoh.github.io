@@ -62,32 +62,6 @@
   --t-slow: 0.7s var(--ease-out);
 }
 
-:root[data-theme='light'] {
-  color-scheme: light;
-
-  /* the same sheet in daylight */
-  --paper:   #F7F2E6;
-  --paper-2: #F0E9D9;
-  --paper-3: #FCF9F1;
-
-  --ink:   #16211F;
-  --ink-2: #3B4A46;
-  --ink-3: #6C7A75;
-
-  --gold:      #8A6618;
-  --gold-ink:  #7A5A12;
-  --gold-soft: rgba(138, 102, 24, 0.16);
-  --teal:      #0E5A50;
-
-  --rule:   rgba(22, 33, 31, 0.14);
-  --rule-2: rgba(22, 33, 31, 0.28);
-  --grid:   rgba(22, 33, 31, 0.055);
-  --grid-2: rgba(22, 33, 31, 0.09);
-  --wash:   rgba(22, 33, 31, 0.045);
-
-  --shadow: 0 1px 2px rgba(22, 33, 31, 0.06), 0 18px 40px -28px rgba(22, 33, 31, 0.45);
-}
-
 /* ── Base ─────────────────────────────────────────────────── */
 * { box-sizing: border-box; }
 
@@ -388,8 +362,6 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .nav__toggle:hover { border-color: var(--ink); color: var(--ink); }
 .nav__toggle svg { width: 16px; height: 16px; }
 .nav__toggle .i-moon { display: none; }
-:root[data-theme='light'] .nav__toggle .i-moon { display: none; }
-:root[data-theme='light'] .nav__toggle .i-sun { display: block; }
 .nav__burger {
   display: none;
   width: 34px; height: 34px;
@@ -1607,3 +1579,10 @@ html.is-prologue body { background-image: none; }
 html .bcard__face { --gold: #00FF00; --gold-ink: #00FF00; border-color: rgba(0, 255, 0, .34); }
 html .bc-scan__frame { border-color: rgba(0, 255, 0, .5); }
 html .bc-rows a { border-bottom-color: rgba(0, 255, 0, .22); }
+
+/* ── Dark only: the theme toggle is not part of this identity ─────────────
+   The toggle's markup and the first-paint theme line still live inside
+   index.html. That file cannot be edited in this environment, so the control
+   is hidden here and the leftover markup stays inert; it gets removed the
+   first time index.html can be edited. */
+.nav__toggle { display: none !important; }
