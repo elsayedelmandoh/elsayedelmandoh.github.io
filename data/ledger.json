@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-29T22:00:24+00:00",
+  "generated_at": "2026-12-30T07:04:23+00:00",
   "problems": {
-    "leetcode": 123,
-    "hackerrank": 108,
+    "leetcode": 126,
+    "hackerrank": 111,
     "deepml": 46,
-    "total": 277
+    "total": 283
   },
   "problems_detail": {
     "leetcode": {
-      "all": 123,
-      "easy": 48,
+      "all": 126,
+      "easy": 51,
       "medium": 61,
       "hard": 14
     },
     "deepml": {
-      "problems": 34,
+      "problems": 37,
       "labs": 3,
       "math": 3,
       "intuition": 3,
-      "total": 43,
+      "total": 46,
       "published": 46,
       "why": "deep-ml/INDEX.md is the source of record; the platform API reports its own lists"
     },
     "hackerrank": {
-      "published": 108,
+      "published": 111,
       "read": true,
       "source": "deep-ml/INDEX.md, distinct challenge slugs under hackerrank/",
       "why": "a problem solved in two languages is one problem; no session is stored",
-      "files": 109,
+      "files": 112,
       "duplicates": 1,
       "twice": {
         "simple-array-sum": [
@@ -35,12 +35,12 @@
           "hackerrank/problem-solving/cpp/simple-array-sum.cpp"
         ]
       },
-      "badge_total": 89,
+      "badge_total": 91,
       "badges": {
-        "problem-solving": 26,
+        "problem-solving": 27,
         "cpp": 0,
         "java": 0,
-        "python": 60,
+        "python": 61,
         "30-days-of-code": 0,
         "10-days-of-javascript": 0,
         "10-days-of-statistics": 3,
