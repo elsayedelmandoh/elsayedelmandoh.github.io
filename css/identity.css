@@ -1598,3 +1598,12 @@ html.is-prologue body { background-image: none; }
 #awards .edu__thumb--wide { width: 100% !important; height: auto !important; padding: 0 !important; display: block !important; align-self: start !important; overflow: visible !important; }
 #awards .edu__thumb--wide img { width: 100% !important; height: auto !important; max-height: none !important; display: block !important; }
 @media (max-width: 700px) { .edu__fig-grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* ── Green accent: business card ──────────────────────────────────────────
+   The card's colours are set inline in index.html (.bcard__face sets --gold
+   and --gold-ink, and two rules hard-code the gold rgba). These rules carry
+   the same three places in the green accent, at higher specificity, so the
+   inline gold in index.html does not need to be touched. */
+html .bcard__face { --gold: #00FF00; --gold-ink: #00FF00; border-color: rgba(0, 255, 0, .34); }
+html .bc-scan__frame { border-color: rgba(0, 255, 0, .5); }
+html .bc-rows a { border-bottom-color: rgba(0, 255, 0, .22); }
