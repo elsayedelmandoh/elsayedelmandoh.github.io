@@ -19,10 +19,10 @@
   --ink-2: #CFC7B6;
   --ink-3: #9A9282;
 
-  --gold:      #D2A75A;
-  --gold-ink:  #E4C185;
-  --gold-soft: rgba(210, 167, 90, 0.16);
-  --teal:      #D2A75A;
+  --gold:      #00FF00;
+  --gold-ink:  #00FF00;
+  --gold-soft: rgba(0, 255, 0, 0.16);
+  --teal:      #00FF00;
 
   --rule:   rgba(244, 239, 228, 0.14);
   --rule-2: rgba(244, 239, 228, 0.28);
@@ -914,7 +914,7 @@ html.is-prologue body { background-image: none; }
   align-content: start;
   padding: clamp(22px, 2.4vw, 30px) clamp(20px, 2.2vw, 28px) clamp(20px, 2.2vw, 26px);
   background:
-    linear-gradient(180deg, rgba(210, 167, 90, 0.055), rgba(210, 167, 90, 0) 46%),
+    linear-gradient(180deg, rgba(0, 255, 0, 0.055), rgba(0, 255, 0, 0) 46%),
     var(--paper-2);
   border: 1px solid var(--rule-2);
   transition: border-color var(--t-mid), background-color var(--t-mid);
@@ -924,7 +924,7 @@ html.is-prologue body { background-image: none; }
   position: absolute;
   inset: 0 0 auto 0;
   height: 2px;
-  background: linear-gradient(90deg, var(--gold), rgba(210, 167, 90, 0) 82%);
+  background: linear-gradient(90deg, var(--gold), rgba(0, 255, 0, 0) 82%);
 }
 .inst:hover { border-color: var(--gold-soft); }
 .inst + .inst { margin-top: clamp(14px, 1.5vw, 20px); }
@@ -1322,7 +1322,7 @@ html.is-prologue body { background-image: none; }
   display: grid; place-items: center; background: rgba(14, 13, 10, .55);
   transition: background .3s var(--ease), transform .3s var(--ease);
 }
-.video__frame:hover .video__circle { background: rgba(210, 167, 90, .18); transform: scale(1.06); }
+.video__frame:hover .video__circle { background: rgba(0, 255, 0, .18); transform: scale(1.06); }
 .video__circle svg { width: 15px; height: 15px; fill: var(--gold); margin-left: 3px; }
 .video__label {
   font-family: var(--font-mono); font-size: var(--fs-micro); letter-spacing: .22em;
@@ -1386,7 +1386,7 @@ html.is-prologue body { background-image: none; }
 }
 .portrait::after {
   content: ""; position: absolute; inset: 0; pointer-events: none;
-  box-shadow: inset 0 0 0 1px rgba(210, 167, 90, .12);
+  box-shadow: inset 0 0 0 1px rgba(0, 255, 0, .12);
 }
 .portrait figcaption {
   position: absolute; left: 0; right: 0; bottom: 0; padding: 10px 14px;
@@ -1406,7 +1406,7 @@ html.is-prologue body { background-image: none; }
 }
 .portrait__dot {
   width: 6px; height: 6px; border-radius: 50%; flex: none;
-  background: var(--gold); box-shadow: 0 0 0 3px rgba(210, 167, 90, .16);
+  background: var(--gold); box-shadow: 0 0 0 3px rgba(0, 255, 0, .16);
 }
 
 /* ── Biography ───────────────────────────────────────────── */
@@ -1540,7 +1540,7 @@ html.is-prologue body { background-image: none; }
 /* ---- section figure plates (work, projects, venture, education, languages) ---- */
 .figrow{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:clamp(24px,3.2vw,56px);align-items:start;margin-top:clamp(22px,3vw,40px)}
 .figrow__fig{position:relative;border:1px solid var(--rule-2);background:#12100C;padding:clamp(16px,1.8vw,24px);min-width:0}
-.figrow__fig::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 0 1px rgba(210,167,90,.12)}
+.figrow__fig::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 0 1px rgba(0,255,0,.12)}
 .figcap{font-family:var(--font-mono);font-size:var(--fs-micro);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);margin:0 0 16px}
 .figfoot{font-family:var(--font-mono);font-size:var(--fs-micro);letter-spacing:.1em;color:var(--ink-3);margin:16px 0 0;padding-top:12px;border-top:1px solid var(--rule)}
   /* the work plate carries no inner rules at all */
@@ -1573,7 +1573,7 @@ html.is-prologue body { background-image: none; }
 .fchart__l{grid-area:l;font-size:var(--fs-xs);color:var(--ink-2)}
 .fchart__n{grid-area:n;font-family:var(--font-mono);font-size:var(--fs-micro);color:var(--gold);letter-spacing:.08em}
 .fchart__bar{grid-area:b;height:6px;background:rgba(244,239,228,.07);position:relative;overflow:hidden}
-.fchart__bar i{position:absolute;inset:0 auto 0 0;background:linear-gradient(90deg,rgba(210,167,90,.85),rgba(210,167,90,.45))}
+.fchart__bar i{position:absolute;inset:0 auto 0 0;background:linear-gradient(90deg,rgba(0,255,0,.85),rgba(0,255,0,.45))}
 @media (max-width:860px){.figrow__inst{grid-template-columns:minmax(0,1fr)}}
 
 /* A paused-demo badge sits inside .livewith: keep a gap between the link and the
