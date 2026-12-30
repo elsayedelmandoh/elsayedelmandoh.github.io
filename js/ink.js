@@ -18,26 +18,6 @@
   const root = document.documentElement;
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* ── Theme ─────────────────────────────────────────────── */
-  const themeBtn = $('#theme-toggle');
-  const applyTheme = (theme) => {
-    root.setAttribute('data-theme', theme);
-    try { localStorage.setItem('ee-theme', theme); } catch (e) { /* private mode */ }
-    if (themeBtn) {
-      const label = theme === 'dark' ? 'Switch to paper' : 'Switch to dark ink';
-      themeBtn.setAttribute('aria-label', label);
-      themeBtn.setAttribute('title', label);
-    }
-  };
-  let savedTheme = null;
-  try { savedTheme = localStorage.getItem('ee-theme'); } catch (e) { /* private mode */ }
-  if (themeBtn) {
-    applyTheme(savedTheme === 'light' ? 'light' : 'dark');
-    themeBtn.addEventListener('click', () => {
-      applyTheme(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
-    });
-  }
-
   /* ── Reading progress ──────────────────────────────────── */
   const fill = $('#progress-fill');
   const onProgress = () => {
