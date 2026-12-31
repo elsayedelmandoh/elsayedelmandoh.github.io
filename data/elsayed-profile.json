@@ -1090,8 +1090,8 @@
    "plates": [
     "Plate 03: Things I built"
    ],
-   "en": "GitHub, and ninety-eight projects are built so far: ninety-two repositories and six merged pull requests. Forty-three of them are on the site's Things I built plate with the stack and the result each one carries, sixteen of them with a live demo, and the rest are on the GitHub profile.",
-   "ar": "على GitHub، و98 مشروع مبني لحد دلوقتي: 92 ريبو و6 pull requests مدموجة. 43 منهم على لوحة «الأشياء اللي بنيتها» في الموقع، وكل واحد معاه الـ stack والنتيجة، وستاشر فيهم بديمو شغال، والباقي على بروفايل GitHub."
+   "en": "GitHub, and ninety-four projects are built so far: eighty-eight repositories and six merged pull requests. Forty-three of them are on the site's Things I built plate with the stack and the result each one carries, sixteen of them with a live demo, and the rest are on the GitHub profile.",
+   "ar": "على GitHub، و94 مشروع مبني لحد دلوقتي: 88 ريبو و6 pull requests مدموجة. 43 منهم على لوحة «الأشياء اللي بنيتها» في الموقع، وكل واحد معاه الـ stack والنتيجة، وستاشر فيهم بديمو شغال، والباقي على بروفايل GitHub."
   },
   {
    "id": "skills",
@@ -1841,8 +1841,8 @@
    "plates": [
     "Plate 03: Things I built"
    ],
-   "en": "Ninety-eight projects built: ninety-two repositories and six merged pull requests, forty-three of them on the site, sixteen with a live demo. Among them: arabic-hybrid-rag (bilingual QA over your own documents with citations and an abstain gate), egyptian-dialect-agent (a fully local Egyptian Arabic voice agent on a CPU), egyptian-tts-tiny-voca (a 4.54M-parameter Arabic voice), SpaceEye GeoAI (inspection priority for 600+ projects from free satellite data), RUSS (an offline RAG tutor for course material), Atari RL benchmarking (DQN, PPO and a custom DiscreteSAC), Sentiment Sleuth, Horus (AI threat detection as red team against blue team) and the page you are reading.",
-   "ar": "98 مشروع: 92 ريبو و6 pull requests مدموجة، 43 منهم على الموقع، و16 فيهم عرض حي. منهم: arabic-hybrid-rag (أسئلة وأجوبة على مستنداتك بالعربي والإنجليزي مع مصادر وبوابة امتناع)، egyptian-dialect-agent (وكيل صوتي باللهجة المصرية شغال محلياً على CPU)، egyptian-tts-tiny-voca (صوت عربي بـ 4.54 مليون بارامتر)، SpaceEye GeoAI (أولوية تفتيش لأكثر من 600 مشروع من بيانات أقمار مجانية)، RUSS (مدرّس RAG أوفلاين لمادة دراسية)، Atari RL (DQN وPPO وDiscreteSAC)، Sentiment Sleuth، Horus (كشف تهديدات بالذكاء الاصطناعي)، والصفحة اللي بتقراها دي."
+   "en": "Ninety-four projects built: eighty-eight repositories and six merged pull requests, forty-three of them on the site, sixteen with a live demo. Among them: arabic-hybrid-rag (bilingual QA over your own documents with citations and an abstain gate), egyptian-dialect-agent (a fully local Egyptian Arabic voice agent on a CPU), egyptian-tts-tiny-voca (a 4.54M-parameter Arabic voice), SpaceEye GeoAI (inspection priority for 600+ projects from free satellite data), RUSS (an offline RAG tutor for course material), Atari RL benchmarking (DQN, PPO and a custom DiscreteSAC), Sentiment Sleuth, Horus (AI threat detection as red team against blue team) and the page you are reading.",
+   "ar": "94 مشروع: 88 ريبو و6 pull requests مدموجة، 43 منهم على الموقع، و16 فيهم عرض حي. منهم: arabic-hybrid-rag (أسئلة وأجوبة على مستنداتك بالعربي والإنجليزي مع مصادر وبوابة امتناع)، egyptian-dialect-agent (وكيل صوتي باللهجة المصرية شغال محلياً على CPU)، egyptian-tts-tiny-voca (صوت عربي بـ 4.54 مليون بارامتر)، SpaceEye GeoAI (أولوية تفتيش لأكثر من 600 مشروع من بيانات أقمار مجانية)، RUSS (مدرّس RAG أوفلاين لمادة دراسية)، Atari RL (DQN وPPO وDiscreteSAC)، Sentiment Sleuth، Horus (كشف تهديدات بالذكاء الاصطناعي)، والصفحة اللي بتقراها دي."
   },
   {
    "id": "awards",
