@@ -13,8 +13,8 @@ the JSON that `tools google-sheets read-range --json` prints:
   tools google-sheets read-range --spreadsheet-id 1wfjQ9iKVIMsb2HeJsZUey1NcP67mFs5_Tl1TAcZB8_k \
       --range "'BOT Q&A'!A1:F200" --include values --json > /tmp/botqa.json
 
-  python3 scripts/sync-bot-answers.py --tab /tmp/botqa.json            # dry run, prints the diff
-  python3 scripts/sync-bot-answers.py --tab /tmp/botqa.json --push     # writes, commits, pushes, verifies
+  python3 src/sync-bot-answers.py --tab /tmp/botqa.json            # dry run, prints the diff
+  python3 src/sync-bot-answers.py --tab /tmp/botqa.json --push     # writes, commits, pushes, verifies
 
 Safety rules enforced here:
   - an answer in the file that the tab does not carry stops the run (never drop)
@@ -41,8 +41,8 @@ import time
 import urllib.request
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PROFILE = os.path.join(REPO, "data", "elsayed-profile.json")
-BOTJS = os.path.join(REPO, "js", "ask-bot.js")
+PROFILE = os.path.join(REPO, "docs", "data", "elsayed-profile.json")
+BOTJS = os.path.join(REPO, "docs", "js", "ask-bot.js")
 SITE = "https://elsayedelmandoh.github.io"
 PROFILE_URL = "/data/elsayed-profile.json"
 BOTJS_URL = "/js/ask-bot.js"
@@ -433,7 +433,7 @@ def commit_and_push(message, token_file):
     behind = git(["rev-list", "--count", "HEAD..origin/main"]).stdout.strip()
     if behind != "0":
         git(["pull", "--ff-only", "origin", "main"])
-    git(["add", "data/elsayed-profile.json", "js/ask-bot.js"])
+    git(["add", "docs/data/elsayed-profile.json", "docs/js/ask-bot.js"])
     git(["-c", "user.name=elsayedelmandoh", "-c", "user.email=elsayedelmandoh7@gmail.com",
          "commit", "-m", message])
     env = dict(os.environ, GIT_TERMINAL_PROMPT="0")

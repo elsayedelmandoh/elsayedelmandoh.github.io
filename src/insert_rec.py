@@ -1,3 +1,7 @@
+# SPENT: a one-off edit, already applied to the page. Kept for the record only.
+# It rewrote index.html in place and expected to be run from the repository root;
+# the page it edits is now docs/index.html.
+
 import re
 
 s = open('index.html').read()
