@@ -32,6 +32,7 @@ Usage:
 
 import argparse
 import json
+import os
 import re
 import subprocess
 import sys
@@ -189,8 +190,11 @@ def profile_index():
 
 
 def github_repos():
-    raw = http(f"https://api.github.com/users/{PROFILE_REPO[0]}",
-               headers={"User-Agent": "Mozilla/5.0", "Accept": "application/vnd.github+json"})
+    headers = {"User-Agent": "Mozilla/5.0", "Accept": "application/vnd.github+json"}
+    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("ACCESS_TOKEN")
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    raw = http(f"https://api.github.com/users/{PROFILE_REPO[0]}", headers=headers)
     return json.loads(raw)
 
 
@@ -246,7 +250,20 @@ def build_ledger():
     hr = hackerrank()
     dm = deepml()
     idx = profile_index()
-    gh = github_repos()
+    try:
+        gh = github_repos()
+    except Exception as exc:  # noqa: BLE001
+        previous = None
+        if LEDGER.exists():
+            try:
+                previous = (json.loads(LEDGER.read_text(encoding="utf-8")).get("repositories") or {}).get("public")
+            except Exception:
+                previous = None
+        if previous is None:
+            raise
+        print(f"  repositories: the GitHub API is unreadable ({exc}); keeping the last "
+              f"published count, {previous}")
+        gh = {"public_repos": previous}
 
     problems = {}
     problems["leetcode"] = lc["all"]
