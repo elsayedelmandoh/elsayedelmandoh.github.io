@@ -1,6 +1,6 @@
 # Live demo screenshots
 
-Screenshots of the live demos linked from the Projects section of [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/#projects), taken on the running apps in December 2026. Documentation only: the site itself does not load these files. The screenshots live in `img/` with the rest of the repo's images.
+Screenshots of the live demos linked from the Projects section of [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/#projects), taken on the running apps in December 2026. Documentation only: the site itself does not load these files. The screenshots live in `docs/img/` with the rest of the repo's images.
 
 ## Egyptian TTS
 
