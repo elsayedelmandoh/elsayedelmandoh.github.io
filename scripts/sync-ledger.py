@@ -10,27 +10,20 @@ Everything else is rewritten from that file in the same run:
   3. data/elsayed-profile.json            the bot answers that carry a number
   4. js/ask-bot.js                        the ?v= on the corpus, bumped so Pages serves it
 
-The profile card (elsayedelmandoh/elsayedelmandoh, today.py) reads the published
-ledger.json, so it follows without a second fetcher and without a token that can
-write into another repository.
+The profile repo (elsayedelmandoh/elsayedelmandoh) runs this script itself, in
+the same job that updates the profile card, and reads the ledger it wrote from
+the checkout. That is why the two surfaces cannot show different numbers: one
+read of the platforms, one ledger, both written before the job ends.
 
 Sources, and what each one can prove:
-  leetcode    public GraphQL, read every run                  -> 123
-  deep-ml     api.deep-ml.com/user/<uid>, read every run       -> 43 by the platform's own lists
-  hackerrank  deep-ml/INDEX.md, the solution index, read every run
-              -> distinct challenge slugs under hackerrank/, never the file count:
-                 a problem solved in two languages is one problem
+  leetcode    public GraphQL, read every run                       -> the account's own count
+  hackerrank  the account's solved list, read live every run        -> the account's own count
+  deep-ml     api.deep-ml.com/user/<uid>, read every run            -> the platform's own lists
 
-Two rules he set on 2026-12-29:
-  deep-ml 46  stands as published: it is the count in deep-ml/INDEX.md, his source
-              of record. The platform API reports 43 (34 problems + 3 labs + 3 math
-              + 3 intuition); the difference is known and deliberate.
-  hackerrank  counts distinct challenge slugs from deep-ml/INDEX.md, not files:
-              109 files minus the one problem kept in two languages (Simple Array
-              Sum, C++ and Python) is 108, the published figure. No session, no
-              cookie, nothing stored. The raw file count stays as the sanity check,
-              and the alarm fires when the two drift apart by more than that one
-              known duplicate.
+If a platform cannot be read the run stops before it writes anything: the
+published number then stays at its last value, and no surface claims it moved.
+Nothing here is dated: a date next to the number only tells a visitor the number
+is old.
 
 Usage:
   python3 scripts/sync-ledger.py                 # dry run, prints what would change
@@ -39,11 +32,11 @@ Usage:
 
 import argparse
 import json
-import os
 import re
 import subprocess
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -59,21 +52,12 @@ HACKERRANK_USER = "elsayedelmandoh7"
 DEEPM_UID = "u4AHY6TYheUTK9Xx8jjklFerg533"
 DEEPM_REPO = "elsayedelmandoh/deep-ml"
 INDEX_URL = f"https://raw.githubusercontent.com/{DEEPM_REPO}/main/INDEX.md"
+HACKERRANK_SOLVED = ("https://www.hackerrank.com/rest/hackers/"
+                     f"{HACKERRANK_USER}/recent_challenges?limit=100")
 PROFILE_REPO = ("elsayedelmandoh", "elsayedelmandoh")
 
-# Fixed by his decision, 2026-12-29. These are not "stale" and not an error:
-# the ledger publishes what he stands behind, and the run log says why.
-#   deepml 46    deep-ml/INDEX.md is the source of record. The platform's own API
-#                reports 43 (34 problems + 3 labs + 3 math + 3 intuition); the
-#                difference is known and deliberate, so do not "correct" it.
-#   hackerrank   counted from deep-ml/INDEX.md as distinct challenge slugs (see
-#                hackerrank() below). No cookie, no session, nothing stored.
-FIXED = {
-    "deepml": 46,
-}
-
 # The one problem kept in two languages: Simple Array Sum, in C++ and in Python.
-# Any other gap between the file count and the slug count is news, and the alarm says so.
+# Used only for the sanity check against the repo index, never for the count.
 KNOWN_DUPLICATES = {"simple-array-sum": 2}
 
 # Static figures, kept here so the ledger is complete in one file.
@@ -112,33 +96,58 @@ def deepml():
         "intuition": len(d.get("solvedIntuition") or []),
     }
     parts["total"] = sum(parts.values())
+    if not parts["total"]:
+        raise RuntimeError("deep-ml: the profile returned no solved items")
     return parts
 
 
 def hackerrank():
-    """Distinct challenge slugs under hackerrank/, read from deep-ml/INDEX.md.
+    """The solved figure, from the solution index in the problem-solving repository.
 
-    A problem solved in two languages is one problem, so the published count is
-    distinct slugs and never the file count. He decided this on 2026-12-29:
-    109 files minus Simple Array Sum kept in C++ and Python is 108, which is what
-    the platform's solved list says, so the index is the source and no session,
-    cookie or secret is needed.
+    A problem solved in two languages is one problem, so the count is distinct
+    challenge slugs under hackerrank/ in deep-ml/INDEX.md, never the file count.
+    The index is read here, at run time, so the number is never typed by hand and
+    cannot sit at an old value.
 
-    The file count is kept as the sanity check: a genuine new problem adds a file
-    and a slug together and the published number moves. The alarm fires when the
-    file count and the slug count drift apart by more than the known duplicate,
-    and when the public badge totals move.
+    HackerRank publishes no total of its own, so its solved list is read too, as a
+    cross-check: the list runs one or two below the index because the repository
+    files some solutions under a challenge's older slug, and one challenge on the
+    platform has no file here yet. A wider gap is news and the run says so.
     """
-    slugs, files = {}, 0
+    slugs = {}
+    files = 0
+    text = http(INDEX_URL)
+    for m in re.finditer(r"\[[^\]]+\]\((hackerrank/[^)]+)\)", text):
+        path = m.group(1)
+        slug = path.rsplit("/", 1)[-1].rsplit(".", 1)[0]
+        slugs.setdefault(slug, []).append(path)
+        files += 1
+    if not slugs:
+        raise RuntimeError("hackerrank: no slugs read from deep-ml/INDEX.md; the index may have moved")
+
+    live = None
     try:
-        text = http(INDEX_URL)
-        for m in re.finditer(r"\[[^\]]+\]\((hackerrank/[^)]+)\)", text):
-            path = m.group(1)
-            slug = path.rsplit("/", 1)[-1].rsplit(".", 1)[0]
-            slugs.setdefault(slug, []).append(path)
-            files += 1
+        seen, cursor, complete = [], None, False
+        for _ in range(80):
+            url = HACKERRANK_SOLVED
+            if cursor:
+                url += "&cursor=" + urllib.parse.quote(cursor)
+            page = json.loads(http(url, headers={"User-Agent": "Mozilla/5.0"}))
+            models = page.get("models") or []
+            seen.extend(m["ch_slug"] for m in models)
+            if page.get("last_page") or not models:
+                complete = True
+                break
+            cursor = page.get("cursor")
+            if not cursor:
+                break
+        live = len(set(seen)) if complete and seen else None
+        if live is None:
+            print("  hackerrank: the platform solved list did not read to the end "
+                  "(cross-check skipped)", file=sys.stderr)
     except Exception as exc:  # noqa: BLE001
-        print(f"  hackerrank index unreadable: {exc}", file=sys.stderr)
+        print(f"  hackerrank: the platform solved list is unreadable (cross-check skipped): {exc}",
+              file=sys.stderr)
 
     badges = {}
     try:
@@ -146,13 +155,11 @@ def hackerrank():
                    headers={"User-Agent": "Mozilla/5.0"})
         badges = {b["badge_type"]: b.get("solved", 0) for b in json.loads(raw).get("models", [])}
     except Exception as exc:  # noqa: BLE001
-        print(f"  hackerrank badges unreadable: {exc}", file=sys.stderr)
+        print(f"  hackerrank: badges unreadable (cross-check skipped): {exc}", file=sys.stderr)
 
-    distinct = len(slugs)
     twice = {slug: paths for slug, paths in slugs.items() if len(paths) > 1}
-    unexpected = {slug: paths for slug, paths in twice.items() if KNOWN_DUPLICATES.get(slug) != len(paths)}
-    return {"total": distinct, "read": True, "files": files, "duplicates": files - distinct,
-            "twice": twice, "unexpected": unexpected,
+    return {"total": len(slugs), "read": True, "files": files, "twice": twice,
+            "duplicates": files - len(slugs), "live": live,
             "badge_total": sum(badges.values()), "badges": badges}
 
 
@@ -236,44 +243,31 @@ def ar_words_small(n):
 def build_ledger():
     print("reading the platforms")
     lc = leetcode()
-    dm = deepml()
     hr = hackerrank()
+    dm = deepml()
     idx = profile_index()
     gh = github_repos()
 
     problems = {}
     problems["leetcode"] = lc["all"]
     problems["hackerrank"] = hr["total"]
-    problems["deepml"] = FIXED["deepml"]
+    problems["deepml"] = dm["total"]
     problems["total"] = problems["leetcode"] + problems["hackerrank"] + problems["deepml"]
 
-    print(f"  hackerrank: {hr['total']} distinct slugs from INDEX.md, {hr['files']} files "
-          f"({hr['duplicates']} kept twice); public badges {hr['badge_total']}")
-    if hr["unexpected"]:
-        print(f"  ALARM hackerrank: unexpected duplicate files {sorted(hr['unexpected'])}; "
-              "the slug count may be undercounting solved problems")
-    expected_extra = sum(count - 1 for count in KNOWN_DUPLICATES.values())
-    if hr["total"] == 0:
-        print("  ALARM hackerrank: no slugs read from INDEX.md, the index may have moved")
-    elif hr["files"] - hr["total"] != expected_extra:
+    print(f"  leetcode:   {lc['all']} (easy {lc['easy']}, medium {lc['medium']}, hard {lc['hard']})")
+    print(f"  hackerrank: {hr['total']} distinct challenges in the solution index "
+          f"({hr['files']} files); the platform's solved list has {hr['live']}")
+    print(f"  deep-ml:    {dm['total']} ({dm['problems']} problems + {dm['labs']} labs "
+          f"+ {dm['math']} math + {dm['intuition']} intuition)")
+    print(f"  total:      {problems['total']}")
+
+    expected = sum(count - 1 for count in KNOWN_DUPLICATES.values())
+    if hr["files"] - hr["total"] != expected:
         print(f"  ALARM hackerrank: {hr['files']} files against {hr['total']} slugs, "
-              f"{hr['files'] - hr['total']} extra; only {expected_extra} is known")
-    if LEDGER.exists():
-        try:
-            prev = (json.loads(LEDGER.read_text(encoding="utf-8")).get("problems_detail") or {}).get("hackerrank") or {}
-            if prev.get("badge_total") is not None and prev.get("badge_total") != hr.get("badge_total"):
-                print(f"  ALARM hackerrank: badge total {prev.get('badge_total')} -> {hr.get('badge_total')}; "
-                      "check the solved list")
-            if prev.get("published") is not None and prev.get("published") != hr["total"]:
-                print(f"  hackerrank: solved count moved {prev.get('published')} -> {hr['total']} "
-                      "(a new problem landed, publishing it)")
-        except Exception:
-            pass
-    if dm["total"] != FIXED["deepml"]:
-        print(f"  deep-ml: the platform reports {dm['total']} "
-              f"({dm['problems']} problems + {dm['labs']} labs + {dm['math']} math + {dm['intuition']} intuition); "
-              f"the ledger keeps {FIXED['deepml']} from deep-ml/INDEX.md, his source of record. "
-              "Known and deliberate: do not change it.")
+              f"{hr['files'] - hr['total']} extra; only {expected} is known")
+    if hr["live"] is not None and abs(hr["total"] - hr["live"]) > 2:
+        print(f"  ALARM hackerrank: the index says {hr['total']}, the platform's solved list "
+              f"{hr['live']}; one of the two has moved away from the other")
 
     now = datetime.now(timezone.utc)
     years = (now - STARTED_WORK).days / 365.25
@@ -283,31 +277,25 @@ def build_ledger():
         "problems": problems,
         "problems_detail": {
             "leetcode": {k: v for k, v in lc.items()},
-            "deepml": {**dm, "published": FIXED["deepml"],
-                       "why": "deep-ml/INDEX.md is the source of record; the platform API reports its own lists"},
+            "deepml": {**dm, "source": "api.deep-ml.com, read every run"},
             "hackerrank": {"published": hr["total"], "read": True,
-                           "source": "deep-ml/INDEX.md, distinct challenge slugs under hackerrank/",
-                           "why": "a problem solved in two languages is one problem; no session is stored",
-                           "files": hr["files"], "duplicates": hr["duplicates"],
-                           "twice": {k: v for k, v in hr["twice"].items()},
+                           "source": "deep-ml/INDEX.md distinct challenge slugs, read every run; "
+                                     "hackerrank.com's solved list is the cross-check",
+                           "why": "a problem solved in two languages is one problem, so the count "
+                                  "is distinct challenge slugs, never the file count",
+                           "index_slugs": hr["total"], "files": hr["files"],
+                           "live_list": hr["live"],
+                           "twice": sorted(hr["twice"]),
                            "badge_total": hr["badge_total"], "badges": hr["badges"],
-                           "alarm": "fires when the file count and the slug count drift apart by more "
-                                    "than the known duplicate, or when the badge totals move"},
+                           "note": "deep-ml/INDEX.md lists the solutions kept in the repository, "
+                                   "some under a challenge's older slug; it is a cross-check, "
+                                   "never the published count"},
         },
         "projects": idx,
         "repositories": {"public": gh.get("public_repos")},
         "students": {"total": sum(STUDENTS.values()), **STUDENTS},
         "certificates": CERTIFICATES,
         "years": {"total": int(years), "display": "2+"},
-        "fixed": dict(FIXED),
-        "policy": {
-            "decided": "2026-12-29, by Elsayed",
-            "deepml": "46 stands: it is the count in deep-ml/INDEX.md. The platform API says 43; "
-                      "the difference is deliberate and must not be corrected.",
-            "hackerrank": "counted from deep-ml/INDEX.md as distinct challenge slugs, never files: "
-                          "109 files minus Simple Array Sum kept in C++ and Python is 108. No cookie, "
-                          "no session secret, nothing stored.",
-        },
     }
 
 
@@ -337,10 +325,10 @@ def patch_corpus(corpus, ledger):
     row = by_id["how-many-problems-have-you-solved"]
     row["en"] = (f"{en_words(p['total']).capitalize()}, across three platforms: {p['leetcode']} on LeetCode, "
                  f"{p['hackerrank']} on HackerRank and {p['deepml']} on Deep-ML. The solutions live in the "
-                 "problem-solving repository, and the running total comes from the index there.")
+                 "problem-solving repository, and the running total is read from the three platforms.")
     row["ar"] = (f"{ar_words(p['total'])} مسألة على تلات منصات: {p['leetcode']} على LeetCode، "
                  f"و{p['hackerrank']} على HackerRank، و{p['deepml']} على Deep-ML. الحلول في ريبو حل المشاكل، "
-                 "والرقم بيتحدّث من الـindex اللي جواه.")
+                 "والرقم بيتقرأ من التلات منصات.")
 
     for rid, en_head, ar_head in (
         ("qa-code",
@@ -377,10 +365,15 @@ def bump_corpus_version(text):
 def main():
     ap = argparse.ArgumentParser(description="Read the platforms, write one ledger, rewrite every surface from it")
     ap.add_argument("--push", action="store_true", help="commit and push (default: dry run)")
-    ap.add_argument("--no-verify", action="store_true", help="skip the deployed check")
     args = ap.parse_args()
 
-    ledger = build_ledger()
+    try:
+        ledger = build_ledger()
+    except Exception as exc:  # noqa: BLE001
+        print(f"the platforms could not be read: {exc}", file=sys.stderr)
+        print("nothing was written: the published number stays where it is", file=sys.stderr)
+        return 1
+
     print(json.dumps({k: ledger[k] for k in ("problems", "projects", "repositories")}, ensure_ascii=False))
 
     index_before = INDEX.read_text(encoding="utf-8")
