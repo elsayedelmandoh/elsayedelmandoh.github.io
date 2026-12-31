@@ -1,5 +1,7 @@
 # elsayedelmandoh.github.io
 
+How the numbers on the site are kept current: [docs/ledger.md](docs/ledger.md).
+
 ## Author
 
 Developed by
