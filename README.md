@@ -1,6 +1,6 @@
 # elsayedelmandoh.github.io
 
-How the numbers on the site are kept current: [docs/ledger.md](docs/ledger.md).
+How the numbers on the site are kept current: [docs/ledger.md](https://github.com/elsayedelmandoh/elsayedelmandoh/blob/main/docs/ledger.md).
 
 ## Author
 
