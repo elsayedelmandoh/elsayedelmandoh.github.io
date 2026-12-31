@@ -3,7 +3,7 @@
 
 The chain, in one run:
   1. read the BOT Q&A tab (its rows, in order)
-  2. rebuild ONLY the `answers` array of data/elsayed-profile.json from it
+  2. rebuild ONLY the `answers` array of docs/data/elsayed-profile.json from it
   3. bump the ?v= on profileUrl in js/ask-bot.js
   4. commit, push to main, then verify the DEPLOYED file carries the new answer
 
@@ -149,7 +149,7 @@ def answers_span(text):
     """Return (start, end) of the JSON value of the top-level `answers` key."""
     m = re.search(r'"answers"\s*:\s*', text)
     if not m:
-        fail("data/elsayed-profile.json has no top-level answers key")
+        fail("docs/data/elsayed-profile.json has no top-level answers key")
     i = m.end()
     if text[i] != "[":
         fail("the answers key is not an array")
@@ -287,7 +287,7 @@ def build(tab, prof, previous_rows=None, keep_phrases=False):
         print("\nIn the file but NOT in the tab:")
         for e in orphans:
             print("  %-14s %s" % (e.get("id"), norm(e.get("en"))[:90]))
-        fail("%d answer(s) in data/elsayed-profile.json have no row in the tab; refusing to drop them"
+        fail("%d answer(s) in docs/data/elsayed-profile.json have no row in the tab; refusing to drop them"
              % len(orphans))
 
     for r, row in enumerate(tab):
@@ -501,7 +501,7 @@ def verify_deployed(local_answers, want_version=None, timeout=240):
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Sync the BOT Q&A tab into data/elsayed-profile.json")
+    ap = argparse.ArgumentParser(description="Sync the BOT Q&A tab into docs/data/elsayed-profile.json")
     ap.add_argument("--tab", help="JSON from `tools google-sheets read-range --json`")
     ap.add_argument("--md", help="answers.md, the source of record (markdown table)")
     ap.add_argument("--previous-md", help="the answers.md from before the edit, used to match rows whose text changed")
@@ -550,7 +550,7 @@ def main():
 
     write_profile(new_answers, original_text)
     old_v, new_v = bump_version()
-    print("\nwrote data/elsayed-profile.json (%d answers), bumped profileUrl ?v=%d -> ?v=%d" % (len(new_answers), old_v, new_v))
+    print("\nwrote docs/data/elsayed-profile.json (%d answers), bumped profileUrl ?v=%d -> ?v=%d" % (len(new_answers), old_v, new_v))
     sha = commit_and_push("BOT Q&A: sync %d answers from %s" % (len(new_answers), source_name), args.token_file)
     print("pushed to main at %s" % sha)
     if not args.no_verify:
