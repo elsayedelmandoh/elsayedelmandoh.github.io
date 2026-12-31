@@ -1,8 +1,12 @@
 name: ledger
 
+# The ledger is normally written by the profile job
+# (elsayedelmandoh/elsayedelmandoh, .github/workflows/build.yml), which runs this
+# script and then rewrites the profile from the same file, so the two surfaces
+# cannot disagree. This workflow is kept for a manual run only: it updates the
+# site and leaves the profile to catch up on the next profile job.
+
 on:
-  schedule:
-    - cron: "17 3 * * *"
   workflow_dispatch:
 
 permissions:
@@ -20,10 +24,5 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      # Two figures are fixed by his decision on 2026-12-29 and must not be "corrected":
-      #   deep-ml 46   the count in deep-ml/INDEX.md, his source of record. The platform
-      #                API reports 43; that difference is known and deliberate.
-      #   hackerrank 108  set by hand from the solved list. No cookie, no session secret,
-      #                nothing stored, so this run never reads it and never overwrites it.
       - name: Read the platforms and rewrite every surface from one ledger
         run: python3 scripts/sync-ledger.py --push
