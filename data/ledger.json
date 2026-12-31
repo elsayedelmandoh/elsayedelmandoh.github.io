@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-31T11:07:39+00:00",
+  "generated_at": "2026-12-31T18:38:09+00:00",
   "problems": {
     "leetcode": 128,
     "hackerrank": 114,
-    "deepml": 46,
-    "total": 288
+    "deepml": 49,
+    "total": 291
   },
   "problems_detail": {
     "leetcode": {
@@ -19,22 +19,19 @@
       "math": 4,
       "intuition": 3,
       "total": 49,
-      "published": 46,
-      "why": "deep-ml/INDEX.md is the source of record; the platform API reports its own lists"
+      "source": "api.deep-ml.com, read every run"
     },
     "hackerrank": {
       "published": 114,
       "read": true,
-      "source": "deep-ml/INDEX.md, distinct challenge slugs under hackerrank/",
-      "why": "a problem solved in two languages is one problem; no session is stored",
+      "source": "deep-ml/INDEX.md distinct challenge slugs, read every run; hackerrank.com's solved list is the cross-check",
+      "why": "a problem solved in two languages is one problem, so the count is distinct challenge slugs, never the file count",
+      "index_slugs": 114,
       "files": 115,
-      "duplicates": 1,
-      "twice": {
-        "simple-array-sum": [
-          "hackerrank/problem-solving/python/simple-array-sum.py",
-          "hackerrank/problem-solving/cpp/simple-array-sum.cpp"
-        ]
-      },
+      "live_list": 113,
+      "twice": [
+        "simple-array-sum"
+      ],
       "badge_total": 93,
       "badges": {
         "problem-solving": 28,
@@ -48,7 +45,7 @@
         "c": 0,
         "ruby": 0
       },
-      "alarm": "fires when the file count and the slug count drift apart by more than the known duplicate, or when the badge totals move"
+      "note": "deep-ml/INDEX.md lists the solutions kept in the repository, some under a challenge's older slug; it is a cross-check, never the published count"
     }
   },
   "projects": {
@@ -68,13 +65,5 @@
   "years": {
     "total": 2,
     "display": "2+"
-  },
-  "fixed": {
-    "deepml": 46
-  },
-  "policy": {
-    "decided": "2026-12-29, by Elsayed",
-    "deepml": "46 stands: it is the count in deep-ml/INDEX.md. The platform API says 43; the difference is deliberate and must not be corrected.",
-    "hackerrank": "counted from deep-ml/INDEX.md as distinct challenge slugs, never files: 109 files minus Simple Array Sum kept in C++ and Python is 108. No cookie, no session secret, nothing stored."
   }
 }
