@@ -56,7 +56,7 @@
    "plate": "Plate 02: Work",
    "anchor": "work",
    "title": "Where the systems were shipped.",
-   "text": "This section of the site, Where the systems were shipped. Eleven roles across eight organisations, newest first.",
+   "text": "This section of the site, Where the systems were shipped. Nine roles across eight organisations, newest first.",
    "kind": "section",
    "ar": "القسم ده من الموقع، فين الأنظمة اتسلّمت. حداشر دور في تمن مؤسسات، الأحدث الأول."
   },
@@ -2171,7 +2171,7 @@
   {
    "id": "how-many-problems-have-you-solved",
    "phrases": [
-    "277 problems",
+    "291 problems",
     "How many problems have you solved?",
     "deep-ml problems",
     "how many hackerrank problems",
